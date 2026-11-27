@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>गोखले वंशावळ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender and archival, a family chronicle kept carefully.
+   IDEA: the printed वंशावळ chart of the Gokhale Kulavruttant, read top to bottom, generation by generation.
+   PICTURE: the tree itself, full width, pan and zoom; any person can flip to an ancestor chart that climbs from them upwards.
+   COLOUR and TYPE: clear-sky blue ink on cool white, coral for daughters, violet for spouses and in-laws, marigold ★; Tiro Devanagari Marathi + Mukta.
+   LAYOUT: slim title band, toolbar, tree canvas filling the screen, detail panel on the right (bottom sheet on phones). */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6faff,#0c1622);--paper:light-dark(#ffffff,#132131);--ink:light-dark(#14213d,#e6eef8);--mute:light-dark(#5a6b80,#9fb2c8);
+--blue:light-dark(#1769aa,#6cb8ff);--line:light-dark(#b8cbe0,#33506e);--gold:light-dark(#d08a00,#f5c451);--rose:light-dark(#d0455b,#ff8fa0);
+--vio:light-dark(#6a4fc8,#b6a4ff);--band:light-dark(#1769aa,#0f3d66);--soft:light-dark(#eaf3fc,#1a2c40);--warn:light-dark(#fff4d9,#3b3014)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Mukta,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+.mr{font-family:"Tiro Devanagari Marathi",Mukta,serif}
+header{background:var(--band);color:#f4f9ff;padding:12px max(3vw,14px) 10px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline}
+header h1{margin:0;font:400 clamp(22px,3vw,34px)/1.1 "Tiro Devanagari Marathi",serif}
+header h1 a{color:inherit;text-decoration:none}
+header p{margin:0;color:#d4e8fb;font-size:15px}
+header .back{color:#d4e8fb;margin-left:auto}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px max(3vw,14px);border-bottom:1px solid var(--line);background:var(--paper)}
+.bar input[type=search]{font:16px Mukta,sans-serif;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:min(320px,100%);min-height:44px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+button,.chip{font:600 15px Mukta,sans-serif;min-height:40px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--paper)}
+button:focus-visible,input:focus-visible,.chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+label.tg{display:flex;gap:6px;align-items:center;font-size:15px;min-height:40px;cursor:pointer}
+label.tg input{width:20px;height:20px;accent-color:var(--blue)}
+.srch{position:relative}
+#results{position:absolute;z-index:20;top:48px;left:0;width:min(400px,92vw);max-height:360px;overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 30px #0003;display:none}
+#results button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--soft);border-radius:0;font-weight:400}
+#results small{color:var(--mute)}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 410px;min-height:0}
+#canvas{position:relative;overflow:hidden;background:var(--bg)}
+#canvas svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+.zoom{position:absolute;right:12px;bottom:12px;display:flex;gap:6px}
+.zoom button{width:44px;height:44px;padding:0;font-size:20px;background:var(--paper)}
+#mode{position:absolute;left:12px;top:12px;display:none;gap:8px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:6px 10px;box-shadow:0 6px 20px #0002;max-width:calc(100% - 24px);flex-wrap:wrap}
+#mode b{font-weight:600}
+.link{fill:none;stroke:var(--line);stroke-width:1.6}
+.node text{font-family:"Tiro Devanagari Marathi",serif;font-size:16px;fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.node text.en{font-family:Mukta,sans-serif;font-size:12px;fill:var(--mute)}
+.node text.sp{font-size:13px;fill:var(--vio)}
+.node text.tp{font-family:Mukta,sans-serif;font-size:12px;fill:#0b7a75;font-weight:600}
+.node circle.dot{fill:var(--paper);stroke:var(--blue);stroke-width:2.2}
+.node.has circle.dot{fill:var(--blue)}
+.node.closed circle.dot{fill:var(--gold);stroke:var(--gold)}
+.node.F circle.dot{stroke:var(--rose)}.node.F.has circle.dot{fill:var(--rose)}.node.F text.nm{fill:var(--rose)}
+.node.ext circle.dot{stroke:var(--vio)}.node.ext text.nm{fill:var(--vio)}
+.node.REF circle.dot{stroke:var(--gold);stroke-dasharray:3 2}.node.REF text.nm{font-style:italic;fill:var(--mute)}
+.node.X text.nm{font-size:18px;fill:var(--blue)}
+.node .star{fill:var(--gold);font-family:Mukta;stroke:none}
+.node .unc{fill:var(--gold);font-family:Mukta;font-weight:700;stroke:none}
+.node.sel circle.dot{stroke:var(--gold);stroke-width:4}
+.node.sel text.nm{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px}
+.node.hit text.nm{fill:var(--gold)}
+.gen text{font:600 13px Mukta,sans-serif;fill:var(--mute)}.gen line{stroke:var(--soft);stroke-width:1}
+aside{border-left:1px solid var(--line);background:var(--paper);overflow:auto;padding:20px 22px 40px}
+aside h2{font:400 34px/1.1 "Tiro Devanagari Marathi",serif;margin:0 0 2px;color:var(--blue)}
+aside h2.F{color:var(--rose)}aside h2.ext{color:var(--vio)}
+aside h3{font:700 13px Mukta;color:var(--mute);margin:20px 0 6px}
+.sub{color:var(--mute);margin:0 0 10px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.badge{font-size:13px;padding:2px 8px;border-radius:20px;background:var(--soft)}
+.badge.live{background:var(--gold);color:#1b1400}
+dl{margin:0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px}
+dt{color:var(--mute);font-size:14px}dd{margin:0}
+.pl{display:inline-flex;margin:3px 4px 3px 0;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font:400 16px "Tiro Devanagari Marathi",serif;min-height:36px;align-items:center;cursor:pointer;color:var(--ink);text-align:left}
+.pl.F{border-color:var(--rose);color:var(--rose)}.pl.ext{border-color:var(--vio);color:var(--vio)}
+.sp{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:8px;background:var(--soft);margin:6px 0;border:1px solid transparent;font-weight:400}
+.sp:hover{border-color:var(--vio)}
+.sp small{color:var(--mute)}
+.act{background:var(--blue);color:#fff;border-color:var(--blue);margin:6px 0}
+.warn{background:var(--warn);border-radius:8px;padding:10px 12px;margin:6px 0;font-size:15px}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0}
+.photos figure{margin:0}.photos img{width:100%;border-radius:6px;filter:sepia(.15)}
+.photos figcaption{font-size:13px;color:var(--mute)}
+.close{display:none}
+ul.tidy{padding-left:18px;margin:6px 0}ul.tidy li{margin:3px 0}
+@media(max-width:600px){header p{display:none}.chips{flex-wrap:nowrap;overflow-x:auto;width:100%}.chip{flex:none}.bar{gap:6px;padding:8px 12px}}
+@media(max-width:900px){main{grid-template-columns:1fr}
+ aside{position:fixed;left:0;right:0;bottom:0;max-height:62vh;border-left:0;border-top:2px solid var(--blue);border-radius:14px 14px 0 0;box-shadow:0 -8px 30px #0004;transform:translateY(105%);transition:transform .25s;z-index:30}
+ aside.open{transform:none}.close{display:block;position:sticky;top:0;margin-left:auto}}
+@media(prefers-reduced-motion:reduce){aside{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1><a href="index.html" title="All families">गोखले वंशावळ</a> · <span id="gtitle"></span></h1>
+  <p id="stats"></p>
+  <a class="back" href="index.html">← सर्व घराणी (all families)</a>
+</header>
+<div class="bar">
+  <div class="srch"><input id="q" type="search" placeholder="Search a name, in Marathi or English" autocomplete="off" aria-label="Search names"><div id="results" role="listbox"></div></div>
+  <div class="chips" id="chips" role="group" aria-label="Choose a वंशावळ"></div>
+  <label class="tg"><input type="checkbox" id="dau" checked> Daughters</label>
+  <label class="tg"><input type="checkbox" id="spo" checked> Spouses</label>
+  <button id="about">About this family</button>
+</div>
+<main>
+  <div id="canvas"><svg id="svg" aria-label="Family tree"></svg>
+    <div id="mode"><span>Ancestors of <b id="modeName" class="mr"></b>, oldest at the top</span><button id="backTree">Back to the family tree</button></div>
+    <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit" aria-label="Fit to screen" style="font-size:14px">Fit</button></div>
+  </div>
+  <aside id="panel" aria-live="polite"></aside>
+</main>
+<script src="assets/d3.min.js"></script>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MRN=n=>String(n).replace(/\d/g,d=>'०१२३४५६७८९'[d]);
+const HS=location.hash.slice(1).split(':'),G=decodeURIComponent(HS[0]||'48'),BASE=`data/gharane/${encodeURIComponent(G)}/`;
+let P={},DATA,VSO=['all'],VSN={all:'सर्व (All)'},VSH={},vs='all',showD=true,showS=true,closed=new Set(),sel=null,hits=new Set(),mode='tree',pedRoot=null,layout;
+const svg=d3.select('#svg'),g=svg.append('g'),panel=document.getElementById('panel');
+const zoom=d3.zoom().scaleExtent([.12,2.5]).on('zoom',e=>g.attr('transform',e.transform));
+svg.call(zoom).on('dblclick.zoom',null);
+const COLW=124,ROWH=128;
+const isMember=p=>!p.kind;
+const KIND={spouse:'spouse',husband:'husband',inlaw:'in-law'};
+const short=p=>(p.name_mr||'').length>14&&p.kind?p.name_mr.split(' ').slice(0,2).join(' '):p.name_mr;
+
+function keep(p){
+  if(!showD&&p.gender==='F')return false;
+  if(vs==='all'||p.id==='root')return true;
+  const has=q=>q.vanshaval===vs||(q.children||[]).some(c=>has(P[c]));
+  return has(p);
+}
+function nodeSVG(d,p,opts={}){
+  const kids=opts.kids??0,ext=!isMember(p);
+  const cls=['node',p.gender,ext?'ext':'',kids?'has':'',closed.has(p.id)&&mode==='tree'?'closed':'',sel===p.id?'sel':'',hits.has(p.id)?'hit':''].join(' ');
+  const nm=p.gender==='X'?(DATA.meta.title_mr||DATA.meta.village_mr):short(p);
+  const sp=showS&&mode==='tree'&&(p.spouse_ids||[]).length?'⚭ '+p.spouse_ids.map(s=>P[s].name_mr).filter(n=>!n.startsWith('(')).join(', '):'';
+  return `<g class="${cls}" data-id="${esc(p.id)}" transform="translate(${d.x},${d.y})" tabindex="0" role="button" aria-label="${esc(p.full_name_en||p.name_en)}">
+   <circle r="16" fill="transparent" class="tog"/><circle r="7" class="dot tog"/>
+   <text class="nm" y="26">${esc(nm)}${p.living?'<tspan class="star"> ★</tspan>':''}${p.uncertain?'<tspan class="unc"> ?</tspan>':''}</text>
+   <text class="en" y="41">${esc(p.alias_mr?(p.name_en+' ('+(p.alias_en||'')+')'):p.name_en)}${closed.has(p.id)&&mode==='tree'?' · +'+(p.children||[]).length:''}</text>
+   ${sp?`<text class="sp" y="57">${esc(sp.length>22?sp.slice(0,21)+'…':sp)}</text>`:''}${opts.tag?`<text class="en" y="${sp?72:56}">${esc(opts.tag)}</text>`:''}${p.tree_place&&mode==='tree'?`<text class="tp mr" y="${sp?73:57}">📍 ${esc(p.tree_place)}</text>`:''}</g>`;
+}
+function elbow(a,b){const my=b.y-28;return `<path class="link" d="M${a.x},${a.y+8}V${my}H${b.x}V${b.y-8}"/>`}
+function draw(){
+  if(mode==='ped')return drawPed();
+  const build=p=>({p,children:closed.has(p.id)?null:(p.children||[]).map(c=>P[c]).filter(keep).map(build)});
+  const h=d3.hierarchy(build(P.root));
+  d3.tree().nodeSize([COLW,ROWH]).separation((a,b)=>a.parent===b.parent?1:1.2)(h);
+  layout=h;const nodes=h.descendants();
+  const minX=d3.min(nodes,d=>d.x)-90,maxX=d3.max(nodes,d=>d.x)+60;
+  let s='<g class="gen">';
+  for(const d of nodes)d.y=d.depth*ROWH;
+  const gens=[...new Set(nodes.map(d=>d.depth))].filter(x=>x>0);
+  for(const i of gens){const y=i*ROWH;s+=`<line x1="${minX}" x2="${maxX}" y1="${y}" y2="${y}"/><text x="${minX}" y="${y-8}">पिढी ${MRN(nodes.find(n=>n.depth===i).data.p.gen??i)}</text>`}
+  s+='</g>';
+  for(const l of h.links())s+=elbow(l.source,l.target);
+  for(const d of nodes){const p=d.data.p;s+=nodeSVG(d,p,{kids:(p.children||[]).map(c=>P[c]).filter(keep).length})}
+  g.html(s);
+}
+function parentsOf(p){return [p.father_id,p.mother_id].filter(Boolean).map(id=>P[id])}
+function drawPed(){
+  const seen=new Set();
+  const build=(p,depth)=>{seen.add(p.id);return{p,children:depth>24?null:parentsOf(p).filter(q=>!seen.has(q.id)).map(q=>build(q,depth+1))}};
+  const h=d3.hierarchy(build(P[pedRoot],0));
+  d3.tree().nodeSize([COLW+10,ROWH])(h);
+  layout=h;const nodes=h.descendants();
+  for(const d of nodes)d.y=-d.depth*ROWH;
+  let s='';
+  for(const l of h.links())s+=elbow(l.target,l.source);
+  for(const d of nodes){const p=d.data.p,isMom=d.parent&&d.parent.data.p.mother_id===p.id;
+    s+=nodeSVG(d,p,{kids:parentsOf(p).length,tag:d.depth?(isMom?'आई (mother)':(p.gender==='F'?'':'वडील (father)')):'' })}
+  g.html(s);
+}
+function fit(t=0){const b=g.node().getBBox(),W=svg.node().clientWidth,H=svg.node().clientHeight;
+  const k=Math.min(1,Math.max(.12,Math.min(W/(b.width+80),H/(b.height+80))));
+  svg.transition().duration(t).call(zoom.transform,d3.zoomIdentity.translate(W/2-(b.x+b.width/2)*k,Math.max(20,(H-b.height*k)/2)-b.y*k).scale(k));}
+function home(){const W=svg.node().clientWidth,b=g.node().getBBox(),r=layout;const kf=Math.min(.85,(W-40)/b.width);if(kf>=.5){svg.call(zoom.transform,d3.zoomIdentity.translate(W/2-(b.x+b.width/2)*kf,40-b.y*kf).scale(kf));return}const k=.85,c=(r.children&&r.children[0])||r;svg.call(zoom.transform,d3.zoomIdentity.translate(W/2-c.x*k,40).scale(k));}
+function center(id){const d=layout.descendants().find(n=>n.data.p.id===id);if(!d)return;const W=svg.node().clientWidth,H=svg.node().clientHeight;const k=Math.max(d3.zoomTransform(svg.node()).k,.8);
+  svg.transition().duration(500).call(zoom.transform,d3.zoomIdentity.translate(W*.5-d.x*k,H*(innerWidth>900?.42:.25)-d.y*k).scale(k));}
+function reveal(id){let p=P[id];if(!isMember(p))return;if(!keep(p)){vs='all';chips();if(p.gender==='F'){showD=true;dau.checked=true}}while(p&&p.parent){closed.delete(p.parent);p=P[p.parent]}}
+function pick(id,go=true){const p=P[id];if(!p)return;if(p.gender==='REF')return pick(p.ref,go);
+  if(mode==='tree'&&!isMember(p)){sel=id;show(p);return}
+  if(mode==='tree')reveal(id);sel=id;draw();if(go)center(id);show(p);}
+const pl=id=>{const q=P[id];if(!q)return'';return `<button class="pl ${q.gender} ${isMember(q)?'':'ext'}" data-go="${esc(id)}">${esc(q.name_mr)}${q.living?' ★':''}</button>`};
+const row=(k,v)=>v?`<dt>${k}</dt><dd>${esc(v)}</dd>`:'';
+function spCard(id){const s=P[id],f=s.father_id&&P[s.father_id];
+  return `<button class="sp" data-go="${esc(id)}"><span class="mr" style="font-size:18px;color:var(--vio)">${esc(s.name_mr)}${s.alias_mr?` (${esc(s.alias_mr)})`:''}</span>${s.living?' ★':''} · ${esc(s.name_en)}${s.alias_en?` (${esc(s.alias_en)})`:''}<br><small>${[s.notes?.[0],f?'father '+f.name_mr+(f.residence?', '+f.residence:''):(s.maiden_family_mr?'from '+s.maiden_family_mr:s.family_note||s.residence),s.age&&'age '+s.age,s.education,s.died&&'died '+s.died].filter(Boolean).map(esc).join(' · ')}</small></button>`}
+function relLine(p){
+  if(p.kind==='spouse')return `${p.gender==='F'?'Wife':'Husband'} of ${pl(p.spouse_of)}`;
+  if(p.kind==='husband')return `Husband of ${pl(p.spouse_of)}`;
+  if(p.kind==='inlaw'){const c=P[p.child_of];return `Father of ${pl(p.child_of)}${c&&c.spouse_of?` (${c.kind==='spouse'?(c.gender==='F'?'wife':'husband'):'husband'} of ${pl(c.spouse_of)})`:''}`}
+  return '';
+}
+function show(p){
+  if(p.gender==='X'){about();return}
+  const ext=!isMember(p),par=p.father_id?P[p.father_id]:null,mom=p.mother_id?P[p.mother_id]:null,kids=(p.children||[]).map(c=>P[c]);
+  const sons=kids.filter(k=>k.gender!=='F'),daus=kids.filter(k=>k.gender==='F');
+  let s=`<button class="close" data-close>Close</button><h2 class="${ext?'ext':p.gender}">${esc(p.name_mr)}${p.living?' <span style="color:var(--gold)">★</span>':''}</h2>
+  <p class="sub">${p.full_name_mr?`<span class="mr" style="font-size:19px;color:var(--ink)">${esc(p.full_name_mr)}</span><br>`:''}${esc(p.full_name_en||p.name_en)}${p.alias_mr?` · also called <span class="mr">${esc(p.alias_mr)}</span> (${esc(p.alias_en||'')})`:''}</p>
+  <div class="badges">${ext?`<span class="badge" style="color:var(--vio)">${esc(KIND[p.kind])}${p.derived?' · name derived':''}</span>`:`<span class="badge">पिढी ${MRN(p.gen)} · generation ${p.gen}</span>${VSN[p.vanshaval]?`<span class="badge">${esc(VSN[p.vanshaval])}${VSH[p.vanshaval]?': '+esc(VSH[p.vanshaval]):''}</span>`:''}`}${p.living?'<span class="badge live">★ living when recorded</span>':''}${p.gender==='F'&&!ext?'<span class="badge" style="color:var(--rose)">daughter</span>':''}${p.birth_order?`<span class="badge">birth order ${p.birth_order}</span>`:''}${p.adopted?'<span class="badge">दत्तक (adopted)</span>':''}</div>`;
+  if(ext)s+=`<p>${relLine(p)}</p>`;
+  s+=`<button class="act" data-ped="${esc(p.id)}">Show ancestors (bottom-up chart)</button>`;
+  if(p.photos)s+=`<div class="photos">${p.photos.map(f=>`<figure><img src="${esc(BASE+f.src)}" alt="${esc(f.caption)}" loading="lazy"><figcaption class="mr">${esc(f.caption)}</figcaption></figure>`).join('')}</div>`;
+  const life=row('Born',p.born)+row('Died',p.died)+row('Age at death',p.died_age)+row('Age (as recorded)',p.age)+row('Education',p.education)+row('Occupation',p.occupation)+row('Address',p.address)+(p.tree_place?`<dt>Place on chart (1978)</dt><dd><span class="mr">${esc(p.tree_place)}</span> · ${esc(p.tree_place_en||'')}</dd>`:'')+row('Lived in',p.residence)+(p.maiden_family_mr?`<dt>Parents' family</dt><dd class="mr">${esc(p.maiden_family_mr)}</dd>`:'')+(p.family_note?`<dt>Family</dt><dd class="mr">${esc(p.family_note)}</dd>`:'')+(p.page?row('Source',`Book page ${p.page}`):'');
+  if(life)s+=`<h3>Life</h3><dl>${life}</dl>`;
+  if((p.spouse_ids||[]).length)s+=`<h3>${p.spouse_ids.length>1?(p.gender==='M'?'Wives':'Spouses'):(p.gender==='M'?'Wife':'Husband')}</h3>`+p.spouse_ids.map(spCard).join('');
+  s+='<h3>Family</h3>';
+  if(par)s+=`<div>Father: ${pl(par.id)}${p.bio_parent?` · born to ${pl(p.bio_parent)}, adopted (दत्तक)`:''}</div>`;
+  if(mom)s+=`<div>Mother: ${pl(mom.id)}</div>`;
+  if(sons.length)s+=`<div>Sons: ${sons.map(k=>pl(k.gender==='REF'?k.ref:k.id)).join('')}</div>`;
+  if(daus.length)s+=`<div>Daughters: ${daus.map(k=>pl(k.id)).join('')}</div>`;
+  if(!ext&&p.parent&&P[p.parent].gender!=='X'){const sib=(P[p.parent].children||[]).filter(c=>c!==p.id&&P[c].gender!=='REF');if(sib.length)s+=`<div>Siblings: ${sib.map(pl).join('')}</div>`}
+  if(ext){const ch=Object.values(P).filter(q=>q.father_id===p.id||q.mother_id===p.id);if(ch.length)s+=`<div>Children: ${ch.map(q=>pl(q.id)).join('')}</div>`}
+  if(p.customs)s+=`<h3>Family customs (कुलाचार)</h3><p class="mr" style="margin:0">${esc(p.customs)}</p>`;
+  if(p.notes)s+=`<h3>Notes</h3><ul class="tidy">${p.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`;
+  if(p.uncertain?.length)s+=`<h3>Reading to check</h3>${p.uncertain.map(n=>`<div class="warn">${esc(n)}</div>`).join('')}`;
+  panel.innerHTML=s;panel.classList.add('open');panel.scrollTop=0;
+}
+function about(){
+  const M=DATA.meta,all=Object.values(P).filter(p=>(p.gender==='M'||p.gender==='F')&&isMember(p)),liv=all.filter(p=>p.living).length,unc=all.filter(p=>p.uncertain?.length);
+  panel.innerHTML=`<button class="close" data-close>Close</button><h2>${esc(M.title_mr||M.village_mr)}</h2><p class="sub">Gokhale family no. ${esc(M.number)} (${esc(M.village_en)}) · ${esc(M.source)}</p>
+  ${(M.intro||[]).map(t=>`<p>${esc(t)}</p>`).join('')}
+  <h3>How to read the tree</h3><ul class="tidy"><li>The tree reads top to bottom, one row per generation. Tap a name to see everything recorded about that person.</li><li>Tap a dot to fold or unfold that branch. Gold dots are folded.</li><li><span style="color:var(--vio)">⚭ Violet names</span> are wives, husbands and in-laws. Tap one to see their own family.</li><li><b>Show ancestors</b> on any person draws their family bottom-up: parents, grandparents, and the mother's side where the book names it.</li><li><span style="color:var(--gold)">★</span> ${esc(M.legend?.living||'living when the data was collected')}.</li><li><span style="color:var(--rose)">Coral names</span> are daughters.</li><li><span style="color:var(--gold)">?</span> marks a reading worth checking.</li>${M.privacy?`<li>${esc(M.privacy)}</li>`:''}</ul>
+  <h3>In numbers</h3><dl><dt>Family members</dt><dd>${all.length} (${all.filter(p=>p.gender==='M').length} sons, ${all.filter(p=>p.gender==='F').length} daughters)</dd><dt>Spouses</dt><dd>${Object.values(P).filter(p=>p.kind==='spouse'||p.kind==='husband').length}</dd><dt>Marked ★</dt><dd>${liv}</dd><dt>Generations</dt><dd>${d3.max(all,p=>p.gen)}</dd></dl>
+  ${unc.length?`<h3>Readings to check</h3>${unc.map(p=>`<div class="warn">${pl(p.id)} ${esc(p.uncertain.join(' '))}</div>`).join('')}`:''}`;
+  panel.classList.add('open');panel.scrollTop=0;
+}
+function chips(){document.getElementById('chips').innerHTML=VSO.map(k=>`<button class="chip" data-vs="${k}" aria-pressed="${vs===k}" title="${esc(VSH[k]||'All branches')}">${esc(VSN[k])}</button>`).join('')}
+function setMode(m,id){mode=m;pedRoot=id||null;document.getElementById('mode').style.display=m==='ped'?'flex':'none';
+  if(m==='ped')document.getElementById('modeName').textContent=P[id].full_name_mr||P[id].name_mr;
+  draw();if(m==='ped'){const r=layout,H=svg.node().clientHeight,W=svg.node().clientWidth,b=g.node().getBBox();svg.interrupt();const kf=Math.min(.85,(W-40)/(b.width+40),(H-60)/(b.height+60));if(kf>=.45){svg.call(zoom.transform,d3.zoomIdentity.translate(W/2-(b.x+b.width/2)*kf,(H-b.height*kf)/2-b.y*kf).scale(kf))}else{const k=.7;svg.call(zoom.transform,d3.zoomIdentity.translate(W/2-r.x*k,H-110).scale(k))}}else{const t=sel&&isMember(P[sel])?sel:null;t?center(t):home()}}
+document.addEventListener('click',e=>{
+  const ped=e.target.closest('[data-ped]');if(ped){setMode('ped',ped.dataset.ped);if(innerWidth<=900)panel.classList.remove('open');return}
+  const go=e.target.closest('[data-go]');if(go){const id=go.dataset.go;document.getElementById('results').style.display='none';
+    if(mode==='ped'&&layout.descendants().some(n=>n.data.p.id===id)){sel=id;draw();center(id);show(P[id]);return}
+    if(mode==='ped'&&isMember(P[id])){mode='tree';document.getElementById('mode').style.display='none'}
+    pick(id);return}
+  if(e.target.closest('[data-close]')){panel.classList.remove('open');return}
+  const c=e.target.closest('[data-vs]');if(c){vs=c.dataset.vs;chips();closed.clear();if(mode!=='tree')setMode('tree');else{draw();fit(400)}return}
+  const n=e.target.closest('.node');if(n){const id=n.dataset.id;
+    if(mode==='tree'&&e.target.classList.contains('tog')&&(P[id].children||[]).length&&id!=='root'){closed.has(id)?closed.delete(id):closed.add(id);draw();}
+    else{sel=id;draw();show(P[id].gender==='REF'?P[P[id].ref]:P[id])}}
+});
+svg.node().addEventListener('keydown',e=>{const n=e.target.closest('.node');if(n&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sel=n.dataset.id;show(P[n.dataset.id])}});
+const dau=document.getElementById('dau');dau.onchange=()=>{showD=dau.checked;draw()};
+const spo=document.getElementById('spo');spo.onchange=()=>{showS=spo.checked;draw()};
+document.getElementById('about').onclick=about;
+document.getElementById('backTree').onclick=()=>setMode('tree');
+document.getElementById('zin').onclick=()=>svg.transition().call(zoom.scaleBy,1.3);
+document.getElementById('zout').onclick=()=>svg.transition().call(zoom.scaleBy,1/1.3);
+document.getElementById('fit').onclick=()=>fit(400);
+const q=document.getElementById('q'),res=document.getElementById('results');
+q.oninput=()=>{const t=q.value.trim().toLowerCase();hits=new Set();
+  if(!t){res.style.display='none';draw();return}
+  const m=Object.values(P).filter(p=>(p.gender==='M'||p.gender==='F')&&!p.derived&&[p.name_mr,p.name_en,p.full_name_mr,p.full_name_en,p.alias_mr,p.alias_en].some(x=>x&&x.toLowerCase().includes(t)));
+  m.forEach(p=>hits.add(p.id));draw();
+  res.innerHTML=m.length?m.slice(0,80).map(p=>`<button data-go="${esc(p.id)}"><span class="mr">${esc(p.full_name_mr||p.name_mr)}</span>${p.living?' ★':''}<br><small>${esc(p.full_name_en||p.name_en)} · ${p.kind?esc(KIND[p.kind]):'पिढी '+MRN(p.gen)}${VSN[p.vanshaval]?' · '+esc(VSN[p.vanshaval]):''}</small></button>`).join(''):'<p style="padding:10px;margin:0">No match</p>';
+  res.style.display='block'};
+q.onkeydown=e=>{if(e.key==='Escape'){q.value='';q.oninput()}};
+fetch(BASE+'data.json').then(r=>r.json()).then(d=>{DATA=d;d.people.forEach(p=>P[p.id]=p);const M=d.meta;
+  (M.vanshavali||[]).forEach(v=>{VSO.push(v.id);VSN[v.id]=v.label_mr;VSH[v.id]=v.label_en});if(VSO.length<3)document.getElementById('chips').style.display='none';
+  document.getElementById('gtitle').textContent=`घराणे क्र. ${M.number_mr||M.number}, ${M.title_mr||M.village_mr}`;document.title=`गोखले · ${M.title_mr||M.village_mr}`;
+  const n=d.people.filter(p=>(p.gender==='M'||p.gender==='F')&&isMember(p)).length;
+  document.getElementById('stats').textContent=`${n} family members across ${d3.max(d.people.filter(isMember),p=>p.gen||0)} generations · ${M.source}`;
+  chips();draw();home();about();if(innerWidth<=900)panel.classList.remove('open');if(HS[1]&&P[HS[1]]){pick(HS[1]);if(HS[2]==='ped')setMode('ped',HS[1])}
+}).catch(()=>{panel.textContent='Could not load this family ('+G+'). Check the link, or go back to the list of all families.'});
+addEventListener('hashchange',()=>location.reload());
+}
+</script>
+</body>
+</html>

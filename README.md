@@ -1,0 +1,72 @@
+# गोखले वंशावळी: site for gokhale.com
+
+This is a static website: plain HTML, JavaScript and JSON files. It needs no database or server code, so any web host can serve it (cPanel/FTP hosting, Netlify, Cloudflare Pages, GitHub Pages and so on).
+
+## What's in this folder
+
+| Path | What it is | Upload? |
+|---|---|---|
+| `index.html` | Master page: every घराणे as a card, plus a search over every name in every घराणे | Yes |
+| `tree.html` | Clickable tree for one घराणे. `tree.html#48` opens घराणे 48, and `tree.html#48:v1-moro` opens a specific person | Yes |
+| `assets/` | d3.js 7.8.5, served from your own domain (BSD licence included) | Yes |
+| `data/` | **Generated** public data: `index.json`, `search.json`, `gharane/<n>/data.json` and photos | Yes |
+| `source/gharane/<n>/` | **Full** transcribed data for each घराणे, with photos. This is the master copy you edit | **No** |
+| `tools/build_site.py` | Turns `source/` into `data/` | **No** |
+
+## Build
+
+```
+python3 tools/build_site.py                # full mode (default): everything from the book
+python3 tools/build_site.py --mode public  # optional: hide addresses and exact birth dates of possibly-living people
+```
+
+The site is published in **full mode** (Tushar's choice, 27 Nov 2026). **Public mode** is kept as an option: it keeps each person's name, relationships, education, work and history. It hides the address and the exact birth date (it keeps the year) of anyone marked ★ in the book who was born in 1926 or later, or whose birth year isn't known. To change that rule, edit `CUTOFF_YEAR` and `PRIVATE_FIELDS` at the top of the script.
+
+The build also checks every घराणे for broken parent and child links, and it stops if it finds one.
+
+## Deploy to gokhale.com
+
+Upload `index.html`, `tree.html`, `assets/` and `data/` to the site's web root, for example `public_html/`. To put the trees under a sub-path such as `gokhale.com/vanshavali/`, upload the same files into that folder; all links are relative.
+
+When you add or correct a घराणे, run the build again and re-upload `data/`.
+
+## Adding a घराणे
+
+Create `source/gharane/<number>/data.json` in this shape (see `source/gharane/48/data.json` for a full example):
+
+```json
+{
+  "meta": {
+    "number": "48", "number_mr": "४८", "village_mr": "आजगाव", "village_en": "Ajgaon",
+    "region": "वेंगुर्ले, सिंधुदुर्ग", "source": "Gokhale Kulavruttant (1978), pages 623–636",
+    "branches": ["शाखा १ कृष्णभट"], "kuldev": ["..."], "kuldevi": ["..."], "places": ["..."],
+    "intro": ["Paragraph about the village and family history"],
+    "vanshavali": [{"id": "1", "label_mr": "वंशावळ १", "label_en": "Krishnabhat → Narayan"}]
+  },
+  "people": [
+    {"id": "root", "parent": null, "name_mr": "...", "gen": 0, "gender": "X", "children": ["kb"]},
+    {"id": "kb", "parent": "root", "name_mr": "कृष्णभट", "name_en": "Krishnabhat", "gen": 1,
+     "gender": "M", "vanshaval": "1", "children": ["..."]}
+  ]
+}
+```
+
+Person fields: `id`, `parent`, `children`, `name_mr`, `name_en`, `alias_mr`, `alias_en`, `full_name_mr`, `full_name_en`, `gen`, `gender` (`M`, `F`, `X` for the root, or `REF` for an adoption cross-reference with `ref`), `vanshaval`, `living` (★ in the book), `born`, `died`, `died_age`, `age`, `education`, `occupation`, `address`, `residence`, `husband`, `spouses` (each with `name_mr`, `alias_mr`, `parent_or_maiden`, `living`, `age`, `education`, `note`), `birth_order`, `adopted`, `bio_parent`, `customs`, `notes` (list), `uncertain` (list of readings to check), `page`, `photo`, `spouse_photo`, `spouse_photo_caption`.
+
+`photos` is a list of `{"src": "photos/<file>.jpg", "caption": "..."}`; put the image files in `source/gharane/<number>/photos/`.
+
+## Spouses, in-laws and the ancestor chart
+
+The build turns every wife, husband and in-law named in the book into a person of their own, so the viewer can link them and walk up any line:
+
+- Each entry in `spouses` becomes a record `<id>~s1`, `<id>~s2`, … (`kind: "spouse"`), linked back with `spouse_of`.
+- A daughter's `husband` becomes `<id>~h` (`kind: "husband"`).
+- When a spouse's `parent_or_maiden` starts with `father `, her father becomes `<id>~sN~f` (`kind: "inlaw"`).
+- Because Marathi names carry the father's first name in the middle, the build also adds that person's father (`…~f~f`) and marks him `derived: true`.
+- Each member gets `father_id`, and `mother_id` when the mother can be told apart. When a man had more than one wife, the build matches the child's first name against "mother of …" in the wife's `note`.
+
+The viewer's "Show ancestors" button draws a bottom-up chart from `father_id` and `mother_id`, so a person's mother's and grandmothers' families appear above them. In-law records are only as complete as the book. Usually that means a father's name and village.
+
+## Place on chart (1978)
+
+Each drawn वंशावळ in the book prints a town under its last generation, showing where that branch lived when the book was compiled. These are stored per family in `source/gharane/<n>/tree_places.json` (`{"person id": "place"}`), attached to the last-generation people in that column. Where two places are stacked under one column, both are kept as "A / B". `build_site.py` adds `tree_place` (and a transliterated `tree_place_en`) to each person, and the viewer shows it under the name and as "Place on chart (1978)" in the details panel. It is kept separate from "Lived in", which comes from the text.

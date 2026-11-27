@@ -1,0 +1,1199 @@
+{
+ "meta": {
+  "number": "37",
+  "number_mr": "३७",
+  "village_mr": "गिम्हवणे",
+  "village_en": "Gimhavane",
+  "title_mr": "गिम्हवणे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "गिम्हवणे, मुरुड (हर्णे), दापोली (रत्नागिरी); पुणे; ठाणे; मुंबई; रत्नागिरी",
+  "source": "Gokhale Kulavruttant (1978), pages 500–505",
+  "branches": [
+   "बाळंभट पांडुरंग (वंशावळ 1)",
+   "लक्ष्मण पांडुरंग (वंशावळ 2)"
+  ],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "वेळणेश्वर",
+   "गिम्हवणे",
+   "मुरुड",
+   "हर्णे",
+   "दापोली",
+   "सातारा",
+   "पुणे",
+   "ठाणे",
+   "नौपाडा",
+   "मुंबई",
+   "रत्नागिरी"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "By the information available, कृष्णंभट is the founder of this family. Shrimant नारायणराव पंतप्रधान (Peshwa) granted his son बापूभट कृष्ण an annual allowance of 300 rupees for his maintenance and told him to settle the village of गिम्हवणे, coming from वेळणेश्वर. The area was forest, and he settled it. Eleven generations of the family have lived at गिम्हवणे.",
+   "बापूभट's son पांडुरंगभट kept the sacred fire (agnihotra), so Shrimant माधवराव नारायण पंतप्रधान issued an order granting पांडुरंगभट 300 rupees a year hereditarily, and informed the subhedar मोरोबापूजी. Peshwa records note the payment as expenditure. The grant stopped under British rule.",
+   "The family's genealogy up to the end of 1849 was certified correct with the signature and seal of the mamledar (20-12-1880) and given as evidence. A copy of the present genealogy was provided by श्री द. ज. गोखले, and it is printed here as received; little is known of many of the people in it.",
+   "The genealogy printed in श्री आपटे's गोखले रास्ते इतिहास (गिम्हवणे-हर्णे-मुरुड, no. 10) is different: नारायण – हरी – रामचंद्र – पांडुरंग – नारायण, whose sons were हरी (father of ★दत्तात्रेय) and कृष्णाजी (father of ★भार्गव), of मुंबई."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ १",
+    "label_en": "बाळंभट पांडुरंग"
+   },
+   {
+    "id": "2",
+    "label_mr": "वंशावळ २",
+    "label_en": "लक्ष्मण पांडुरंग"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "गिम्हवणे गोखले घराणे (३७)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "From वेळणेश्वर to गिम्हवणे (दापोली), settled by बापूभट कृष्ण under a Peshwa grant; eleven generations there."
+   ]
+  },
+  {
+   "id": "g37-krishnambhat1",
+   "parent": "root",
+   "name_mr": "कृष्णंभट",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "502",
+   "notes": [
+    "By the information available, the founder of this family."
+   ]
+  },
+  {
+   "id": "g37-bapu2",
+   "parent": "g37-krishnambhat1",
+   "name_mr": "बापू",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1776",
+   "page": "502",
+   "notes": [
+    "बापूभट कृष्ण. Received a grant from Shrimant नारायणराव Peshwa and settled the village of गिम्हवणे, moving there from वेळणेश्वर."
+   ]
+  },
+  {
+   "id": "g37-pandurang3",
+   "parent": "g37-bapu2",
+   "name_mr": "पांडुरंग",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1796",
+   "page": "502",
+   "notes": [
+    "Kept the agnihotra; received a grant from सवाई माधवराव Peshwa."
+   ],
+   "uncertain": [
+    "The chart gives his death as 1793; the text says 1796."
+   ]
+  },
+  {
+   "id": "g37-balambhat4",
+   "parent": "g37-pandurang3",
+   "name_mr": "बाळंभट",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M"
+  },
+  {
+   "id": "g37-parshuram5",
+   "parent": "g37-balambhat4",
+   "name_mr": "परशुराम",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M"
+  },
+  {
+   "id": "g37-moreshwar6",
+   "parent": "g37-parshuram5",
+   "name_mr": "मोरेश्वर",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "502",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-keshav7",
+   "parent": "g37-moreshwar6",
+   "name_mr": "केशव",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1906, aged 85",
+   "occupation": "Farming at मुरुड (हर्णे), जि. रत्नागिरी",
+   "page": "502",
+   "spouses": [
+    {
+     "name_mr": "ठमाबाई",
+     "parent_or_maiden": "father आचवल, मुरुड"
+    }
+   ]
+  },
+  {
+   "id": "g37-janardan8",
+   "parent": "g37-keshav7",
+   "name_mr": "जनार्दन",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1897, aged 45",
+   "education": "6th standard",
+   "occupation": "Clerk, District Court, सातारा",
+   "page": "502",
+   "spouses": [
+    {
+     "name_mr": "रमा",
+     "alias_mr": "द्वारका",
+     "parent_or_maiden": "father विष्णुपंत परांजपे, मुर्डी, ता. दापोली"
+    }
+   ],
+   "notes": [
+    "Died of plague in सातारा."
+   ]
+  },
+  {
+   "id": "g37-dattatray9",
+   "parent": "g37-janardan8",
+   "name_mr": "दत्तात्रेय",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "23-1-1890",
+   "education": "B.A. (1924)",
+   "page": "502, 503",
+   "notes": [
+    "His father died when he was small and the whole family's responsibility fell on him. Finished seven standards of primary school at मुरुड (हर्णे) and took a teacher's job there at nine rupees a month. Being clever, he came to पुणे to study further, completed the three-year Training College course, and while working…",
+    "…he became a graduate. With श्री मोडक he wrote arithmetic textbooks for standards 2 to 7, and books on household accounts for girls' schools and boys' schools. Having risen from poverty himself, he has sympathy for poor students; he has given large donations to good institutions and generously to schools in the Konkan.",
+    "Kuldev श्री वेळणेश्वर; kuldevata श्री अंबाबाई of कोल्हापूर. Mahalakshmi puja every five years with the ukadicha mukhavata and ghagari; Ashvin navaratra, with suvasinis invited each of the nine days; bodan."
+   ],
+   "occupation": "Lecturer, Training College, पुणे, and headmaster of its practising school; retired 1945; then two years honorary teacher at the Janata Vidyalaya",
+   "address": "own bungalow, 1681/6 पर्वती पेठ, पुणे 9",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मीबाई",
+     "alias_mr": "आवडी",
+     "parent_or_maiden": "father परशुराम भिडे, मुरुड (हर्णे)",
+     "died": "22-10-1966, aged 71"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/dattatray9-family.jpg",
+     "caption": "उभे : सौ. मृणालिनी केशव, केशव दत्तात्रेय, यशवंत दत्तात्रेय, सौ. आशालता यशवंत. खुर्चीवर बसलेले : सौ. लक्ष्मी दत्तात्रेय, दत्तात्रेय जनार्दन तथा बापू. खाली बसलेले : पद्मजा, किशोरी, पराग, अविनाश, रवीन्द्र."
+    }
+   ]
+  },
+  {
+   "id": "g37-yashwant10",
+   "parent": "g37-dattatray9",
+   "name_mr": "यशवंत",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "44",
+   "education": "B.E. (Elec. & Mech.), M.E. (Metallurgy)",
+   "occupation": "Senior manager, Kirloskar Oil Engines, खडकी; selected by the French Productivity Council and went to France for further study in 1967",
+   "address": "233/1 नवी पेठ, विठ्ठल प्रसाद, पुणे 9",
+   "page": "503",
+   "spouses": [
+    {
+     "name_mr": "आशा",
+     "alias_mr": "सरोज",
+     "parent_or_maiden": "father दिगंबर वासुदेव जोगळेकर, All India Water Research Adviser, पुणे",
+     "living": true,
+     "education": "B.A.",
+     "note": "Born 27-1-1936; married 3-7-1953; fond of singing and social work. Called आशालता in the photo caption."
+    }
+   ]
+  },
+  {
+   "id": "g37-avinash11",
+   "parent": "g37-yashwant10",
+   "name_mr": "अविनाश",
+   "gen": 11,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-2-1958",
+   "education": "Student, English Medium School, पोहोणे(?)",
+   "page": "503",
+   "notes": [
+    "Fond of table tennis."
+   ]
+  },
+  {
+   "id": "g37-parag11",
+   "parent": "g37-yashwant10",
+   "name_mr": "पराग",
+   "gen": 11,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "23-1-1964",
+   "education": "Student, English Medium School",
+   "page": "503",
+   "notes": [
+    "Fond of singing and tabla."
+   ]
+  },
+  {
+   "id": "g37-keshav10",
+   "parent": "g37-dattatray9",
+   "name_mr": "केशव",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-10-1933",
+   "education": "G.F.A.M. (doctor)",
+   "occupation": "Runs two dispensaries of his own, in the city and in the Camp",
+   "address": "1681/6 पर्वती पेठ, पुणे 9",
+   "page": "504",
+   "spouses": [
+    {
+     "name_mr": "मृणालिनी",
+     "alias_mr": "प्रभावती",
+     "parent_or_maiden": "father गोविंद गणेश जोशी, गोळप-पावस, now विलेपार्ले",
+     "living": true,
+     "education": "B.A.",
+     "note": "Born 5-2-1937; married 28-3-1959; fond of writing."
+    }
+   ]
+  },
+  {
+   "id": "g37-ravindra11",
+   "parent": "g37-keshav10",
+   "name_mr": "रवींद्र",
+   "gen": 11,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "29-1-1960",
+   "education": "Student",
+   "page": "504",
+   "notes": [
+    "Fond of swimming, cricket and painting."
+   ]
+  },
+  {
+   "id": "g37-kashinath7",
+   "parent": "g37-moreshwar6",
+   "name_mr": "काशीनाथ",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-shankar8",
+   "parent": "g37-kashinath7",
+   "name_mr": "शंकर",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "education": "Matric",
+   "occupation": "Clerk, Civil Court, रत्नागिरी",
+   "page": "504"
+  },
+  {
+   "id": "g37-shrikant9",
+   "parent": "g37-shankar8",
+   "name_mr": "श्रीकांत",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "education": "D.C.E.",
+   "page": "504"
+  },
+  {
+   "id": "g37-bapuji5",
+   "parent": "g37-balambhat4",
+   "name_mr": "बापूजी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-harbhat5",
+   "parent": "g37-balambhat4",
+   "name_mr": "हरभट",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-vitthal6",
+   "parent": "g37-harbhat5",
+   "name_mr": "विठ्ठल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "adopted": true,
+   "page": "504",
+   "notes": [
+    "No information available."
+   ],
+   "uncertain": [
+    "Marked (द. आ.), adopted in, on the chart; the text gives nothing more."
+   ]
+  },
+  {
+   "id": "g37-ramchandra5",
+   "parent": "g37-balambhat4",
+   "name_mr": "रामचंद्र",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-pandurang5",
+   "parent": "g37-balambhat4",
+   "name_mr": "पांडुरंग",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-narayan6",
+   "parent": "g37-pandurang5",
+   "name_mr": "नारायण",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-hari7",
+   "parent": "g37-narayan6",
+   "name_mr": "हरि",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-dattatray8",
+   "parent": "g37-hari7",
+   "name_mr": "दत्तात्रेय",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "spouses": [
+    {
+     "name_mr": "यशोदा"
+    }
+   ],
+   "notes": [
+    "About 50 years ago ran a newspaper called 'दुनिया' in पुणे for some time. Both he and his wife have died; they had no children."
+   ]
+  },
+  {
+   "id": "g37-gangadhar8",
+   "parent": "g37-hari7",
+   "name_mr": "गंगाधर",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g37-krishnaji7",
+   "parent": "g37-narayan6",
+   "name_mr": "कृष्णाजी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "parent_or_maiden": "father परांजपे"
+    }
+   ]
+  },
+  {
+   "id": "g37-bhargav8",
+   "parent": "g37-krishnaji7",
+   "name_mr": "भार्गव",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "5-5-1893",
+   "died": "24-2-1958",
+   "education": "Inter Arts",
+   "occupation": "Founded and ran 'गोखले उपाहार गृह' opposite ठाणे railway station",
+   "page": "504",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "अंबिका",
+     "parent_or_maiden": "father सदाशिव विनायक मेहेंदळे, गिम्हवणे"
+    }
+   ],
+   "notes": [
+    "A man of great enterprise, upright and selfless. When his finances improved he made his property 'कृष्ण निवास' at नौपाडा, ठाणे, into a charitable trust, which since 1954 has given about six thousand rupees a year for educational, religious and social work. He also set aside a large plot on Bajiprabhu Deshpande Road, नौपाडा, ठाणे, for a Ganapati temple, whose foundation stone was laid by योगिराज श्री गुळवणी महाराज of पुणे; a grey two-armed Ganapati is to be installed there."
+   ],
+   "photos": [
+    {
+     "src": "photos/bhargav8.jpg",
+     "caption": "भार्गव कृष्ण"
+    }
+   ]
+  },
+  {
+   "id": "g37-vitthal9",
+   "parent": "g37-bhargav8",
+   "name_mr": "विठ्ठल",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "adopted": true,
+   "born": "26-11-1926",
+   "education": "Up to B.Com.",
+   "occupation": "Runs the family hotel 'गोखले उपाहार गृह' opposite ठाणे railway station (35 years)",
+   "address": "गोखले वाडी no. 2, बाजीप्रभु रस्ता, near Bedekar High School, नौपाडा, ठाणे",
+   "page": "504",
+   "spouses": [
+    {
+     "name_mr": "मंगला",
+     "alias_mr": "शकुंतला",
+     "parent_or_maiden": "father रामचंद्र महादेव वैद्य, गिरगाव, मुंबई",
+     "living": true,
+     "age": "42",
+     "education": "Matric"
+    }
+   ],
+   "notes": [
+    "Adopted (दत्तक आले); his earlier name was विठ्ठल जयराम मेहेंदळे, of गिम्हवणे."
+   ]
+  },
+  {
+   "id": "g37-ganesh6",
+   "parent": "g37-pandurang5",
+   "name_mr": "गणेश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-laxman4",
+   "parent": "g37-pandurang3",
+   "name_mr": "लक्ष्मण",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "This वंशावळ is printed as sent by श्री दत्तात्रेय जनार्दन; little is known of many people in it."
+   ]
+  },
+  {
+   "id": "g37-aba5",
+   "parent": "g37-laxman4",
+   "name_mr": "आबा",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-balkrishna6",
+   "parent": "g37-aba5",
+   "name_mr": "बाळकृष्ण",
+   "gen": 6,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "parent_or_maiden": "father गोडबोले"
+    }
+   ]
+  },
+  {
+   "id": "g37-sadashiv7",
+   "parent": "g37-balkrishna6",
+   "name_mr": "सदाशिव",
+   "gen": 7,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-vasudev7",
+   "parent": "g37-balkrishna6",
+   "name_mr": "वासुदेव",
+   "gen": 7,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-dattatray8b",
+   "parent": "g37-vasudev7",
+   "name_mr": "दत्तात्रेय",
+   "gen": 8,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-vinayak9",
+   "parent": "g37-dattatray8b",
+   "name_mr": "विनायक",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-jayant9",
+   "parent": "g37-dattatray8b",
+   "name_mr": "जयंत",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-ramesh9",
+   "parent": "g37-dattatray8b",
+   "name_mr": "रमेश",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-sakharam7",
+   "parent": "g37-balkrishna6",
+   "name_mr": "सखाराम",
+   "gen": 7,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-ganesh7",
+   "parent": "g37-balkrishna6",
+   "name_mr": "गणेश",
+   "gen": 7,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "December 1922, aged 60",
+   "occupation": "First government service, then farming",
+   "residence": "गिम्हवणे",
+   "page": "505",
+   "spouses": [
+    {
+     "name_mr": "यमुना",
+     "parent_or_maiden": "father गद्रे, दापोली (कोळथरे)"
+    }
+   ]
+  },
+  {
+   "id": "g37-vaman8",
+   "parent": "g37-ganesh7",
+   "name_mr": "वामन",
+   "gen": 8,
+   "vanshaval": "2",
+   "gender": "M",
+   "born": "1892",
+   "died": "1955",
+   "education": "Marathi 7th",
+   "occupation": "Teacher for a time, then farming",
+   "residence": "गिम्हवणे",
+   "page": "505",
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "alias_mr": "कृष्णाबाई",
+     "parent_or_maiden": "father चिंतामण रघुनाथ जोशी, खेड (रत्नागिरी)"
+    }
+   ]
+  },
+  {
+   "id": "g37-govind9",
+   "parent": "g37-vaman8",
+   "name_mr": "गोविंद",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "26-10-1916",
+   "education": "Marathi 7th, English 6th",
+   "occupation": "Driver, S.T. (State Transport)",
+   "address": "मु. गिम्हवणे, ता. पोस्ट दापोली, जि. रत्नागिरी",
+   "page": "505",
+   "spouses": [
+    {
+     "name_mr": "इंदिरा",
+     "alias_mr": "दुर्गा",
+     "parent_or_maiden": "father सखाराम दिनकर वैद्य, उसगाव, दाभोळ",
+     "living": true,
+     "age": "50",
+     "education": "Marathi 5th"
+    }
+   ],
+   "notes": [
+    "Kuldev श्री वेळणेश्वर. Mahalakshmi puja every five years, with ghagari. On Varsha Pratipada and Dev Diwali, five naivedyas are offered: to श्री वेळणेश्वर (kulswami), Mahalakshmi, the gramdevata, the household deity and the cow. Ashvin navaratra; bodan."
+   ]
+  },
+  {
+   "id": "g37-vishnu9",
+   "parent": "g37-vaman8",
+   "name_mr": "विष्णु",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "6-9-1928",
+   "education": "Matric",
+   "occupation": "Clerk, Foreign Post, मुंबई",
+   "address": "रविदर्शन, नौपाडा, ठाणे",
+   "page": "505",
+   "spouses": [
+    {
+     "name_mr": "मालती",
+     "alias_mr": "सुशील",
+     "parent_or_maiden": "father वासुदेव मोरेश्वर मोडक, चिवेली",
+     "living": true,
+     "age": "38",
+     "education": "Marathi 6th"
+    }
+   ]
+  },
+  {
+   "id": "g37-mahesh10",
+   "parent": "g37-vishnu9",
+   "name_mr": "महेश",
+   "gen": 10,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "19-9-1960",
+   "education": "Student",
+   "page": "505"
+  },
+  {
+   "id": "g37-prabhakar9",
+   "parent": "g37-vaman8",
+   "name_mr": "प्रभाकर",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "19-2-1935",
+   "education": "Matric",
+   "occupation": "Central Railway",
+   "address": "हरिछाया, दिखडकर बिल्डिंग, near B Cabin, नौपाडा, ठाणे",
+   "page": "505",
+   "spouses": [
+    {
+     "name_mr": "उषा",
+     "alias_mr": "मंदाकिनी",
+     "parent_or_maiden": "father श्रीधर भास्कर दीक्षित",
+     "living": true,
+     "age": "28",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g37-mandar10",
+   "parent": "g37-prabhakar9",
+   "name_mr": "मंदार",
+   "gen": 10,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "23-9-1965",
+   "education": "Student",
+   "page": "505",
+   "alias_mr": "कुमार"
+  },
+  {
+   "id": "g37-parshuram9",
+   "parent": "g37-vaman8",
+   "name_mr": "परशुराम",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "22-1-1967",
+   "occupation": "Watchmaker",
+   "page": "505",
+   "notes": [
+    "Unmarried."
+   ]
+  },
+  {
+   "id": "g37-gopal7",
+   "parent": "g37-balkrishna6",
+   "name_mr": "गोपाळ",
+   "gen": 7,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-govind6",
+   "parent": "g37-aba5",
+   "name_mr": "गोविंद",
+   "gen": 6,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-narayan6b",
+   "parent": "g37-aba5",
+   "name_mr": "नारायण",
+   "gen": 6,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-mahadev6",
+   "parent": "g37-aba5",
+   "name_mr": "महादेव",
+   "gen": 6,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-pandurang6",
+   "parent": "g37-aba5",
+   "name_mr": "पांडुरंग",
+   "gen": 6,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-janardan7",
+   "parent": "g37-pandurang6",
+   "name_mr": "जनार्दन",
+   "gen": 7,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-narayan7",
+   "parent": "g37-pandurang6",
+   "name_mr": "नारायण",
+   "gen": 7,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "505",
+   "notes": [
+    "No information given in the text."
+   ]
+  },
+  {
+   "id": "g37-sadashiv4",
+   "parent": "g37-pandurang3",
+   "name_mr": "सदाशिव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "504",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g37-keshav7-d1",
+   "parent": "g37-keshav7",
+   "name_mr": "लक्ष्मीबाई",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "नारायण सामल, मुरुड",
+   "page": "502",
+   "source": "text"
+  },
+  {
+   "id": "g37-keshav7-d2",
+   "parent": "g37-keshav7",
+   "name_mr": "आवकाबाई",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "दाबके, आसूद (दापोली)",
+   "page": "502",
+   "source": "text"
+  },
+  {
+   "id": "g37-keshav7-d3",
+   "parent": "g37-keshav7",
+   "name_mr": "द्वारकाबाई",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "आप्पाजी आचरेकर, कोळथरे (रत्नागिरी)",
+   "page": "502",
+   "source": "text"
+  },
+  {
+   "id": "g37-keshav7-d4",
+   "parent": "g37-keshav7",
+   "name_mr": "(नाव दिलेले नाही)",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "जोशी, आसूद",
+   "page": "502",
+   "notes": [
+    "The name is left blank in the book."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g37-yashwant10-d1",
+   "parent": "g37-yashwant10",
+   "name_mr": "किशोरी",
+   "gen": 11,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "7-7-1956",
+   "education": "Science student; completed a two-year military training course",
+   "page": "503",
+   "notes": [
+    "Skilled at swimming and kabaddi."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g37-keshav10-d1",
+   "parent": "g37-keshav10",
+   "name_mr": "पद्मजा",
+   "gen": 11,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "16-10-1961",
+   "education": "Student",
+   "page": "504",
+   "notes": [
+    "A good swimmer; fond of writing."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g37-shankar8-d1",
+   "parent": "g37-shankar8",
+   "name_mr": "शशिकला",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "504",
+   "source": "text"
+  },
+  {
+   "id": "g37-shankar8-d2",
+   "parent": "g37-shankar8",
+   "name_mr": "उषा",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "504",
+   "source": "text"
+  },
+  {
+   "id": "g37-shankar8-d3",
+   "parent": "g37-shankar8",
+   "name_mr": "श्यामा",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "504",
+   "source": "text"
+  },
+  {
+   "id": "g37-krishnaji7-d1",
+   "parent": "g37-krishnaji7",
+   "name_mr": "सीता",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "साठे, आंजर्ले",
+   "page": "504",
+   "source": "text"
+  },
+  {
+   "id": "g37-vitthal9-d1",
+   "parent": "g37-vitthal9",
+   "name_mr": "नंदिनी",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "श्रीदेवी",
+   "living": true,
+   "born": "23-11-1953",
+   "education": "Matric",
+   "husband": "सुरेश महादेव ओक, बेळगाव",
+   "page": "504",
+   "source": "text"
+  },
+  {
+   "id": "g37-vitthal9-d2",
+   "parent": "g37-vitthal9",
+   "name_mr": "लक्ष्मी",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "504",
+   "notes": [
+    "Died 25-5-1969, aged 8."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g37-vitthal9-d3",
+   "parent": "g37-vitthal9",
+   "name_mr": "अंबिका",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "11",
+   "education": "Student",
+   "page": "504",
+   "source": "text"
+  },
+  {
+   "id": "g37-ganesh7-d1",
+   "parent": "g37-ganesh7",
+   "name_mr": "काशी",
+   "gen": 8,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": false,
+   "husband": "बाळ, मुरुड हर्णे",
+   "page": "505",
+   "source": "text"
+  },
+  {
+   "id": "g37-vaman8-d1",
+   "parent": "g37-vaman8",
+   "name_mr": "शांता",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "age": "56",
+   "education": "Marathi 3rd",
+   "husband": "नारायण चिंतामण पेठे, फणसू (दापोली)",
+   "page": "505",
+   "source": "text"
+  },
+  {
+   "id": "g37-vaman8-d2",
+   "parent": "g37-vaman8",
+   "name_mr": "सीता",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "सुशिला",
+   "living": true,
+   "age": "54",
+   "education": "Marathi 3rd",
+   "husband": "शंकर रामचंद्र बर्वे, जालगाव (दापोली)",
+   "page": "505",
+   "source": "text"
+  },
+  {
+   "id": "g37-vaman8-d3",
+   "parent": "g37-vaman8",
+   "name_mr": "मनुबाई",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "निर्मला",
+   "living": true,
+   "age": "50",
+   "education": "Marathi 3rd",
+   "husband": "श्रीराम वासुदेव जोशी, नौपाडा, ठाणे",
+   "page": "505",
+   "source": "text"
+  },
+  {
+   "id": "g37-vaman8-d4",
+   "parent": "g37-vaman8",
+   "name_mr": "अंबुबाई",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "मालती",
+   "living": true,
+   "age": "48",
+   "education": "Marathi 3rd",
+   "husband": "शंकर सखाराम दातार, गिम्हवणे",
+   "page": "505",
+   "source": "text"
+  },
+  {
+   "id": "g37-vaman8-d5",
+   "parent": "g37-vaman8",
+   "name_mr": "कमळाबाई",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "सुधा",
+   "living": true,
+   "age": "46",
+   "education": "Marathi 4th",
+   "husband": "विनायक सखाराम देवधर, चिपळूण पाग",
+   "page": "505",
+   "source": "text"
+  },
+  {
+   "id": "g37-vaman8-d6",
+   "parent": "g37-vaman8",
+   "name_mr": "वत्सला",
+   "gen": 9,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "सुलभा",
+   "living": true,
+   "age": "42",
+   "education": "Marathi 5th",
+   "husband": "केशव काशिनाथ लिमये, मुंबई",
+   "page": "505",
+   "source": "text"
+  },
+  {
+   "id": "g37-vishnu9-d1",
+   "parent": "g37-vishnu9",
+   "name_mr": "रेखा",
+   "gen": 10,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "born": "1-1-1965",
+   "education": "Student",
+   "page": "505",
+   "source": "text"
+  }
+ ]
+}

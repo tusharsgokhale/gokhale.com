@@ -1,0 +1,406 @@
+{
+ "meta": {
+  "number": "32",
+  "number_mr": "३२",
+  "village_mr": "वेळंदूळ-पनवेल",
+  "village_en": "Velandul-Panvel",
+  "title_mr": "वेळदूळ-पनवेल",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वेळंदूळ (गुहागर); पनवेल (कुलाबा); मुंबई; नाशिक",
+  "source": "Gokhale Kulavruttant (1978), pages 470–471",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "वेळंदूळ",
+   "गुहागर",
+   "पनवेल",
+   "मुंबई",
+   "मुलुंड",
+   "नाशिक"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "वेळंदूळ is a village in the Konkan near गुहागर. Either गोविंद शिवाजी (जिवाजी) or रामचंद्र गोविंद was probably the first to come from वेळंदूळ to पनवेल. According to श्रीधर सीताराम, the family has lived at पनवेल for about 175 years and holds an inam from the Peshwas."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "हरि"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "वेळंदूळ-पनवेल गोखले घराणे (३२)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "From वेळंदूळ near गुहागर; at पनवेल for about 175 years."
+   ]
+  },
+  {
+   "id": "g32-hari1",
+   "parent": "root",
+   "name_mr": "हरि",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "471",
+   "notes": [
+    "Founder of this family."
+   ]
+  },
+  {
+   "id": "g32-ram2",
+   "parent": "g32-hari1",
+   "name_mr": "राम",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "471",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g32-hari3",
+   "parent": "g32-ram2",
+   "name_mr": "हरि",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "471",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g32-jivaji4",
+   "parent": "g32-hari3",
+   "name_mr": "जिवाजी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "471",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g32-govind5",
+   "parent": "g32-jivaji4",
+   "name_mr": "गोविंद",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "471",
+   "notes": [
+    "Either he or his son रामचंद्र came from वेळंदूळ to पनवेल."
+   ],
+   "uncertain": [
+    "The text calls him गोविंद जिवाजी and, in the introduction, गोविंद शिवाजी."
+   ]
+  },
+  {
+   "id": "g32-ramchandra6",
+   "parent": "g32-govind5",
+   "name_mr": "रामचंद्र",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "471"
+  },
+  {
+   "id": "g32-hari7",
+   "parent": "g32-ramchandra6",
+   "name_mr": "हरि",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming at पनवेल",
+   "residence": "पनवेल",
+   "page": "471"
+  },
+  {
+   "id": "g32-sadashiv8",
+   "parent": "g32-hari7",
+   "name_mr": "सदाशिव",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "education": "Matric; District Pleader",
+   "residence": "पनवेल",
+   "page": "471",
+   "notes": [
+    "Qualified as a district pleader but did not practise; spent his life in public service. President of the Merchants' Association; gave the medicine 'विवनाईन' free and also farmed."
+   ]
+  },
+  {
+   "id": "g32-bhaskar7",
+   "parent": "g32-ramchandra6",
+   "name_mr": "भास्कर",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Court service",
+   "residence": "पनवेल",
+   "page": "471",
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा",
+     "parent_or_maiden": "father साठे, शिरढोण (कुलाबा)"
+    }
+   ]
+  },
+  {
+   "id": "g32-sitaram8",
+   "parent": "g32-bhaskar7",
+   "name_mr": "सीताराम",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1944, aged 55",
+   "education": "B.A.",
+   "occupation": "Post office, मुंबई, until 1914",
+   "page": "471",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "यमुना",
+     "parent_or_maiden": "father धोंडो चिंतामण फडके, कोतवडे",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g32-gopal9",
+   "parent": "g32-sitaram8",
+   "name_mr": "गोपाळ",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-8-1917",
+   "education": "B.Com.",
+   "occupation": "Sales tax and income tax practitioner",
+   "address": "'आल्हाद', near अशोक स्तंभ, नाशिक 2",
+   "residence": "नाशिक",
+   "page": "471",
+   "spouses": [
+    {
+     "name_mr": "लतिका",
+     "alias_mr": "शांता",
+     "parent_or_maiden": "father मा. ग. पाटणकर, विजापूर",
+     "living": true,
+     "age": "50",
+     "education": "Up to Matric"
+    }
+   ]
+  },
+  {
+   "id": "g32-narayan9",
+   "parent": "g32-sitaram8",
+   "name_mr": "नारायण",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "3-10-1928",
+   "education": "Matric",
+   "occupation": "Guest Keen Williams Ltd. since 1956; also his own shop, Shriram General Stores, at मुलुंड, and a goods-carrier business",
+   "address": "7 गुरुकृपा, केसरबाग, मुलुंड (East), मुंबई 81",
+   "residence": "मुलुंड, मुंबई",
+   "page": "471",
+   "spouses": [
+    {
+     "name_mr": "निर्मला",
+     "alias_mr": "कुसुम",
+     "parent_or_maiden": "father चिंतामण जनार्दन गाडगीळ, हैद्राबाद",
+     "living": true,
+     "age": "39",
+     "education": "Matric"
+    }
+   ],
+   "notes": [
+    "Kuldevata श्री अंबाबाई of कोल्हापूर. Ashvin navaratra; बोडण after weddings and births; गोंधळ when vowed."
+   ]
+  },
+  {
+   "id": "g32-deepak10",
+   "parent": "g32-narayan9",
+   "name_mr": "दीपक",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-2-1965",
+   "education": "Student",
+   "page": "471"
+  },
+  {
+   "id": "g32-abhay10",
+   "parent": "g32-narayan9",
+   "name_mr": "अभय",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-12-1971",
+   "page": "471"
+  },
+  {
+   "id": "g32-shridhar9",
+   "parent": "g32-sitaram8",
+   "name_mr": "श्रीधर",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "45",
+   "education": "Matric; commercial art diploma",
+   "occupation": "His own photo studio 'कोयना कला मंदिर' at पनवेल; also farms 15 acres himself",
+   "address": "Tilak Road, opposite Ratan Talkies, गोखले फोटोग्राफर वाडा, पनवेल",
+   "residence": "पनवेल",
+   "page": "471",
+   "spouses": [
+    {
+     "name_mr": "कमलिनी",
+     "alias_mr": "ठकुताई",
+     "parent_or_maiden": "father विनायक महादेव फडके, सांगली",
+     "living": true,
+     "age": "37",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g32-mukund9",
+   "parent": "g32-sitaram8",
+   "name_mr": "मुकुंद",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "35",
+   "education": "B.Com.",
+   "occupation": "Accountant, माझगाव Dock",
+   "residence": "पनवेल",
+   "page": "471",
+   "uncertain": [
+    "The chart puts मुकुंद at मुंबई; the text says he lives at पनवेल (and works at माझगाव Dock, मुंबई)."
+   ]
+  },
+  {
+   "id": "g32-sitaram8-d1",
+   "parent": "g32-sitaram8",
+   "name_mr": "विमल",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विमल",
+   "living": true,
+   "age": "51",
+   "education": "Final",
+   "husband": "माधव वामन आगाशे, पुणे",
+   "page": "471",
+   "source": "text"
+  },
+  {
+   "id": "g32-sitaram8-d2",
+   "parent": "g32-sitaram8",
+   "name_mr": "शांता",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शैलजा",
+   "living": true,
+   "age": "49",
+   "education": "Matric",
+   "husband": "श्रीपाद शंकर भावे, चिपळूण",
+   "page": "471",
+   "source": "text"
+  },
+  {
+   "id": "g32-sitaram8-d3",
+   "parent": "g32-sitaram8",
+   "name_mr": "कुसुम",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "उषा",
+   "living": true,
+   "age": "40",
+   "education": "Matric",
+   "husband": "कमलाकर गोपाळ वेहरे, पुणे",
+   "page": "471",
+   "source": "text"
+  },
+  {
+   "id": "g32-sitaram8-d4",
+   "parent": "g32-sitaram8",
+   "name_mr": "तारा",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रोहिणी",
+   "living": true,
+   "age": "36",
+   "education": "Matric",
+   "husband": "मधुकर नारायण केतकर, मुंबई",
+   "page": "471",
+   "source": "text"
+  },
+  {
+   "id": "g32-gopal9-d1",
+   "parent": "g32-gopal9",
+   "name_mr": "मंगल",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "वसुधा",
+   "living": true,
+   "born": "20-8-1946",
+   "education": "Matric",
+   "husband": "जयंत का. वैशंपायन",
+   "page": "471",
+   "source": "text"
+  },
+  {
+   "id": "g32-gopal9-d2",
+   "parent": "g32-gopal9",
+   "name_mr": "पुष्पा",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "24-6-1950",
+   "education": "B.Com.",
+   "page": "471",
+   "source": "text"
+  },
+  {
+   "id": "g32-gopal9-d3",
+   "parent": "g32-gopal9",
+   "name_mr": "मीना",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "14-11-1954",
+   "page": "471",
+   "notes": [
+    "Studying commerce"
+   ],
+   "source": "text"
+  }
+ ]
+}

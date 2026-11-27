@@ -1,0 +1,468 @@
+{
+ "meta": {
+  "number": "40",
+  "number_mr": "४०",
+  "village_mr": "वाडा-मारवेल",
+  "village_en": "Wada-Marvel",
+  "title_mr": "वाडा-मारवेल",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "धाऊलवल्ली, वाडा-मारवेल (राजापूर); कोल्हापूर; वालचंदनगर; बडोदे; कराड",
+  "source": "Gokhale Kulavruttant (1978), pages 527–531",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी (कोल्हापूर)"
+  ],
+  "places": [
+   "धाऊलवल्ली",
+   "वाडा-मारवेल",
+   "राजापूर",
+   "कोल्हापूर",
+   "पुणे",
+   "इंदूर",
+   "कल्याण",
+   "वालचंदनगर",
+   "बडोदे",
+   "कराड",
+   "तासगाव"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "वाडा-मारवेल is a very small village between धाऊलवल्ली and देवाचे गोठणे. On 14-10-1907 बाळाजी महादेव Gokhale of धाऊलवल्ली applied to the government for a copy of a जदनामा (service record) of the Gokhales of वाडा-मारवेल. It reads: \"Ferist no. 140, jadnama of नारो जगन्नाथ Gokhale of मौजे धाऊलवल्ली, tarf राजापूर, prant विजयदुर्ग … the Koli inam of the village ... is recorded in the name of our father जगन्नाथ बाबूराव Gokhale ...\" (A जदनामा is a service record and a फेरिस्त a list.)",
+   "The jadnama was first made in the name of जगन्नाथ बाबूराव's grandfather शंकराजी नाईक, son of बल्लाळ नाईक Gokhale, in Shaka 1701 (1779). In 1846 नारो जगन्नाथ submitted an extract of the genealogy to the government, which was found at धाऊलवल्ली. There are no Gokhales at वाडा-मारवेल now; the facts show the वाडा-मारवेल Gokhales were from धाऊलवल्ली. The late शंकरशास्त्री Gokhale of कोल्हापूर belonged to वाडा-मारवेल; the extract gives his grandfather, great-grandfather and so on, so his original village was धाऊलवल्ली, and his grandfather or great-grandfather moved to वाडा-मारवेल.",
+   "This is quoted from श्री आपटे's गोखले रास्ते इतिहास, which is becoming rarer; such material may help link families in future research, so it is reproduced here."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "बल्लाळ नाईक"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "वाडा-मारवेल गोखले घराणे (४०)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "From धाऊलवल्ली to वाडा-मारवेल (राजापूर); later कोल्हापूर, वालचंदनगर, बडोदे, कराड."
+   ]
+  },
+  {
+   "id": "g40-ballal1",
+   "parent": "root",
+   "name_mr": "बल्लाळ नाईक",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "528",
+   "notes": [
+    "Founder."
+   ]
+  },
+  {
+   "id": "g40-shankaraji2",
+   "parent": "g40-ballal1",
+   "name_mr": "शंकराजी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "528",
+   "notes": [
+    "The jadnama was first made in his name in Shaka 1701 (1779)."
+   ]
+  },
+  {
+   "id": "g40-anant3",
+   "parent": "g40-shankaraji2",
+   "name_mr": "अनंत",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "528",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g40-raghunath4",
+   "parent": "g40-anant3",
+   "name_mr": "रघुनाथ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming",
+   "residence": "वाडा-मारवेल, Konkan",
+   "page": "528",
+   "spouses": [
+    {
+     "name_mr": "जानकी"
+    }
+   ],
+   "notes": [
+    "रघुनाथशास्त्री: lived in the Konkan, skilled in medicine and learned in Sanskrit; later came to कोल्हापूर. After his son finished English 3rd/4th he sent him to learn medicine from श्री भिकूशास्त्री द्रविड, and taught him Sanskrit himself."
+   ]
+  },
+  {
+   "id": "g40-shankarshastri5",
+   "parent": "g40-raghunath4",
+   "name_mr": "शंकरशास्त्री",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "Shaka 1778 (1856), Phalgun vadya 11",
+   "occupation": "Shastri and vaidya; founder and editor of 'विद्याविलास'",
+   "residence": "कोल्हापूर",
+   "page": "528, 529, 530",
+   "spouses": [
+    {
+     "name_mr": "उमा",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father केसोपंत मराठे, कोल्हापूर (name printed as dots in the list)"
+    }
+   ],
+   "notes": [
+    "His mother जानकीबाई died in 1858 and he was brought up by his maternal aunt. Married at fourteen to the daughter of केसोपंत मराठे of कोल्हापूर…",
+    "…in 1870. He then went to पुणे, and studied further at नाशिक, बडोदे and elsewhere, becoming a shastri; then lived at कल्याण giving Puran discourses, and for a time at इंदूर. In 1878 he took his father back to कोल्हापूर and served him devotedly in old age. His father रघुनाथशास्त्री died in 1882; soon after, he passed the vaidya examination in पुणे.",
+    "He burned to serve the country. The lithograph press 'आर्य प्रबोध' in कोल्हापूर was owned by रा. आबासाहेब पारसनीस; encouraged by शास्त्रीबुवा he started the newspaper 'दक्षिणवृत्त', of which शास्त्रीबुवा became editor in 1883. A year or two later he wanted it printed in type, went to पुणे and bought a whole type press, but on returning found that 'दक्षिणवृत्त' and आर्यप्रबोध no longer had any use for him. Undaunted, in 1885 he started कोल्हापूर's first type press, 'विद्याविलास', and the monthly 'विद्याविलास', which he made a weekly in August 1888 and ran with vigour, truthfulness and care.",
+    "Five cases were brought against him, of which he won four, at great hardship. From Pratipada 1892 he published the monthly 'तत्त्वप्रकाशक' on the learning of the Aryans, which closed after a year. He published the booklet 'आर्यांच्या चौदा विद्या' and the book 'हेमाद्री', very useful to students of medicine, and started the 'विद्याविलास' book series: first 'भरतस्थलादर्श' by रा. धोंडो बाळकृष्ण सहस्रबुद्धे on ancient India, then his own 'वैद्यवर्य वाग्भट'. Other works: संसर्गजन्य व्याधी अथवा गर्मीचे विकार, the play 'रासोत्सव', 'प्रल्हादचरित्र'.",
+    "Prominent in many public bodies of कोल्हापूर; he was the first to start the melas of the Ganesh festival in कोल्हापूर…",
+    "…He was witty and genial, and loved playing the sitar and singing. शास्त्रीबुवा died on 21 October 1904.",
+    "(This life of श्री शंकरशास्त्री is taken largely from श्री आपटे's गोखले रास्ते इतिहास; the two were friends. In the last quarter of the nineteenth century a great awakening spread through India and Maharashtra, led by चिपळूणकर, आगरकर and Lokmanya Tilak; many able men everywhere followed them or did national work by their own inspiration, and श्री शंकरशास्त्री was clearly one of them.)"
+   ],
+   "died": "21-10-1904",
+   "photos": [
+    {
+     "src": "photos/shankarshastri5.jpg",
+     "caption": "शंकरशास्त्री रघुनाथ"
+    }
+   ]
+  },
+  {
+   "id": "g40-ganesh6",
+   "parent": "g40-shankarshastri5",
+   "name_mr": "गणेश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1880",
+   "died": "1955",
+   "occupation": "Ran his father's Vidyavilas press and the weekly विद्याविलास",
+   "page": "530",
+   "notes": [
+    "Kept the Vidyavilas work going after his father; he too faced cases and was sentenced; in 1920 he was prosecuted for sedition and imprisoned. For a time his brother then took over the responsibility."
+   ]
+  },
+  {
+   "id": "g40-raghunath7",
+   "parent": "g40-ganesh6",
+   "name_mr": "रघुनाथ",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "बाबुराव",
+   "occupation": "Runs the Vidyavilas press",
+   "residence": "कोल्हापूर",
+   "page": "530"
+  },
+  {
+   "id": "g40-ramkrishna6",
+   "parent": "g40-shankarshastri5",
+   "name_mr": "रामकृष्ण",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-8-1899",
+   "education": "Matric",
+   "residence": "वालचंदनगर",
+   "page": "530",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "अनसूया",
+     "parent_or_maiden": "father गणेश दत्तात्रेय देवल, owner of Deval's Circus",
+     "note": "First wife; mother of लीला",
+     "died": "1933"
+    },
+    {
+     "name_mr": "यमू",
+     "alias_mr": "यमू",
+     "parent_or_maiden": "father गंगाधर वामन महाबळ, कल्याण",
+     "living": true,
+     "age": "58",
+     "education": "Marathi 4th",
+     "note": "Second wife"
+    }
+   ],
+   "notes": [
+    "Took charge of the Vidyavilas press very young. In 1920 his elder brother was jailed for 25 months; the brothers stayed together until 1928, after which he started the shop 'रामकृष्ण कार्यालय' in कोल्हापूर with agencies for newspapers and magazines. Wrote for Vidyavilas until it closed, and occasional pieces elsewhere; skilled at selling magazines and newspapers. His shop was burnt in 1948 and the family faced hard times for a while, but came through well by the efforts of the whole family.",
+    "Kuldev श्री वेळणेश्वर; kuldevi श्री महालक्ष्मी of कोल्हापूर. Ashvin navaratra; bodan."
+   ],
+   "uncertain": [
+    "The biography of शंकरशास्त्री calls his younger son रामचंद्र शंकर; the chart and list name him रामकृष्ण."
+   ],
+   "photos": [
+    {
+     "src": "photos/ramkrishna6-family.jpg",
+     "caption": "रामकृष्ण शंकर आणि कुटुंबीय"
+    }
+   ]
+  },
+  {
+   "id": "g40-anant7",
+   "parent": "g40-ramkrishna6",
+   "name_mr": "अनंत",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "31-7-1938",
+   "education": "Diploma in Mechanical Engineering",
+   "occupation": "Manager (Materials), Industrial Machinery Division, Walchandnagar Industries",
+   "address": "J 2 B, Post Colony, वालचंदनगर, जि. पुणे",
+   "page": "530",
+   "spouses": [
+    {
+     "name_mr": "अंजली",
+     "alias_mr": "उषा",
+     "parent_or_maiden": "father पांडुरंग बाळाजी मनोहर, सांगली",
+     "living": true,
+     "age": "34",
+     "education": "Matric"
+    }
+   ],
+   "notes": [
+    "Completed his education in difficult family circumstances and got a job at वालचंदनगर just as he finished. Won an acting prize at college; has travelled widely; fond of tennis and of useful reading."
+   ]
+  },
+  {
+   "id": "g40-purushottam8",
+   "parent": "g40-anant7",
+   "name_mr": "पुरुषोत्तम",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "अभय",
+   "born": "30-3-1964",
+   "page": "531"
+  },
+  {
+   "id": "g40-narayan8",
+   "parent": "g40-anant7",
+   "name_mr": "नारायण",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "अतुल",
+   "born": "31-5-1966",
+   "page": "531"
+  },
+  {
+   "id": "g40-gopal7",
+   "parent": "g40-ramkrishna6",
+   "name_mr": "गोपाळ",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "रमेश",
+   "born": "5-10-1940",
+   "education": "Electrical engineer",
+   "occupation": "Electrical department, O.N.G.C. (Central Government), बडोदे, since 1969",
+   "address": "8/B संजय पार्क Housing Society, बडोदे no. 4",
+   "page": "531",
+   "spouses": [
+    {
+     "name_mr": "मालती",
+     "alias_mr": "मालती",
+     "parent_or_maiden": "father विनायक कृष्णाजी गोरे, वालचंदनगर",
+     "living": true,
+     "age": "28",
+     "education": "Matric"
+    }
+   ],
+   "notes": [
+    "Passed Matric at कोल्हापूर, then went to माहीम, where he worked and studied and passed the electrician's examination. Was briefly at Birla Cement Works, चित्तोडगड, and is now at बडोदे, making his way by his own effort; ready for whatever hardship comes. Fond of cricket."
+   ]
+  },
+  {
+   "id": "g40-ravi8",
+   "parent": "g40-gopal7",
+   "name_mr": "रवी",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "31-10-1968",
+   "page": "531"
+  },
+  {
+   "id": "g40-achyut7",
+   "parent": "g40-ramkrishna6",
+   "name_mr": "अच्युत",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-8-1948",
+   "education": "D.C.E.",
+   "occupation": "Independent contractor",
+   "address": "95 शिवाजीनगर, कराड",
+   "page": "531"
+  },
+  {
+   "id": "g40-suhas7",
+   "parent": "g40-ramkrishna6",
+   "name_mr": "सुहास",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "17-2-1956",
+   "education": "Pre-degree; studying",
+   "residence": "कराड",
+   "page": "531"
+  },
+  {
+   "id": "g40-raghunath4-d1",
+   "parent": "g40-raghunath4",
+   "name_mr": "कृष्णा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "नारायण मराठे, पुणे",
+   "page": "528",
+   "source": "text"
+  },
+  {
+   "id": "g40-raghunath4-d2",
+   "parent": "g40-raghunath4",
+   "name_mr": "काशी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "काशीनाथ चितळे, इंदूर",
+   "page": "528",
+   "source": "text"
+  },
+  {
+   "id": "g40-shankarshastri5-d1",
+   "parent": "g40-shankarshastri5",
+   "name_mr": "मथू",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रखुमा",
+   "living": true,
+   "age": "71",
+   "education": "Marathi 4th",
+   "husband": "गोपाळ, तासगाव",
+   "page": "528",
+   "source": "text"
+  },
+  {
+   "id": "g40-ramkrishna6-d1",
+   "parent": "g40-ramkrishna6",
+   "name_mr": "लीला",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमती",
+   "living": true,
+   "born": "29-3-1929",
+   "education": "9th standard",
+   "husband": "वासुदेव लिमये, सांगली",
+   "page": "530",
+   "notes": [
+    "Daughter of the first wife."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g40-ramkrishna6-d2",
+   "parent": "g40-ramkrishna6",
+   "name_mr": "प्रभावती",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "प्रभावती",
+   "living": true,
+   "born": "22-1-1934",
+   "education": "F.Y. B.A., Hindi Ratna",
+   "husband": "बाळकृष्ण खाडीलकर, कोल्हापूर",
+   "page": "530",
+   "notes": [
+    "Shared the family responsibilities in hard times."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g40-ramkrishna6-d3",
+   "parent": "g40-ramkrishna6",
+   "name_mr": "नलिनी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शशीकला",
+   "living": true,
+   "born": "25-2-1946",
+   "education": "Matric",
+   "husband": "विनायक करंदीकर, कवठे महांकाळ",
+   "page": "530",
+   "source": "text"
+  },
+  {
+   "id": "g40-ramkrishna6-d4",
+   "parent": "g40-ramkrishna6",
+   "name_mr": "उषा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "स्मिता",
+   "living": true,
+   "born": "18-3-1951",
+   "education": "Matric",
+   "husband": "शरद रानडे, कोल्हापूर",
+   "page": "530",
+   "source": "text"
+  },
+  {
+   "id": "g40-ramkrishna6-d5",
+   "parent": "g40-ramkrishna6",
+   "name_mr": "सुमन",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "24-6-1953",
+   "education": "B.A.",
+   "page": "530",
+   "source": "text"
+  },
+  {
+   "id": "g40-gopal7-d1",
+   "parent": "g40-gopal7",
+   "name_mr": "रश्मी",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "531",
+   "source": "text"
+  }
+ ]
+}

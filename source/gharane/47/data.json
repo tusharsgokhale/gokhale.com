@@ -1,0 +1,365 @@
+{
+ "meta": {
+  "number": "47",
+  "number_mr": "४७",
+  "village_mr": "अणसुरे",
+  "village_en": "Ansure",
+  "title_mr": "अणसुरे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "धाऊलवल्ली; अणसुरे; मुरुड; मुंबई; डोंबिवली; अतुल (Gujarat); Kenya; Singapore",
+  "source": "Gokhale Kulavruttant (1978), pages 620–622",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [],
+  "places": [
+   "धाऊलवल्ली",
+   "अणसुरे",
+   "मुरुड",
+   "वणी",
+   "डोंबिवली",
+   "मुंबई",
+   "अतुल",
+   "पेण",
+   "Kenya",
+   "Singapore"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "महादेव रामचंद्र came from धाऊलवल्ली to अणसुरे; later विश्वनाथ वामन came from अणसुरे to मुरुड. श्री आपटे gives a little information on this family in his book as the Gokhales of अणसुरे, but he himself wrote, 'None of this family now lives at अणसुरे.'",
+   "गजानन महादेव has written that the family's original seat was देवगड. Kuldev श्री वेळणेश्वर; they fill the बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "वामन"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "अणसुरे गोखले घराणे (४७)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "From धाऊलवल्ली via अणसुरे to मुरुड; now मुंबई, डोंबिवली, Gujarat, Kenya and Singapore."
+   ]
+  },
+  {
+   "id": "g47-vaman1",
+   "parent": "root",
+   "name_mr": "वामन",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "621",
+   "notes": [
+    "Founder as far as the information goes."
+   ]
+  },
+  {
+   "id": "g47-vishwanath2",
+   "parent": "g47-vaman1",
+   "name_mr": "विश्वनाथ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "621"
+  },
+  {
+   "id": "g47-ramchandra3",
+   "parent": "g47-vishwanath2",
+   "name_mr": "रामचंद्र",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "621",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g47-mahadev4",
+   "parent": "g47-ramchandra3",
+   "name_mr": "महादेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "621",
+   "notes": [
+    "Came from धाऊलवल्ली to अणसुरे."
+   ]
+  },
+  {
+   "id": "g47-vaman5",
+   "parent": "g47-mahadev4",
+   "name_mr": "वामन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "अणसुरे",
+   "page": "621"
+  },
+  {
+   "id": "g47-vishwanath6",
+   "parent": "g47-vaman5",
+   "name_mr": "विश्वनाथ",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "621",
+   "notes": [
+    "Moved from अणसुरे to मुरुड."
+   ],
+   "spouses": [
+    {
+     "name_mr": "राधा"
+    }
+   ]
+  },
+  {
+   "id": "g47-ramchandra7",
+   "parent": "g47-vishwanath6",
+   "name_mr": "रामचंद्र",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1920",
+   "age": "80 at death",
+   "address": "मुरुड",
+   "page": "621",
+   "spouses": [
+    {
+     "name_mr": "जानकी"
+    }
+   ]
+  },
+  {
+   "id": "g47-mahadev8",
+   "parent": "g47-ramchandra7",
+   "name_mr": "महादेव",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1941",
+   "occupation": "Engineer at the Jamnadas Narsi ginning and pressing factory, वणी (वऱ्हाड)",
+   "page": "621",
+   "spouses": [
+    {
+     "name_mr": "पार्वती"
+    }
+   ]
+  },
+  {
+   "id": "g47-gajanan9",
+   "parent": "g47-mahadev8",
+   "name_mr": "गजानन",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-6-1903",
+   "education": "L.M.E.",
+   "occupation": "Retired engineer; gives free guidance in mathematics to students",
+   "address": "शिवमार्केट, कुमकुम बिल्डिंग, श्रद्धानंद रोड, डोंबिवली (East)",
+   "page": "621",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "सोनी",
+     "parent_or_maiden": "father गणेश विसाजी वैद्य, दापोली",
+     "living": true,
+     "age": "65",
+     "education": "Marathi 4th"
+    }
+   ]
+  },
+  {
+   "id": "g47-anant9",
+   "parent": "g47-mahadev8",
+   "name_mr": "अनंत",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "31-10-1913",
+   "education": "L.C.P.S., D.O.M.S., M.B.B.S., D.O. (Bombay), D.O. (London)",
+   "occupation": "Eye surgeon; professor of ophthalmology, Topiwala National Medical College",
+   "address": "मुंबई",
+   "page": "621–622",
+   "notes": [
+    "Born at पाडले. Primary school at मुरुड, secondary at वणी. L.C.P.S. from मुंबई in 1935, D.O.M.S. from the College of Physicians and Surgeons in 1938, and began practice in 1939. Then from 1941 he studied again from first-year science: Inter from Ruia College in 1943, M.B.B.S. from G.S. Medical College in 1947, D.O. (Bombay) in 1949 and D.O. (London) in 1950.",
+    "From 1947 assistant professor of ophthalmology at Topiwala National Medical College, professor from 1957. In 1950 he performed the first corneal transplantation in मुंबई. From 1939 to 1973 assistant and then honorary surgeon at the Haji Bachu Ali eye hospital, परळ. Member of the Bombay University medical faculty since 1957, its dean for a year in 1971, and a member of the university senate since 1964. Now works unpaid at the Sanjivani Hospital, विरार, and the Sundar Sevak Sabha charitable hospital, उल्हासनगर.",
+    "Gave Rs 3,000 to the Girgaon Brahman Sabha for a medical scholarship in memory of his father महादेव रामचंद्र, and Rs 2,800 to Topiwala National Medical College for a prize to the student first in ophthalmology."
+   ],
+   "spouses": [
+    {
+     "name_mr": "शांता",
+     "alias_mr": "शांता",
+     "parent_or_maiden": "father विष्णु केशव भागवत, सरंद",
+     "living": true,
+     "age": "55",
+     "education": "B.A., S.T.C."
+    }
+   ]
+  },
+  {
+   "id": "g47-madhusudan10",
+   "parent": "g47-gajanan9",
+   "name_mr": "मधुसूदन",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "31-10-1930",
+   "education": "B.E. (Mech.)",
+   "address": "P.O. Box 2, Muhoroni, Kenya, East Africa",
+   "page": "621"
+  },
+  {
+   "id": "g47-sharad10",
+   "parent": "g47-gajanan9",
+   "name_mr": "शरद",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-4-1937",
+   "occupation": "Electrical engineer",
+   "address": "अतुल, district बलसाड, Gujarat",
+   "page": "621"
+  },
+  {
+   "id": "g47-arvind10",
+   "parent": "g47-gajanan9",
+   "name_mr": "अरविंद",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-10-1946",
+   "education": "B.E.",
+   "address": "Singapore",
+   "page": "621"
+  },
+  {
+   "id": "g47-subhash10",
+   "parent": "g47-anant9",
+   "name_mr": "सुभाष",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-4-1942",
+   "education": "M.B.B.S., D.O. (Bombay), M.S. (Bombay), D.O. (London)",
+   "occupation": "Honorary assistant professor, Lokmanya Tilak Medical College, शीव; honorary surgeon, Haji Bachu Ali eye hospital",
+   "address": "A-4 सरकार निवास, आगाशे पथ, मुंबई 28",
+   "page": "622",
+   "spouses": [
+    {
+     "name_mr": "उमा",
+     "alias_mr": "प्रभा",
+     "parent_or_maiden": "father कृष्णाजी शंकर गोरे, पुणे",
+     "living": true,
+     "age": "28",
+     "education": "M.A."
+    }
+   ]
+  },
+  {
+   "id": "g47-suresh10",
+   "parent": "g47-anant9",
+   "name_mr": "सुरेश",
+   "gen": 10,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-11-1945",
+   "education": "M.D. (Radiology)",
+   "occupation": "Honorary assistant radiologist, B.Y.L. Nair Hospital",
+   "address": "A-4 सहकारनगर, आगाशे पथ, मुंबई 400028",
+   "page": "622",
+   "spouses": [
+    {
+     "name_mr": "माधवी",
+     "alias_mr": "ज्योत्स्ना",
+     "parent_or_maiden": "father मुरलीधर गंगाधर सोमण, वडद",
+     "living": true,
+     "age": "27",
+     "education": "M.B.B.S.",
+     "note": "Lecturer in pharmacology, Topiwala National Medical College."
+    }
+   ]
+  },
+  {
+   "id": "g47-samir11",
+   "parent": "g47-subhash10",
+   "name_mr": "समीर",
+   "gen": 11,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "5-10-1973",
+   "page": "622"
+  },
+  {
+   "id": "g47-kedar11",
+   "parent": "g47-suresh10",
+   "name_mr": "केदार",
+   "gen": 11,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "30-7-1973",
+   "page": "622"
+  },
+  {
+   "id": "g47-ramchandra7-d1",
+   "parent": "g47-ramchandra7",
+   "name_mr": "काशी",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सत्यभामा",
+   "living": false,
+   "husband": "लक्ष्मण जोशी, हरेश्वर",
+   "page": "621",
+   "source": "text"
+  },
+  {
+   "id": "g47-mahadev8-d1",
+   "parent": "g47-mahadev8",
+   "name_mr": "बगी",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "राधा",
+   "living": false,
+   "husband": "पंढरीनाथ भिकाजी मोडक, आंजर्ले",
+   "page": "621",
+   "notes": [
+    "Died 1913."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g47-subhash10-d1",
+   "parent": "g47-subhash10",
+   "name_mr": "मंजिरी",
+   "gen": 11,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "6",
+   "page": "622",
+   "source": "text"
+  }
+ ]
+}

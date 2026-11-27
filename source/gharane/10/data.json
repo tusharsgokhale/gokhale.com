@@ -1,0 +1,310 @@
+{
+ "meta": {
+  "number": "10",
+  "number_mr": "१०",
+  "village_mr": "कल्याण, पुणे",
+  "village_en": "Kalyan-Pune",
+  "title_mr": "कल्याण-पुणे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "कल्याण (ठाणे); पुणे",
+  "source": "Gokhale Kulavruttant (1978), pages 174–175",
+  "branches": [
+   "परशुराम → विद्याधर → दामोदर"
+  ],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "वेळणेश्वर",
+   "कल्याण",
+   "पुणे",
+   "बदलापूर",
+   "मुंबई"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The family's original village is वेळणेश्वर; its ancestors moved from there to कल्याण.",
+   "विद्याधर परशुराम came from कल्याण to पुणे and bought the house at 687 बुधवार पेठ.",
+   "दामोदर विद्याधर's daughter was married to हरी नारायण आपटे, the well-known Marathi novelist."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "परशुराम (कल्याण)"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "कल्याण-पुणे गोखले घराणे (१०)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Origin: वेळणेश्वर, then कल्याण, then पुणे."
+   ]
+  },
+  {
+   "id": "g10-parashuram1",
+   "parent": "root",
+   "name_mr": "परशुराम",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "residence": "वेळणेश्वर",
+   "page": "175",
+   "notes": [
+    "Founding ancestor, of वेळणेश्वर."
+   ]
+  },
+  {
+   "id": "g10-vidyadhar2",
+   "parent": "g10-parashuram1",
+   "name_mr": "विद्याधर",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Shirastedar to the District Judge",
+   "residence": "पुणे",
+   "page": "175",
+   "notes": [
+    "Moved from कल्याण to पुणे and bought the house at 687 बुधवार पेठ, पुणे."
+   ]
+  },
+  {
+   "id": "g10-damodar3",
+   "parent": "g10-vidyadhar2",
+   "name_mr": "दामोदर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "District Pleader and Assistant Government Pleader, पुणे",
+   "residence": "पुणे",
+   "page": "175",
+   "spouses": [
+    {
+     "name_mr": "चिंगूताई",
+     "parent_or_maiden": "father भिडे, वाई"
+    }
+   ],
+   "notes": [
+    "Repaired the ancestral house."
+   ]
+  },
+  {
+   "id": "g10-mahadev4",
+   "parent": "g10-damodar3",
+   "name_mr": "महादेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1938",
+   "education": "M.A., LL.B.",
+   "occupation": "Lawyer, पुणे",
+   "page": "175",
+   "spouses": [
+    {
+     "name_mr": "कमला",
+     "alias_mr": "दुर्गा",
+     "parent_or_maiden": "father नारायणराव नगरकर, कान्हूर (ता. पारनेर, नगर)"
+    }
+   ]
+  },
+  {
+   "id": "g10-trimbak4",
+   "parent": "g10-damodar3",
+   "name_mr": "त्र्यंबक",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "175",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g10-vasant5",
+   "parent": "g10-mahadev4",
+   "name_mr": "वसंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-1-1925",
+   "education": "Matric",
+   "occupation": "Stenotypist, The Bombay Garage Pvt. Ltd., पुणे",
+   "address": "687 बुधवार पेठ, opposite दक्षिणमुखी मारुती, पुणे 2",
+   "residence": "पुणे",
+   "page": "175",
+   "spouses": [
+    {
+     "name_mr": "विमल",
+     "alias_mr": "विमल",
+     "parent_or_maiden": "father न. भि. खेडकर, पुणे",
+     "living": true,
+     "age": "45",
+     "education": "Matric, D.Ed."
+    }
+   ],
+   "notes": [
+    "Anant Chaturdashi vrat; पिठोरी and Dev-Diwali; Ashvin navaratra after ceremonies; बोडण."
+   ]
+  },
+  {
+   "id": "g10-madhukar5",
+   "parent": "g10-mahadev4",
+   "name_mr": "मधुकर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-6-1928",
+   "education": "Matric",
+   "occupation": "Railway clerk, District Controller of Stores, Mechanical Depot, परळ, मुंबई 12",
+   "address": "नानासाहेब चाफेकर वाडा, बदलापूर (ठाणे)",
+   "residence": "बदलापूर",
+   "page": "175",
+   "spouses": [
+    {
+     "name_mr": "सुषमा",
+     "alias_mr": "सुधा",
+     "parent_or_maiden": "father अनंत कृष्ण गोडबोले, कल्याण",
+     "living": true,
+     "age": "35"
+    }
+   ]
+  },
+  {
+   "id": "g10-uday6",
+   "parent": "g10-vasant5",
+   "name_mr": "उदय",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-4-1950",
+   "education": "Student",
+   "page": "175"
+  },
+  {
+   "id": "g10-mahesh6",
+   "parent": "g10-madhukar5",
+   "name_mr": "महेश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "2-9-1967",
+   "education": "1st std.",
+   "page": "175"
+  },
+  {
+   "id": "g10-damodar3-d1",
+   "parent": "g10-damodar3",
+   "name_mr": "(नाव दिलेले नाही)",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "हरी नारायण आपटे, the celebrated Marathi novelist",
+   "page": "175",
+   "source": "text"
+  },
+  {
+   "id": "g10-mahadev4-d1",
+   "parent": "g10-mahadev4",
+   "name_mr": "लीला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विमला",
+   "living": true,
+   "husband": "हरिभाऊ देव, पेण",
+   "page": "175",
+   "source": "text"
+  },
+  {
+   "id": "g10-mahadev4-d2",
+   "parent": "g10-mahadev4",
+   "name_mr": "मालती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मालती",
+   "living": true,
+   "education": "Inter Arts",
+   "husband": "दाजीसाहेब नगरकर, मुंबई",
+   "page": "175",
+   "source": "text"
+  },
+  {
+   "id": "g10-mahadev4-d3",
+   "parent": "g10-mahadev4",
+   "name_mr": "कुमुद",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कुमुद",
+   "living": true,
+   "husband": "गोपाळराव गोगटे, मुंबई",
+   "page": "175",
+   "source": "text"
+  },
+  {
+   "id": "g10-vasant5-d1",
+   "parent": "g10-vasant5",
+   "name_mr": "वासंती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "12-2-1954",
+   "education": "Studying",
+   "page": "175",
+   "source": "text"
+  },
+  {
+   "id": "g10-vasant5-d2",
+   "parent": "g10-vasant5",
+   "name_mr": "माधुरी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "28-10-1956",
+   "education": "Studying",
+   "page": "175",
+   "source": "text"
+  },
+  {
+   "id": "g10-madhukar5-d1",
+   "parent": "g10-madhukar5",
+   "name_mr": "अंजली",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "7-7-1961",
+   "education": "8th std.",
+   "page": "175",
+   "source": "text"
+  },
+  {
+   "id": "g10-madhukar5-d2",
+   "parent": "g10-madhukar5",
+   "name_mr": "सीमा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "20-3-1963",
+   "education": "6th std.",
+   "page": "175",
+   "source": "text"
+  }
+ ]
+}

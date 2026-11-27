@@ -1,0 +1,1026 @@
+{
+ "meta": {
+  "number": "14",
+  "number_mr": "१४",
+  "village_mr": "केळ्ये, माजगाव",
+  "village_en": "Kelye-Majgaon",
+  "title_mr": "केळ्ये-माजगाव",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "केळ्ये-माजगाव (रत्नागिरी); अंबरनाथ; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 191–193",
+  "branches": [
+   "गोविंद → बल्लाळ → भिकाजी / हरि / गोविंद"
+  ],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "कोल्हापूरची श्री महालक्ष्मी"
+  ],
+  "places": [
+   "केळ्ये",
+   "माजगाव",
+   "कोपरगाव",
+   "रत्नागिरी",
+   "अंबरनाथ",
+   "दादर",
+   "भायखळा"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The original village of this family is केळ्ये-माजगाव in Ratnagiri district, where the family has a house and land. Members now live at केळ्ये, अंबरनाथ, दादर and रत्नागिरी. गोविंदपंत is believed to have come from the Konkan to कोपरगाव.",
+   "Kuldaivate: श्री वेळणेश्वर and कोल्हापूरची श्री महालक्ष्मी. Ashvin navaratra is kept; बोडण is observed. Some houses make Mahalakshmi's face-mask of steamed flour, blow pots (घागरी फुंकणे), and perform a गोंधळ when vowed."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गोविंद (केळ्ये-माजगाव)"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "केळ्ये-माजगाव गोखले घराणे (१४)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Origin: केळ्ये-माजगाव (रत्नागिरी)."
+   ]
+  },
+  {
+   "id": "g14-govind1",
+   "parent": "root",
+   "name_mr": "गोविंद",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "192",
+   "notes": [
+    "Founding ancestor; believed to have come to कोपरगाव."
+   ]
+  },
+  {
+   "id": "g14-ballal2",
+   "parent": "g14-govind1",
+   "name_mr": "बल्लाळ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "192",
+   "spouses": [
+    {
+     "name_mr": "गोपिका"
+    }
+   ]
+  },
+  {
+   "id": "g14-bhikaji3",
+   "parent": "g14-ballal2",
+   "name_mr": "भिकाजी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "192",
+   "spouses": [
+    {
+     "name_mr": "यशोदा"
+    }
+   ]
+  },
+  {
+   "id": "g14-dhondev4",
+   "parent": "g14-bhikaji3",
+   "name_mr": "धोंडदेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "Shake 1829 (about 1907), aged 65",
+   "occupation": "Priest (भिक्षुकी) and farmer, केळ्ये",
+   "residence": "केळ्ये",
+   "page": "192",
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "alias_mr": "गोदी",
+     "parent_or_maiden": "father अभ्यंकर, केळ्ये"
+    }
+   ],
+   "notes": [
+    "A learned दशग्रंथी Brahmin."
+   ]
+  },
+  {
+   "id": "g14-vinayak5",
+   "parent": "g14-dhondev4",
+   "name_mr": "विनायक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1917",
+   "occupation": "Priest (भिक्षुकी) at केळ्ये",
+   "residence": "रत्नागिरी",
+   "page": "192",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "बनी",
+     "parent_or_maiden": "father वामन शिवराम मेहेंदळे, मालगुंड, रत्नागिरी"
+    }
+   ],
+   "notes": [
+    "A दशग्रंथी Brahmin."
+   ]
+  },
+  {
+   "id": "g14-bhalchandra6",
+   "parent": "g14-vinayak5",
+   "name_mr": "भालचंद्र",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-9-1912",
+   "education": "Matric",
+   "occupation": "Storekeeper, Ingersoll Rand (India) Co. Pvt. Ltd.",
+   "address": "44 Ismail Building, आंबेडकर मार्ग, नायगाव, दादर, मुंबई 14",
+   "residence": "दादर, मुंबई",
+   "page": "192",
+   "spouses": [
+    {
+     "name_mr": "इंदिरा",
+     "alias_mr": "दुर्गा",
+     "parent_or_maiden": "father the late वामन अनंत जोशी, वाई (सातारा)",
+     "living": true,
+     "age": "54",
+     "education": "Marathi 4th"
+    }
+   ],
+   "notes": [
+    "Kuldaivate श्री वेळणेश्वर and कोल्हापूरची श्री महालक्ष्मी; Ashvin navaratra; बोडण."
+   ]
+  },
+  {
+   "id": "g14-shashikant7",
+   "parent": "g14-bhalchandra6",
+   "name_mr": "शशिकांत",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-2-1947",
+   "education": "Commerce 3rd year",
+   "occupation": "Typist, Bank of Baroda head office, मुंबई",
+   "address": "44 Ismail Building, आंबेडकर मार्ग, मुंबई 14",
+   "residence": "मुंबई",
+   "page": "192",
+   "spouses": [
+    {
+     "name_mr": "रजनी",
+     "alias_mr": "रजनी",
+     "parent_or_maiden": "father अनंत गोपाळ आपटे, मुलुंड",
+     "living": true,
+     "age": "21",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g14-janardan5",
+   "parent": "g14-dhondev4",
+   "name_mr": "जनार्दन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "81",
+   "education": "English 4th",
+   "occupation": "Farmer",
+   "address": "मु. पो. केळ्ये, ता. जि. रत्नागिरी",
+   "residence": "केळ्ये",
+   "page": "192",
+   "spouses": [
+    {
+     "name_mr": "रमा",
+     "alias_mr": "आवडी",
+     "parent_or_maiden": "father the late मोरेश्वर नारायण कोल्हटकर, गणपतीपुळे",
+     "age": "70"
+    }
+   ],
+   "notes": [
+    "Kulaswami श्री वेळणेश्वर. Mahalakshmi's face-mask of steamed flour (उकडीचा मुखवटा) is made and pots are blown (घागरी फुंकणे); Ashvin navaratra; बोडण; गोंधळ when vowed."
+   ]
+  },
+  {
+   "id": "g14-balkrishna6",
+   "parent": "g14-janardan5",
+   "name_mr": "बाळकृष्ण",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "55",
+   "education": "Marathi",
+   "occupation": "Farmer",
+   "address": "मु. पो. केळ्ये, ता. जि. रत्नागिरी",
+   "residence": "केळ्ये",
+   "page": "192",
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "alias_mr": "प्रभावती",
+     "parent_or_maiden": "father गंगाधर नारायण पोंक्षे",
+     "living": true,
+     "age": "46",
+     "education": "Marathi"
+    }
+   ],
+   "notes": [
+    "Kulaswami श्री वेळणेश्वर. Mahalakshmi's face-mask of steamed flour (उकडीचा मुखवटा) is made and pots are blown (घागरी फुंकणे); Ashvin navaratra; बोडण; गोंधळ when vowed."
+   ]
+  },
+  {
+   "id": "g14-dattatraya7",
+   "parent": "g14-balkrishna6",
+   "name_mr": "दत्तात्रेय",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "30-5-1946",
+   "education": "Up to Matric",
+   "page": "193"
+  },
+  {
+   "id": "g14-vasant7",
+   "parent": "g14-balkrishna6",
+   "name_mr": "वसंत",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "education": "Matric; I.T.I. fitter course (in progress)",
+   "page": "193"
+  },
+  {
+   "id": "g14-gajanan7",
+   "parent": "g14-balkrishna6",
+   "name_mr": "गजानन",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "6",
+   "education": "1st std.",
+   "page": "193"
+  },
+  {
+   "id": "g14-madhusudan6",
+   "parent": "g14-janardan5",
+   "name_mr": "मधुसूदन",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-2-1923",
+   "education": "Vernacular Final; English 4th",
+   "occupation": "Central Railway (welding work)",
+   "address": "तेरेदेसाई चाळ, मु. पो. अंबरनाथ, जि. ठाणे",
+   "residence": "अंबरनाथ",
+   "page": "193",
+   "spouses": [
+    {
+     "name_mr": "सुशिला",
+     "alias_mr": "कुसुम",
+     "parent_or_maiden": "father केशव विश्वनाथ साठे, टोळवाड",
+     "living": true,
+     "age": "43"
+    }
+   ]
+  },
+  {
+   "id": "g14-ramesh7",
+   "parent": "g14-madhusudan6",
+   "name_mr": "रमेश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "11-7-1952",
+   "education": "10th",
+   "page": "193"
+  },
+  {
+   "id": "g14-dinesh7",
+   "parent": "g14-madhusudan6",
+   "name_mr": "दिनेश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "7-2-1957",
+   "education": "6th",
+   "page": "193"
+  },
+  {
+   "id": "g14-ramkrishna6",
+   "parent": "g14-janardan5",
+   "name_mr": "रामकृष्ण",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-8-1931",
+   "education": "S.S.C.",
+   "occupation": "Stenographer, Reserve Bank of India",
+   "address": "D 244 R.B.I. staff quarters, Club Road, भायखळा, मुंबई 8",
+   "residence": "भायखळा, मुंबई",
+   "page": "193",
+   "spouses": [
+    {
+     "name_mr": "निर्मला",
+     "alias_mr": "सुधा",
+     "parent_or_maiden": "father रामचंद्र विनायक साठे, रत्नागिरी",
+     "living": true,
+     "age": "33",
+     "education": "Up to 11th"
+    }
+   ]
+  },
+  {
+   "id": "g14-santosh7",
+   "parent": "g14-ramkrishna6",
+   "name_mr": "संतोष",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "7-2-1958",
+   "education": "7th",
+   "page": "193"
+  },
+  {
+   "id": "g14-ramakant7",
+   "parent": "g14-ramkrishna6",
+   "name_mr": "रमाकांत",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-12-1959",
+   "education": "1st",
+   "page": "193"
+  },
+  {
+   "id": "g14-gopal6",
+   "parent": "g14-janardan5",
+   "name_mr": "गोपाळ",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-9-1933",
+   "education": "Up to Marathi 7th",
+   "occupation": "Runs his own tailoring shop",
+   "address": "आशीर्वाद Building, पटवर्धनवाडी, शिव छत्रपती पथ, अंबरनाथ (ठाणे)",
+   "residence": "अंबरनाथ",
+   "page": "193",
+   "spouses": [
+    {
+     "name_mr": "मंगला",
+     "alias_mr": "सुधा",
+     "parent_or_maiden": "father शंकर कृष्णाजी गाडगीळ, परळ, मुंबई",
+     "living": true,
+     "age": "26",
+     "education": "Up to Final"
+    }
+   ]
+  },
+  {
+   "id": "g14-uday7",
+   "parent": "g14-gopal6",
+   "name_mr": "उदय",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "193",
+   "notes": [
+    "Listed without details."
+   ]
+  },
+  {
+   "id": "g14-yashwant6",
+   "parent": "g14-janardan5",
+   "name_mr": "यशवंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "3-1-1936",
+   "education": "S.S.C., S.T.C.",
+   "occupation": "Runs his own school up to 4th std.",
+   "address": "शांतिभुवन, Pyarelal Building, डॉ. श्यामाप्रसाद मुखर्जी पथ, अंबरनाथ (ठाणे)",
+   "residence": "अंबरनाथ",
+   "page": "193",
+   "spouses": [
+    {
+     "name_mr": "वसुधा",
+     "alias_mr": "शालिनी",
+     "parent_or_maiden": "father आबा लक्ष्मण गद्रे, लावगण, रत्नागिरी",
+     "living": true,
+     "age": "21",
+     "education": "Final pass"
+    }
+   ]
+  },
+  {
+   "id": "g14-vasudev5",
+   "parent": "g14-dhondev4",
+   "name_mr": "वासुदेव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "residence": "केळ्ये",
+   "page": "193",
+   "notes": [
+    "Lived at केळ्ये."
+   ]
+  },
+  {
+   "id": "g14-narayan5",
+   "parent": "g14-dhondev4",
+   "name_mr": "नारायण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "5-2-1897",
+   "died": "1966",
+   "education": "Final; 3rd-year trained",
+   "occupation": "Teacher, भिवंडी",
+   "residence": "भिवंडी",
+   "page": "193",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "note": "Deceased."
+    }
+   ]
+  },
+  {
+   "id": "g14-vaman4",
+   "parent": "g14-bhikaji3",
+   "name_mr": "वामन",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "education": "Matric",
+   "occupation": "Service",
+   "residence": "मुंबई",
+   "page": "193",
+   "spouses": [
+    {
+     "name_mr": "सगुणा",
+     "parent_or_maiden": "father रामचंद्र सदाशिव करंदीकर, मिरजोळे, रत्नागिरी",
+     "note": "First wife."
+    },
+    {
+     "name_mr": "मनू",
+     "parent_or_maiden": "father भांबुभटजी केशव साठे, टोळवाड",
+     "note": "Second wife."
+    }
+   ]
+  },
+  {
+   "id": "g14-bhikaji5",
+   "parent": "g14-vaman4",
+   "name_mr": "भिकाजी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1914",
+   "age": "53",
+   "education": "English 4th",
+   "occupation": "Private service, मनोहर मुद्रणालय, रत्नागिरी",
+   "address": "गोडबोले वाडा, खालची आळी, near दत्तमंदिर, रत्नागिरी",
+   "residence": "रत्नागिरी",
+   "page": "193",
+   "spouses": [
+    {
+     "name_mr": "प्रमिला",
+     "alias_mr": "कमल",
+     "parent_or_maiden": "father रामचंद्र महादेव रानडे",
+     "living": true,
+     "age": "44",
+     "education": "English 4th"
+    }
+   ]
+  },
+  {
+   "id": "g14-mahesh6",
+   "parent": "g14-bhikaji5",
+   "name_mr": "महेश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-8-1947",
+   "education": "S.S.C.",
+   "occupation": "Zilla Parishad, General Administration, octroi section",
+   "address": "गोडबोले वाडा, खालची आळी, near दत्तमंदिर, रत्नागिरी",
+   "residence": "रत्नागिरी",
+   "page": "193"
+  },
+  {
+   "id": "g14-shriram6",
+   "parent": "g14-bhikaji5",
+   "name_mr": "श्रीराम",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "12-3-1953",
+   "education": "Studying",
+   "page": "193"
+  },
+  {
+   "id": "g14-shrikant6",
+   "parent": "g14-bhikaji5",
+   "name_mr": "श्रीकांत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-9-1957",
+   "education": "Studying",
+   "page": "193"
+  },
+  {
+   "id": "g14-krishnaji4",
+   "parent": "g14-bhikaji3",
+   "name_mr": "कृष्णाजी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "191",
+   "notes": [
+    "Shown on the chart only; the text gives no entry for him."
+   ]
+  },
+  {
+   "id": "g14-hari3",
+   "parent": "g14-ballal2",
+   "name_mr": "हरि",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "193",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g14-moreshwar4",
+   "parent": "g14-hari3",
+   "name_mr": "मोरेश्वर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "193",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g14-ramchandra5",
+   "parent": "g14-moreshwar4",
+   "name_mr": "रामचंद्र",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farmer",
+   "residence": "खातिवली (जि. ठाणे)",
+   "page": "193"
+  },
+  {
+   "id": "g14-govind3",
+   "parent": "g14-ballal2",
+   "name_mr": "गोविंद",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "residence": "कोपरगाव",
+   "page": "193",
+   "notes": [
+    "Came from the Konkan to कोपरगाव."
+   ]
+  },
+  {
+   "id": "g14-gopal4",
+   "parent": "g14-govind3",
+   "name_mr": "गोपाळ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "193",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g14-bhikaji3-d1",
+   "parent": "g14-bhikaji3",
+   "name_mr": "भली",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "भास्कर आठवले, केळ्ये",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-dhondev4-d1",
+   "parent": "g14-dhondev4",
+   "name_mr": "बयो पद्मा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "बाळकृष्ण लिमये, रत्नागिरी",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-dhondev4-d2",
+   "parent": "g14-dhondev4",
+   "name_mr": "भिमाताई",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "पांडुरंग लिमये, रत्नागिरी",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-dhondev4-d3",
+   "parent": "g14-dhondev4",
+   "name_mr": "दुर्गाताई",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "केशव परांजपे, हरचिरी",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-dhondev4-d4",
+   "parent": "g14-dhondev4",
+   "name_mr": "येसूबाई",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "कृष्ण गाडगीळ, नेवरे",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-dhondev4-d5",
+   "parent": "g14-dhondev4",
+   "name_mr": "भागी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "गोडबोले, चिचखरी",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-dhondev4-d6",
+   "parent": "g14-dhondev4",
+   "name_mr": "सुंद्री",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "पटवर्धन, पोमेंडी",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-vinayak5-d1",
+   "parent": "g14-vinayak5",
+   "name_mr": "सीता",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रमा",
+   "living": true,
+   "age": "61",
+   "education": "Can read and write",
+   "husband": "दत्तात्रय नरसिंह पटवर्धन, अंबरनाथ (ठाणे)",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-bhalchandra6-d1",
+   "parent": "g14-bhalchandra6",
+   "name_mr": "मंदाकिनी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "वैजयंती",
+   "living": true,
+   "born": "27-4-1941",
+   "education": "B.Sc. (Hons)",
+   "husband": "हरिश्चंद्र केशव पेंडुरकर, मालवण",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-bhalchandra6-d2",
+   "parent": "g14-bhalchandra6",
+   "name_mr": "कुंदा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "उर्मिला",
+   "living": true,
+   "age": "22",
+   "born": "3-12-1944",
+   "education": "Up to Inter",
+   "husband": "यशवंत नारायण वैद्य, पेण",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-janardan5-d1",
+   "parent": "g14-janardan5",
+   "name_mr": "कृष्णा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "the late श्रीधर मोरेश्वर भिडे, बाळंब",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-janardan5-d2",
+   "parent": "g14-janardan5",
+   "name_mr": "गौरी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "उमा",
+   "living": false,
+   "husband": "शंकर जनार्दन आठवले, भुसावळ",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-janardan5-d3",
+   "parent": "g14-janardan5",
+   "name_mr": "नर्मदा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "पार्वती",
+   "living": true,
+   "age": "52",
+   "husband": "विनायक भार्गव लिमये, केळ्ये",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-janardan5-d4",
+   "parent": "g14-janardan5",
+   "name_mr": "तारामती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "नलिनी",
+   "living": true,
+   "age": "47",
+   "husband": "काशिनाथ बळवंत फाटक, बसणी",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-janardan5-d5",
+   "parent": "g14-janardan5",
+   "name_mr": "इंदु",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुलोचना",
+   "living": true,
+   "age": "42",
+   "husband": "शिवराम महादेव भुस्कुटे, कुवेशी",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-janardan5-d6",
+   "parent": "g14-janardan5",
+   "name_mr": "सिंधु",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "प्रमिला",
+   "living": true,
+   "age": "40",
+   "husband": "रामचंद्र बाबुराव बापट, इचलकरंजी",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-janardan5-d7",
+   "parent": "g14-janardan5",
+   "name_mr": "सुलोचना",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "स्मिता",
+   "living": true,
+   "age": "30",
+   "education": "Marathi 7th",
+   "husband": "कृष्णाजी दत्तात्रेय भावे, वेतोशी",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-balkrishna6-d1",
+   "parent": "g14-balkrishna6",
+   "name_mr": "रजनी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "24",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-balkrishna6-d2",
+   "parent": "g14-balkrishna6",
+   "name_mr": "उषा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "21",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-balkrishna6-d3",
+   "parent": "g14-balkrishna6",
+   "name_mr": "शालिनी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "13",
+   "education": "English 8th",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-balkrishna6-d4",
+   "parent": "g14-balkrishna6",
+   "name_mr": "पद्मावती",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "11",
+   "education": "Marathi 5th",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-balkrishna6-d5",
+   "parent": "g14-balkrishna6",
+   "name_mr": "रेखा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "9",
+   "education": "Marathi 3rd",
+   "page": "192",
+   "source": "text"
+  },
+  {
+   "id": "g14-gopal6-d1",
+   "parent": "g14-gopal6",
+   "name_mr": "विद्या",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "193",
+   "source": "text"
+  },
+  {
+   "id": "g14-gopal6-d2",
+   "parent": "g14-gopal6",
+   "name_mr": "विभा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "193",
+   "source": "text"
+  },
+  {
+   "id": "g14-yashwant6-d1",
+   "parent": "g14-yashwant6",
+   "name_mr": "वर्षा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "9-6-1967",
+   "page": "193",
+   "source": "text"
+  },
+  {
+   "id": "g14-vaman4-d1",
+   "parent": "g14-vaman4",
+   "name_mr": "चिमाबाई",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रमा",
+   "living": false,
+   "husband": "वामन कृष्ण आठवले, शिरगाव",
+   "page": "193",
+   "source": "text"
+  },
+  {
+   "id": "g14-vaman4-d2",
+   "parent": "g14-vaman4",
+   "name_mr": "सखू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": false,
+   "education": "Marathi 4th",
+   "husband": "शिवराम गोपाळ वैद्य",
+   "page": "193",
+   "source": "text"
+  },
+  {
+   "id": "g14-vaman4-d3",
+   "parent": "g14-vaman4",
+   "name_mr": "अंबु",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "education": "Marathi 3rd",
+   "husband": "रामचंद्र त्रिंबक भावे, कोतवडे",
+   "page": "193",
+   "source": "text"
+  },
+  {
+   "id": "g14-bhikaji5-d1",
+   "parent": "g14-bhikaji5",
+   "name_mr": "सुनंदा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "17-9-1944",
+   "education": "Matric",
+   "page": "193",
+   "source": "text"
+  },
+  {
+   "id": "g14-bhikaji5-d2",
+   "parent": "g14-bhikaji5",
+   "name_mr": "शकुंतला",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "17-6-1949",
+   "education": "Matric",
+   "page": "193",
+   "source": "text"
+  }
+ ]
+}

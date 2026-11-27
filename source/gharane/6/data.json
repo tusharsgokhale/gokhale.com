@@ -1,0 +1,417 @@
+{
+ "meta": {
+  "number": "6",
+  "number_mr": "६",
+  "village_mr": "वेंगुर्ले",
+  "village_en": "Vengurle",
+  "title_mr": "वेंगुर्ले",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वेंगुर्ले, रत्नागिरी (now सिंधुदुर्ग)",
+  "source": "Gokhale Kulavruttant (1978), pages 134–136",
+  "branches": [
+   "दामोदर (असोली) → वेंगुर्ले",
+   "महादाजी मोरेश्वर (separate line)"
+  ],
+  "kuldev": [
+   "असोलीचा श्री नारायण"
+  ],
+  "kuldevi": [],
+  "places": [
+   "वेळणेश्वर",
+   "असोली",
+   "वेंगुर्ले",
+   "मुंबई",
+   "दादर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "वेंगुर्ले is a taluka town in रत्नागिरी district. This Gokhale family is originally of वेळणेश्वर; it moved first to असोली and then to वेंगुर्ले.",
+   "कृष्णराव (कृष्णाजी दामोदर) Gokhale was a celebrated stage actor, especially in female roles, honoured with gold medals including one from Lokmanya Tilak.",
+   "महादाजी मोरेश्वर Gokhale of the same family lived at वेंगुर्ले in 1922; his earlier generations are not known, so his line is shown separately."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "दामोदर (असोली)"
+   },
+   {
+    "id": "2",
+    "label_mr": "स्वतंत्र शाखा",
+    "label_en": "अनंत → मोरेश्वर → महादाजी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "वेंगुर्ले गोखले घराणे",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Origin: वेळणेश्वर, then असोली, then वेंगुर्ले."
+   ]
+  },
+  {
+   "id": "g6-damodar1",
+   "parent": "root",
+   "name_mr": "दामोदर",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "residence": "असोली",
+   "page": "135",
+   "notes": [
+    "Founding ancestor; lived at असोली."
+   ]
+  },
+  {
+   "id": "g6-sadashiv2",
+   "parent": "g6-damodar1",
+   "name_mr": "सदाशिव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "135",
+   "notes": [
+    "Adopted his brother सुखंभट's son विनायक."
+   ]
+  },
+  {
+   "id": "g6-sukhambhat2",
+   "parent": "g6-damodar1",
+   "name_mr": "सुखंभट",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "136",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g6-vinayak3",
+   "parent": "g6-sadashiv2",
+   "name_mr": "विनायक",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "adopted": true,
+   "bio_parent": "g6-sukhambhat2",
+   "page": "135",
+   "notes": [
+    "Adopted; earlier name विनायक सुखंभट. First moved from असोली to वेंगुर्ले."
+   ]
+  },
+  {
+   "id": "g6-vishnu3",
+   "parent": "g6-sukhambhat2",
+   "name_mr": "विष्णु",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "136",
+   "notes": [
+    "Spent many years at the Shankaracharya's math at संकेश्वर, then took sannyasa (चतुर्थाश्रम) at वेंगुर्ले and attained samadhi there."
+   ]
+  },
+  {
+   "id": "g6-vinayak3-ref",
+   "parent": "g6-sukhambhat2",
+   "name_mr": "विनायक (दत्तक गेले)",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "REF",
+   "ref": "g6-vinayak3"
+  },
+  {
+   "id": "g6-gopal3",
+   "parent": "g6-sukhambhat2",
+   "name_mr": "गोपाळ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "136",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g6-damodar4",
+   "parent": "g6-vinayak3",
+   "name_mr": "दामोदर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Vedic priest (वैदिक)",
+   "page": "135"
+  },
+  {
+   "id": "g6-krishnarao5",
+   "parent": "g6-damodar4",
+   "name_mr": "कृष्णाजी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "alias_mr": "कृष्णराव",
+   "occupation": "Stage actor (संगीत नट), famed especially in female roles; partner-owner of a drama company with दत्तोपंत हल्याळकर and चितूबुवा",
+   "page": "135, 136",
+   "notes": [
+    "Eldest of Damodar Vinayak's five sons. Learned the stage through his maternal uncle श्री विष्णुपंत आपटे. Unlike many actors he kept clear of vice. Played leading roles in many companies and plays; famed with दत्तोपंत हल्याळकर.",
+    "Patriotic and just: while with the वाशीमकर Sangeet Mandali at इंदूर, on a walk he saw a British manager of the electricity department having a sadhu beaten by his peon on a false charge of breaking a wire; no passer-by intervened, but Krishnarao stepped in and struck the man with his cane, freeing the sadhu. He was then seized and marched toward the police office; the photographer रामचंद्रराव प्रतापराव, seeing this, ran out (continued on p. 136).",
+    "The photographer stood bail and freed him. The manager sued, but Krishnarao was acquitted for lack of evidence. In those days, when the arrogant British treated Indians with contempt, few would take such a risk for a stranger.",
+    "Founded the Maharashtra Sangeet Mandali, later merged with the Mahalakshmi Prasadik Sangeet Mandali of मुंबई. Gold medals: from the Saraswat Vidyalaya committee at the hands of Sir Chandavarkar (1911); from श्रीमंत राजेबहादुर सरदेसाई of सावंतवाडी; from श्रीमद् विष्णुबुवा of Panaji at the hands of श्रीमद् दिराकांत तीर्थस्वामी (13-3-1915); from the Governor of Panaji (1910); at मालवण and कुमठे (1915). The Times of India printed his photograph. His proudest prize was a gold medal from Lokmanya Tilak at the Vaidya Sammelan at नाशिक.",
+    "Never lost his business sense; built his own house at वेंगुर्ले and supported his four brothers as the eldest. One brother joined the Non-cooperation movement, one was a Vedic priest. Gentle but self-respecting, he gave up the business when fever weakened him."
+   ]
+  },
+  {
+   "id": "g6-shankar5",
+   "parent": "g6-damodar4",
+   "name_mr": "शंकर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "136",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g6-ramchandra5",
+   "parent": "g6-damodar4",
+   "name_mr": "रामचंद्र",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "136",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g6-sadashiv5",
+   "parent": "g6-damodar4",
+   "name_mr": "सदाशिव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "136",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g6-vasudev5",
+   "parent": "g6-damodar4",
+   "name_mr": "वासुदेव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "136",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g6-raghunath6",
+   "parent": "g6-krishnarao5",
+   "name_mr": "रघुनाथ",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "136",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g6-balasaheb6",
+   "parent": "g6-krishnarao5",
+   "name_mr": "बाळासाहेब",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "3-2-1962, aged 51",
+   "education": "D.C.E.",
+   "occupation": "Engineer, Bombay Municipality",
+   "page": "136",
+   "spouses": [
+    {
+     "name_mr": "सुहासिनी",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father श्रीधरपंत गोगटे, दोहद",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g6-arvind7",
+   "parent": "g6-balasaheb6",
+   "name_mr": "अरविंद",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1935",
+   "page": "136"
+  },
+  {
+   "id": "g6-sudhir7r",
+   "parent": "g6-balasaheb6",
+   "name_mr": "सुधीर",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1947",
+   "page": "136"
+  },
+  {
+   "id": "g6-vijay7",
+   "parent": "g6-balasaheb6",
+   "name_mr": "विजय",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "residence": "मुंबई",
+   "born": "19-11-1942",
+   "education": "Up to Matric",
+   "page": "136"
+  },
+  {
+   "id": "g6-sudhir7",
+   "parent": "g6-balasaheb6",
+   "name_mr": "सुधीर",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "residence": "दादर",
+   "born": "4-1-1947",
+   "education": "S.S.C.; mechanical draftsman",
+   "occupation": "Mechanical draftsman, Telecom Factory, देवनार",
+   "address": "29 लुनेट बिल्डिंग, पहिला मजला, opposite Chitra Cinema, डॉ. आंबेडकर मार्ग, दादर, मुंबई 14",
+   "page": "136",
+   "spouses": [
+    {
+     "name_mr": "माधवी",
+     "alias_mr": "नलिनी उर्फ नीला",
+     "parent_or_maiden": "father रंगनाथ बाळ जोशी, महाड",
+     "living": true,
+     "age": "24",
+     "education": "S.S.C."
+    }
+   ],
+   "notes": [
+    "Kuladev असोली's श्री नारायण; customs of बोडण and गोंधळ."
+   ]
+  },
+  {
+   "id": "g6-deepak7",
+   "parent": "g6-balasaheb6",
+   "name_mr": "दीपक",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1958",
+   "page": "136"
+  },
+  {
+   "id": "g6-sharad7",
+   "parent": "g6-balasaheb6",
+   "name_mr": "शरद",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "residence": "मुंबई",
+   "born": "22-10-1960",
+   "education": "Student",
+   "page": "136"
+  },
+  {
+   "id": "g6-anant3",
+   "parent": "root",
+   "name_mr": "अनंत",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "136",
+   "notes": [
+    "Separate line: the link to the main वेंगुर्ले tree is not known."
+   ]
+  },
+  {
+   "id": "g6-moreshwar4",
+   "parent": "g6-anant3",
+   "name_mr": "मोरेश्वर",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M"
+  },
+  {
+   "id": "g6-mahadaji5",
+   "parent": "g6-moreshwar4",
+   "name_mr": "महादाजी",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "136",
+   "residence": "वेंगुर्ले",
+   "occupation": "Engineering department; later a contractor",
+   "notes": [
+    "Of this वेंगुर्ले family, living at वेंगुर्ले in 1922; his father built a house there. The names of earlier generations are not known, so his line could not be joined to the tree and is shown separately."
+   ]
+  },
+  {
+   "id": "g6-balasaheb6-d1",
+   "parent": "g6-balasaheb6",
+   "name_mr": "मीनाक्षी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "उषा",
+   "living": true,
+   "born": "22-10-37",
+   "education": "Matric",
+   "husband": "वसंत रामचंद्र जोशी, गुहागर",
+   "page": "136",
+   "source": "text"
+  },
+  {
+   "id": "g6-balasaheb6-d2",
+   "parent": "g6-balasaheb6",
+   "name_mr": "कुंदा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कुंदा",
+   "living": true,
+   "born": "22-2-39",
+   "education": "Matric",
+   "husband": "प्रभाकर दिनकर पारखी, पुणे",
+   "page": "136",
+   "source": "text"
+  },
+  {
+   "id": "g6-balasaheb6-d3",
+   "parent": "g6-balasaheb6",
+   "name_mr": "उर्मिला",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "गीता",
+   "living": true,
+   "born": "12-10-56",
+   "husband": "वसंत बाळकृष्ण जोशी, मुंबई",
+   "page": "136",
+   "notes": [
+    "Passed singing examinations; sings natyasangeet and bhavgeet beautifully."
+   ],
+   "source": "text"
+  }
+ ]
+}

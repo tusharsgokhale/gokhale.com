@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>गोखले वंशावळी · Gokhale family trees</title>
+<meta name="description" content="Gokhale family trees (वंशावळी) by घराणे, from the Gokhale Kulavruttant. Search any name in Marathi or English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a family register, calm and dignified.
+   IDEA: the contents page of the Kulavruttant, one entry per घराणे.
+   PICTURE: the register itself: a search box over every name, then the घराणे list.
+   COLOUR and TYPE: same leaf green, marigold and paper as the tree pages; Tiro Devanagari Marathi + Mukta.
+   LAYOUT: green title band with search, then a wrapping list of घराणे cards. */
+:root{color-scheme:light dark;--bg:light-dark(#f6faff,#0c1622);--paper:light-dark(#fff,#132131);--ink:light-dark(#14213d,#e6eef8);--mute:light-dark(#5a6b80,#9fb2c8);
+--green:light-dark(#1769aa,#6cb8ff);--line:light-dark(#c9d8ea,#33506e);--gold:light-dark(#d08a00,#f5c451);--rose:light-dark(#d0455b,#ff8fa0);--band:light-dark(#1769aa,#0f3d66);--soft:light-dark(#eaf3fc,#1a2c40)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+.mr{font-family:"Tiro Devanagari Marathi",Mukta,serif}
+header{background:var(--band);color:#f4f9ff;padding:clamp(28px,5vw,64px) max(5vw,16px) 28px}
+h1{margin:0;font:400 clamp(34px,6vw,56px)/1.05 "Tiro Devanagari Marathi",serif;text-wrap:balance}
+header p{margin:8px 0 20px;color:#d6e8fa;max-width:60ch}
+.srch{position:relative;max-width:640px}
+input{width:100%;font:18px Mukta,sans-serif;padding:12px 16px;border-radius:10px;border:0;min-height:52px;background:var(--paper);color:var(--ink)}
+input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#res{position:absolute;z-index:5;left:0;right:0;top:58px;background:var(--paper);color:var(--ink);border-radius:10px;box-shadow:0 14px 40px #0005;max-height:60vh;overflow:auto;display:none}
+#res a{display:block;padding:10px 16px;border-bottom:1px solid var(--soft);color:inherit;text-decoration:none}
+#res a:hover{background:var(--soft)}#res small{color:var(--mute)}
+main{padding:28px max(5vw,16px) 60px;max-width:1240px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between;margin-bottom:16px}
+.top h2{margin:0;font:400 28px "Tiro Devanagari Marathi",serif;color:var(--green)}
+.top input{max-width:320px;font-size:16px;min-height:44px;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;color:inherit;text-decoration:none}
+.card:hover{border-color:var(--green)}
+.num{font:400 15px "Tiro Devanagari Marathi",serif;color:var(--mute)}
+.card h3{margin:2px 0 4px;font:400 26px/1.15 "Tiro Devanagari Marathi",serif;color:var(--green)}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.card .n{color:var(--ink);font-weight:600}
+footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
+</style>
+</head>
+<body>
+<header>
+  <h1>गोखले वंशावळी</h1>
+  <p>Gokhale family trees, one for each घराणे, from the <i>Gokhale Kulavruttant</i>. Search any name in Marathi or English, or open a घराणे below.</p>
+  <div class="srch"><input id="q" type="search" placeholder="नाव शोधा · Search a name, e.g. मोरेश्वर or Moreshwar" autocomplete="off" aria-label="Search all names"><div id="res"></div></div>
+</header>
+<main>
+  <div class="top"><h2 id="count">घराणी</h2><input id="f" type="search" placeholder="Filter by village, place or कुलदेव" aria-label="Filter families"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer id="foot">Source: Gokhale Kulavruttant (1978). Corrections and additions are welcome.</footer>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MRN=n=>String(n).replace(/\d/g,d=>'०१२३४५६७८९'[d]);
+let IDX=[],S=null;
+const grid=document.getElementById('grid'),f=document.getElementById('f'),q=document.getElementById('q'),res=document.getElementById('res');
+function render(){const t=f.value.trim().toLowerCase();
+  const m=IDX.filter(g=>!t||[g.number,g.village_mr,g.village_en,g.region,...(g.places||[]),...(g.kuldev||[]),...(g.kuldevi||[])].some(x=>x&&String(x).toLowerCase().includes(t)));
+  grid.innerHTML=m.map(g=>`<a class="card" href="tree.html#${encodeURIComponent(g.number)}"><div class="num">घराणे क्र. ${esc(g.number_mr||MRN(g.number))}</div><h3>${esc(g.title_mr||g.village_mr)}</h3><p>${esc(g.village_en||'')}${g.region?' · <span class="mr">'+esc(g.region)+'</span>':''}</p><p><span class="n">${g.people}</span> people · ${g.generations} generations${g.spouses?' · '+g.spouses+' spouses linked':''}</p>${g.kuldev?.length?`<p class="mr">कुलदेव: ${esc(g.kuldev.join(', '))}</p>`:''}</a>`).join('')||'<p>No घराणे matches that filter.</p>';}
+f.oninput=render;
+async function loadS(){if(!S)S=await fetch('data/search.json').then(r=>r.json());return S}
+q.oninput=async()=>{const t=q.value.trim().toLowerCase();if(!t){res.style.display='none';return}
+  const s=await loadS(),V=Object.fromEntries(IDX.map(g=>[g.number,g]));
+  const m=s.filter(r=>[r[2],r[3],r[4]].some(x=>x&&x.toLowerCase().includes(t))).slice(0,80);
+  res.innerHTML=m.length?m.map(r=>`<a href="tree.html#${encodeURIComponent(r[0])}:${encodeURIComponent(r[1])}"><span class="mr">${esc(r[2])}</span>${r[6]?' ★':''}<br><small>${esc(r[3])} · पिढी ${MRN(r[5])} · घराणे ${esc(r[0])}, <span class="mr">${esc(V[r[0]]?.village_mr||'')}</span></small></a>`).join(''):'<p style="padding:12px 16px;margin:0">No match</p>';
+  res.style.display='block'};
+q.onkeydown=e=>{if(e.key==='Escape'){q.value='';res.style.display='none'}};
+document.addEventListener('click',e=>{if(!e.target.closest('.srch'))res.style.display='none'});
+fetch('data/index.json').then(r=>r.json()).then(d=>{IDX=d.sort((a,b)=>(+a.number||0)-(+b.number||0));
+  document.getElementById('count').textContent=`${MRN(IDX.length)} घराणी · ${IDX.reduce((a,g)=>a+g.people,0).toLocaleString('en-IN')} people`;render();})
+.catch(()=>{grid.textContent='Could not load the list of families.'});
+}
+</script>
+</body>
+</html>

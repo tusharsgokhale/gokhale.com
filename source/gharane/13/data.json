@@ -1,0 +1,714 @@
+{
+ "meta": {
+  "number": "13",
+  "number_mr": "१३",
+  "village_mr": "कल्याण, कागवाड",
+  "village_en": "Kalyan-Kagwad",
+  "title_mr": "कल्याण, कागवाड",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "कल्याण; कागवाड (बेळगाव); मिरज; पुणे; कोल्हापूर",
+  "source": "Gokhale Kulavruttant (1978), pages 183–190",
+  "branches": [
+   "बाबदेवभट → बहिरव → वामन → अनंत / विश्वनाथ / दाजी / रामचंद्र"
+  ],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "वेळणेश्वर",
+   "कल्याण",
+   "कागवाड",
+   "मिरज",
+   "पुणे",
+   "कोल्हापूर",
+   "चंदगड"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This family is originally of वेळणेश्वर. श्री बहिरव बाबदेव came from वेळणेश्वर to कल्याण and settled there.",
+   "The family descending from बहिरव (or भैरव) बाबदेव's son वामनराव can fairly be called a family that gave birth to artists: it has given many Gokhale artists, past and present, to the Marathi stage and screen."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "बाबदेवभट (वेळणेश्वर, कल्याण, कागवाड)"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "कल्याण-कागवाड गोखले घराणे (१३)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Origin: वेळणेश्वर, then कल्याण, then कागवाड."
+   ]
+  },
+  {
+   "id": "g13-babdev1",
+   "parent": "root",
+   "name_mr": "बाबदेवभट",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "residence": "वेळणेश्वर",
+   "occupation": "Priest (भिक्षुकी)",
+   "page": "184",
+   "notes": [
+    "Founding ancestor; did priestly work at वेळणेश्वर."
+   ]
+  },
+  {
+   "id": "g13-bahirav2",
+   "parent": "g13-babdev1",
+   "name_mr": "भैरव (बहिरव)",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "residence": "कल्याण",
+   "page": "184",
+   "notes": [
+    "Came from वेळणेश्वर to कल्याण and settled there."
+   ]
+  },
+  {
+   "id": "g13-vaman3",
+   "parent": "g13-bahirav2",
+   "name_mr": "वामन",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "education": "Marathi and English, at कल्याण",
+   "occupation": "Mamledar",
+   "residence": "कल्याण",
+   "page": "184",
+   "notes": [
+    "Before becoming mamledar he had a deep and lasting relationship with a singer, born into the नायकीण profession, who was devoted to his welfare and herself arranged his marriage against his wishes. This was about a hundred years before the book; society would not recognise their union, but they lived as husband and wife. He gave her about Rs 25,000. He loved music, and she taught singing to his family.",
+    "He had three sons by his wife: अनंत (भाऊबुवा), विश्वनाथ and दाजीबा. The singer taught अनंत to sing; विश्वनाथ and दाजी were given Marathi and English schooling. The singer had two children, a son रामचंद्र and a daughter तारा.",
+    "He and the singer both died at कल्याण, after which रामचंद्र and तारा brought अनंत, विश्वनाथ and दाजी to कागवाड."
+   ]
+  },
+  {
+   "id": "g13-anant4",
+   "parent": "g13-vaman3",
+   "name_mr": "अनंत (भाऊबुवा)",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "alias_mr": "भाऊबुवा",
+   "occupation": "Singer; service and inam in the कागवाड sansthan",
+   "residence": "कागवाड",
+   "page": "184",
+   "notes": [
+    "Skilled singer. Came from कल्याण to कागवाड because of रामचंद्र and his sister तारा, and settled there under the patronage of the sansthan."
+   ]
+  },
+  {
+   "id": "g13-vaman5",
+   "parent": "g13-anant4",
+   "name_mr": "वामन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "29-3-1927",
+   "education": "B.A.",
+   "occupation": "Farming, कागवाड",
+   "residence": "कागवाड",
+   "page": "184-185",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "मथू",
+     "parent_or_maiden": "father गोविंद उर्फ रावजी गणेश परांजपे, जमखंडी",
+     "note": "First wife."
+    },
+    {
+     "name_mr": "रखमा",
+     "parent_or_maiden": "father रघुनाथराव दाते, पुणे",
+     "note": "Second wife."
+    }
+   ],
+   "notes": [
+    "Born वामन दाजी; adopted by his uncle अनंत वामन. Acted well in plays while at Fergusson College."
+   ]
+  },
+  {
+   "id": "g13-anant6",
+   "parent": "g13-vaman5",
+   "name_mr": "अनंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "30-10-1907",
+   "education": "English 5th",
+   "occupation": "Retired government servant",
+   "address": "A ward, C.S. no. 1012, महाद्वार रोड, opposite पद्माराजे Girls High School, कोल्हापूर",
+   "residence": "कोल्हापूर",
+   "page": "185",
+   "spouses": [
+    {
+     "name_mr": "मनोरमा",
+     "alias_mr": "सिंधू",
+     "parent_or_maiden": "father कृष्णाजी केशव बोडस, कागवाड",
+     "living": true,
+     "age": "53"
+    }
+   ]
+  },
+  {
+   "id": "g13-govind7",
+   "parent": "g13-anant6",
+   "name_mr": "गोविंद (प्रकाश)",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "प्रकाश",
+   "born": "23-3-1940",
+   "education": "B.A.",
+   "occupation": "First clerk (अव्वल कारकून), tahsildar office, चंदगड (जि. कोल्हापूर)",
+   "residence": "चंदगड",
+   "page": "185",
+   "spouses": [
+    {
+     "name_mr": "वृंदा",
+     "alias_mr": "प्रभावती",
+     "parent_or_maiden": "father मुरलीधर वामन मराठे",
+     "living": true,
+     "education": "Matric",
+     "note": "Born 20-6-1952 at अनगोळ."
+    }
+   ]
+  },
+  {
+   "id": "g13-vaman7",
+   "parent": "g13-anant6",
+   "name_mr": "वामन (अनिल)",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "अनिल",
+   "born": "7-1-1951",
+   "education": "S.S.C.",
+   "page": "185"
+  },
+  {
+   "id": "g13-vishwanath4",
+   "parent": "g13-vaman3",
+   "name_mr": "विश्वनाथ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "185",
+   "notes": [
+    "No information available. रामभाऊ was adopted by him.",
+    "Shri Apte's information says विश्वनाथ and दाजी are the same person; Smt. Kamalabai's information shows them as brothers. The book follows Kamalabai."
+   ]
+  },
+  {
+   "id": "g13-rambhau5",
+   "parent": "g13-vishwanath4",
+   "name_mr": "रामभाऊ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Stage actor and drama company owner",
+   "page": "185",
+   "notes": [
+    "Born the son of दाजी; adopted by his uncle विश्वनाथ.",
+    "One of the best prose-drama actors of his time. Owned a social drama company, then was owner and lead actor of the चित्ताकर्षक Natak Company; staged some of तात्यासाहेब केळकर's plays. Roles included Prataprao in त्राटिका, Raja in कन्याशिक्षण, Mohan in मोहनतारा (based on Romeo and Juliet) and Jhunjarrao in झुंजारराव. The great actor गणपतराव जोशी praised him.",
+    "Unhappy in married life; deeply fond of his younger brother रघुनाथ. A motorcycle accident damaged his health, after which he gave up acting and handed the company to रघुनाथराव. Generous but lax in business, he suffered heavy losses; he took the grace (अनुग्रह) of गोंदवलेकर महाराज and turned to spiritual life."
+   ]
+  },
+  {
+   "id": "g13-daji4",
+   "parent": "g13-vaman3",
+   "name_mr": "दाजी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "alias_mr": "दाजीबा",
+   "occupation": "Teacher; later headmaster of a girls' school, मिरज",
+   "residence": "मिरज",
+   "page": "185",
+   "notes": [
+    "After the family settled at कागवाड he worked for a while in मुंबई, then became a teacher in a Marathi school at मिरज, later at the मिरज high school, and then headmaster of a girls' school. Quiet by nature and an excellent teacher; श्रीमंत अप्पासाहेब सांगलीकर was his pupil.",
+    "Two of his sons, वामन and रामभाऊ, were adopted out. After his death the family fell on hard times, and श्रीमंत अप्पासाहेब provided food and clothing for life for विष्णु and यमुना.",
+    "This entry follows Smt. कमलाबाई's information; it was earlier recorded under विश्वनाथ दाजी."
+   ]
+  },
+  {
+   "id": "g13-vaman5d",
+   "parent": "g13-daji4",
+   "name_mr": "वामन (दत्तक गेले)",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "REF",
+   "ref": "g13-vaman5",
+   "notes": [
+    "Adopted by his uncle अनंतबुवा वामन; see वामन अनंत."
+   ]
+  },
+  {
+   "id": "g13-moreshwar5",
+   "parent": "g13-daji4",
+   "name_mr": "मोरेश्वर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "185",
+   "notes": [
+    "Very intelligent, but died young."
+   ]
+  },
+  {
+   "id": "g13-rambhau5d",
+   "parent": "g13-daji4",
+   "name_mr": "रामभाऊ (दत्तक गेले)",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "REF",
+   "ref": "g13-rambhau5",
+   "notes": [
+    "Adopted by his uncle विश्वनाथ; see रामभाऊ विश्वनाथ."
+   ]
+  },
+  {
+   "id": "g13-raghunath5",
+   "parent": "g13-daji4",
+   "name_mr": "रघुनाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "28-1-1924",
+   "age": "33",
+   "occupation": "Stage actor-singer; owner of the चित्ताकर्षक Natak Company",
+   "page": "186",
+   "spouses": [
+    {
+     "name_mr": "कमलाबाई",
+     "parent_or_maiden": "mother दुर्गाबाई सीताराम कामत",
+     "note": "Actress. She and her mother दुर्गाबाई worked in दादासाहेब फाळके's film company; in भस्मासुर मोहिनी दुर्गाबाई played Parvati and कमलाबाई played Mohini. रामभाऊ गोखले saw her there and brought her into his drama company, where she sang leading roles opposite रघुनाथराव. After his death she ran the company for about four months, then joined the मनोहर स्त्री संगीत नाटक मंडळी, playing male roles such as Gopichand, Shivnath Sheth, Bhupal and Arjun; had a large cloth theatre tent (about Rs 7,000) made for her own productions; also performed kirtans. After मनोहर closed in 1931 she acted in नंदू खोटे's play (1933), प्रबोधनकार ठाकरे's खरा ब्राह्मण (1934), and नटवर्य लोंढे's राजाराम संगीत मंडळी; she left the stage after 1944 at her children's wish."
+    }
+   ],
+   "notes": [
+    "First joined the किर्लोस्कर Natak Mandali, singing female roles; when his voice broke he came to his elder brother रामभाऊ, and by hard work regained it. Later owner of the चित्ताकर्षक company; for about five years it did very well. He and his wife played the hero and heroine in शारदा, मूकनायक, संशयकल्लोळ, मानापमान and others. Very handsome.",
+    "Died suddenly at रबकवी of a fever of two or three days while his company was camped there.",
+    "He and कमलाबाई both played leading female and male singing roles on the Marathi stage."
+   ],
+   "photos": [
+    {
+     "src": "photos/kamalabai.jpg",
+     "caption": "सौ. कमलाबाई आणि लालजी"
+    },
+    {
+     "src": "photos/raghunath5.jpg",
+     "caption": "रघुनाथ दाजी"
+    },
+    {
+     "src": "photos/durgabai.jpg",
+     "caption": "दुर्गाबाई — कमलाबाईंच्या मातुःश्री"
+    }
+   ]
+  },
+  {
+   "id": "g13-madhusudan6",
+   "parent": "g13-raghunath5",
+   "name_mr": "मधुसूदन (लालजी)",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "लालजी",
+   "born": "16-1-1919, at जंजिरा",
+   "occupation": "Tabla player; staff artist, All India Radio",
+   "residence": "पुणे",
+   "page": "187-188",
+   "spouses": [
+    {
+     "name_mr": "शकुंतला",
+     "parent_or_maiden": "father दादा मोकाशी, धुळे",
+     "note": "Died at about 40."
+    }
+   ],
+   "notes": [
+    "As a child, बाबूराव पेंटर took him into the Maharashtra Film Company; he played Krishna in the silent film मुरलीवाला at 8 or 9 (व्ही. शांताराम and बाळ गजबर also acted in it).",
+    "Loved the tabla from childhood. Around 1929, at the urus of बंदेअली खाँ's dargah in पुणे, he heard तबलानवाज थिरकवा and was captivated; through his father's and uncle रामभाऊ's friendships (with बालगंधर्व and Khansaheb थिरकवा) and the help of others he became Thirakwa's disciple (गंडा बांधला).",
+    "In 1936 he went to दिल्ली as accompanist to तारबाई गदगकर and was appointed staff artist at Delhi radio, then the only Marathi artist there. In 1942 he came to पुणे; worked at नवयुग and then प्रभात until 1952; joined पुणे radio when it opened in 1953; in दिल्ली 1954–1963, then मुंबई and पुणे.",
+    "A celebrated tabla player who accompanied many great musicians, among them उस्ताद अमीरखाँ, रोशन आरा बेगम, वहीदखाँ, सवाई गंधर्व, बालगंधर्व, फैयाजखाँ, हिराबाई बडोदेकर, गंगूबाई हनगल, भीमसेन जोशी, मोगूबाई कुर्डीकर, किशोरी आमोणकर, बेगम अख्तर, बडे गुलाम अली खाँ, रविशंकर, कुमार गंधर्व and पन्नालाल घोष. पं. जगन्नाथबुवा पुरोहित was his guru-brother."
+   ],
+   "uncertain": [
+    "Name of the singer he accompanied to दिल्ली in 1936 printed \"तारबाई गदग-कर\"; reading unsure."
+   ],
+   "photos": [
+    {
+     "src": "photos/madhusudan6.jpg",
+     "caption": "मधुसूदन रघुनाथ (लालजी)"
+    }
+   ]
+  },
+  {
+   "id": "g13-chandrakant6",
+   "parent": "g13-raghunath5",
+   "name_mr": "चंद्रकांत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "7-1-1921, at मिरज",
+   "occupation": "Stage and film actor",
+   "address": "1572/8 इंदू नातू बंगला, प्रभात रोड, डेक्कन जिमखाना, पुणे 4",
+   "residence": "पुणे",
+   "page": "188-189",
+   "spouses": [
+    {
+     "name_mr": "हेमावती",
+     "alias_mr": "लीलावती",
+     "parent_or_maiden": "father एकनाथराव देसाई, सावंतवाडी",
+     "living": true,
+     "age": "about 48",
+     "education": "Marathi 4th"
+    }
+   ],
+   "notes": [
+    "Lost his father as a small child and was brought up by his mother कमलाबाई; touring meant little schooling. Began acting at nine in the मनोहर स्त्री संगीत मंडळी (first role: the son of बजाजी निंबाळकर in द. ग. सारोळकर's पुन्हा हिंदू). Independent from nineteen; worked in परशुरामपंत शाळीग्राम's रमेश Natak Mandali (राणी पद्मिनी, उमाजी नाईक, आग्र्याहून सुटका). First film: लक्ष्मीचे खेळ.",
+    "With the बळवंत Natak Mandali: Chandra in ब्रह्मकुमारी, Vilasdhar in मानापमान, Shishupal in रणदुंदुभी, Vasant in वेड्यांचा बाजार, Rayaji in राजसंन्यास, Ghanashyam in भावबंधन, Vrundavan in पुण्यप्रभाव. Later with प्रभाकर Natak Mandali, लोंढे's राजाराम संगीत मंडळी, and in नवयुग's film पुंडलिक; a period of financial hardship.",
+    "Fame came with the heroine's father-in-law role in राजा ठाकूर's माझे घर माझी माणसे. Worked with बाबूराव पेंढारकर's नवनाट्य मंदिर and for years with नाट्यनिकेतन (आश्रित, एक होता म्हातारा, कोणे एके काळी, कुलवधू, अलंकार, वहिनी, 1949–50).",
+    "Films: मानिनी; award for supporting actor in सुवासिनी; वसंतराव पहेलवान shield for सुख आले माझ्या दारी; first acting award for स्वप्न तेच लोचनी; Maharashtra government first prize for Shivram Bhatikar in धर्मकन्या; certificate for धाकटी जाऊ; Aurangzeb in भालजी's महाराणी येसूबाई. Known as gentle and unassuming."
+   ],
+   "photos": [
+    {
+     "src": "photos/chandrakant6.jpg",
+     "caption": "चंद्रकांत रघुनाथ आणि सौ. हेमावती"
+    }
+   ]
+  },
+  {
+   "id": "g13-vikram7",
+   "parent": "g13-chandrakant6",
+   "name_mr": "विक्रम",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "30-10-1945",
+   "education": "S.S.C. (1963); भावे स्कूल and वेलणकर हायस्कूल; M.E.S. College",
+   "occupation": "Stage and film actor; farmer at नाणेगाव",
+   "residence": "पुणे",
+   "page": "189-190",
+   "notes": [
+    "Eldest son of चंद्रकांत; has carried the family's artistic tradition forward. Lived in दिल्ली for a time after the 1961 flood. Loves exercise, swimming and hunting.",
+    "Drama secretary at M.E.S. College; won the वाळवेकर and पुरुषोत्तम करंडक, and first prize in an open competition for वेड्याचे घर उन्हात. Tried becoming a mechanic and did a poultry management course; bought land at नाणेगाव and farms it himself.",
+    "Entered the professional stage through बाळ कोल्हटकर: Avinash in वाहतो ही दुर्वांची जुडी; known for जास्वंदी; now in सारे प्रवासी तिमिराचे. Films: first role as young Amrut in शेवग्याच्या शेंगा; hero in अनोळखी and कार्तिकी; Hindi परवाना and now असंभव. Plays the mandolin."
+   ],
+   "photos": [
+    {
+     "src": "photos/vikram7.jpg",
+     "caption": "विक्रम चंद्रकांत"
+    }
+   ]
+  },
+  {
+   "id": "g13-bhishma7",
+   "parent": "g13-chandrakant6",
+   "name_mr": "भीष्म",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-4-1947",
+   "occupation": "Vehicle repair",
+   "page": "190",
+   "notes": [
+    "Second son of चंद्रकांत. Loves exercise, hunting and every kind of machine; repairs and drives all kinds of vehicles. Hopes to go abroad."
+   ],
+   "photos": [
+    {
+     "src": "photos/bhishma7.jpg",
+     "caption": "भीष्म चंद्रकांत"
+    }
+   ]
+  },
+  {
+   "id": "g13-suryakant6",
+   "parent": "g13-raghunath5",
+   "name_mr": "सूर्यकांत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-3-1924",
+   "occupation": "Tabla player, All India Radio; tabla teacher",
+   "address": "604 सदाशिव पेठ, गोखले वाडा, पुणे 30",
+   "residence": "पुणे",
+   "page": "190",
+   "spouses": [
+    {
+     "name_mr": "कला",
+     "alias_mr": "कालिंदी",
+     "parent_or_maiden": "father रामचंद्र मडकईकर, मडकई (गोवा)",
+     "living": true
+    }
+   ],
+   "notes": [
+    "Acting in plays from age nine."
+   ]
+  },
+  {
+   "id": "g13-umesh7",
+   "parent": "g13-suryakant6",
+   "name_mr": "उमेश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "22-10-1948",
+   "education": "College student",
+   "occupation": "Also runs a tailoring and chocolate shop",
+   "page": "190"
+  },
+  {
+   "id": "g13-vilas7",
+   "parent": "g13-suryakant6",
+   "name_mr": "विलास",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "5-1-1951",
+   "education": "College student",
+   "page": "190"
+  },
+  {
+   "id": "g13-vishnu5",
+   "parent": "g13-daji4",
+   "name_mr": "विष्णु",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "185",
+   "notes": [
+    "Shown on the chart; the text mentions him only as receiving lifelong support from श्रीमंत अप्पासाहेब."
+   ]
+  },
+  {
+   "id": "g13-ramchandra4",
+   "parent": "g13-vaman3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Singer and sarangi player",
+   "residence": "कागवाड",
+   "page": "190",
+   "notes": [
+    "Son of वामनराव and the singer at कल्याण; his sister was तारासानी (तारा). Expert in singing and sarangi.",
+    "After their parents died, he and तारा went to कागवाड and served devotedly at the sansthan's Ganeshotsav; the कागवाडकर पटवर्धन chiefs, impressed by their art and humility, gave them land in inam and took them under their patronage.",
+    "He then brought his half-brothers अनंतराव (भाऊबुवा), विश्वनाथ and दाजीबा to कागवाड and secured them the patronage of the chiefs. The book praises the rare affection between them."
+   ]
+  },
+  {
+   "id": "g13-vaman5-d1",
+   "parent": "g13-vaman5",
+   "name_mr": "सोनूबाई",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": true,
+   "born": "1910",
+   "husband": "दत्तात्रय महादेव दाते, सांगली",
+   "page": "184-185",
+   "source": "text"
+  },
+  {
+   "id": "g13-vaman5-d2",
+   "parent": "g13-vaman5",
+   "name_mr": "सखू",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अन्नपूर्णा",
+   "living": true,
+   "born": "1914",
+   "husband": "लक्ष्मण दामोदर अभ्यंकर, जमखंडी",
+   "page": "185",
+   "source": "text"
+  },
+  {
+   "id": "g13-anant6-d1",
+   "parent": "g13-anant6",
+   "name_mr": "विमल उर्फ प्रमीला",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "यशोदा",
+   "living": true,
+   "born": "16-9-1938",
+   "husband": "नरहर उर्फ प्रभाकर परशुराम पोंक्षे",
+   "page": "185",
+   "source": "text"
+  },
+  {
+   "id": "g13-anant6-d2",
+   "parent": "g13-anant6",
+   "name_mr": "पुष्पा उर्फ सुमन",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुनीता",
+   "living": true,
+   "born": "6-5-1942",
+   "education": "Matric",
+   "husband": "अनंत उर्फ शशिकांत महेश्वर गोडबोले",
+   "page": "185",
+   "source": "text"
+  },
+  {
+   "id": "g13-anant6-d3",
+   "parent": "g13-anant6",
+   "name_mr": "विलासिनी उर्फ कालिंदी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुलभा",
+   "living": true,
+   "born": "16-11-1948",
+   "education": "Matric",
+   "husband": "यशवंत उर्फ बाळासाहेब रामचंद्र दाते",
+   "page": "185",
+   "source": "text"
+  },
+  {
+   "id": "g13-govind7-d1",
+   "parent": "g13-govind7",
+   "name_mr": "वर्षा उर्फ वंदना",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "28-2-1973",
+   "page": "185",
+   "source": "text"
+  },
+  {
+   "id": "g13-daji4-d1",
+   "parent": "g13-daji4",
+   "name_mr": "यमुना",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "185",
+   "source": "text"
+  },
+  {
+   "id": "g13-madhusudan6-d1",
+   "parent": "g13-madhusudan6",
+   "name_mr": "मालती",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सविता",
+   "living": true,
+   "age": "32",
+   "education": "10th",
+   "husband": "शरद गायकवाड, पुणे",
+   "page": "188",
+   "source": "text"
+  },
+  {
+   "id": "g13-madhusudan6-d2",
+   "parent": "g13-madhusudan6",
+   "name_mr": "आशा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अनुराधा",
+   "living": true,
+   "age": "30",
+   "education": "Matric",
+   "husband": "मधुकर जोशी, रत्नागिरी",
+   "page": "188",
+   "source": "text"
+  },
+  {
+   "id": "g13-madhusudan6-d3",
+   "parent": "g13-madhusudan6",
+   "name_mr": "विजया",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सावित्री",
+   "living": true,
+   "age": "29",
+   "education": "P.D.",
+   "husband": "चंद्रकांत राणे, ठाणे",
+   "page": "188",
+   "source": "text"
+  },
+  {
+   "id": "g13-madhusudan6-d4",
+   "parent": "g13-madhusudan6",
+   "name_mr": "अलका",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शुभांगी",
+   "living": true,
+   "age": "25",
+   "education": "P.D.",
+   "husband": "सुधीर खाडीलकर, पुणे",
+   "page": "188",
+   "source": "text"
+  },
+  {
+   "id": "g13-madhusudan6-d5",
+   "parent": "g13-madhusudan6",
+   "name_mr": "नलिनी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "17",
+   "education": "Student",
+   "page": "188",
+   "source": "text"
+  },
+  {
+   "id": "g13-chandrakant6-d1",
+   "parent": "g13-chandrakant6",
+   "name_mr": "शुभांगी तथा मीना",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अपराजिता",
+   "living": true,
+   "age": "26",
+   "education": "10th",
+   "husband": "विश्वास मुंजे, पुणे",
+   "page": "189",
+   "source": "text"
+  },
+  {
+   "id": "g13-suryakant6-d1",
+   "parent": "g13-suryakant6",
+   "name_mr": "मंगल",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "23-9-1947",
+   "education": "B.Sc.",
+   "page": "190",
+   "source": "text"
+  }
+ ]
+}

@@ -1,0 +1,900 @@
+{
+ "meta": {
+  "number": "22",
+  "number_mr": "२२",
+  "village_mr": "बोरवाडी",
+  "village_en": "Borwadi",
+  "title_mr": "बोरवाडी",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "बोरवाडी (माणगाव, कुलाबा); मुंबई; रोहे; पेण",
+  "source": "Gokhale Kulavruttant (1978), pages 335–337",
+  "branches": [
+   "अनंत लक्ष्मण (मुंबई)",
+   "महादेव लक्ष्मण (रोहे, कुडली, दादर)",
+   "शंकर लक्ष्मण (पेण, दादर)"
+  ],
+  "kuldev": [],
+  "kuldevi": [
+   "महाकाली / महालक्ष्मी (आडिवरे)"
+  ],
+  "places": [
+   "बोरवाडी",
+   "कुडली",
+   "रोहे",
+   "मुंबई",
+   "दादर",
+   "चेंबूर",
+   "पेण",
+   "मेढे",
+   "गोरेगाव"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "लक्ष्मण is the earliest known ancestor of this family. The Gokhale-Raste history has no earlier record of it, so it is named after its known original place, बोरवाडी (ता. माणगाव, जि. कुलाबा)."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ १",
+    "label_en": "अनंत and महादेव लक्ष्मण"
+   },
+   {
+    "id": "2",
+    "label_mr": "वंशावळ २",
+    "label_en": "शंकर लक्ष्मण"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "बोरवाडी गोखले घराणे (२२)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Origin: बोरवाडी (ता. माणगाव, कुलाबा); now मुंबई, रोहे, कुडली, पेण."
+   ]
+  },
+  {
+   "id": "g22-laxman1",
+   "parent": "root",
+   "name_mr": "लक्ष्मण",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M"
+  },
+  {
+   "id": "g22-anant2",
+   "parent": "g22-laxman1",
+   "name_mr": "अनंत",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming, बोरवाडी (ता. माणगाव)",
+   "residence": "बोरवाडी",
+   "page": "336",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मीबाई",
+     "parent_or_maiden": "father परांजपे, शिखली"
+    }
+   ]
+  },
+  {
+   "id": "g22-vishnu3",
+   "parent": "g22-anant2",
+   "name_mr": "विष्णु",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1870",
+   "died": "15-8-1924",
+   "education": "Vernacular Final",
+   "occupation": "Teacher, मुंबई",
+   "residence": "मुंबई",
+   "page": "336",
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "parent_or_maiden": "father विष्णु लक्ष्मण पटवर्धन, मेढे (ता. रोहे)"
+    }
+   ]
+  },
+  {
+   "id": "g22-hari4",
+   "parent": "g22-vishnu3",
+   "name_mr": "हरि",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1900",
+   "died": "1964",
+   "education": "English 4th",
+   "occupation": "Service, मुंबई",
+   "residence": "मुंबई",
+   "page": "336",
+   "spouses": [
+    {
+     "name_mr": "भागीरथीबाई",
+     "living": true,
+     "note": "Lives at अहमदसेलर चाळ no. 1, room 22, नायगाव, दादर, मुंबई 14"
+    }
+   ]
+  },
+  {
+   "id": "g22-narayan4",
+   "parent": "g22-vishnu3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-2-1904",
+   "education": "up to Matric",
+   "occupation": "Shrinivas Cotton Mill, मुंबई",
+   "address": "अहमदसेलर building 3, room 43, नायगाव, दादर, मुंबई 14",
+   "residence": "मुंबई",
+   "page": "336",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "सुभद्रा",
+     "parent_or_maiden": "father शिवराम शंकर करंदीकर, पालगड"
+    }
+   ],
+   "notes": [
+    "Kuldevi महाकाली of आडिवरे."
+   ]
+  },
+  {
+   "id": "g22-mahadev4",
+   "parent": "g22-vishnu3",
+   "name_mr": "महादेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-7-1914",
+   "education": "Vernacular Final",
+   "occupation": "Shrinivas Cotton Mill, मुंबई",
+   "address": "अहमदसेलर building 3, room 43, नायगाव, दादर, मुंबई 14",
+   "residence": "मुंबई",
+   "page": "336",
+   "spouses": [
+    {
+     "name_mr": "सुधा",
+     "alias_mr": "सुशीला",
+     "parent_or_maiden": "father शंकर विष्णु फडके, मिठगवाणे (जैतापूर)",
+     "living": true
+    }
+   ],
+   "notes": [
+    "Kuldevi महाकाली of आडिवरे."
+   ]
+  },
+  {
+   "id": "g22-dattatray5",
+   "parent": "g22-mahadev4",
+   "name_mr": "दत्तात्रय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "7-1-1949",
+   "education": "Matric",
+   "occupation": "Service",
+   "residence": "मुंबई",
+   "page": "336",
+   "notes": [
+    "The text spells the name दत्तात्रेय."
+   ]
+  },
+  {
+   "id": "g22-vasant5",
+   "parent": "g22-mahadev4",
+   "name_mr": "वसंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-1-1950",
+   "education": "Matric; college",
+   "occupation": "Service",
+   "residence": "मुंबई",
+   "page": "336"
+  },
+  {
+   "id": "g22-mahadev2",
+   "parent": "g22-laxman1",
+   "name_mr": "महादेव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming, बोरवाडी",
+   "residence": "बोरवाडी",
+   "page": "336",
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "parent_or_maiden": "of the गोविलकर family of पुणे"
+    }
+   ]
+  },
+  {
+   "id": "g22-purushottam3",
+   "parent": "g22-mahadev2",
+   "name_mr": "पुरुषोत्तम",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1928 (aged 60)",
+   "occupation": "Farming and a grocery shop, कुडली (बोरवाडी)",
+   "residence": "कुडली",
+   "page": "336",
+   "spouses": [
+    {
+     "name_mr": "(name not given)",
+     "parent_or_maiden": "of the ओक family"
+    },
+    {
+     "name_mr": "सीता",
+     "alias_mr": "गंगू",
+     "parent_or_maiden": "father विनायकराव बर्वे, अक्षी (कुलाबा)"
+    }
+   ],
+   "notes": [
+    "काशीताई and मथूताई are daughters of the first wife; चंपू and कुसुम of the second."
+   ]
+  },
+  {
+   "id": "g22-bhaskar4",
+   "parent": "g22-purushottam3",
+   "name_mr": "भास्कर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "58",
+   "education": "Marathi 7th",
+   "occupation": "Farming and trade, रोहे",
+   "residence": "रोहे (जि. कुलाबा)",
+   "page": "336",
+   "spouses": [
+    {
+     "name_mr": "कमल",
+     "alias_mr": "इंदू",
+     "parent_or_maiden": "father गजानन अनंत आपटे, नागाव (अलिबाग)",
+     "living": true,
+     "education": "7th"
+    }
+   ],
+   "notes": [
+    "Kuldevata महाकाली महालक्ष्मी. Anant Chaturdashi; मारण मळणे; ओहर; Ashvin navaratra; बोडण."
+   ]
+  },
+  {
+   "id": "g22-sudhakar5",
+   "parent": "g22-bhaskar4",
+   "name_mr": "सुधाकर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "29",
+   "education": "B.E. (Mechanical); plastics engineer",
+   "occupation": "Service, मुंबई",
+   "residence": "चेंबूर",
+   "page": "336"
+  },
+  {
+   "id": "g22-suhas5",
+   "parent": "g22-bhaskar4",
+   "name_mr": "सुहास",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "17",
+   "occupation": "Student",
+   "page": "336"
+  },
+  {
+   "id": "g22-suresh5",
+   "parent": "g22-bhaskar4",
+   "name_mr": "सुरेश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "12",
+   "occupation": "Student",
+   "page": "336"
+  },
+  {
+   "id": "g22-gopal4",
+   "parent": "g22-purushottam3",
+   "name_mr": "गोपाळ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "56",
+   "occupation": "Farming at कुडली; earlier a grocery shop and money-lending",
+   "address": "मु. कुडली, पो. जामगाव, जि. कुलाबा",
+   "residence": "कुडली",
+   "page": "336, 337",
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "कृष्णाबाई",
+     "parent_or_maiden": "father गणेश दिनकर खांबेटे",
+     "living": true,
+     "education": "5th"
+    }
+   ]
+  },
+  {
+   "id": "g22-prabhakar5",
+   "parent": "g22-gopal4",
+   "name_mr": "प्रभाकर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "26",
+   "education": "Matric",
+   "occupation": "Service, रोहे",
+   "residence": "रोहे",
+   "page": "337"
+  },
+  {
+   "id": "g22-ulhas5",
+   "parent": "g22-gopal4",
+   "name_mr": "उल्हास",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "15",
+   "occupation": "Student",
+   "page": "337"
+  },
+  {
+   "id": "g22-vasant4",
+   "parent": "g22-purushottam3",
+   "name_mr": "वसंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "50",
+   "education": "Vernacular Final",
+   "occupation": "Head jobber, Jam Mill, मुंबई",
+   "address": "R.K. Building (Tilak Trust) no. 2, first floor, room 17, दादर, मुंबई 28",
+   "residence": "दादर, मुंबई",
+   "page": "337",
+   "spouses": [
+    {
+     "name_mr": "निर्मला",
+     "alias_mr": "विमल",
+     "parent_or_maiden": "father धोंडदेव मोरेश्वर दीक्षित, पडवे (रत्नागिरी)",
+     "living": true,
+     "age": "41",
+     "education": "Vernacular Final"
+    }
+   ],
+   "notes": [
+    "Kuldevi महालक्ष्मी of आडिवरे; Mahalakshmi face-mask; Ashvin navaratra."
+   ]
+  },
+  {
+   "id": "g22-vishwas5",
+   "parent": "g22-vasant4",
+   "name_mr": "विश्वास",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "15",
+   "occupation": "Student",
+   "page": "337"
+  },
+  {
+   "id": "g22-vaman3",
+   "parent": "g22-mahadev2",
+   "name_mr": "वामन",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "337",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी"
+    }
+   ]
+  },
+  {
+   "id": "g22-sadashiv4",
+   "parent": "g22-vaman3",
+   "name_mr": "सदाशिव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "337",
+   "notes": [
+    "No information given."
+   ]
+  },
+  {
+   "id": "g22-shankar2",
+   "parent": "g22-laxman1",
+   "name_mr": "शंकर",
+   "gen": 2,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "aged 60",
+   "occupation": "Priest (भिक्षुकी), बोरवाडी",
+   "residence": "बोरवाडी",
+   "page": "337",
+   "spouses": [
+    {
+     "name_mr": "उमा",
+     "parent_or_maiden": "of the वैद्य family of जांभुळपाडा"
+    }
+   ]
+  },
+  {
+   "id": "g22-dattatray3",
+   "parent": "g22-shankar2",
+   "name_mr": "दत्तात्रय",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "337",
+   "notes": [
+    "No information given. The text spells the name दत्तात्रेय."
+   ]
+  },
+  {
+   "id": "g22-narhar3",
+   "parent": "g22-shankar2",
+   "name_mr": "नरहर",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "aged 50",
+   "occupation": "दशग्रंथी Brahmin; priest at बोरवाडी",
+   "residence": "बोरवाडी",
+   "page": "337",
+   "spouses": [
+    {
+     "name_mr": "यमुना",
+     "parent_or_maiden": "father नारायण लक्ष्मण कुंटे, नागांव"
+    }
+   ],
+   "notes": [
+    "The text spells the name नरहरि."
+   ]
+  },
+  {
+   "id": "g22-ganesh4",
+   "parent": "g22-narhar3",
+   "name_mr": "गणेश",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "2-9-1929",
+   "education": "Vernacular Final",
+   "occupation": "Taxi business (commission basis), पेण",
+   "address": "जोशी वकील's house, हनुमान आळी, पेण, जि. कुलाबा",
+   "residence": "पेण",
+   "page": "337",
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "सुमन",
+     "parent_or_maiden": "father वामन गणेश मोडक, बोरघर (रत्नागिरी)",
+     "living": true,
+     "age": "35"
+    }
+   ]
+  },
+  {
+   "id": "g22-sanjay5",
+   "parent": "g22-ganesh4",
+   "name_mr": "संजय",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "18-9-1962",
+   "occupation": "Student",
+   "page": "337"
+  },
+  {
+   "id": "g22-madhukar4",
+   "parent": "g22-narhar3",
+   "name_mr": "मधुकर",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "age": "35",
+   "education": "up to Matric",
+   "occupation": "Service",
+   "address": "मु. पो. मेढे, ता. रोहा, जि. कुलाबा",
+   "residence": "मेढे",
+   "page": "337",
+   "notes": [
+    "Married; wife not named."
+   ]
+  },
+  {
+   "id": "g22-trimbak3",
+   "parent": "g22-shankar2",
+   "name_mr": "त्र्यंबक",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "1949 (aged 65)",
+   "education": "Marathi 6th",
+   "occupation": "Private service in the जव्हार state",
+   "residence": "बोरवाडी",
+   "page": "337",
+   "spouses": [
+    {
+     "name_mr": "आनंदी",
+     "alias_mr": "द्वारका",
+     "parent_or_maiden": "father शिवराम बापूजी गोरे, बोरवाडी (माणगाव)"
+    }
+   ]
+  },
+  {
+   "id": "g22-vinayak4",
+   "parent": "g22-trimbak3",
+   "name_mr": "विनायक",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "23-12-1926",
+   "education": "Matric",
+   "occupation": "Maharashtra Dairy Development department",
+   "address": "जिवा देवजी निवास, room 32, 4th floor, रानडे रस्ता, दादर, मुंबई 28",
+   "residence": "दादर, मुंबई",
+   "page": "337",
+   "spouses": [
+    {
+     "name_mr": "विजया",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father हरि नारायण मेहेंदळे",
+     "living": true,
+     "education": "S.S.C."
+    }
+   ],
+   "notes": [
+    "Kuldevi महाकाली; Mahalakshmi wooden face-mask."
+   ]
+  },
+  {
+   "id": "g22-rajendra5",
+   "parent": "g22-vinayak4",
+   "name_mr": "राजेंद्र",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "15-12-1967",
+   "occupation": "Student",
+   "page": "337"
+  },
+  {
+   "id": "g22-raghunath4",
+   "parent": "g22-trimbak3",
+   "name_mr": "रघुनाथ",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "residence": "गोरेगाव, मुंबई 63",
+   "page": "337"
+  },
+  {
+   "id": "g22-anant2-d1",
+   "parent": "g22-anant2",
+   "name_mr": "द्वारका",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "336",
+   "source": "text"
+  },
+  {
+   "id": "g22-anant2-d2",
+   "parent": "g22-anant2",
+   "name_mr": "वालूताई",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "केतकर, मालवण (कुलाबा)",
+   "page": "336",
+   "source": "text"
+  },
+  {
+   "id": "g22-vishnu3-d1",
+   "parent": "g22-vishnu3",
+   "name_mr": "वेणू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "गिरिजा",
+   "living": true,
+   "husband": "शिवराम त्र्यंबक रानडे, थळ (अलिबाग)",
+   "page": "336",
+   "source": "text"
+  },
+  {
+   "id": "g22-purushottam3-d1",
+   "parent": "g22-purushottam3",
+   "name_mr": "काशीताई",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "ओक",
+   "page": "336",
+   "source": "text"
+  },
+  {
+   "id": "g22-purushottam3-d2",
+   "parent": "g22-purushottam3",
+   "name_mr": "मथूताई",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "बर्वे",
+   "page": "336",
+   "source": "text"
+  },
+  {
+   "id": "g22-purushottam3-d3",
+   "parent": "g22-purushottam3",
+   "name_mr": "चंपू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": true,
+   "husband": "त्र्यंबक नारायण मोडक, मुंबई",
+   "page": "336",
+   "source": "text"
+  },
+  {
+   "id": "g22-purushottam3-d4",
+   "parent": "g22-purushottam3",
+   "name_mr": "कुसुम",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "husband": "अनंत रामचंद्र भट, तळे (माणगाव)",
+   "page": "336",
+   "source": "text"
+  },
+  {
+   "id": "g22-bhaskar4-d1",
+   "parent": "g22-bhaskar4",
+   "name_mr": "सुमन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुनीता",
+   "living": true,
+   "education": "Matric",
+   "husband": "यशवंत शंकर बोडस, मुंबई",
+   "page": "336",
+   "source": "text"
+  },
+  {
+   "id": "g22-bhaskar4-d2",
+   "parent": "g22-bhaskar4",
+   "name_mr": "विजया",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अनिता",
+   "living": true,
+   "education": "Matric",
+   "husband": "अविनाश चिंतामण घोपावकर, चेंबूर",
+   "page": "336",
+   "source": "text"
+  },
+  {
+   "id": "g22-gopal4-d1",
+   "parent": "g22-gopal4",
+   "name_mr": "मालती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शीला",
+   "living": true,
+   "education": "up to 10th",
+   "husband": "शरद भिकाजी आखवे, रोहे",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-gopal4-d2",
+   "parent": "g22-gopal4",
+   "name_mr": "मीरा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "18",
+   "education": "Matric",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-gopal4-d3",
+   "parent": "g22-gopal4",
+   "name_mr": "स्मिता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "13",
+   "page": "337",
+   "notes": [
+    "Student"
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g22-vasant4-d1",
+   "parent": "g22-vasant4",
+   "name_mr": "रेखा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "23",
+   "education": "Matric",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-shankar2-d1",
+   "parent": "g22-shankar2",
+   "name_mr": "चंद्राबाई",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": false,
+   "husband": "सदाशिव चिंतामण दातार, नागांव",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-shankar2-d2",
+   "parent": "g22-shankar2",
+   "name_mr": "मनूताई",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "husband": "नातू, शनवार पेठ, पुणे",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-narhar3-d1",
+   "parent": "g22-narhar3",
+   "name_mr": "मालती",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "age": "50",
+   "education": "7th",
+   "husband": "मनोहर रामचंद्र विद्वांस, बोरवाडी",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-narhar3-d2",
+   "parent": "g22-narhar3",
+   "name_mr": "अनसूया",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "विजया",
+   "living": true,
+   "age": "45",
+   "education": "7th",
+   "husband": "विनायक रघुनाथ धारप, पेण",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-trimbak3-d1",
+   "parent": "g22-trimbak3",
+   "name_mr": "सीता",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "प्रभावती",
+   "living": true,
+   "age": "45",
+   "education": "up to 7th",
+   "husband": "शंकर परशुराम आठवले, गिम्हवणे",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-trimbak3-d2",
+   "parent": "g22-trimbak3",
+   "name_mr": "नर्मदा",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "सुशीला",
+   "living": true,
+   "age": "42",
+   "education": "7th",
+   "husband": "गोपाळ यशवंत बेहेरे, मुंबई",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-trimbak3-d3",
+   "parent": "g22-trimbak3",
+   "name_mr": "कावेरी",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "शीला",
+   "living": true,
+   "age": "38",
+   "education": "7th",
+   "husband": "अनंत पांडुरंग पेंडसे, पुणे",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-vinayak4-d1",
+   "parent": "g22-vinayak4",
+   "name_mr": "मेधा",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "born": "5-9-1964",
+   "page": "337",
+   "source": "text"
+  },
+  {
+   "id": "g22-vinayak4-d2",
+   "parent": "g22-vinayak4",
+   "name_mr": "रोहिणी",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "born": "25-5-1966",
+   "page": "337",
+   "source": "text"
+  }
+ ]
+}
