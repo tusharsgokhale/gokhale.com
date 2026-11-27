@@ -8,8 +8,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC, DST = ROOT / "source" / "articles", ROOT / "data" / "articles"
 
+ESC = {"*": "&#42;", "_": "&#95;", "#": "#", "-": "-", ".": ".", "!": "!", "|": "|", "[": "[", "]": "]", "(": "(", ")": ")", "+": "+", "\\": "\\", "`": "`"}
+
 def inline(s):
     s = html.escape(s, quote=False)
+    s = re.sub(r"\\([*_#\-.!|\[\]()+\\`])", lambda m: ESC[m.group(1)], s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<i>\1</i>", s)
     s = re.sub(r"(?<![\w])_(?!\s)(.+?)(?<!\s)_(?![\w])", r"<i>\1</i>", s)
@@ -52,8 +55,9 @@ def render(md, slug):
         m = re.match(r"^!\[(.*?)\]\((.*?)\)$", ln.strip())
         if m:
             flush_para(buf); buf = []
-            src = f"data/articles/{slug}/{m.group(2)}" if not m.group(2).startswith("http") else m.group(2)
-            out.append(f"<figure><img src=\"{html.escape(src)}\" alt=\"{html.escape(m.group(1))}\" loading=\"lazy\"><figcaption class=\"mr\">{inline(m.group(1))}</figcaption></figure>")
+            src = f"data/articles/{m.group(2)}" if not m.group(2).startswith("http") else m.group(2)
+            cap = f"<figcaption class=\"mr\">{inline(m.group(1))}</figcaption>" if m.group(1) else ""
+            out.append(f"<figure><img src=\"{html.escape(src)}\" alt=\"{html.escape(m.group(1))}\" loading=\"lazy\">{cap}</figure>")
             i += 1; continue
         if ln.startswith("|"):
             flush_para(buf); buf = []
@@ -99,9 +103,9 @@ def main():
         (DST / f"{a['slug']}.html").write_text(body)
         a["toc"] = toc
         a["words"] = len(re.findall(r"\S+", md))
-        imgs = set(re.findall(r"\]\((img/[^)]+)\)", md))
+        imgs = set(re.findall(r"!\[[^\]]*\]\(([^)h][^)]*)\)", md))
         for im in imgs:
-            d = DST / a["slug"] / im
+            d = DST / im
             d.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy(SRC / im, d)
     (DST / "index.json").write_text(json.dumps(idx, ensure_ascii=False, indent=1))
