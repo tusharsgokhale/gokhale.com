@@ -1,0 +1,1008 @@
+{
+ "meta": {
+  "number": "57",
+  "number_mr": "५७",
+  "village_mr": "चिंचणी",
+  "village_en": "Chinchani",
+  "title_mr": "चिंचणी",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "चिंचणी (ता. तासगाव, जि. सांगली); मुंबई; कल्याण; पुणे; सांगली",
+  "source": "Gokhale Kulavruttant (1978), pages 756–758",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "चिंचणी",
+   "मणचे",
+   "सांगली",
+   "मुंबई",
+   "कल्याण",
+   "पुणे",
+   "संगमनेर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "Some vanshavalis were published in \"गोखले मंडळ समाचार\", and this is one of them. It says the family originally came from मणचे, but since it could not be joined to another family it is given separately as चिंचणी."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गणेश (founder)"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "चिंचणी गोखले घराणे (५७)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Said to have come originally from मणचे; given separately because it could not be joined to another family."
+   ]
+  },
+  {
+   "id": "g57-ganesh1",
+   "parent": "root",
+   "name_mr": "गणेश",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "757",
+   "notes": [
+    "Founder (मूळ पुरुष)."
+   ]
+  },
+  {
+   "id": "g57-vishnu2",
+   "parent": "g57-ganesh1",
+   "name_mr": "विष्णु",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "757",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g57-keshav3",
+   "parent": "g57-vishnu2",
+   "name_mr": "केशव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "757",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g57-ganesh4",
+   "parent": "g57-keshav3",
+   "name_mr": "गणेश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "757",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g57-ramchandra4",
+   "parent": "g57-keshav3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "758",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g57-moreshwar4",
+   "parent": "g57-keshav3",
+   "name_mr": "मोरेश्वर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "758",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g57-balkrishna5",
+   "parent": "g57-ganesh4",
+   "name_mr": "बाळकृष्ण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1935",
+   "age": "73",
+   "education": "Vernacular final",
+   "occupation": "Sub-registrar",
+   "page": "757",
+   "spouses": [
+    {
+     "name_mr": "आनंदी",
+     "alias_mr": "गोदू (गंगा)",
+     "parent_or_maiden": "father रघुनाथ सदाशिव लिमये, चिंचणी"
+    }
+   ]
+  },
+  {
+   "id": "g57-shankar5",
+   "parent": "g57-ganesh4",
+   "name_mr": "शंकर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "age": "75",
+   "education": "Up to Matric",
+   "occupation": "Overseer, P.W.D.",
+   "address": "पुणे",
+   "page": "758",
+   "notes": [
+    "Died at age 75."
+   ],
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "alias_mr": "धोंडाबाई",
+     "parent_or_maiden": "father विष्णुपंत भिडे, जुन्नर"
+    }
+   ]
+  },
+  {
+   "id": "g57-hari5",
+   "parent": "g57-ganesh4",
+   "name_mr": "हरी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "758",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g57-shridhar6",
+   "parent": "g57-balkrishna5",
+   "name_mr": "श्रीधर",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1933",
+   "education": "Matric",
+   "occupation": "Service",
+   "address": "संगमनेर",
+   "page": "757",
+   "spouses": [
+    {
+     "name_mr": "रुक्मिणी",
+     "alias_mr": "चंद्रा",
+     "parent_or_maiden": "father पांडुरंग वामन बागूल, कोपरगाव"
+    }
+   ]
+  },
+  {
+   "id": "g57-ramchandra6",
+   "parent": "g57-balkrishna5",
+   "name_mr": "रामचंद्र",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "age": "71",
+   "page": "757",
+   "notes": [
+    "Died at age 71. Married."
+   ]
+  },
+  {
+   "id": "g57-narayan6",
+   "parent": "g57-balkrishna5",
+   "name_mr": "नारायण",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "3-8-1900",
+   "education": "F.Y. Arts",
+   "occupation": "Postal department: postmaster, inspector, superintendent; retired, then private service, house and farming",
+   "address": "1) चिंचणी, ता. तासगाव, जि. सांगली; 2) रेल्वे निवास, 1st floor, डी. एल. वैद्य रोड, दादर, मुंबई 28",
+   "page": "758",
+   "notes": [
+    "Children of the first wife: गोदावरी, सिंधू, यमुना, रघुनाथ and कुसुम. Child of the second wife: विनायक alias अशोक.",
+    "Kuldevi श्री अंबाबाई of कोल्हापूर. They keep the अनंतचतुर्दशी vrat; Ashvin नंदादीप and माळ; the बोडण is filled."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "बनू",
+     "parent_or_maiden": "father रामचंद्र फडके, वाई",
+     "note": "First wife; died at age 30."
+    },
+    {
+     "name_mr": "सुलोचना",
+     "alias_mr": "इंदू",
+     "parent_or_maiden": "father कृष्णाजीपंत बोडस, जांभुळपाडा",
+     "living": true,
+     "age": "55",
+     "education": "6th standard",
+     "note": "Second wife."
+    }
+   ]
+  },
+  {
+   "id": "g57-mahadev6",
+   "parent": "g57-balkrishna5",
+   "name_mr": "महादेव",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1963",
+   "age": "52",
+   "education": "Matric",
+   "page": "758",
+   "notes": [
+    "Married. No other information available."
+   ]
+  },
+  {
+   "id": "g57-sadashiv6",
+   "parent": "g57-shankar5",
+   "name_mr": "सदाशिव",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "758",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g57-dattatray6",
+   "parent": "g57-shankar5",
+   "name_mr": "दत्तात्रेय",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-4-1925",
+   "education": "Marathi 6th",
+   "occupation": "Ammunition Factory, पुणे",
+   "address": "72 शनिवार, कोकिळ वाडा, आपटे घाट, पुणे",
+   "page": "758",
+   "notes": [
+    "They worship Datta. Kuldevi श्री अंबाबाई of कोल्हापूर; Ashvin Navaratra is kept and the बोडण filled."
+   ],
+   "spouses": [
+    {
+     "name_mr": "प्रमीला",
+     "parent_or_maiden": "father फडके",
+     "note": "First wife."
+    },
+    {
+     "name_mr": "प्रमीला",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father केशव गंगाधर जन्मे, साठरे, वामरे, जि. रत्नागिरी",
+     "living": true,
+     "age": "36",
+     "education": "Marathi 4th",
+     "note": "Second wife."
+    }
+   ]
+  },
+  {
+   "id": "g57-digambar6",
+   "parent": "g57-shankar5",
+   "name_mr": "दिगंबर",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1927",
+   "education": "Marathi 6th",
+   "occupation": "S.T. driver",
+   "address": "72 शनिवार, आपटे घाट, कोकिळ वाडा, पुणे 30",
+   "page": "758",
+   "spouses": [
+    {
+     "name_mr": "मंगला",
+     "alias_mr": "कलावती",
+     "parent_or_maiden": "father दत्तात्रेय त्रिंबक लिमये, पुणे",
+     "living": true,
+     "age": "38",
+     "education": "Marathi 6th"
+    }
+   ]
+  },
+  {
+   "id": "g57-vishnu6",
+   "parent": "g57-shankar5",
+   "name_mr": "विष्णु",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "758",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g57-moraya6",
+   "parent": "g57-shankar5",
+   "name_mr": "मोरया",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "758",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g57-vasudev6",
+   "parent": "g57-hari5",
+   "name_mr": "वासुदेव",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "758",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g57-bhalchandra6",
+   "parent": "g57-hari5",
+   "name_mr": "भालचंद्र",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "758",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g57-ganesh7",
+   "parent": "g57-shridhar6",
+   "name_mr": "गणेश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-6-1914",
+   "education": "Up to Matric",
+   "occupation": "Retired",
+   "address": "कलावती भुवन, room 12, खार पूर्व, मुंबई 55",
+   "page": "757",
+   "spouses": [
+    {
+     "name_mr": "नलिनी",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father अनंतराव पेठे, जंजिरा",
+     "died": "1971"
+    }
+   ]
+  },
+  {
+   "id": "g57-keshav7",
+   "parent": "g57-shridhar6",
+   "name_mr": "केशव",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-1-1923",
+   "education": "Matric",
+   "occupation": "Post office",
+   "address": "जयराम जगमल चाळ, A Block, 1st floor, room 3, माहीम, मुंबई 16",
+   "page": "757",
+   "notes": [
+    "Kuldevata श्री अंबाबाई of कोल्हापूर. Ashvin Navaratra is kept, and the बोडण is filled every year."
+   ],
+   "uncertain": [
+    "Birth year printed \"१९२३\" with a smudged digit; read as 1923."
+   ],
+   "spouses": [
+    {
+     "name_mr": "कमल",
+     "alias_mr": "कमल",
+     "parent_or_maiden": "father गजानन गोपाळ जोशी (चितळे), श्रीवर्धन",
+     "living": true,
+     "age": "46",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g57-chintaman7",
+   "parent": "g57-shridhar6",
+   "name_mr": "चिंतामण",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "23-12-1924",
+   "education": "Matric",
+   "occupation": "Clerk in the library of रामनारायण रुईया College",
+   "address": "बाळासाहेब फडके चाळ, गुप्ते चौक, दूधनाका, कल्याण",
+   "page": "757",
+   "spouses": [
+    {
+     "name_mr": "शालिनी",
+     "alias_mr": "प्रभा",
+     "parent_or_maiden": "father दामोदर बळवंत आपटे, पुणे",
+     "living": true,
+     "age": "43",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g57-vaman7",
+   "parent": "g57-shridhar6",
+   "name_mr": "वामन",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "46",
+   "education": "Matric",
+   "occupation": "Electrician at the factory of Messrs. Amar Dye Chem Ltd., कल्याण",
+   "address": "गोडबोले वाडा, सिद्धेश्वर आळी, कल्याण",
+   "page": "757",
+   "spouses": [
+    {
+     "name_mr": "सुमन",
+     "alias_mr": "सुमन",
+     "parent_or_maiden": "father विष्णु बळवंत महाजन, शहापूर",
+     "living": true,
+     "age": "39",
+     "education": "Up to Matric"
+    }
+   ]
+  },
+  {
+   "id": "g57-raghunath7",
+   "parent": "g57-narayan6",
+   "name_mr": "रघुनाथ",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "7-4-1932",
+   "education": "Matric",
+   "occupation": "Grocery shop",
+   "address": "1092 रेवणी रोड, देवल वाडा, सांगली",
+   "page": "758",
+   "spouses": [
+    {
+     "name_mr": "जयश्री",
+     "alias_mr": "सुधा",
+     "parent_or_maiden": "father रामचंद्र पांडुरंग फाटक, बेळगाव",
+     "living": true,
+     "age": "37",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g57-vinayak7",
+   "parent": "g57-narayan6",
+   "name_mr": "विनायक",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "अशोक",
+   "age": "34",
+   "education": "S.S.C.",
+   "occupation": "Bank of India staff training college, अंधेरी",
+   "address": "Block 5, 1st floor, रेल्वे निवास, डी. एल. वैद्य रोड, दादर, मुंबई 28",
+   "page": "758",
+   "spouses": [
+    {
+     "name_mr": "राजश्री",
+     "alias_mr": "उषा",
+     "parent_or_maiden": "father नारायण गोपाळ दाते",
+     "living": true,
+     "age": "27",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g57-anant7",
+   "parent": "g57-dattatray6",
+   "name_mr": "अनंत",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "11",
+   "education": "Student",
+   "page": "758"
+  },
+  {
+   "id": "g57-sudhir7",
+   "parent": "g57-digambar6",
+   "name_mr": "सुधीर",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "20",
+   "education": "Student",
+   "page": "758"
+  },
+  {
+   "id": "g57-dinesh7",
+   "parent": "g57-digambar6",
+   "name_mr": "दिनेश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "10",
+   "education": "Student",
+   "page": "758"
+  },
+  {
+   "id": "g57-prakash8",
+   "parent": "g57-ganesh7",
+   "name_mr": "प्रकाश",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "29-9-1947",
+   "education": "B.Com.",
+   "page": "757"
+  },
+  {
+   "id": "g57-vijay8",
+   "parent": "g57-ganesh7",
+   "name_mr": "विजय",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "17-10-1949",
+   "education": "Student",
+   "page": "757"
+  },
+  {
+   "id": "g57-vishwas8",
+   "parent": "g57-ganesh7",
+   "name_mr": "विश्वास",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "2-12-1962",
+   "page": "757"
+  },
+  {
+   "id": "g57-avinash8",
+   "parent": "g57-keshav7",
+   "name_mr": "अविनाश",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "22-3-1951",
+   "education": "B.E. (Mech.)",
+   "page": "757"
+  },
+  {
+   "id": "g57-suhas8",
+   "parent": "g57-chintaman7",
+   "name_mr": "सुहास",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-6-1959",
+   "education": "Student",
+   "page": "757"
+  },
+  {
+   "id": "g57-ravindra8",
+   "parent": "g57-vaman7",
+   "name_mr": "रवींद्र",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-7-1962",
+   "education": "Student",
+   "page": "757"
+  },
+  {
+   "id": "g57-shrikrishna8",
+   "parent": "g57-vaman7",
+   "name_mr": "श्रीकृष्ण",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-8-1967",
+   "page": "757"
+  },
+  {
+   "id": "g57-milind8",
+   "parent": "g57-raghunath7",
+   "name_mr": "मिलिंद",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "12",
+   "education": "Student",
+   "page": "758"
+  },
+  {
+   "id": "g57-uday8",
+   "parent": "g57-raghunath7",
+   "name_mr": "उदय",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "7",
+   "education": "Student",
+   "page": "758"
+  },
+  {
+   "id": "g57-bhaskar8",
+   "parent": "g57-vinayak7",
+   "name_mr": "भास्कर",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "प्रसाद",
+   "born": "20-10-1974",
+   "page": "758"
+  },
+  {
+   "id": "g57-balkrishna5-d1",
+   "parent": "g57-balkrishna5",
+   "name_mr": "येसू",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "शंकरराव ओक, त्र्यंबकेश्वर",
+   "page": "757",
+   "notes": [
+    "Died at age 75."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g57-balkrishna5-d2",
+   "parent": "g57-balkrishna5",
+   "name_mr": "मनू",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सत्यभामा",
+   "living": false,
+   "husband": "कृष्णाजी सखाराम फणसे, मुंबई",
+   "page": "757",
+   "notes": [
+    "Died at age 68."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g57-balkrishna5-d3",
+   "parent": "g57-balkrishna5",
+   "name_mr": "अंबू",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "66",
+   "husband": "हरीपंत परांजपे, सांगली",
+   "page": "757",
+   "source": "text"
+  },
+  {
+   "id": "g57-shridhar6-d1",
+   "parent": "g57-shridhar6",
+   "name_mr": "सुशीला",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कमल",
+   "living": true,
+   "age": "59",
+   "education": "Literate",
+   "husband": "रामचंद्र विनायक बर्वे, इचलकरंजी",
+   "page": "757",
+   "source": "text"
+  },
+  {
+   "id": "g57-shridhar6-d2",
+   "parent": "g57-shridhar6",
+   "name_mr": "प्रमीला",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "56",
+   "education": "Literate",
+   "husband": "शंकर नारायण भिडे, पंढरपूर",
+   "page": "757",
+   "source": "text"
+  },
+  {
+   "id": "g57-shridhar6-d3",
+   "parent": "g57-shridhar6",
+   "name_mr": "विमल",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "45",
+   "education": "Literate",
+   "husband": "वसंत शंकर साठे, सातारा",
+   "page": "757",
+   "source": "text"
+  },
+  {
+   "id": "g57-ganesh7-d1",
+   "parent": "g57-ganesh7",
+   "name_mr": "उषा",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "11-11-1958",
+   "education": "Student",
+   "page": "757",
+   "source": "text"
+  },
+  {
+   "id": "g57-keshav7-d1",
+   "parent": "g57-keshav7",
+   "name_mr": "आशा",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "2-7-1952",
+   "education": "Student",
+   "page": "757",
+   "notes": [
+    "Birth year printed ११५२; read as 1952."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g57-chintaman7-d1",
+   "parent": "g57-chintaman7",
+   "name_mr": "सुषमा",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "31-10-1955",
+   "education": "Student",
+   "page": "757",
+   "source": "text"
+  },
+  {
+   "id": "g57-chintaman7-d2",
+   "parent": "g57-chintaman7",
+   "name_mr": "सुनीता",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "22-4-1957",
+   "education": "Student",
+   "page": "757",
+   "source": "text"
+  },
+  {
+   "id": "g57-narayan6-d1",
+   "parent": "g57-narayan6",
+   "name_mr": "गोदावरी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मंदाकिनी",
+   "living": true,
+   "age": "50",
+   "education": "Inter Arts",
+   "husband": "नरहरी दत्तात्रेय बर्वे, भोपाळ",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-narayan6-d2",
+   "parent": "g57-narayan6",
+   "name_mr": "सिंधू",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मनोरमा",
+   "living": true,
+   "age": "47",
+   "education": "English 5th",
+   "husband": "माधव रामचंद्र कुमठेकर, पुणे",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-narayan6-d3",
+   "parent": "g57-narayan6",
+   "name_mr": "यमुना",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "निर्मला",
+   "living": true,
+   "age": "43",
+   "education": "English 4th",
+   "husband": "मुकुंद विनायक चक्रदेव, मुंबई",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-narayan6-d4",
+   "parent": "g57-narayan6",
+   "name_mr": "कुसुम",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "39",
+   "education": "English 7th",
+   "page": "758",
+   "notes": [
+    "Unmarried."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g57-shankar5-d1",
+   "parent": "g57-shankar5",
+   "name_mr": "लक्ष्मी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "age": "56",
+   "education": "Marathi and nursing",
+   "husband": "गोविंद गजानन कडूसकर",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-shankar5-d2",
+   "parent": "g57-shankar5",
+   "name_mr": "शांता",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कृष्णा",
+   "living": true,
+   "age": "50",
+   "education": "Marathi",
+   "husband": "बाबूराव कुलकर्णी, पुणे",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-shankar5-d3",
+   "parent": "g57-shankar5",
+   "name_mr": "कमल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कृष्णा",
+   "living": true,
+   "age": "45",
+   "education": "Marathi",
+   "husband": "कृष्णराव काळे, पुणे",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-dattatray6-d1",
+   "parent": "g57-dattatray6",
+   "name_mr": "सुलभा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "22",
+   "education": "Marathi 7th",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-dattatray6-d2",
+   "parent": "g57-dattatray6",
+   "name_mr": "विजया",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "15",
+   "education": "Student",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-dattatray6-d3",
+   "parent": "g57-dattatray6",
+   "name_mr": "विद्या",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "10",
+   "education": "Student",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-digambar6-d1",
+   "parent": "g57-digambar6",
+   "name_mr": "भारती",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "15",
+   "education": "Student",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-digambar6-d2",
+   "parent": "g57-digambar6",
+   "name_mr": "अरुणा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "13",
+   "education": "Student",
+   "page": "758",
+   "source": "text"
+  },
+  {
+   "id": "g57-digambar6-d3",
+   "parent": "g57-digambar6",
+   "name_mr": "वर्षा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "8",
+   "education": "Student",
+   "page": "758",
+   "source": "text"
+  }
+ ]
+}
