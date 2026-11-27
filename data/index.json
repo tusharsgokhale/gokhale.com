@@ -37,6 +37,12 @@
    "ठाणे",
    "London"
   ],
+  "articles": [
+   {
+    "slug": "g1-history",
+    "title": "घराणे १ चा इतिहास · History of the Raste family (book pp. 1–29)"
+   }
+  ],
   "people": 243,
   "spouses": 99,
   "generations": 19
@@ -83,6 +89,7 @@
    "पनवेल",
    "U.S.A."
   ],
+  "articles": null,
   "people": 641,
   "spouses": 355,
   "generations": 11
@@ -117,6 +124,7 @@
    "मुंबई",
    "मद्रास"
   ],
+  "articles": null,
   "people": 62,
   "spouses": 28,
   "generations": 9
@@ -149,6 +157,7 @@
    "जोरहाट",
    "U.S.A."
   ],
+  "articles": null,
   "people": 59,
   "spouses": 28,
   "generations": 9
@@ -178,6 +187,7 @@
    "आळे",
    "सोलापूर"
   ],
+  "articles": null,
   "people": 52,
   "spouses": 23,
   "generations": 9
@@ -205,6 +215,7 @@
    "मुंबई",
    "दादर"
   ],
+  "articles": null,
   "people": 26,
   "spouses": 5,
   "generations": 7
@@ -243,6 +254,7 @@
    "मंगळवेढे",
    "मुंबई"
   ],
+  "articles": null,
   "people": 192,
   "spouses": 95,
   "generations": 10
@@ -279,6 +291,7 @@
    "मुंबई",
    "नागपूर"
   ],
+  "articles": null,
   "people": 147,
   "spouses": 76,
   "generations": 9
@@ -318,6 +331,7 @@
    "डोंबिवली",
    "मालाड"
   ],
+  "articles": null,
   "people": 140,
   "spouses": 77,
   "generations": 11
@@ -342,6 +356,7 @@
    "बदलापूर",
    "मुंबई"
   ],
+  "articles": null,
   "people": 17,
   "spouses": 8,
   "generations": 6
@@ -370,6 +385,7 @@
    "मुंबई",
    "ठाणे"
   ],
+  "articles": null,
   "people": 19,
   "spouses": 12,
   "generations": 6
@@ -404,6 +420,7 @@
    "अंबरनाथ",
    "ठाणे"
   ],
+  "articles": null,
   "people": 47,
   "spouses": 27,
   "generations": 8
@@ -430,6 +447,7 @@
    "कोल्हापूर",
    "चंदगड"
   ],
+  "articles": null,
   "people": 36,
   "spouses": 18,
   "generations": 8
@@ -460,6 +478,7 @@
    "दादर",
    "भायखळा"
   ],
+  "articles": null,
   "people": 64,
   "spouses": 36,
   "generations": 7
@@ -495,6 +514,7 @@
    "भुसावळ",
    "जळगाव"
   ],
+  "articles": null,
   "people": 115,
   "spouses": 67,
   "generations": 11
@@ -532,6 +552,7 @@
    "दौंड",
    "नाशिक"
   ],
+  "articles": null,
   "people": 116,
   "spouses": 66,
   "generations": 9
@@ -571,6 +592,7 @@
    "चऱ्होली",
    "हवनूर"
   ],
+  "articles": null,
   "people": 187,
   "spouses": 104,
   "generations": 12
@@ -599,6 +621,7 @@
    "मुंबई",
    "ठाणे"
   ],
+  "articles": null,
   "people": 22,
   "spouses": 12,
   "generations": 7
@@ -638,6 +661,7 @@
    "सांगली",
    "हुबळी"
   ],
+  "articles": null,
   "people": 852,
   "spouses": 461,
   "generations": 14
@@ -669,6 +693,7 @@
    "हुशंगाबाद",
    "मथुरा"
   ],
+  "articles": null,
   "people": 31,
   "spouses": 17,
   "generations": 6
@@ -698,6 +723,7 @@
    "उल्हासनगर",
    "खेड"
   ],
+  "articles": null,
   "people": 43,
   "spouses": 30,
   "generations": 6
@@ -730,6 +756,7 @@
    "मेढे",
    "गोरेगाव"
   ],
+  "articles": null,
   "people": 53,
   "spouses": 33,
   "generations": 5
@@ -762,6 +789,7 @@
    "पळस्पे",
    "कोल्हापूर"
   ],
+  "articles": null,
   "people": 49,
   "spouses": 23,
   "generations": 8
@@ -801,6 +829,7 @@
    "भिलाई",
    "गोवळ"
   ],
+  "articles": null,
   "people": 61,
   "spouses": 31,
   "generations": 6
@@ -847,6 +876,7 @@
    "London",
    "New Jersey"
   ],
+  "articles": null,
   "people": 225,
   "spouses": 101,
   "generations": 9
@@ -895,6 +925,7 @@
    "बागलकोट",
    "कानपूर"
   ],
+  "articles": null,
   "people": 354,
   "spouses": 176,
   "generations": 11
@@ -973,6 +1004,7 @@
    "नांदेड",
    "गंगापुरी (वाई)"
   ],
+  "articles": null,
   "people": 514,
   "spouses": 255,
   "generations": 12
@@ -1018,6 +1050,7 @@
    "चांगदेवनगर",
    "Kilosa (East Africa)"
   ],
+  "articles": null,
   "people": 190,
   "spouses": 100,
   "generations": 10
@@ -1054,6 +1087,7 @@
    "नागपूर",
    "धुळे"
   ],
+  "articles": null,
   "people": 81,
   "spouses": 35,
   "generations": 9
@@ -1104,6 +1138,7 @@
    "कोल्हापूर",
    "सातारा"
   ],
+  "articles": null,
   "people": 163,
   "spouses": 84,
   "generations": 10
@@ -1147,6 +1182,7 @@
    "ठाणे",
    "नाशिक"
   ],
+  "articles": null,
   "people": 61,
   "spouses": 34,
   "generations": 8
@@ -1172,6 +1208,7 @@
    "मुलुंड",
    "नाशिक"
   ],
+  "articles": null,
   "people": 23,
   "spouses": 10,
   "generations": 10
@@ -1226,6 +1263,7 @@
    "दहेगाव",
    "अमरावती"
   ],
+  "articles": null,
   "people": 146,
   "spouses": 72,
   "generations": 9
@@ -1270,6 +1308,7 @@
    "इंदूर",
    "आबू"
   ],
+  "articles": null,
   "people": 100,
   "spouses": 52,
   "generations": 9
@@ -1304,6 +1343,7 @@
    "विलेपार्ले",
    "अमेरिका"
   ],
+  "articles": null,
   "people": 30,
   "spouses": 9,
   "generations": 8
@@ -1338,6 +1378,7 @@
    "भांडुप",
    "British Columbia"
   ],
+  "articles": null,
   "people": 46,
   "spouses": 25,
   "generations": 8
@@ -1373,6 +1414,7 @@
    "मुंबई",
    "रत्नागिरी"
   ],
+  "articles": null,
   "people": 77,
   "spouses": 28,
   "generations": 11
@@ -1418,6 +1460,7 @@
    "गोरखपूर",
    "बांद्रा"
   ],
+  "articles": null,
   "people": 163,
   "spouses": 86,
   "generations": 8
@@ -1454,6 +1497,7 @@
    "कल्याण",
    "उल्हासनगर"
   ],
+  "articles": null,
   "people": 53,
   "spouses": 24,
   "generations": 9
@@ -1486,6 +1530,7 @@
    "कराड",
    "तासगाव"
   ],
+  "articles": null,
   "people": 24,
   "spouses": 13,
   "generations": 8
@@ -1524,6 +1569,7 @@
    "ठाणे",
    "कल्याण"
   ],
+  "articles": null,
   "people": 31,
   "spouses": 22,
   "generations": 7
@@ -1589,6 +1635,7 @@
    "विलेपार्ले",
    "उल्हासनगर"
   ],
+  "articles": null,
   "people": 303,
   "spouses": 172,
   "generations": 10
@@ -1620,6 +1667,7 @@
    "नागपूर",
    "सातारा"
   ],
+  "articles": null,
   "people": 39,
   "spouses": 21,
   "generations": 7
@@ -1655,6 +1703,7 @@
    "नाशिक",
    "ठाणे"
   ],
+  "articles": null,
   "people": 64,
   "spouses": 33,
   "generations": 6
@@ -1685,6 +1734,7 @@
    "बेळगाव",
    "सुरत"
   ],
+  "articles": null,
   "people": 55,
   "spouses": 26,
   "generations": 8
@@ -1732,6 +1782,7 @@
    "राजापूर",
    "आजरे"
   ],
+  "articles": null,
   "people": 530,
   "spouses": 229,
   "generations": 11
@@ -1761,6 +1812,7 @@
    "Kenya",
    "Singapore"
   ],
+  "articles": null,
   "people": 20,
   "spouses": 9,
   "generations": 11
@@ -1799,6 +1851,7 @@
    "नागपूर",
    "जबलपूर"
   ],
+  "articles": null,
   "people": 218,
   "spouses": 110,
   "generations": 9
@@ -1835,6 +1888,7 @@
    "वालचंदनगर",
    "राजापूर"
   ],
+  "articles": null,
   "people": 94,
   "spouses": 48,
   "generations": 10
@@ -1876,6 +1930,7 @@
    "पलूस",
    "तळेगाव"
   ],
+  "articles": null,
   "people": 143,
   "spouses": 59,
   "generations": 10
@@ -1916,6 +1971,7 @@
    "बदलापूर",
    "खामगाव"
   ],
+  "articles": null,
   "people": 258,
   "spouses": 117,
   "generations": 10
@@ -1959,6 +2015,7 @@
    "वापी",
    "गोवा"
   ],
+  "articles": null,
   "people": 170,
   "spouses": 87,
   "generations": 13
@@ -2016,6 +2073,7 @@
    "बार्शी",
    "सांगली"
   ],
+  "articles": null,
   "people": 302,
   "spouses": 140,
   "generations": 13
@@ -2078,6 +2136,7 @@
    "New Jersey",
    "Washington D.C."
   ],
+  "articles": null,
   "people": 348,
   "spouses": 186,
   "generations": 14
@@ -2114,6 +2173,7 @@
    "दिल्ली",
    "झांशी"
   ],
+  "articles": null,
   "people": 135,
   "spouses": 63,
   "generations": 12
@@ -2158,6 +2218,7 @@
    "जमखंडी",
    "हावनूर"
   ],
+  "articles": null,
   "people": 225,
   "spouses": 104,
   "generations": 13
@@ -2184,6 +2245,7 @@
    "पुणे",
    "संगमनेर"
   ],
+  "articles": null,
   "people": 62,
   "spouses": 26,
   "generations": 8
@@ -2224,6 +2286,7 @@
    "नांदगाव",
    "रतलाम"
   ],
+  "articles": null,
   "people": 79,
   "spouses": 44,
   "generations": 10
@@ -2266,8 +2329,154 @@
    "सोलापूर",
    "उगार"
   ],
+  "articles": null,
   "people": 255,
   "spouses": 125,
+  "generations": 9
+ },
+ {
+  "number": "60",
+  "number_mr": "६०",
+  "village_mr": "तळेखाजण, केळवडे",
+  "village_en": "Talekhajan, Kelavade",
+  "title_mr": "तळेखाजण, केळवडे",
+  "region": "तळेखाजण; वाई; केळवडे; पुणे; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 787–789",
+  "branches": [],
+  "kuldev": [
+   "विष्णु पंचायतन",
+   "मल्लिकार्जुन",
+   "वाडेश्वर",
+   "भैरोबा",
+   "ब्राह्मणदेव",
+   "कुर्डाई",
+   "खंडोबा"
+  ],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "तळेखाजण",
+   "केंजळगड",
+   "वाई",
+   "गंगापुरी",
+   "केळवडे",
+   "पिंदावण",
+   "पुणे",
+   "मुंबई",
+   "फोंडा (गोवा)"
+  ],
+  "articles": null,
+  "people": 47,
+  "spouses": 19,
+  "generations": 9
+ },
+ {
+  "number": "61",
+  "number_mr": "६१",
+  "village_mr": "तारळ, पुणे",
+  "village_en": "Taral, Pune",
+  "title_mr": "तारळ, पुणे",
+  "region": "तारळ; पुणे; डोंबिवली",
+  "source": "Gokhale Kulavruttant (1978), pages 790–793",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "तारळ",
+   "तळेखाजण",
+   "पुणे",
+   "बेळगाव",
+   "संगमनेर",
+   "साखरवाडी",
+   "डोंबिवली",
+   "मुंबई",
+   "गडूर",
+   "मिरज",
+   "ग्वाल्हेर"
+  ],
+  "articles": null,
+  "people": 30,
+  "spouses": 18,
+  "generations": 7
+ },
+ {
+  "number": "62",
+  "number_mr": "६२",
+  "village_mr": "तारळ, कुरुंदवाड",
+  "village_en": "Taral, Kurundwad",
+  "title_mr": "तारळ, कुरुंदवाड",
+  "region": "तारळ; कुरुंदवाड; सांगली; पुणे",
+  "source": "Gokhale Kulavruttant (1978), pages 794–797",
+  "branches": [],
+  "kuldev": [
+   "श्री गणपती (तारळे / मुटाट)"
+  ],
+  "kuldevi": [],
+  "places": [
+   "तारळ",
+   "कुरुंदवाड",
+   "कोल्हापूर",
+   "सांगली",
+   "पुणे",
+   "मुंबई",
+   "नागपूर",
+   "औरंगाबाद",
+   "दिल्ली",
+   "बाळापूर",
+   "ठाणे",
+   "नौपाडा"
+  ],
+  "articles": null,
+  "people": 57,
+  "spouses": 22,
+  "generations": 7
+ },
+ {
+  "number": "63",
+  "number_mr": "६३",
+  "village_mr": "तळेखाजण, जमखंडी",
+  "village_en": "Talekhajan, Jamkhandi",
+  "title_mr": "तळेखाजण, जमखंडी",
+  "region": "तळेखाजण; सांगलवाडी; तदलबागी; जमखंडी; मंगळवेढे; पंढरपूर; नागपूर; पुणे; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 798–816",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर",
+   "श्री ब्रह्मदेव"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी / अंबाबाई (कोल्हापूर)",
+   "श्री वृंदावन महालक्ष्मी"
+  ],
+  "places": [
+   "तळेखाजण",
+   "सांगलवाडी",
+   "तदलबागी",
+   "जमखंडी",
+   "मंगळवेढे",
+   "पंढरपूर",
+   "सावळगी",
+   "चिकोडी",
+   "पडसलगी",
+   "नागपूर",
+   "जबलपूर",
+   "इंदौर",
+   "पुणे",
+   "मुंबई",
+   "सांगली",
+   "बेळगाव",
+   "विजापूर",
+   "अलाहाबाद",
+   "हुबळी",
+   "न्यूयॉर्क",
+   "बंगलोर",
+   "नातेपुते",
+   "शिरगाव"
+  ],
+  "articles": null,
+  "people": 248,
+  "spouses": 129,
   "generations": 9
  }
 ]

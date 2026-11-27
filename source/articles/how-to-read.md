@@ -1,0 +1,9 @@
+# वंशावळी आणि व्यक्तिपरिचय : how to read this section
+
+- This section gives the vanshavalis (family trees) and notes on the people in them.
+- Each family (घराणे) is named after its village. The names mostly follow श्री आपटे's book; new names follow what the families wrote in the forms they returned.
+- As a rule the family's historical information comes first, then the vanshavali, then notes on the people in it.
+- A star before a name marks a person known to be living. In the notes this rule is applied to Gokhale husbands and wives and their sons and daughters, not to fathers-in-law or sons-in-law.
+- Generation numbers are given at the far left of each vanshavali. "द. आ." (दत्तक आले) marks a person adopted in, and "द. गे." (दत्तक गेले) one adopted out. In the notes the generation number is given before each man's name.
+- For a wife, her married name comes first, with her maiden name in brackets. For a married daughter, her maiden name comes first, then her married name.
+- Dates of birth are given where available; otherwise the age is as it would be in 1974–75.

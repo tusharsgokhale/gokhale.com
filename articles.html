@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>लेख · Articles · गोखले वंशावळी</title>
+<meta name="description" content="Articles from the Gokhale Kulavruttant: the Gokhale name, how to read the family trees, and the histories of the families.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Same palette and type as index.html: a reading room beside the register. */
+:root{color-scheme:light dark;--bg:light-dark(#f6faff,#0c1622);--paper:light-dark(#fff,#132131);--ink:light-dark(#14213d,#e6eef8);--mute:light-dark(#5a6b80,#9fb2c8);
+--green:light-dark(#1769aa,#6cb8ff);--line:light-dark(#c9d8ea,#33506e);--gold:light-dark(#d08a00,#f5c451);--band:light-dark(#1769aa,#0f3d66);--soft:light-dark(#eaf3fc,#1a2c40)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Mukta,system-ui,sans-serif;overflow-x:clip}
+.mr{font-family:"Tiro Devanagari Marathi",Mukta,serif}
+header{background:var(--band);color:#f4f9ff;padding:22px max(5vw,16px)}
+header .in{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+header a{color:#fff;text-decoration:none}
+.brand{font:400 30px/1.1 "Tiro Devanagari Marathi",serif}
+nav.top a{margin-left:18px;color:#d6e8fa;font-weight:600}nav.top a[aria-current]{color:#fff;border-bottom:2px solid var(--gold)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:24px max(5vw,16px) 60px;display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:start}
+.sidecol{position:sticky;top:12px}
+aside{max-height:calc(100vh - 24px);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 0}
+aside h2{margin:0 16px 8px;font:600 13px Mukta,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+aside a{display:block;padding:8px 16px;color:inherit;text-decoration:none;line-height:1.35;border-left:3px solid transparent}
+aside a:hover{background:var(--soft)}
+aside a.on{border-left-color:var(--gold);background:var(--soft)}
+aside .t{font:400 19px "Tiro Devanagari Marathi",serif;color:var(--green)}
+aside .e{display:block;font-size:14px;color:var(--mute)}
+aside ol{list-style:none;margin:2px 0 8px;padding:0}
+aside ol a{font-size:14px;padding:5px 16px 5px 30px;color:var(--mute)}
+aside ol a.on{color:var(--ink);border-left-color:var(--green);background:transparent}
+article{max-width:760px}
+article h1{font:400 clamp(30px,4.5vw,44px)/1.15 "Tiro Devanagari Marathi",serif;color:var(--green);margin:0 0 6px;text-wrap:balance}
+article h2{font:400 26px/1.25 "Tiro Devanagari Marathi",serif;color:var(--green);margin:44px 0 10px;scroll-margin-top:16px;text-wrap:balance}
+article h3{font-size:19px;margin:28px 0 8px}
+article p{margin:0 0 14px}
+.meta{color:var(--mute);font-size:15px;margin-bottom:22px}
+.meta a{color:var(--green)}
+figure{margin:22px 0;max-width:360px}
+figure img{width:100%;border-radius:8px;filter:sepia(.15);display:block}
+figcaption{font-size:15px;color:var(--mute);margin-top:6px}
+blockquote{margin:16px 0;padding:10px 18px;border-left:4px solid var(--gold);background:var(--soft);border-radius:0 8px 8px 0}
+.tw{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;font-size:16px;width:100%}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:600}
+td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.pn{display:flex;gap:12px;justify-content:space-between;margin-top:44px;flex-wrap:wrap}
+.pn a{flex:1 1 240px;display:block;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:inherit;text-decoration:none}
+.pn a:hover{border-color:var(--green)}.pn small{color:var(--mute);display:block}
+.pn .nx{text-align:right}
+.home .card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px;color:inherit;text-decoration:none}
+.home .card:hover{border-color:var(--green)}
+.home .card h3{margin:0;font:400 24px "Tiro Devanagari Marathi",serif;color:var(--green)}
+.home .card p{margin:4px 0 0;color:var(--mute);font-size:16px}
+.menu{display:none}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}.sidecol{position:static}aside{max-height:none;display:none}aside.open{display:block}
+.menu{display:inline-block;font:600 15px Mukta,sans-serif;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);margin-bottom:12px}}
+</style>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="index.html">गोखले वंशावळी</a>
+<nav class="top" aria-label="Site"><a href="index.html">घराणी · Family trees</a><a href="articles.html" aria-current="page">लेख · Articles</a></nav></div></header>
+<div class="wrap">
+  <div class="sidecol"><button class="menu" id="menu" aria-expanded="false" aria-controls="side">☰ Articles and sections</button>
+  <aside id="side" aria-label="Articles"><h2>Articles</h2><div id="list"></div></aside></div>
+  <article id="art" aria-live="polite"><p>Loading…</p></article>
+</div>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MRN=n=>String(n).replace(/\d/g,d=>'०१२३४५६७८९'[d]);
+let IDX=[],cur=null;const cache={};
+const list=document.getElementById('list'),art=document.getElementById('art'),side=document.getElementById('side'),menu=document.getElementById('menu');
+menu.onclick=()=>{const o=side.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
+function nav(){
+  list.innerHTML=`<a href="#" class="${cur?'':'on'}"><span class="t">सर्व लेख</span><span class="e">All articles</span></a>`+IDX.map(a=>`<a href="#${esc(a.slug)}" class="${cur===a.slug?'on':''}"><span class="t">${esc(a.title_mr)}</span><span class="e">${esc(a.title_en)}</span></a>${cur===a.slug&&a.toc?.length?`<ol>${a.toc.map(t=>`<li><a href="#${esc(a.slug)}/${esc(t.id)}" data-sec="${esc(t.id)}">${esc(t.title)}</a></li>`).join('')}</ol>`:''}`).join('');
+}
+function home(){
+  cur=null;nav();document.title='लेख · Articles · गोखले वंशावळी';
+  art.className='home';
+  art.innerHTML=`<h1>लेख</h1><p class="meta">Articles from the <i>Gokhale Kulavruttant</i> (1978), translated into English with names kept in Marathi. Each family's history is also linked from its tree.</p>`+
+    IDX.map(a=>`<a class="card" href="#${esc(a.slug)}"><h3>${esc(a.title_mr)}</h3><p><b>${esc(a.title_en)}</b></p><p>${esc(a.summary||'')}</p><p>${a.toc?.length?a.toc.length+' sections · ':''}about ${Math.max(1,Math.round(a.words/230))} min read</p></a>`).join('');
+}
+async function show(slug,sec){
+  const i=IDX.findIndex(a=>a.slug===slug);if(i<0){home();return}
+  const a=IDX[i];
+  if(cur!==slug){
+    cur=slug;art.className='';
+    if(!cache[slug])cache[slug]=await fetch(`data/articles/${slug}.html`).then(r=>{if(!r.ok)throw 0;return r.text()}).catch(()=>'<p>Could not load this article.</p>');
+    const pv=IDX[i-1],nx=IDX[i+1];
+    art.innerHTML=cache[slug].replace(/<\/h1>/,`</h1><p class="meta">${esc(a.title_en)} · ${esc(a.source||'')}${a.family?` · <a href="tree.html#${encodeURIComponent(a.family)}">Open the family tree of घराणे ${MRN(a.family)} →</a>`:''}</p>`)+
+      `<nav class="pn" aria-label="More articles">${pv?`<a href="#${esc(pv.slug)}"><small>← Previous</small><span class="mr">${esc(pv.title_mr)}</span></a>`:'<span></span>'}${nx?`<a class="nx" href="#${esc(nx.slug)}"><small>Next →</small><span class="mr">${esc(nx.title_mr)}</span></a>`:''}</nav>`;
+    document.title=`${a.title_mr} · ${a.title_en} · गोखले वंशावळी`;
+    nav();
+  }
+  side.classList.remove('open');menu.setAttribute('aria-expanded','false');
+  const el=sec&&document.getElementById(sec);
+  el?el.scrollIntoView():scrollTo(0,0);
+  mark(sec);
+}
+function mark(id){list.querySelectorAll('[data-sec]').forEach(x=>x.classList.toggle('on',x.dataset.sec===id))}
+let tick=0;addEventListener('scroll',()=>{if(!cur||tick)return;tick=requestAnimationFrame(()=>{tick=0;let on=null;art.querySelectorAll('h2[id]').forEach(h=>{if(h.getBoundingClientRect().top<120)on=h.id});mark(on)})},{passive:true});
+function route(){const h=decodeURIComponent(location.hash.slice(1));if(!h){home();scrollTo(0,0);return}const [s,sec]=h.split('/');show(s,sec)}
+addEventListener('hashchange',route);
+fetch('data/articles/index.json').then(r=>r.json()).then(d=>{IDX=d;route()}).catch(()=>{art.textContent='Could not load the list of articles.'});
+}
+</script>
+</body>
+</html>

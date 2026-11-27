@@ -96,7 +96,7 @@ ul.tidy{padding-left:18px;margin:6px 0}ul.tidy li{margin:3px 0}
 <header>
   <h1><a href="index.html" title="All families">गोखले वंशावळ</a> · <span id="gtitle"></span></h1>
   <p id="stats"></p>
-  <a class="back" href="index.html">← सर्व घराणी (all families)</a>
+  <a class="back" href="index.html">← सर्व घराणी (all families)</a> <a class="back" style="margin-left:0" href="articles.html">लेख (articles)</a>
 </header>
 <div class="bar">
   <div class="srch"><input id="q" type="search" placeholder="Search a name, in Marathi or English" autocomplete="off" aria-label="Search names"><div id="results" role="listbox"></div></div>
@@ -224,6 +224,7 @@ function about(){
   const M=DATA.meta,all=Object.values(P).filter(p=>(p.gender==='M'||p.gender==='F')&&isMember(p)),liv=all.filter(p=>p.living).length,unc=all.filter(p=>p.uncertain?.length);
   panel.innerHTML=`<button class="close" data-close>Close</button><h2>${esc(M.title_mr||M.village_mr)}</h2><p class="sub">Gokhale family no. ${esc(M.number)} (${esc(M.village_en)}) · ${esc(M.source)}</p>
   ${(M.intro||[]).map(t=>`<p>${esc(t)}</p>`).join('')}
+  ${(M.articles||[]).map(a=>`<p><a href="articles.html#${encodeURIComponent(a.slug)}" style="color:var(--green);font-weight:600">Read: ${esc(a.title)} →</a></p>`).join('')}
   <h3>How to read the tree</h3><ul class="tidy"><li>The tree reads top to bottom, one row per generation. Tap a name to see everything recorded about that person.</li><li>Tap a dot to fold or unfold that branch. Gold dots are folded.</li><li><span style="color:var(--vio)">⚭ Violet names</span> are wives, husbands and in-laws. Tap one to see their own family.</li><li><b>Show ancestors</b> on any person draws their family bottom-up: parents, grandparents, and the mother's side where the book names it.</li><li><span style="color:var(--gold)">★</span> ${esc(M.legend?.living||'living when the data was collected')}.</li><li><span style="color:var(--rose)">Coral names</span> are daughters.</li><li><span style="color:var(--gold)">?</span> marks a reading worth checking.</li>${M.privacy?`<li>${esc(M.privacy)}</li>`:''}</ul>
   <h3>In numbers</h3><dl><dt>Family members</dt><dd>${all.length} (${all.filter(p=>p.gender==='M').length} sons, ${all.filter(p=>p.gender==='F').length} daughters)</dd><dt>Spouses</dt><dd>${Object.values(P).filter(p=>p.kind==='spouse'||p.kind==='husband').length}</dd><dt>Marked ★</dt><dd>${liv}</dd><dt>Generations</dt><dd>${d3.max(all,p=>p.gen)}</dd></dl>
   ${unc.length?`<h3>Readings to check</h3>${unc.map(p=>`<div class="warn">${pl(p.id)} ${esc(p.uncertain.join(' '))}</div>`).join('')}`:''}`;

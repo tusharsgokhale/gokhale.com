@@ -84,6 +84,12 @@
     "label_mr": "वंशावळ ७",
     "label_en": "हरबाजी → कृष्णाजी"
    }
+  ],
+  "articles": [
+   {
+    "slug": "g1-history",
+    "title": "घराणे १ चा इतिहास · History of the Raste family (book pp. 1–29)"
+   }
   ]
  },
  "people": [
@@ -621,6 +627,12 @@
    ],
    "notes": [
     "The Company government continued his सरंजाम."
+   ],
+   "photos": [
+    {
+     "src": "photos/g1-umabai.jpg",
+     "caption": "कै. श्री. उमाबाईसाहेब रास्ते (wife of खंडेराव गंगाधर; book p. 6)"
+    }
    ]
   },
   {
@@ -666,7 +678,17 @@
      "died": "1910"
     }
    ],
-   "bio_parent": "g1-madhavrao13"
+   "bio_parent": "g1-madhavrao13",
+   "photos": [
+    {
+     "src": "photos/g1-anandrao-khanderao.jpg",
+     "caption": "कै. श्रीमंत सरदार आनंदराव खंडेराव तथा बाळासाहेब रास्ते, पुणे (book p. 11)"
+    },
+    {
+     "src": "photos/g1-laxmibai.jpg",
+     "caption": "कै. श्री. सौ. लक्ष्मीबाईसाहेब रास्ते (book p. 13)"
+    }
+   ]
   },
   {
    "id": "g1-madhavrao-x",
@@ -688,12 +710,23 @@
      "alias_mr": "सखूताई",
      "parent_or_maiden": "father श्रीमंत त्र्यंबकराव आबासाहेब पटवर्धन, कुरुंदवाड",
      "living": true,
-     "note": "Born 5-10-1900. Active in social work; her autobiographical sketch \"माझ्या शब्दात मी\" appears earlier in the book (photo p. 27)."
+     "note": "Born 5-10-1900. Active in social work; her autobiographical sketch \"माझ्या शब्दात मी\" appears earlier in the book (photo p. 27). Her own account, \"माझ्या शब्दात मी\" (रुद्रवाणी, 15 Dec 1970), is in the family history article."
     }
    ],
    "notes": [
     "Gave much help to public causes. Held the मुखत्यारी of जमखंडी संस्थान and amicably settled the inheritance dispute of कुरुंदवाड संस्थान. Gave large help to the आगरकर girls' school. Connected with many princely states; sought counsel of saints. Religious-minded.",
-    "His own account of himself appears earlier in the book (photo p. 23)."
+    "His own account of himself appears earlier in the book (photo p. 23).",
+    "Born 16-2-1896 at पुणे; died 24-4-1974 (photo caption, book p. 23). Encouraged and funded श्री गो. वि. आपटे's history of the Gokhale-Raste family; his reminiscences (आत्मकथन) are in the family history article."
+   ],
+   "photos": [
+    {
+     "src": "photos/g1-madhavrao-raosaheb.jpg",
+     "caption": "श्रीमंत सरदार माधवराव तथा रावसाहेब रास्ते (जन्म 16-2-1896, मृत्यू 24-4-1974; book p. 23)"
+    },
+    {
+     "src": "photos/g1-girijabai.jpg",
+     "caption": "श्री. गिरजाबाई रास्ते (जन्म 5 ऑक्टोबर 1900, कुरुंदवाड; book p. 27)"
+    }
    ]
   },
   {
@@ -3128,7 +3161,13 @@
    "living": false,
    "husband": "श्रीमंत परशुरामभाऊ पटवर्धन, संस्थान जमखंडी",
    "page": "40",
-   "source": "text"
+   "source": "text",
+   "photos": [
+    {
+     "src": "photos/g1-ramabai-patwardhan.jpg",
+     "caption": "कै. श्री. सौ. रमाबाईसाहेब पटवर्धन, जमखंडी (गंगूताई; book p. 17)"
+    }
+   ]
   },
   {
    "id": "g1-madhavrao-x-d1",

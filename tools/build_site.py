@@ -234,7 +234,7 @@ def main():
         if (src / "photos").is_dir():
             shutil.copytree(src / "photos", dst / "photos")
         members = [p for p in people if p["gender"] in ("M", "F") and "kind" not in p]
-        index.append({k: meta.get(k) for k in ("number", "number_mr", "village_mr", "village_en", "title_mr", "region", "source", "branches", "kuldev", "kuldevi", "places")}
+        index.append({k: meta.get(k) for k in ("number", "number_mr", "village_mr", "village_en", "title_mr", "region", "source", "branches", "kuldev", "kuldevi", "places", "articles")}
                      | {"people": len(members), "spouses": sum(1 for p in people if p.get("kind") in ("spouse", "husband")),
                         "generations": max(p.get("gen", 0) for p in members)})
         for p in people:
@@ -244,6 +244,8 @@ def main():
                            p.get("alias_mr", ""), p.get("gen", ""), 1 if p.get("living") else 0, p["gender"], p.get("kind", "")])
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    import build_articles
+    build_articles.main()
     print(f"{a.mode} build: {len(index)} घराणी, {sum(g['people'] for g in index)} family members, {len(search)} searchable names -> {out}")
 
 
