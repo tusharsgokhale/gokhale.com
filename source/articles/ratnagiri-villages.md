@@ -24,7 +24,7 @@
 | दळे | रत्नागिरी | [111](tree.html#111) |
 | दाभोली | सिंधुदुर्ग | [25](tree.html#25) |
 | देवाचे गोठणे * | रत्नागिरी | [80](tree.html#80), [89](tree.html#89) |
-| धाऊलवल्ली * | रत्नागिरी | [40](tree.html#40), [47](tree.html#47), [64](tree.html#64), [81](tree.html#81), [109](tree.html#109), [114](tree.html#114), [142](tree.html#142), [144](tree.html#144), [146](tree.html#146), [150](tree.html#150), [151](tree.html#151), [152](tree.html#152), [153](tree.html#153) |
+| धाऊलवल्ली | रत्नागिरी | [40](tree.html#40), [47](tree.html#47), [64](tree.html#64), [81](tree.html#81), [109](tree.html#109), [114](tree.html#114), [142](tree.html#142), [144](tree.html#144), [146](tree.html#146), [150](tree.html#150), [151](tree.html#151), [152](tree.html#152), [153](tree.html#153) |
 | नाधवडे | सिंधुदुर्ग | [154](tree.html#154) |
 | नेवरे | रत्नागिरी | [28](tree.html#28), [29](tree.html#29) |
 | पडेल | सिंधुदुर्ग | [103](tree.html#103) |

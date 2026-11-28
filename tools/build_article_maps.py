@@ -100,6 +100,20 @@ class Labels:
                 continue
             self.boxes.append(b)
             return f'<text x="{x + dx:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}" font-size="{size}"{" font-weight=\"700\"" if bold else ""}>{esc(text)}</text>'
+        if not bold:
+            return ""
+        # crowded spot: put an important label further out with a leader line
+        for dx, dy, anchor in ((-r - 45, -10, "end"), (-r - 45, 22, "end"), (-r - 70, 6, "end"), (r + 45, -14, "start"), (r + 45, 26, "start"), (0, -r - 34, "middle"), (0, r + 40, "middle")):
+            x0 = x + dx - (tw if anchor == "end" else tw / 2 if anchor == "middle" else 0)
+            b = (x0, y + dy - size, x0 + tw, y + dy - size + th)
+            if b[0] < 2 or b[2] > self.w - 2 or b[1] < 2 or b[3] > self.h - 2:
+                continue
+            if any(not (b[2] < o[0] or b[0] > o[2] or b[3] < o[1] or b[1] > o[3]) for o in self.boxes):
+                continue
+            self.boxes.append(b)
+            lx, ly = x + dx, y + dy - size * .35
+            return (f'<path d="M{x:.1f},{y:.1f}L{lx:.1f},{ly:.1f}" stroke="{INK}" stroke-width=".8" fill="none"/>'
+                    f'<text x="{x + dx + (-2 if anchor == "end" else 2 if anchor == "start" else 0):.1f}" y="{y + dy:.1f}" text-anchor="{anchor}" font-size="{size}" font-weight="700">{esc(text)}</text>')
         return ""
 
     def block(self, x, y, r):
