@@ -6,7 +6,7 @@
   "village_en": "Velneshwar",
   "title_mr": "वेळणेश्वर : गोखले-रास्ते",
   "region": "गुहागर, रत्नागिरी; वाई, पुणे, जमखंडी",
-  "source": "Gokhale Kulavruttant (1978), pages 30–57",
+  "source": "Gokhale Kulavruttanta (1978), pages 30–57",
   "branches": [
    "वंशावळ १–३ (मुख्य शाखा)",
    "वंशावळ ४–७ (हरबाजी नाईक शाखा)"
@@ -54,7 +54,7 @@
   "village_en": "Tamhanmala",
   "title_mr": "ताम्हनमळा : चौगुले-गोखले",
   "region": "चिपळूण, रत्नागिरी; वेळणेश्वर (गुहागर)",
-  "source": "Gokhale Kulavruttant (1978), pages 58–112",
+  "source": "Gokhale Kulavruttanta (1978), pages 58–112",
   "branches": [
    "शाखा १: गणेश बाळाजी (वंशावळ १–४)",
    "शाखा २: गोविंद बाळाजी (वंशावळ ५–८)",
@@ -101,7 +101,7 @@
   "village_en": "Kandal",
   "title_mr": "कांदळ",
   "region": "मालवण, रत्नागिरी; महागाव (सातारा), चिंचवड, पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 115–122 (the tree diagram on pp. 113–114 is missing from the scan; tree rebuilt from the text)",
+  "source": "Gokhale Kulavruttanta (1978), pages 115–122 (the tree diagram on pp. 113–114 is missing from the scan; tree rebuilt from the text)",
   "branches": [
    "वंशावळ १: लक्ष्मण बाळंभट (महागाव, सातारा)",
    "वंशावळ २: रामचंद्र बाळंभट (चिंचवड, पुणे)",
@@ -136,7 +136,7 @@
   "village_en": "Pune",
   "title_mr": "पुणे : नळवाले गोखले",
   "region": "पुणे (शेवडे बोळ); मूळ गाव वेळणेश्वर",
-  "source": "Gokhale Kulavruttant (1978), pages 123–128",
+  "source": "Gokhale Kulavruttanta (1978), pages 123–128",
   "branches": [
    "शाखा १: गोविंद यशवंत (वंशावळ १)",
    "शाखा २: लक्ष्मण यशवंत (वंशावळ २)"
@@ -169,7 +169,7 @@
   "village_en": "Pune",
   "title_mr": "पुणे : गुलकंदवाले गोखले",
   "region": "पुणे, भोर; मूळ गाव वेळणेश्वर",
-  "source": "Gokhale Kulavruttant (1978), pages 129–133",
+  "source": "Gokhale Kulavruttanta (1978), pages 129–133",
   "branches": [
    "गोपाळ विनायक → गणेश → विनायक गणेश"
   ],
@@ -199,7 +199,7 @@
   "village_en": "Vengurle",
   "title_mr": "वेंगुर्ले",
   "region": "वेंगुर्ले, रत्नागिरी (now सिंधुदुर्ग)",
-  "source": "Gokhale Kulavruttant (1978), pages 134–136",
+  "source": "Gokhale Kulavruttanta (1978), pages 134–136",
   "branches": [
    "दामोदर (असोली) → वेंगुर्ले",
    "महादाजी मोरेश्वर (separate line)"
@@ -227,7 +227,7 @@
   "village_en": "Aundh-Pune",
   "title_mr": "औंध-पुणे",
   "region": "पुणे and औंध (सातारा)",
-  "source": "Gokhale Kulavruttant (1978), pages 137–151",
+  "source": "Gokhale Kulavruttanta (1978), pages 137–151",
   "branches": [
    "गंगाधर विश्वनाथ (पुणे, औंध, सातारा)",
    "नारायण (बल्लाळ) विश्वनाथ → गणेशशास्त्री (औंध)",
@@ -266,7 +266,7 @@
   "village_en": "Amber-Sangole",
   "title_mr": "अंबेर-सांगोले",
   "region": "सांगोले (सोलापूर); वाई",
-  "source": "Gokhale Kulavruttant (1978), pages 152–162",
+  "source": "Gokhale Kulavruttanta (1978), pages 152–162",
   "branches": [
    "शाखा 1: भास्कर रामचंद्र (सांगोले)",
    "शाखा 2: कृष्ण रामचंद्र (वाई)"
@@ -303,7 +303,7 @@
   "village_en": "Nadhawade-Pune",
   "title_mr": "नाधवडे-पुणे",
   "region": "नाधवडे (बावडा); पुणे, धारवाड, खानदेश",
-  "source": "Gokhale Kulavruttant (1978), pages 163–173",
+  "source": "Gokhale Kulavruttanta (1978), pages 163–173",
   "branches": [
    "शाखा 1: रघुनाथ बाजी",
    "शाखा 2: दिनकर बाजी",
@@ -343,7 +343,7 @@
   "village_en": "Kalyan-Pune",
   "title_mr": "कल्याण-पुणे",
   "region": "कल्याण (ठाणे); पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 174–175",
+  "source": "Gokhale Kulavruttanta (1978), pages 174–175",
   "branches": [
    "परशुराम → विद्याधर → दामोदर"
   ],
@@ -368,7 +368,7 @@
   "village_en": "Kalyan-Pune",
   "title_mr": "कल्याण, पुणे",
   "region": "कल्याण (ठाणे); पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 174 (chart) and 176",
+  "source": "Gokhale Kulavruttanta (1978), pages 174 (chart) and 176",
   "branches": [
    "वासुदेव → कृष्ण → दत्तात्रय / नारायण / रामचंद्र"
   ],
@@ -397,7 +397,7 @@
   "village_en": "Palshet-Kalyan",
   "title_mr": "पालशेत-कल्याण",
   "region": "पालशेत (ता. गुहागर); कल्याण; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 177–182",
+  "source": "Gokhale Kulavruttanta (1978), pages 177–182",
   "branches": [
    "नारायण → रघुनाथ → गंगाधर → प्रभाकर → काशीनाथ",
    "रघुनाथ → महादेव; प्रभाकर → महादेव"
@@ -432,7 +432,7 @@
   "village_en": "Kalyan-Kagwad",
   "title_mr": "कल्याण, कागवाड",
   "region": "कल्याण; कागवाड (बेळगाव); मिरज; पुणे; कोल्हापूर",
-  "source": "Gokhale Kulavruttant (1978), pages 183–190",
+  "source": "Gokhale Kulavruttanta (1978), pages 183–190",
   "branches": [
    "बाबदेवभट → बहिरव → वामन → अनंत / विश्वनाथ / दाजी / रामचंद्र"
   ],
@@ -459,7 +459,7 @@
   "village_en": "Kelye-Majgaon",
   "title_mr": "केळ्ये-माजगाव",
   "region": "केळ्ये-माजगाव (रत्नागिरी); अंबरनाथ; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 191–193",
+  "source": "Gokhale Kulavruttanta (1978), pages 191–193",
   "branches": [
    "गोविंद → बल्लाळ → भिकाजी / हरि / गोविंद"
   ],
@@ -490,7 +490,7 @@
   "village_en": "Dongar-Juvathi",
   "title_mr": "डोंगर-जुवाठी",
   "region": "जुवाठी (ता. राजापूर, रत्नागिरी); मुंबई; ठाणे; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 194–201",
+  "source": "Gokhale Kulavruttanta (1978), pages 194–201",
   "branches": [
    "महादेव → नारायण → हरभट → धुंडिराज → हरि / महादेव"
   ],
@@ -526,7 +526,7 @@
   "village_en": "Miraj-Shirhatti",
   "title_mr": "मिरज-शिरहट्टी",
   "region": "मिरज; सांगली; शहापूर (बेळगाव); शिरहट्टी; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 202–208",
+  "source": "Gokhale Kulavruttanta (1978), pages 202–208",
   "branches": [
    "सदोबा → बल्लाळ → रामभाऊ / गणेश / गोविंद"
   ],
@@ -564,7 +564,7 @@
   "village_en": "Manche-Mutat",
   "title_mr": "मणचे-मुटाट",
   "region": "मुटाट, विजयदुर्ग, देवगड, राजापूर (रत्नागिरी); मुंबई; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 209–220",
+  "source": "Gokhale Kulavruttanta (1978), pages 209–220",
   "branches": [
    "गोविंद → कृष्णंभट → केशव → गोविंद / हरभट",
    "गोविंद → नारो / राघो",
@@ -604,7 +604,7 @@
   "village_en": "Kelye-Majgaon, Junnar",
   "title_mr": "केळ्ये-माजगाव, जुन्नर",
   "region": "केळ्ये-माजगाव (रत्नागिरी); जुन्नर; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 221–222",
+  "source": "Gokhale Kulavruttanta (1978), pages 221–222",
   "branches": [
    "बाबदेव → दिनकर → बळवंत (adopted) → दत्तात्रेय"
   ],
@@ -633,7 +633,7 @@
   "village_en": "Someshwar",
   "title_mr": "सोमेश्वर",
   "region": "सोमेश्वर (रत्नागिरी); सातारा; गराडे; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 223–328",
+  "source": "Gokhale Kulavruttanta (1978), pages 223–328",
   "branches": [
    "शाखा १: महादेव विश्वनाथ (वंशावळ १–८)",
    "शाखा २: केशव विश्वनाथ (वंशावळ ९–२३)"
@@ -673,7 +673,7 @@
   "village_en": "Someshwar-Pawas",
   "title_mr": "सोमेश्वर : पावस",
   "region": "सोमेश्वर, पावस (रत्नागिरी); दिल्ली; ग्वाल्हेर",
-  "source": "Gokhale Kulavruttant (1978), pages 329–331",
+  "source": "Gokhale Kulavruttanta (1978), pages 329–331",
   "branches": [
    "कृष्णंभट गोविंद (दिल्ली)",
    "विष्णु गोविंद (ग्वाल्हेर)"
@@ -705,7 +705,7 @@
   "village_en": "Mohopada",
   "title_mr": "मोहोपाडा",
   "region": "मोहोपाडा (कर्जत, कुलाबा); ठाणे; कल्याण",
-  "source": "Gokhale Kulavruttant (1978), pages 332–334",
+  "source": "Gokhale Kulavruttanta (1978), pages 332–334",
   "branches": [
    "सदाशिव केशव (ठाणे)",
    "विनायक केशव (कल्याण)"
@@ -735,7 +735,7 @@
   "village_en": "Borwadi",
   "title_mr": "बोरवाडी",
   "region": "बोरवाडी (माणगाव, कुलाबा); मुंबई; रोहे; पेण",
-  "source": "Gokhale Kulavruttant (1978), pages 335–337",
+  "source": "Gokhale Kulavruttanta (1978), pages 335–337",
   "branches": [
    "अनंत लक्ष्मण (मुंबई)",
    "महादेव लक्ष्मण (रोहे, कुडली, दादर)",
@@ -768,7 +768,7 @@
   "village_en": "Dahivali",
   "title_mr": "दहिवली",
   "region": "दहिवली; मुरबाड (ठाणे); पुणे; डोंबिवली",
-  "source": "Gokhale Kulavruttant (1978), pages 338–340",
+  "source": "Gokhale Kulavruttanta (1978), pages 338–340",
   "branches": [
    "नारायण महादेव (डोंबिवली, विक्रोळी)",
    "रामकृष्ण, रघुनाथ, वासुदेव, मधुसूदन, पुरुषोत्तम महादेव (पुणे)"
@@ -801,7 +801,7 @@
   "village_en": "Oni Shendhe",
   "title_mr": "ओणी शेंढे (१, २, ३)",
   "region": "ओणी (राजापूर); पुणे; मुंबई; बडोदे (Gujarat)",
-  "source": "Gokhale Kulavruttant (1978), pages 341–346",
+  "source": "Gokhale Kulavruttanta (1978), pages 341–346",
   "branches": [
    "गोपाळ यशवंत (पुणे, मुंबई)",
    "नारायण यशवंत (बडोदे, सेवालिया)",
@@ -841,7 +841,7 @@
   "village_en": "Dabholi",
   "title_mr": "दाभोली",
   "region": "दाभोली and वेतोरे (वेंगुर्ले, रत्नागिरी); मुंबई; डहाणू",
-  "source": "Gokhale Kulavruttant (1978), pages 347–363",
+  "source": "Gokhale Kulavruttanta (1978), pages 347–363",
   "branches": [
    "शाखा 1: अनंत महादेव (वंशावळ 1–4)",
    "शाखा 2: त्र्यंबक महादेव (वंशावळ 5–6)",
@@ -888,7 +888,7 @@
   "village_en": "Dongar, Golap",
   "title_mr": "डोंगर, गोळप",
   "region": "डोंगर (राजापूर), गोळप and पावस (रत्नागिरी); जमखिंडी; बेळगाव; पुणे; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 364–389",
+  "source": "Gokhale Kulavruttanta (1978), pages 364–389",
   "branches": [
    "शाखा 1: महादेव बाळंभट (वंशावळ 1–4)",
    "शाखा 2: सदाशिव बाळंभट (वंशावळ 5–6)"
@@ -937,7 +937,7 @@
   "village_en": "Adivare",
   "title_mr": "आडिवरे (१, २)",
   "region": "आडिवरे (राजापूर, रत्नागिरी); लिंब (सातारा); विदर्भ; पुणे; मुंबई; ठाणे; कानपूर; जमखंडी",
-  "source": "Gokhale Kulavruttant (1978), pages 390–431 (आडिवरे 1 to 8)",
+  "source": "Gokhale Kulavruttanta (1978), pages 390–431 (आडिवरे 1 to 8)",
   "branches": [
    "आडिवरे (1), शाखा 1: नारायण गणेश (वंशावळ 1–3)",
    "आडिवरे (1), शाखा 2: रघुनाथ गणेश (वंशावळ 4–6)",
@@ -1016,7 +1016,7 @@
   "village_en": "Nevare",
   "title_mr": "नेवरे",
   "region": "नेवरे (रत्नागिरी); पुणे; वाई and पाचवड (सातारा); नागपूर; नाशिक; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 432–446",
+  "source": "Gokhale Kulavruttanta (1978), pages 432–446",
   "branches": [
    "शाखा 1: नारोपंत गणपती (वंशावळ 1–3)",
    "शाखा 2: गोविंद गणपती (वंशावळ 4–5)"
@@ -1062,7 +1062,7 @@
   "village_en": "Birwadi (Mahad)",
   "title_mr": "बिरवाडी–महाड",
   "region": "नेवरे; बिरवाडी (महाड, कुलाबा); पुणे; मुंबई; ठाणे; नागपूर",
-  "source": "Gokhale Kulavruttant (1978), pages 447–451",
+  "source": "Gokhale Kulavruttanta (1978), pages 447–451",
   "branches": [
    "शाखा 1: मोरेश्वर रघुनाथ (वंशावळ 1)",
    "शाखा 2: पांडुरंग रघुनाथ (वंशावळ 2)"
@@ -1099,7 +1099,7 @@
   "village_en": "Golap",
   "title_mr": "गोळप; गोळप-पावस (१, २)",
   "region": "गोळप and पावस (रत्नागिरी); पडुंब्रे (सातारा); विजापूर; पुणे; मुंबई; नागपूर; उज्जैन",
-  "source": "Gokhale Kulavruttant (1978), pages 452–463",
+  "source": "Gokhale Kulavruttanta (1978), pages 452–463",
   "branches": [
    "गोळप: धुंडिराज नरसिंह (वंशावळ 1)",
    "गोळप: अनंत नरसिंह (वंशावळ 1–3)",
@@ -1150,7 +1150,7 @@
   "village_en": "Golap-Pen",
   "title_mr": "गोळप-पेण",
   "region": "गोळप and पावस (रत्नागिरी); पेण (कुलाबा); मुंबई; अहमदनगर; सातारा; डोंबिवली; ठाणे",
-  "source": "Gokhale Kulavruttant (1978), pages 464–469",
+  "source": "Gokhale Kulavruttanta (1978), pages 464–469",
   "branches": [
    "वंशावळ 1: बल्लाळ and विष्णु सदाशिव",
    "वंशावळ 2: रामचंद्र and वामन सदाशिव"
@@ -1194,7 +1194,7 @@
   "village_en": "Velandul-Panvel",
   "title_mr": "वेळदूळ-पनवेल",
   "region": "वेळंदूळ (गुहागर); पनवेल (कुलाबा); मुंबई; नाशिक",
-  "source": "Gokhale Kulavruttant (1978), pages 470–471",
+  "source": "Gokhale Kulavruttanta (1978), pages 470–471",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -1220,7 +1220,7 @@
   "village_en": "Palkar-Gokhale",
   "title_mr": "पालकर-गोखले : गोळप, इचलकरंजी, तळेखाजण, पावस",
   "region": "गोळप, पावस, रत्नागिरी; पोंबुर्ले; इचलकरंजी, कोल्हापूर, सांगली; तळेखाजण; पुणे; मुंबई; नागपूर; अमरावती; नाशिक; भुसावळ",
-  "source": "Gokhale Kulavruttant (1978), pages 472–483",
+  "source": "Gokhale Kulavruttanta (1978), pages 472–483",
   "branches": [
    "गोळप (वंशावळ 1)",
    "इचलकरंजी : बाळंभट, महादेव, नारायण कृष्ण (वंशावळ 2)",
@@ -1275,7 +1275,7 @@
   "village_en": "Kole",
   "title_mr": "कोळें (१, २)",
   "region": "कोळें (Konkan); शिरोळ, ओगलेवाडी, कराड; पुणे; मुंबई; सांगली; गोवा",
-  "source": "Gokhale Kulavruttant (1978), pages 484–491",
+  "source": "Gokhale Kulavruttanta (1978), pages 484–491",
   "branches": [
    "कोळें (1) (वंशावळ 1)",
    "कोळें (2), शिरोळ (वंशावळ 2)"
@@ -1320,7 +1320,7 @@
   "village_en": "Mavalange-Hubli",
   "title_mr": "मावळंगे [कोळंबे] – हुबळी",
   "region": "मावळंगे (कोळंबे); गुर्लहोसूर; हुबळी, धारवाड; विजापूर; बेळगाव; पुणे; मुंबई; America",
-  "source": "Gokhale Kulavruttant (1978), pages 492–494",
+  "source": "Gokhale Kulavruttanta (1978), pages 492–494",
   "branches": [
    "त्र्यंबक सदाशिव (हुबळी, पुणे)",
    "व्यंकटेश सदाशिव (विजापूर, मुंबई)"
@@ -1355,7 +1355,7 @@
   "village_en": "Pawas-Tasgaon",
   "title_mr": "पावस-तासगाव",
   "region": "पावस (रत्नागिरी); तासगाव, सांगली; पुणे; मुंबई; ठाणे; British Columbia",
-  "source": "Gokhale Kulavruttant (1978), pages 495–499",
+  "source": "Gokhale Kulavruttanta (1978), pages 495–499",
   "branches": [
    "अनंत मोरेश्वर",
    "कृष्णंभट मोरेश्वर"
@@ -1390,7 +1390,7 @@
   "village_en": "Gimhavane",
   "title_mr": "गिम्हवणे",
   "region": "गिम्हवणे, मुरुड (हर्णे), दापोली (रत्नागिरी); पुणे; ठाणे; मुंबई; रत्नागिरी",
-  "source": "Gokhale Kulavruttant (1978), pages 500–505",
+  "source": "Gokhale Kulavruttanta (1978), pages 500–505",
   "branches": [
    "बाळंभट पांडुरंग (वंशावळ 1)",
    "लक्ष्मण पांडुरंग (वंशावळ 2)"
@@ -1426,7 +1426,7 @@
   "village_en": "Pombhurle-Wai",
   "title_mr": "पोंभुर्ले-वाई",
   "region": "पोंभुर्ले; वाई; कागल, कोल्हापूर; सांगली; चिकोडी (बेळगाव); इचलकरंजी; पुणे; मुंबई; पनवेल",
-  "source": "Gokhale Kulavruttant (1978), pages 506–521",
+  "source": "Gokhale Kulavruttanta (1978), pages 506–521",
   "branches": [
    "बाळंभट रामचंद्र; रामचंद्र नारायण (वंशावळ 1)",
    "लक्ष्मण नारायण; वासुदेव नारायण (वंशावळ 2)",
@@ -1472,7 +1472,7 @@
   "village_en": "Ketaki-Bivali",
   "title_mr": "केतकी-बिवली",
   "region": "केतकी-बिवली (चिपळूण); अमरावती; नागपूर; मुंबई; डोंबिवली; कल्याण; जळगाव",
-  "source": "Gokhale Kulavruttant (1978), pages 522–526",
+  "source": "Gokhale Kulavruttanta (1978), pages 522–526",
   "branches": [
    "जगन्नाथ सदाशिव",
    "विश्वनाथ सदाशिव",
@@ -1509,7 +1509,7 @@
   "village_en": "Wada-Marvel",
   "title_mr": "वाडा-मारवेल",
   "region": "धाऊलवल्ली, वाडा-मारवेल (राजापूर); कोल्हापूर; वालचंदनगर; बडोदे; कराड",
-  "source": "Gokhale Kulavruttant (1978), pages 527–531",
+  "source": "Gokhale Kulavruttanta (1978), pages 527–531",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -1542,7 +1542,7 @@
   "village_en": "Wai",
   "title_mr": "वाई",
   "region": "वाई (सातारा); मुंबई; पुणे; ठाणे",
-  "source": "Gokhale Kulavruttant (1978), pages 532–533",
+  "source": "Gokhale Kulavruttanta (1978), pages 532–533",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -1581,7 +1581,7 @@
   "village_en": "Bade-Gokhale",
   "title_mr": "बडे-गोखले",
   "region": "हर्णे-मुरुड, कोळथरे, दापोली (रत्नागिरी); इंदूर, सेंधवा; नागपूर, अमरावती, यवतमाळ, अकोला; मुंबई, ठाणे; कोल्हापूर; Australia",
-  "source": "Gokhale Kulavruttant (1978), pages 534–551",
+  "source": "Gokhale Kulavruttanta (1978), pages 534–551",
   "branches": [
    "शाखा 1, केशव बापूजी: रामचंद्र गणेश (वंशावळ 1)",
    "शाखा 1: कृष्णाजी गणेश (वंशावळ 2)",
@@ -1647,7 +1647,7 @@
   "village_en": "Jalihal",
   "title_mr": "जालिहाल",
   "region": "नरगुंद, जालिहाल (धारवाड); पुणे; नाशिक; सोलापूर",
-  "source": "Gokhale Kulavruttant (1978), pages 552–556",
+  "source": "Gokhale Kulavruttanta (1978), pages 552–556",
   "branches": [],
   "kuldev": [
    "श्री व्यंकोबा (गिरी)"
@@ -1679,7 +1679,7 @@
   "village_en": "Aade-Padle",
   "title_mr": "आडे-पाडले",
   "region": "आडे-पाडले (रत्नागिरी); यवतमाळ; नागपूर; भिलई; मुंबई; पुणे; नाशिक; ठाणे",
-  "source": "Gokhale Kulavruttant (1978), pages 557–560",
+  "source": "Gokhale Kulavruttanta (1978), pages 557–560",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -1715,7 +1715,7 @@
   "village_en": "Goval-Tasgaon",
   "title_mr": "गोवळ-तासगाव",
   "region": "गोवळ; तासगाव (सांगली); पुणे; मुंबई; ठाणे; बेळगाव; सुरत",
-  "source": "Gokhale Kulavruttant (1978), pages 561–563",
+  "source": "Gokhale Kulavruttanta (1978), pages 561–563",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -1746,7 +1746,7 @@
   "village_en": "Goval",
   "title_mr": "गोवळ (१), (२), (३)",
   "region": "गोवळ (राजापूर, रत्नागिरी); बापर्डे; मुंबई; पुणे; ठाणे; डोंबिवली; सांगली; नागपूर; अमरावती; खांडवा; ग्वाल्हेर",
-  "source": "Gokhale Kulavruttant (1978), pages 564–619",
+  "source": "Gokhale Kulavruttanta (1978), pages 564–619",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -1794,7 +1794,7 @@
   "village_en": "Ansure",
   "title_mr": "अणसुरे",
   "region": "धाऊलवल्ली; अणसुरे; मुरुड; मुंबई; डोंबिवली; अतुल (Gujarat); Kenya; Singapore",
-  "source": "Gokhale Kulavruttant (1978), pages 620–622",
+  "source": "Gokhale Kulavruttanta (1978), pages 620–622",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -1824,7 +1824,7 @@
   "village_en": "Ajgaon",
   "title_mr": "आजगाव",
   "region": "वेंगुर्ले, सिंधुदुर्ग",
-  "source": "Gokhale Kulavruttant (1978), pages 623–636",
+  "source": "Gokhale Kulavruttanta (1978), pages 623–636",
   "branches": [
    "शाखा १ कृष्णभट",
    "शाखा २ हरभट"
@@ -1863,7 +1863,7 @@
   "village_en": "Holi-Dale",
   "title_mr": "होळी-दळे",
   "region": "होळी; दळे (जैतापूर, रत्नागिरी); मुंबई; पुणे; बंगलोर",
-  "source": "Gokhale Kulavruttant (1978), pages 637–643",
+  "source": "Gokhale Kulavruttanta (1978), pages 637–643",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -1900,7 +1900,7 @@
   "village_en": "Holi, Miraj, Alibag",
   "title_mr": "होळी, मिरज, अलिबाग",
   "region": "होळी; वाई; मिरज; अलिबाग; मुंबई; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 644–653",
+  "source": "Gokhale Kulavruttanta (1978), pages 644–653",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -1942,7 +1942,7 @@
   "village_en": "Pombhurle (Bhute Gokhale)",
   "title_mr": "पोंभुर्ले (भुते गोखले)",
   "region": "पोंभुर्ले, देवगड; होळी; मुंबई; ठाणे; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 654–670",
+  "source": "Gokhale Kulavruttanta (1978), pages 654–670",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -1983,7 +1983,7 @@
   "village_en": "Ansure, Apte",
   "title_mr": "अणसुरे, आपटे",
   "region": "अणसुरे; आपटे; अलिबाग; पुणे; मुंबई; इंदूर",
-  "source": "Gokhale Kulavruttant (1978), pages 671–680",
+  "source": "Gokhale Kulavruttanta (1978), pages 671–680",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -2027,7 +2027,7 @@
   "village_en": "Holi, Kuveshi, Gire",
   "title_mr": "होळी, कुवेशी, गिरे",
   "region": "होळी; कुवेशी; गिरे; मिरज; कोल्हापूर; माळवा; नागपूर; जमखंडी; पुणे; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 681–695",
+  "source": "Gokhale Kulavruttanta (1978), pages 681–695",
   "branches": [
    {
     "label_mr": "शाखा १",
@@ -2085,7 +2085,7 @@
   "village_en": "Holi, Dale",
   "title_mr": "होळी, दळे",
   "region": "होळी; दळे; कल्याण; कोल्हापूर; नागपूर; भंडारा; मुंबई; पुणे; U.S.A.",
-  "source": "Gokhale Kulavruttant (1978), pages 696–726",
+  "source": "Gokhale Kulavruttanta (1978), pages 696–726",
   "branches": [
    {
     "label_mr": "शाखा १",
@@ -2148,7 +2148,7 @@
   "village_en": "Holi, Bhayandar, Gimhavane, Dale",
   "title_mr": "होळी, भाइंदर, गिम्हवणे, दळे",
   "region": "होळी; दळे; डोंगर; भायंदर; गिम्हवणे; मुंबई; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 727–740",
+  "source": "Gokhale Kulavruttanta (1978), pages 727–740",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -2185,7 +2185,7 @@
   "village_en": "Holi, Manche, Mutat, Pune",
   "title_mr": "होळी, मणचे, मुटाट, पुणे",
   "region": "होळी; मणचे; मुटाट; नाते; पुणे; मुंबई; डोंबिवली; ठाणे",
-  "source": "Gokhale Kulavruttant (1978), pages 741–755",
+  "source": "Gokhale Kulavruttanta (1978), pages 741–755",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -2230,7 +2230,7 @@
   "village_en": "Chinchani",
   "title_mr": "चिंचणी",
   "region": "चिंचणी (ता. तासगाव, जि. सांगली); मुंबई; कल्याण; पुणे; सांगली",
-  "source": "Gokhale Kulavruttant (1978), pages 756–758",
+  "source": "Gokhale Kulavruttanta (1978), pages 756–758",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -2257,7 +2257,7 @@
   "village_en": "Jabalpur",
   "title_mr": "जबलपूर",
   "region": "होळी-कुवेशी; वांबोरी; राहुरी; अकोला; जबलपूर; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 759–764",
+  "source": "Gokhale Kulavruttanta (1978), pages 759–764",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -2298,7 +2298,7 @@
   "village_en": "Talekhajan, Upalavi, Sangli",
   "title_mr": "तळेखाजण, उपळावी, सांगली",
   "region": "तळेखाजण; उपळावी; मिरज; सांगली; पुणे; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 765–786",
+  "source": "Gokhale Kulavruttanta (1978), pages 765–786",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -2341,7 +2341,7 @@
   "village_en": "Talekhajan, Kelavade",
   "title_mr": "तळेखाजण, केळवडे",
   "region": "तळेखाजण; वाई; केळवडे; पुणे; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 787–789",
+  "source": "Gokhale Kulavruttanta (1978), pages 787–789",
   "branches": [],
   "kuldev": [
    "विष्णु पंचायतन",
@@ -2378,7 +2378,7 @@
   "village_en": "Taral, Pune",
   "title_mr": "तारळ, पुणे",
   "region": "तारळ; पुणे; डोंबिवली",
-  "source": "Gokhale Kulavruttant (1978), pages 790–793",
+  "source": "Gokhale Kulavruttanta (1978), pages 790–793",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -2407,7 +2407,7 @@
   "village_en": "Taral, Kurundwad",
   "title_mr": "तारळ, कुरुंदवाड",
   "region": "तारळ; कुरुंदवाड; सांगली; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 794–797",
+  "source": "Gokhale Kulavruttanta (1978), pages 794–797",
   "branches": [],
   "kuldev": [
    "श्री गणपती (तारळे / मुटाट)"
@@ -2439,7 +2439,7 @@
   "village_en": "Talekhajan, Jamkhandi",
   "title_mr": "तळेखाजण, जमखंडी",
   "region": "तळेखाजण; सांगलवाडी; तदलबागी; जमखंडी; मंगळवेढे; पंढरपूर; नागपूर; पुणे; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 798–816",
+  "source": "Gokhale Kulavruttanta (1978), pages 798–816",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -2486,7 +2486,7 @@
   "village_en": "Dhaulvalli, Atdhar",
   "title_mr": "धाऊलवल्ली, अटधार",
   "region": "धाऊलवल्ली; अटधार; श्रीनगर (बांदा); ग्वाल्हेर; झांशी; अलाहाबाद",
-  "source": "Gokhale Kulavruttant (1978), pages 817–824",
+  "source": "Gokhale Kulavruttanta (1978), pages 817–824",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -2528,7 +2528,7 @@
   "village_en": "Sangvi, Bhor",
   "title_mr": "सांगवी, भोर",
   "region": "अंबेरे; सांगवी; भोर; पुणे; मुंबई; डोंबिवली",
-  "source": "Gokhale Kulavruttant (1978), pages 825–833",
+  "source": "Gokhale Kulavruttanta (1978), pages 825–833",
   "branches": [],
   "kuldev": [
    "श्री सोमेश्वर",
@@ -2576,7 +2576,7 @@
   "village_en": "Avalas",
   "title_mr": "आवळस",
   "region": "आवळस; पुणे; मुंबई; नागपूर",
-  "source": "Gokhale Kulavruttant (1978), pages 834–837",
+  "source": "Gokhale Kulavruttanta (1978), pages 834–837",
   "branches": [],
   "kuldev": [
    "रवळनाथ",
@@ -2613,7 +2613,7 @@
   "village_en": "Karchunde",
   "title_mr": "करचुंडे",
   "region": "वेळणेश्वर; करचुंडे; मुंबई; ठाणे; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 838–841",
+  "source": "Gokhale Kulavruttanta (1978), pages 838–841",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -2648,7 +2648,7 @@
   "village_en": "Anjarle",
   "title_mr": "आंजर्ले",
   "region": "आंजर्ले; नागपूर; डोंबिवली; कांदिवली",
-  "source": "Gokhale Kulavruttant (1978), page 842",
+  "source": "Gokhale Kulavruttanta (1978), page 842",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -2679,7 +2679,7 @@
   "village_en": "Akshi, Nagaon, Bhayander",
   "title_mr": "अक्षी, नागाव, भाईंदर",
   "region": "अक्षी; नागाव; भाईंदर; ठाणे",
-  "source": "Gokhale Kulavruttant (1978), pages 843–845",
+  "source": "Gokhale Kulavruttanta (1978), pages 843–845",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -2712,7 +2712,7 @@
   "village_en": "Khol, Umbargothan",
   "title_mr": "खोल, उंबरगोठण",
   "region": "खोल; उंबरगोठण; आगाशी; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 846–847",
+  "source": "Gokhale Kulavruttanta (1978), pages 846–847",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -2746,7 +2746,7 @@
   "village_en": "Agashi",
   "title_mr": "आगाशी",
   "region": "आगाशी; मुंबई; नागपूर",
-  "source": "Gokhale Kulavruttant (1978), page 848",
+  "source": "Gokhale Kulavruttanta (1978), page 848",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -2775,7 +2775,7 @@
   "village_en": "Taral, Kolhapur",
   "title_mr": "तारळ, कोल्हापूर",
   "region": "तारळ; कोल्हापूर; पुणे; दौंड",
-  "source": "Gokhale Kulavruttant (1978), pages 849–850",
+  "source": "Gokhale Kulavruttanta (1978), pages 849–850",
   "branches": [],
   "kuldev": [
    "श्री सिद्धेश्वर (कोल्हापूर)"
@@ -2808,7 +2808,7 @@
   "village_en": "Amalner, Malegaon",
   "title_mr": "अमळनेर, मालेगाव",
   "region": "खोल; पेण; धुळे; अमळनेर; मालेगाव; मनमाड; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 850–852",
+  "source": "Gokhale Kulavruttanta (1978), pages 850–852",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -2846,7 +2846,7 @@
   "village_en": "Malshiras",
   "title_mr": "माळशिरस",
   "region": "माळशिरस; नातेपुते; सोलापूर; कल्याण; पुणे; डोंबिवली; दापोली",
-  "source": "Gokhale Kulavruttant (1978), pages 852–854",
+  "source": "Gokhale Kulavruttanta (1978), pages 852–854",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -2878,7 +2878,7 @@
   "village_en": "Sakadi",
   "title_mr": "साकडी",
   "region": "तारळ; साकडी (महाड); बोरवाडी; पुणे; डोंबिवली",
-  "source": "Gokhale Kulavruttant (1978), pages 854–857",
+  "source": "Gokhale Kulavruttanta (1978), pages 854–857",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -2913,7 +2913,7 @@
   "village_en": "Karanje",
   "title_mr": "करंजे",
   "region": "करंजे; सासवड; पुणे; जबलपूर; ठाणे",
-  "source": "Gokhale Kulavruttant (1978), pages 857–858",
+  "source": "Gokhale Kulavruttanta (1978), pages 857–858",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -2945,7 +2945,7 @@
   "village_en": "Achare",
   "title_mr": "आचरे",
   "region": "आचरे; बडोदे; गोधरा; अहमदाबाद; धुवारण",
-  "source": "Gokhale Kulavruttant (1978), pages 858–859",
+  "source": "Gokhale Kulavruttanta (1978), pages 858–859",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -2982,7 +2982,7 @@
   "village_en": "Rajapur",
   "title_mr": "राजापूर",
   "region": "आडिवरे; राजापूर; बदलापूर; कल्याण",
-  "source": "Gokhale Kulavruttant (1978), pages 859–860",
+  "source": "Gokhale Kulavruttanta (1978), pages 859–860",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3013,7 +3013,7 @@
   "village_en": "Satara",
   "title_mr": "सातारा",
   "region": "वडूथ; सातारा; पुणे; डोंबिवली; मुलुंड; दिल्ली",
-  "source": "Gokhale Kulavruttant (1978), pages 860–861",
+  "source": "Gokhale Kulavruttanta (1978), pages 860–861",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3041,7 +3041,7 @@
   "village_en": "Devache Gothane",
   "title_mr": "देवाचे गोठणे",
   "region": "देवाचे गोठणे; नाते; अलिबाग; डोंबिवली; पुणे",
-  "source": "Gokhale Kulavruttant (1978), page 862",
+  "source": "Gokhale Kulavruttanta (1978), page 862",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -3072,7 +3072,7 @@
   "village_en": "Ner",
   "title_mr": "नेर",
   "region": "धाऊलवल्ली; राजापूर; भिवंडी; नेर; नागपूर; जमशेटपूर",
-  "source": "Gokhale Kulavruttant (1978), page 863",
+  "source": "Gokhale Kulavruttanta (1978), page 863",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3101,7 +3101,7 @@
   "village_en": "Vasai",
   "title_mr": "वसई",
   "region": "वसई; मुंबई; मालाड",
-  "source": "Gokhale Kulavruttant (1978), pages 864–865",
+  "source": "Gokhale Kulavruttanta (1978), pages 864–865",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -3126,7 +3126,7 @@
   "village_en": "Tale Ghosale",
   "title_mr": "तळे घोसाळे",
   "region": "तळे; गिरणे; पालघर; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 866–868",
+  "source": "Gokhale Kulavruttanta (1978), pages 866–868",
   "branches": [],
   "kuldev": [
    "श्री गणपती (तळे घोसाळे)"
@@ -3159,7 +3159,7 @@
   "village_en": "Dodwad",
   "title_mr": "दोडवाड",
   "region": "डोंगर (राजापूर); दोडवाड; होनवाड; विजापूर; सांगली",
-  "source": "Gokhale Kulavruttant (1978), pages 868–869",
+  "source": "Gokhale Kulavruttanta (1978), pages 868–869",
   "branches": [],
   "kuldev": [
    "श्री मारुती"
@@ -3191,7 +3191,7 @@
   "village_en": "Baroda",
   "title_mr": "बडोदे",
   "region": "बडोदे; पिलानी",
-  "source": "Gokhale Kulavruttant (1978), pages 869–870",
+  "source": "Gokhale Kulavruttanta (1978), pages 869–870",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -3214,7 +3214,7 @@
   "village_en": "Bijapur",
   "title_mr": "विजापूर",
   "region": "विजापूर; अमरावती; अकोला; सेलू",
-  "source": "Gokhale Kulavruttant (1978), pages 869–871",
+  "source": "Gokhale Kulavruttanta (1978), pages 869–871",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -3243,7 +3243,7 @@
   "village_en": "Nashik",
   "title_mr": "नाशिक",
   "region": "परतूर; नाशिक; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 871–872",
+  "source": "Gokhale Kulavruttanta (1978), pages 871–872",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3276,7 +3276,7 @@
   "village_en": "Mithekhar",
   "title_mr": "मिठेखार",
   "region": "मिठेखार; कोर्लई; मुरूड",
-  "source": "Gokhale Kulavruttant (1978), page 873",
+  "source": "Gokhale Kulavruttanta (1978), page 873",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -3308,7 +3308,7 @@
   "village_en": "Mhasale",
   "title_mr": "म्हसळे",
   "region": "देवाचे गोठणे; म्हसळे; मुंबई; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 874–875",
+  "source": "Gokhale Kulavruttanta (1978), pages 874–875",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -3346,7 +3346,7 @@
   "village_en": "Goregaon",
   "title_mr": "गोरेगाव",
   "region": "गोरेगाव; मुंबई; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 875–877",
+  "source": "Gokhale Kulavruttanta (1978), pages 875–877",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -3376,7 +3376,7 @@
   "village_en": "Mahad",
   "title_mr": "महाड",
   "region": "महाड; मुंबई; ठाणे; रोहा",
-  "source": "Gokhale Kulavruttant (1978), pages 877–879",
+  "source": "Gokhale Kulavruttanta (1978), pages 877–879",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3407,7 +3407,7 @@
   "village_en": "Mhashele, Goregaon",
   "title_mr": "म्हशेळे, गोरेगाव",
   "region": "म्हशेळे; गोरेगाव; पुणे; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 879–880",
+  "source": "Gokhale Kulavruttanta (1978), pages 879–880",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3436,7 +3436,7 @@
   "village_en": "Goregaon",
   "title_mr": "गोरेगाव",
   "region": "गोरेगाव; ठाणे",
-  "source": "Gokhale Kulavruttant (1978), pages 879–880",
+  "source": "Gokhale Kulavruttanta (1978), pages 879–880",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -3460,7 +3460,7 @@
   "village_en": "Sangli",
   "title_mr": "सांगली",
   "region": "सांगली; पुणे; खरगोण; डोंबिवली; मद्रास",
-  "source": "Gokhale Kulavruttant (1978), pages 881–882",
+  "source": "Gokhale Kulavruttanta (1978), pages 881–882",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -3496,7 +3496,7 @@
   "village_en": "Kolhapur",
   "title_mr": "कोल्हापूर",
   "region": "कोल्हापूर; सांगली",
-  "source": "Gokhale Kulavruttant (1978), pages 882–883",
+  "source": "Gokhale Kulavruttanta (1978), pages 882–883",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -3518,7 +3518,7 @@
   "village_en": "Palaspe",
   "title_mr": "पळस्पे",
   "region": "पळस्पे; पनवेल",
-  "source": "Gokhale Kulavruttant (1978), pages 882–883",
+  "source": "Gokhale Kulavruttanta (1978), pages 882–883",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3547,7 +3547,7 @@
   "village_en": "Panvel",
   "title_mr": "पनवेल",
   "region": "पनवेल",
-  "source": "Gokhale Kulavruttant (1978), page 884",
+  "source": "Gokhale Kulavruttanta (1978), page 884",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -3572,7 +3572,7 @@
   "village_en": "Varsai",
   "title_mr": "वरसई",
   "region": "वरसई; कान्हूर; डहाणू; पुणे; ठाणे; नाशिक",
-  "source": "Gokhale Kulavruttant (1978), pages 884–885",
+  "source": "Gokhale Kulavruttanta (1978), pages 884–885",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -3610,7 +3610,7 @@
   "village_en": "Roha",
   "title_mr": "रोहे",
   "region": "रोहे; मुंबई; कर्जत",
-  "source": "Gokhale Kulavruttant (1978), page 886",
+  "source": "Gokhale Kulavruttanta (1978), page 886",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -3641,7 +3641,7 @@
   "village_en": "Yavatmal",
   "title_mr": "यवतमाळ",
   "region": "कलदगी; जमखंडी; यवतमाळ; परभणी; दारव्हा; करंजा",
-  "source": "Gokhale Kulavruttant (1978), pages 887–888",
+  "source": "Gokhale Kulavruttanta (1978), pages 887–888",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3674,7 +3674,7 @@
   "village_en": "Kelve Mahim",
   "title_mr": "केळवे, माहीम",
   "region": "केळवे माहीम; तळोजा; मुंबई; पालघर",
-  "source": "Gokhale Kulavruttant (1978), pages 888–889",
+  "source": "Gokhale Kulavruttanta (1978), pages 888–889",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -3698,7 +3698,7 @@
   "village_en": "Ichalkaranji",
   "title_mr": "इचलकरंजी",
   "region": "वाडा पडेल; कोल्हापूर; इचलकरंजी; डोंबिवली",
-  "source": "Gokhale Kulavruttant (1978), pages 888–890",
+  "source": "Gokhale Kulavruttanta (1978), pages 888–890",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3726,7 +3726,7 @@
   "village_en": "Ujjain",
   "title_mr": "उज्जैन",
   "region": "पुणे; उज्जैन; इंदोर; शिवपुरी",
-  "source": "Gokhale Kulavruttant (1978), pages 890–891",
+  "source": "Gokhale Kulavruttanta (1978), pages 890–891",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3756,7 +3756,7 @@
   "village_en": "Satara",
   "title_mr": "सातारा",
   "region": "सातारा; वाई; पुणे; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), page 892",
+  "source": "Gokhale Kulavruttanta (1978), page 892",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -3782,7 +3782,7 @@
   "village_en": "Nagaon",
   "title_mr": "नागाव",
   "region": "नागाव; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 892–893",
+  "source": "Gokhale Kulavruttanta (1978), pages 892–893",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -3807,7 +3807,7 @@
   "village_en": "Mangalvedhe",
   "title_mr": "मंगळवेढे",
   "region": "मंगळवेढे; सोलापूर; सांगली; कोल्हापूर",
-  "source": "Gokhale Kulavruttant (1978), pages 893–894",
+  "source": "Gokhale Kulavruttanta (1978), pages 893–894",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3836,7 +3836,7 @@
   "village_en": "Gwalior",
   "title_mr": "ग्वाल्हेर",
   "region": "ओमळी; ग्वाल्हेर",
-  "source": "Gokhale Kulavruttant (1978), page 895",
+  "source": "Gokhale Kulavruttanta (1978), page 895",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -3862,7 +3862,7 @@
   "village_en": "Dhaulvalli",
   "title_mr": "धाऊलवल्ली",
   "region": "धाऊलवल्ली; मुंबई; कोल्हापूर",
-  "source": "Gokhale Kulavruttant (1978), page 896",
+  "source": "Gokhale Kulavruttanta (1978), page 896",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -3887,7 +3887,7 @@
   "village_en": "Holi",
   "title_mr": "होळी",
   "region": "होळी; पेण; मुंबई; पुणे",
-  "source": "Gokhale Kulavruttant (1978), page 897",
+  "source": "Gokhale Kulavruttanta (1978), page 897",
   "branches": [],
   "kuldev": [
    "श्री महाविष्णु पंचायतन",
@@ -3920,7 +3920,7 @@
   "village_en": "Dale",
   "title_mr": "दळे",
   "region": "दळे; नाटे; राजापूर",
-  "source": "Gokhale Kulavruttant (1978), pages 897–898",
+  "source": "Gokhale Kulavruttanta (1978), pages 897–898",
   "branches": [],
   "kuldev": [
    "अंजनेश्वर (मिठगवाणे)"
@@ -3950,7 +3950,7 @@
   "village_en": "Miraj",
   "title_mr": "मिरज",
   "region": "मिरज; कोल्हापूर; मुंबई; पुणे; बीड",
-  "source": "Gokhale Kulavruttant (1978), pages 898–899",
+  "source": "Gokhale Kulavruttanta (1978), pages 898–899",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -3981,7 +3981,7 @@
   "village_en": "Pune",
   "title_mr": "पुणे",
   "region": "पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 899–900",
+  "source": "Gokhale Kulavruttanta (1978), pages 899–900",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4008,7 +4008,7 @@
   "village_en": "Dhaulvalli",
   "title_mr": "धाऊलवल्ली",
   "region": "धाऊलवल्ली; पेण; खोपोली",
-  "source": "Gokhale Kulavruttant (1978), pages 899–900",
+  "source": "Gokhale Kulavruttanta (1978), pages 899–900",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -4038,7 +4038,7 @@
   "village_en": "Vada Khol",
   "title_mr": "वाडा, खोल",
   "region": "वाडा खोल; विजयदुर्ग; कल्याण; मुंबई; ठाणे",
-  "source": "Gokhale Kulavruttant (1978), pages 901–902",
+  "source": "Gokhale Kulavruttanta (1978), pages 901–902",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4075,7 +4075,7 @@
   "village_en": "Gimavane",
   "title_mr": "गिमवणे",
   "region": "गिमवणे; मालवण; सावंतवाडी",
-  "source": "Gokhale Kulavruttant (1978), pages 902–903",
+  "source": "Gokhale Kulavruttanta (1978), pages 902–903",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4104,7 +4104,7 @@
   "village_en": "Soni",
   "title_mr": "सोनी",
   "region": "सोनी; चिंचणी; तासगाव; सांगली; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 903–904",
+  "source": "Gokhale Kulavruttanta (1978), pages 903–904",
   "branches": [],
   "kuldev": [
    "श्री विठ्ठल (पंढरपूर)"
@@ -4136,7 +4136,7 @@
   "village_en": "Talekhajan",
   "title_mr": "तळेखाजण",
   "region": "तळेखाजण; मिरज; पुणे; खामगाव; अकोला; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 904–907",
+  "source": "Gokhale Kulavruttanta (1978), pages 904–907",
   "branches": [],
   "kuldev": [
    "श्री मल्लिकार्जुन (तळेखाजण), line 2",
@@ -4181,7 +4181,7 @@
   "village_en": "Holi Dale",
   "title_mr": "होळी दळे",
   "region": "होळी दळे; आगाशी; मुंबई; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 907–908",
+  "source": "Gokhale Kulavruttanta (1978), pages 907–908",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर, line 1"
@@ -4212,7 +4212,7 @@
   "village_en": "Wai",
   "title_mr": "वाई",
   "region": "वाई; पुणे; सोलापूर",
-  "source": "Gokhale Kulavruttant (1978), pages 908–909",
+  "source": "Gokhale Kulavruttanta (1978), pages 908–909",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -4240,7 +4240,7 @@
   "village_en": "Pirandavan",
   "title_mr": "पिरंदावण",
   "region": "पिरंदावण; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), page 910",
+  "source": "Gokhale Kulavruttanta (1978), page 910",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4267,7 +4267,7 @@
   "village_en": "Wai",
   "title_mr": "वाई",
   "region": "वाई; गोवा; मुंबई; नागपूर; कोहली",
-  "source": "Gokhale Kulavruttant (1978), pages 911–912",
+  "source": "Gokhale Kulavruttanta (1978), pages 911–912",
   "branches": [],
   "kuldev": [
    "श्री केदारेश्वर (near पाचगणी)"
@@ -4301,7 +4301,7 @@
   "village_en": "Nainpur",
   "title_mr": "नैनपूर",
   "region": "नैनपूर; पुणे",
-  "source": "Gokhale Kulavruttant (1978), page 912",
+  "source": "Gokhale Kulavruttanta (1978), page 912",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -4327,7 +4327,7 @@
   "village_en": "Kelshi, Anjarle",
   "title_mr": "केळशी आंजर्ले",
   "region": "केळशी; आंजर्ले; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 912–913",
+  "source": "Gokhale Kulavruttanta (1978), pages 912–913",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4353,7 +4353,7 @@
   "village_en": "Anjarle",
   "title_mr": "आंजर्ले",
   "region": "आंजर्ले; पावरा; बडोदे",
-  "source": "Gokhale Kulavruttant (1978), page 913",
+  "source": "Gokhale Kulavruttanta (1978), page 913",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4376,7 +4376,7 @@
   "village_en": "Karjat",
   "title_mr": "कर्जत",
   "region": "कर्जत",
-  "source": "Gokhale Kulavruttant (1978), page 914",
+  "source": "Gokhale Kulavruttanta (1978), page 914",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4398,7 +4398,7 @@
   "village_en": "Tale",
   "title_mr": "तळे",
   "region": "तळे; कर्जत; पुणे",
-  "source": "Gokhale Kulavruttant (1978), page 914",
+  "source": "Gokhale Kulavruttanta (1978), page 914",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4420,7 +4420,7 @@
   "village_en": "Ayani, Medhe",
   "title_mr": "आयनी, मेढे",
   "region": "आयनी; मेढे; अमरावती; पुणे",
-  "source": "Gokhale Kulavruttant (1978), page 915",
+  "source": "Gokhale Kulavruttanta (1978), page 915",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -4449,7 +4449,7 @@
   "village_en": "Ravtale",
   "title_mr": "रावतळे",
   "region": "रावतळे; पुणे; सांगली",
-  "source": "Gokhale Kulavruttant (1978), pages 915–916",
+  "source": "Gokhale Kulavruttanta (1978), pages 915–916",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4477,7 +4477,7 @@
   "village_en": "Shendhe",
   "title_mr": "शेंढे",
   "region": "शेंढे; कोल्हापूर; पुणे; सांगली",
-  "source": "Gokhale Kulavruttant (1978), pages 916–917",
+  "source": "Gokhale Kulavruttanta (1978), pages 916–917",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4505,7 +4505,7 @@
   "village_en": "Miraj, Alibag",
   "title_mr": "मिरज, अलिबाग",
   "region": "मिरज; अलिबाग; नाशिक; हैद्राबाद",
-  "source": "Gokhale Kulavruttant (1978), pages 916–917",
+  "source": "Gokhale Kulavruttanta (1978), pages 916–917",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4531,7 +4531,7 @@
   "village_en": "Vite",
   "title_mr": "विटे",
   "region": "विटे; नाशिक; श्रीपूर; सटाणा",
-  "source": "Gokhale Kulavruttant (1978), page 918",
+  "source": "Gokhale Kulavruttanta (1978), page 918",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4557,7 +4557,7 @@
   "village_en": "Holi, Kuveshi",
   "title_mr": "होळी, कुवेशी",
   "region": "होळी; कुवेशी; महाड; मुंबई; रतलाम",
-  "source": "Gokhale Kulavruttant (1978), page 919",
+  "source": "Gokhale Kulavruttanta (1978), page 919",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4593,7 +4593,7 @@
   "village_en": "Parshuram",
   "title_mr": "परशुराम",
   "region": "वेळणेश्वर; परशुराम; कल्याण; बीसनगर; बडोदे; पाटण",
-  "source": "Gokhale Kulavruttant (1978), pages 920–921",
+  "source": "Gokhale Kulavruttanta (1978), pages 920–921",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -4631,7 +4631,7 @@
   "village_en": "Bhander",
   "title_mr": "भाण्डेर",
   "region": "ब्रम्हावर्त; भाण्डेर; ग्वाल्हेर; भोपाळ; पुणे; जामनगर; अलाहाबाद; वाराणसी",
-  "source": "Gokhale Kulavruttant (1978), pages 922–924",
+  "source": "Gokhale Kulavruttanta (1978), pages 922–924",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4667,7 +4667,7 @@
   "village_en": "Jalalpur",
   "title_mr": "जलालपूर",
   "region": "वेळणेश्वर; जलालपूर; नाशिक; मुंबई; डोंबिवली",
-  "source": "Gokhale Kulavruttant (1978), pages 925–928",
+  "source": "Gokhale Kulavruttanta (1978), pages 925–928",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4708,7 +4708,7 @@
   "village_en": "Sulbett",
   "title_mr": "सूळबेट्ट",
   "region": "वेळणेश्वर; महाडदळ; सूळबेट्ट; मुंडाजी; मल्लिकट्टे (दक्षिण कॅनरा); गोंदिया",
-  "source": "Gokhale Kulavruttant (1978), page 929",
+  "source": "Gokhale Kulavruttanta (1978), page 929",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4742,7 +4742,7 @@
   "village_en": "Karkal",
   "title_mr": "कारकल",
   "region": "वेळणेश्वर; कारकल; दुर्गाग्राम; मुंबई; डोंबिवली",
-  "source": "Gokhale Kulavruttant (1978), page 930",
+  "source": "Gokhale Kulavruttanta (1978), page 930",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4772,7 +4772,7 @@
   "village_en": "Mundaje",
   "title_mr": "मुंडाजे",
   "region": "बाळिकेबैदु; मुंडाजे (दक्षिण कॅनरा)",
-  "source": "Gokhale Kulavruttant (1978), page 931",
+  "source": "Gokhale Kulavruttanta (1978), page 931",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4799,7 +4799,7 @@
   "village_en": "Shibaje",
   "title_mr": "शिबाजे",
   "region": "शिबाजे; शिशिला (दक्षिण कॅनरा)",
-  "source": "Gokhale Kulavruttant (1978), pages 931–932",
+  "source": "Gokhale Kulavruttanta (1978), pages 931–932",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4828,7 +4828,7 @@
   "village_en": "Valke Vayalu",
   "title_mr": "वाळके वयलू",
   "region": "वाळके वयलू; कक्केरी; मुंडाजे (दक्षिण कॅनरा)",
-  "source": "Gokhale Kulavruttant (1978), pages 932–933",
+  "source": "Gokhale Kulavruttanta (1978), pages 932–933",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4861,7 +4861,7 @@
   "village_en": "Chandwad",
   "title_mr": "चांदवड",
   "region": "धाऊलवल्ली; चांदवड; नाशिक; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 932–934",
+  "source": "Gokhale Kulavruttanta (1978), pages 932–934",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4887,7 +4887,7 @@
   "village_en": "Sasavane",
   "title_mr": "सासवने",
   "region": "वेळणेश्वर; सासवने (अलिबाग)",
-  "source": "Gokhale Kulavruttant (1978), pages 934–935",
+  "source": "Gokhale Kulavruttanta (1978), pages 934–935",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -4918,7 +4918,7 @@
   "village_en": "Dhaulavalli",
   "title_mr": "धाऊलवल्ली",
   "region": "धाऊलवल्ली; चौल; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 935–936",
+  "source": "Gokhale Kulavruttanta (1978), pages 935–936",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4949,7 +4949,7 @@
   "village_en": "Haripur, Soni",
   "title_mr": "हरिपूर, सोनी",
   "region": "आजगाव (कुडाळ); हरिपूर; सोनी; सांगली; मिरज; ठाणे",
-  "source": "Gokhale Kulavruttant (1978), pages 936–938",
+  "source": "Gokhale Kulavruttanta (1978), pages 936–938",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -4980,7 +4980,7 @@
   "village_en": "Dhaulavalli",
   "title_mr": "धाऊलवल्ली",
   "region": "धाऊलवल्ली; पुणे; वाई; डोंबिवली",
-  "source": "Gokhale Kulavruttant (1978), pages 939–942",
+  "source": "Gokhale Kulavruttanta (1978), pages 939–942",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -5017,7 +5017,7 @@
   "village_en": "Timarni",
   "title_mr": "टिमारणी",
   "region": "टिमारणी (हरदा); छिंदगाव; रतलाम; देवास; नागपूर; जळगाव",
-  "source": "Gokhale Kulavruttant (1978), pages 943–944",
+  "source": "Gokhale Kulavruttanta (1978), pages 943–944",
   "branches": [],
   "kuldev": [
    "श्री बालाजी (गिरी)"
@@ -5061,7 +5061,7 @@
   "village_en": "Vakrul",
   "title_mr": "वाकरूळ",
   "region": "वाकरूळ (पेण); पेण; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 945–948",
+  "source": "Gokhale Kulavruttanta (1978), pages 945–948",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -5099,7 +5099,7 @@
   "village_en": "Pirandavan Wadi, Talekhajan",
   "title_mr": "पिरंदावण वाडी, तळेखाजण",
   "region": "तळेखाजण; पिरंदावण; कराड; नरगुंद; धारवाड; सौंदाळे; सांगली; पुणे; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 949–992",
+  "source": "Gokhale Kulavruttanta (1978), pages 949–992",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -5158,7 +5158,7 @@
   "village_en": "Dhaulavalli, Gothane",
   "title_mr": "धाऊलवल्ली, गोठणे",
   "region": "धाऊलवल्ली; गोठणे; हरिपूर; कोल्हापूर; पुणे",
-  "source": "Gokhale Kulavruttant (1978), pages 993–996",
+  "source": "Gokhale Kulavruttanta (1978), pages 993–996",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर",
@@ -5194,7 +5194,7 @@
   "village_en": "Dhaulavalli, Kolhapur",
   "title_mr": "धाऊलवल्ली, कोल्हापूर",
   "region": "धाऊलवल्ली; पुणे; कोल्हापूर; अकोला; यवतमाळ",
-  "source": "Gokhale Kulavruttant (1978), pages 997–1000",
+  "source": "Gokhale Kulavruttanta (1978), pages 997–1000",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -5231,7 +5231,7 @@
   "village_en": "Dhaulavalli",
   "title_mr": "धाऊलवल्ली",
   "region": "धाऊलवल्ली; महाड; बडोदे",
-  "source": "Gokhale Kulavruttant (1978), page 1000",
+  "source": "Gokhale Kulavruttanta (1978), page 1000",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -5255,7 +5255,7 @@
   "village_en": "Dhaulavalli",
   "title_mr": "धाऊलवल्ली",
   "region": "धाऊलवल्ली (राजापूर); खांडवा; हर्दा; नागपूर; पुणे; सासवड; ठाणे; मुंबई",
-  "source": "Gokhale Kulavruttant (1978), pages 1001-1099",
+  "source": "Gokhale Kulavruttanta (1978), pages 1001-1099",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर (वेळणेश्वर)",
@@ -5298,7 +5298,7 @@
   "village_en": "Nadhavade",
   "title_mr": "नाधवडे",
   "region": "नाधवडे (कोल्हापूर district border)",
-  "source": "Gokhale Kulavruttant (1978), pages 1100-1101",
+  "source": "Gokhale Kulavruttanta (1978), pages 1100-1101",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -5321,7 +5321,7 @@
   "village_en": "Borwadi",
   "title_mr": "बोरवाडी",
   "region": "कुडली (रोहा); पालघर; पुणे",
-  "source": "Gokhale Kulavruttant (1978), page 1101",
+  "source": "Gokhale Kulavruttanta (1978), page 1101",
   "branches": [],
   "kuldev": [],
   "kuldevi": [
@@ -5346,7 +5346,7 @@
   "village_en": "Shedhe",
   "title_mr": "शेढे",
   "region": "कोल्हापूर; पुणे; सांगली",
-  "source": "Gokhale Kulavruttant (1978), page 1102",
+  "source": "Gokhale Kulavruttanta (1978), page 1102",
   "branches": [],
   "kuldev": [
    "श्री वेळणेश्वर"
@@ -5372,7 +5372,7 @@
   "village_en": "Kakadtale",
   "title_mr": "काकडतळे",
   "region": "काकडतळे",
-  "source": "Gokhale Kulavruttant (1978), page 1103",
+  "source": "Gokhale Kulavruttanta (1978), page 1103",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],
@@ -5396,7 +5396,7 @@
   "village_en": "Tamhanmala",
   "title_mr": "ताम्हनमळा",
   "region": "बोरवाडी; बडोदे; वाई",
-  "source": "Gokhale Kulavruttant (1978), page 1103",
+  "source": "Gokhale Kulavruttanta (1978), page 1103",
   "branches": [],
   "kuldev": [],
   "kuldevi": [],

@@ -274,7 +274,7 @@ At श्रीक्षेत्र वाई, भाऊसाहेब रा�
 
 ---
 
-**Editor's note (1978).** श्रीमंत सरदार माधवराव आनंदराव alias रावसाहेब रास्ते encouraged and paid for the history of the Gokhale-Raste family in this Gokhale Kulavruttant. This book, written about fifty years ago, is of great use to us today; indeed it is this book that inspired the present Gokhale Kulavruttant. The credit belongs to its author, the late श्री. गोविंद विनायक आपटे, and also to the late रावसाहेब रास्ते. While preparing this edition we had encouragement from the late रावसाहेब, and his promise of generous help. He died after we had begun printing; he would surely have been glad to see the book complete.
+**Editor's note (1978).** श्रीमंत सरदार माधवराव आनंदराव alias रावसाहेब रास्ते encouraged and paid for the history of the Gokhale-Raste family in this Gokhale Kulavruttanta. This book, written about fifty years ago, is of great use to us today; indeed it is this book that inspired the present Gokhale Kulavruttanta. The credit belongs to its author, the late श्री. गोविंद विनायक आपटे, and also to the late रावसाहेब रास्ते. While preparing this edition we had encouragement from the late रावसाहेब, and his promise of generous help. He died after we had begun printing; he would surely have been glad to see the book complete.
 
 ![श्रीमंत सरदार माधवराव तथा रावसाहेब रास्ते (born 16-2-1896, died 24-4-1974).](img/madhavrao-raosaheb.jpg)
 

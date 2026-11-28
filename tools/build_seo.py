@@ -25,7 +25,7 @@ from pathlib import Path
 
 NAMES = "all"
 SITE = "https://www.gokhale.com/"
-SITE_NAME = "Gokhale Kulvruttant · गोखले कुलवृत्तान्त"
+SITE_NAME = "Gokhale Kulavruttanta · गोखले कुलवृत्तान्त"
 OG_IMAGE = SITE + "assets/og-image.jpg"
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -85,8 +85,8 @@ def crumbs(*items):
         {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(items)]}
 
 
-BOOK = {"@type": "Book", "name": "गोखले कुलवृत्तान्त (Gokhale Kulvruttant)", "datePublished": "1978", "inLanguage": "mr"}
-PUBLISHER = {"@type": "Organization", "name": "Gokhale Kulvruttant digital edition", "url": SITE}
+BOOK = {"@type": "Book", "name": "गोखले कुलवृत्तान्त (Gokhale Kulavruttanta)", "datePublished": "1978", "inLanguage": "mr"}
+PUBLISHER = {"@type": "Organization", "name": "Gokhale Kulavruttanta digital edition", "url": SITE}
 
 CSS = """:root{color-scheme:light dark;--bg:light-dark(#f6faff,#0c1622);--paper:light-dark(#fff,#132131);--ink:light-dark(#14213d,#e6eef8);--mute:light-dark(#5a6b80,#9fb2c8);--green:light-dark(#1769aa,#6cb8ff);--line:light-dark(#c9d8ea,#33506e);--gold:light-dark(#d08a00,#f5c451);--band:light-dark(#1769aa,#0f3d66);--soft:light-dark(#eaf3fc,#1a2c40)}
 *{box-sizing:border-box;min-width:0}
@@ -141,12 +141,12 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <link rel="stylesheet" href="{up}assets/pages.css">
 </head>
 <body>
-<header><div class="in"><a class="brand" href="{up}index.html">Gokhale Kulvruttant · <span lang="mr">गोखले कुलवृत्तान्त</span></a>
+<header><div class="in"><a class="brand" href="{up}index.html">Gokhale Kulavruttanta · <span lang="mr">गोखले कुलवृत्तान्त</span></a>
 <nav aria-label="Site"><a href="{up}families/">घराणी · Families</a><a href="{up}map.html">नकाशा · Map</a><a href="{up}articles.html">लेख · Articles</a><a href="{up}gallery.html">छायाचित्रे · Photos</a></nav></div></header>
 <main>
 {body}
 </main>
-<footer>Source: <i>Gokhale Kulvruttant</i> (1978), digitized. Corrections and additions are welcome: <a href="{up}index.html#join">join the effort</a>.</footer>
+<footer>Source: <i>Gokhale Kulavruttanta</i> (1978), digitized. Corrections and additions are welcome: <a href="{up}index.html#join">join the effort</a>.</footer>
 </body>
 </html>
 """
@@ -233,7 +233,7 @@ def family(g, d, up):
     first = [p.get("name_en") for p in sorted(members, key=lambda p: p.get("gen", 99)) if p.get("name_en")][:4]
     desc = clip(f"Family tree (वंशावळ) of the Gokhale family of {village_en or meta.get('village_mr', '')}"
                 + (f" ({meta['region']})" if meta.get("region") else "")
-                + f", घराणे {num} of the 1978 Gokhale Kulvruttant: {len(members)} people over {g['generations']} generations"
+                + f", घराणे {num} of the 1978 Gokhale Kulavruttanta: {len(members)} people over {g['generations']} generations"
                 + (f", from {', '.join(first)}" if first else "") + ".")
 
     facts = [("घराणे", f"{MRN(num)} ({num})"), ("Village · गाव", f"{mr(meta.get('village_mr', ''))}{' · ' + E(village_en) if village_en else ''}")]
@@ -282,10 +282,10 @@ def families_index(index):
         f'<span>{E(g.get("village_en") or "")}{" · " + mr(g["region"]) if g.get("region") else ""}</span><span>{g["people"]} people · {g["generations"]} generations</span></a></li>'
         for g in index)
     title = "गोखले घराणी · All Gokhale families (घराणी) and their family trees"
-    desc = clip(f"All {len(index)} Gokhale families (घराणी) of the 1978 Gokhale Kulvruttant, by village, with family trees of {total:,} people from the Konkan to Pune, Mumbai and beyond.")
+    desc = clip(f"All {len(index)} Gokhale families (घराणी) of the 1978 Gokhale Kulavruttanta, by village, with family trees of {total:,} people from the Konkan to Pune, Mumbai and beyond.")
     body = (f'<nav class="bc" aria-label="Breadcrumb"><a href="../index.html">Home</a> › घराणी</nav>'
             f'<h1><span lang="mr">गोखले घराणी</span><small>All {len(index)} Gokhale families and their family trees</small></h1>'
-            f'<p>The <i>Gokhale Kulvruttant</i> (1978) records the Gokhale kul family by family, each घराणे named after the village it came from. '
+            f'<p>The <i>Gokhale Kulavruttanta</i> (1978) records the Gokhale kul family by family, each घराणे named after the village it came from. '
             f'Together they hold {total:,} people. Each page below has the family\'s history, कुलदेव and कुलदेवी, photographs and every name, '
             f'and opens the interactive tree. You can also <a href="../index.html">search any name</a> from the home page.</p>'
             f'<ul class="grid">{items}</ul>')
@@ -314,7 +314,7 @@ def article(a, frag, slugs):
     deva = len(DEVA.findall(text))
     lang = "mr" if deva > 0.5 * len(re.findall(r"\w", text)) else "en"
     title = f'{a["title_mr"]} · {a["title_en"]}'
-    desc = clip(a.get("summary") or f'{a["title_en"]}, from the 1978 Gokhale Kulvruttant.')
+    desc = clip(a.get("summary") or f'{a["title_en"]}, from the 1978 Gokhale Kulavruttanta.')
     meta = f'<p class="note" lang="en">{E(a["title_en"])} · {E(a.get("source", ""))}</p>'
     if a.get("author_en"):
         what = "From the 1978 book" + (f', {E(a["pages"])}' if a.get("pages") else "") if a.get("origin") == "book" else "New article, 2026"
@@ -360,16 +360,16 @@ def stamp(fn, path, index):
     desc = html.unescape(d.group(1)) if d else ""
     if fn == "tree.html":
         # one address for every घराणे (the # part is not sent to servers): describe the tree viewer itself
-        title = "वंशावळ · Gokhale family tree viewer · Gokhale Kulvruttant"
-        desc = "Interactive family trees of the Gokhale families from the 1978 Gokhale Kulvruttant: follow any घराणे generation by generation, with ancestor charts, spouses and photographs."
+        title = "वंशावळ · Gokhale family tree viewer · Gokhale Kulavruttanta"
+        desc = "Interactive family trees of the Gokhale families from the 1978 Gokhale Kulavruttanta: follow any घराणे generation by generation, with ancestor charts, spouses and photographs."
         if not d:
             s = s.replace("</title>", f'</title>\n<meta name="description" content="{E(desc)}">', 1)
     jsonld = []
     if fn == "index.html":
-        jsonld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Gokhale Kulvruttant", "alternateName": ["गोखले कुलवृत्तान्त", "Gokhale Kulavruttant", "Gokhale family tree", "गोखले वंशावळ"],
+        jsonld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Gokhale Kulavruttanta", "alternateName": ["गोखले कुलवृत्तान्त", "Gokhale Kulavruttanta", "Gokhale family tree", "गोखले वंशावळ"],
                    "url": SITE, "inLanguage": ["en", "mr"], "description": desc, "publisher": PUBLISHER, "isBasedOn": BOOK},
-                  {"@context": "https://schema.org", "@type": "Dataset", "name": "Gokhale family trees (Gokhale Kulvruttant, 1978)",
-                   "description": f"Family trees of {len(index)} Gokhale families (घराणी) and {sum(g['people'] for g in index):,} people, transcribed from the 1978 Gokhale Kulvruttant.",
+                  {"@context": "https://schema.org", "@type": "Dataset", "name": "Gokhale family trees (Gokhale Kulavruttanta, 1978)",
+                   "description": f"Family trees of {len(index)} Gokhale families (घराणी) and {sum(g['people'] for g in index):,} people, transcribed from the 1978 Gokhale Kulavruttanta.",
                    "url": SITE, "isBasedOn": BOOK, "inLanguage": ["mr", "en"], "creator": PUBLISHER,
                    "spatialCoverage": "Konkan, Maharashtra, Karnataka and Goa, India", "temporalCoverage": "1600/1978"}]
     block = "<!-- seo: generated by tools/build_seo.py, edit there -->\n" + head(title, desc, path, jsonld=jsonld) + "\n<!-- /seo -->"
