@@ -9,6 +9,9 @@
   "orig": "en",
   "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: आडनावाचे मूळ सोप्या भाषेत. चित्पावनांची साठ आडनावे आणि काश्यप गोत्र, गोखले या शब्दाचे पाच अर्थ, मूळ स्थान वेळणेश्वर, सर्वांत जुने उल्लेख (१४८८), इतर नावांनी ओळखले जाणारे गोखले (रास्ते, पालकर, बडे), आणि कोकणातून पुणे-मुंबईकडे झालेले स्थलांतर, स्रोतांसह.",
   "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६), १९७८ चा ग्रंथ आणि नव्या सार्वजनिक स्रोतांवरून",
+  "origin": "new",
+  "author_en": "Written for this digital edition, 2026",
+  "author_mr": "या डिजिटल आवृत्तीसाठी नव्याने लिहिलेला, २०२६",
   "toc": [
    {
     "id": "in-one-paragraph",
@@ -165,6 +168,10 @@
   "group": "intro",
   "orig": "mr",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "The Kulvruttant editorial committee (कार्यकारी मंडळ); publisher Sakharam Shankar Gokhale, Pune",
+  "author_mr": "कार्यकारी मंडळ, गोखले कुलवृत्तान्त; प्रकाशक: सखाराम शंकर गोखले, पुणे",
   "toc": [
    {
     "id": "अध्यक्ष",
@@ -241,6 +248,10 @@
   "group": "intro",
   "orig": "mr",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "The Kulvruttant editorial committee, with the appeal of the Velneshwar trust and its trustees",
+  "author_mr": "कार्यकारी मंडळ; श्री वेळणेश्वर ट्रस्टचे आवाहन, विश्वस्तांतर्फे",
   "toc": [],
   "words": 754,
   "langs": {
@@ -267,6 +278,10 @@
   "group": "intro",
   "orig": "mr",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Samajbhushan Purushottam Pandurang Gokhale, Karad",
+  "author_mr": "समाजभूषण पुरुषोत्तम पांडुरंग गोखले, कऱ्हाड",
   "toc": [
    {
     "id": "प्रेपन्नीतील-ब्रेधातिरपिटी",
@@ -407,6 +422,10 @@
   "group": "intro",
   "orig": "mr",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Dr. Sau. Kamal Shrikrishna Gokhale; the notable people and papers compiled by Tryambak Mahadev Gokhale",
+  "author_mr": "डॉ. सौ. कमल श्रीकृष्ण गोखले; विशेष व्यक्ती व कागद संकलक: त्र्यंबक महादेव गोखले",
   "toc": [
    {
     "id": "ऐतिहासिक-काळातील-गोखले",
@@ -603,6 +622,10 @@
   "group": "intro",
   "orig": "mr",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Tryambak Mahadev Gokhale (compiler)",
+  "author_mr": "संकलक: त्र्यंबक महादेव गोखले",
   "toc": [
    {
     "id": "कुलाविषयी-विशेष-माहिती",
@@ -807,6 +830,10 @@
   "group": "intro",
   "orig": "mr",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Tryambak Mahadev Gokhale (compiler)",
+  "author_mr": "संकलक: त्र्यंबक महादेव गोखले",
   "toc": [
    {
     "id": "गोखले-घराण्याचे-काही-कुलाचार",
@@ -887,9 +914,89 @@
   ],
   "words": 3813,
   "langs": {
+   "en": "full",
    "mr": "orig"
   },
   "summary_en": "The Bodan ritual, its rangoli and its old songs, Devadipavali, the Shri Mahalakshmi vrat, the Khandoba Navaratr, Bhandara and Gondhal, and the daily rites (Achaman, Pranayam, Marjan, Arghy, Jap, Upasthan).",
+  "toc_en": [
+   {
+    "id": "some-family-customs-of-the-gokhale-families",
+    "title": "Some family customs of the Gokhale families"
+   },
+   {
+    "id": "bodan",
+    "title": "Bodan"
+   },
+   {
+    "id": "the-bodan-rangoli",
+    "title": "The bodan rangoli"
+   },
+   {
+    "id": "the-old-song-of-the-bodan",
+    "title": "The old song of the bodan"
+   },
+   {
+    "id": "dev-diwali",
+    "title": "Dev Diwali"
+   },
+   {
+    "id": "the-shri-mahalakshmi-vrat",
+    "title": "The Shri Mahalakshmi vrat"
+   },
+   {
+    "id": "some-other-customs",
+    "title": "Some other customs"
+   },
+   {
+    "id": "the-shri-khandoba-navratra",
+    "title": "The Shri Khandoba Navratra"
+   },
+   {
+    "id": "bhandara-means-turmeric",
+    "title": "Bhandara means turmeric"
+   },
+   {
+    "id": "gondhal",
+    "title": "Gondhal"
+   },
+   {
+    "id": "daily-rites",
+    "title": "Daily rites"
+   },
+   {
+    "id": "achaman",
+    "title": "Achaman"
+   },
+   {
+    "id": "pranayam",
+    "title": "Pranayam"
+   },
+   {
+    "id": "marjan",
+    "title": "Marjan"
+   },
+   {
+    "id": "daily-rites-continued",
+    "title": "Daily rites (continued)"
+   },
+   {
+    "id": "arghyapradan",
+    "title": "Arghyapradan"
+   },
+   {
+    "id": "jap",
+    "title": "Jap"
+   },
+   {
+    "id": "vyas",
+    "title": "Vyas"
+   },
+   {
+    "id": "upasthan",
+    "title": "Upasthan"
+   }
+  ],
+  "words_en": 4176,
   "toc_mr": [
    {
     "id": "गोखले-घराण्याचे-काही-कुलाचार",
@@ -979,6 +1086,10 @@
   "group": "intro",
   "orig": "mr",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Tryambak Mahadev Gokhale (compiler)",
+  "author_mr": "संकलक: त्र्यंबक महादेव गोखले",
   "toc": [
    {
     "id": "गोखले-आणि-रास्ते-यांनी-बांधलेली-देवालये",
@@ -1199,6 +1310,10 @@
   "group": "intro",
   "orig": "mr",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Gangadhar Ramchandra Pathak; Bapu Gokhale by Purushottam Pandurang Gokhale; Vishnubuva Brahmachari by Shankar Vishnu Gokhale",
+  "author_mr": "गंगाधर रामचंद्र पाठक; बापू गोखले: पुरुषोत्तम पांडुरंग गोखले; विष्णुबुवा ब्रह्मचारी: शंकर विष्णु गोखले",
   "toc": [
    {
     "id": "गोखले-कुलाचा-विकास",
@@ -1320,6 +1435,10 @@
   "orig": "en",
   "summary_mr": "वंशावळी विभागासाठी ग्रंथाचे स्वतःचे मार्गदर्शन: पिढी क्रमांक, दत्तकाच्या खुणा, हयात असल्याची ★ खूण आणि नावे कशी लिहिली आहेत.",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), वंशावळी आणि व्यक्तिपरिचय विभागाचा प्रारंभ",
+  "origin": "book",
+  "pages": "opening of the vanshavali section",
+  "author_en": "The Kulvruttant editors",
+  "author_mr": "कुलवृत्तान्ताचे संपादक",
   "toc": [],
   "words": 195,
   "langs": {
@@ -1343,6 +1462,10 @@
   "orig": "en",
   "summary_mr": "वेळणेश्वर येथील मूळ, गोखले रास्ते कसे झाले, रास्ते-पेशवे विवाहसंबंध, १८३३ आणि १८८३ च्या कैफियती, वाईची देवालये, जमखंडी आणि मेहुणपुऱ्याचे रास्ते, आणि माधवराव व गिरजाबाई रास्ते यांच्या आठवणी.",
   "source_mr": "गोखले कुलवृत्तान्त (१९७८), पृष्ठे १–२९, वंशावळीपूर्वी",
+  "origin": "book",
+  "pages": "pp. 1–29",
+  "author_en": "The Kulvruttant editors, drawing on the kaifiyats of Balwantrao Madhavrao Raste and Umabaisaheb Raste (1883) and the memoirs of Madhavrao Anandrao Raste and Girjabai Raste",
+  "author_mr": "कुलवृत्तान्ताचे संपादक; बळवंतराव माधवराव रास्ते व उमाबाईसाहेब रास्ते (१८८३) यांच्या कैफियती आणि माधवराव आनंदराव रास्ते व गिरजाबाई रास्ते यांच्या आठवणी यांवरून",
   "toc": [
    {
     "id": "वेळणेश्वर-the-original-village-p-1",

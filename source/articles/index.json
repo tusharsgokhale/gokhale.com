@@ -8,7 +8,10 @@
   "group": "intro",
   "orig": "en",
   "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: आडनावाचे मूळ सोप्या भाषेत. चित्पावनांची साठ आडनावे आणि काश्यप गोत्र, गोखले या शब्दाचे पाच अर्थ, मूळ स्थान वेळणेश्वर, सर्वांत जुने उल्लेख (१४८८), इतर नावांनी ओळखले जाणारे गोखले (रास्ते, पालकर, बडे), आणि कोकणातून पुणे-मुंबईकडे झालेले स्थलांतर, स्रोतांसह.",
-  "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६), १९७८ चा ग्रंथ आणि नव्या सार्वजनिक स्रोतांवरून"
+  "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६), १९७८ चा ग्रंथ आणि नव्या सार्वजनिक स्रोतांवरून",
+  "origin": "new",
+  "author_en": "Written for this digital edition, 2026",
+  "author_mr": "या डिजिटल आवृत्तीसाठी नव्याने लिहिलेला, २०२६"
  },
  {
   "slug": "intro-front",
@@ -18,7 +21,11 @@
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
   "orig": "mr",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "The Kulvruttant editorial committee (कार्यकारी मंडळ); publisher Sakharam Shankar Gokhale, Pune",
+  "author_mr": "कार्यकारी मंडळ, गोखले कुलवृत्तान्त; प्रकाशक: सखाराम शंकर गोखले, पुणे"
  },
  {
   "slug": "intro-trust",
@@ -28,7 +35,11 @@
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
   "orig": "mr",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "The Kulvruttant editorial committee, with the appeal of the Velneshwar trust and its trustees",
+  "author_mr": "कार्यकारी मंडळ; श्री वेळणेश्वर ट्रस्टचे आवाहन, विश्वस्तांतर्फे"
  },
  {
   "slug": "intro-kulvruttant-bharati",
@@ -38,7 +49,11 @@
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
   "orig": "mr",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Samajbhushan Purushottam Pandurang Gokhale, Karad",
+  "author_mr": "समाजभूषण पुरुषोत्तम पांडुरंग गोखले, कऱ्हाड"
  },
  {
   "slug": "intro-historical",
@@ -48,7 +63,11 @@
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
   "orig": "mr",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Dr. Sau. Kamal Shrikrishna Gokhale; the notable people and papers compiled by Tryambak Mahadev Gokhale",
+  "author_mr": "डॉ. सौ. कमल श्रीकृष्ण गोखले; विशेष व्यक्ती व कागद संकलक: त्र्यंबक महादेव गोखले"
  },
  {
   "slug": "intro-kul",
@@ -58,7 +77,11 @@
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
   "orig": "mr",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Tryambak Mahadev Gokhale (compiler)",
+  "author_mr": "संकलक: त्र्यंबक महादेव गोखले"
  },
  {
   "slug": "intro-kulachar",
@@ -68,7 +91,11 @@
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
   "orig": "mr",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Tryambak Mahadev Gokhale (compiler)",
+  "author_mr": "संकलक: त्र्यंबक महादेव गोखले"
  },
  {
   "slug": "intro-temples",
@@ -78,7 +105,11 @@
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
   "orig": "mr",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Tryambak Mahadev Gokhale (compiler)",
+  "author_mr": "संकलक: त्र्यंबक महादेव गोखले"
  },
  {
   "slug": "intro-vikas",
@@ -88,7 +119,11 @@
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
   "orig": "mr",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Gangadhar Ramchandra Pathak; Bapu Gokhale by Purushottam Pandurang Gokhale; Vishnubuva Brahmachari by Shankar Vishnu Gokhale",
+  "author_mr": "गंगाधर रामचंद्र पाठक; बापू गोखले: पुरुषोत्तम पांडुरंग गोखले; विष्णुबुवा ब्रह्मचारी: शंकर विष्णु गोखले"
  },
  {
   "slug": "how-to-read",
@@ -99,7 +134,11 @@
   "group": "guide",
   "orig": "en",
   "summary_mr": "वंशावळी विभागासाठी ग्रंथाचे स्वतःचे मार्गदर्शन: पिढी क्रमांक, दत्तकाच्या खुणा, हयात असल्याची ★ खूण आणि नावे कशी लिहिली आहेत.",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), वंशावळी आणि व्यक्तिपरिचय विभागाचा प्रारंभ"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), वंशावळी आणि व्यक्तिपरिचय विभागाचा प्रारंभ",
+  "origin": "book",
+  "pages": "opening of the vanshavali section",
+  "author_en": "The Kulvruttant editors",
+  "author_mr": "कुलवृत्तान्ताचे संपादक"
  },
  {
   "slug": "g1-history",
@@ -111,6 +150,10 @@
   "group": "families",
   "orig": "en",
   "summary_mr": "वेळणेश्वर येथील मूळ, गोखले रास्ते कसे झाले, रास्ते-पेशवे विवाहसंबंध, १८३३ आणि १८८३ च्या कैफियती, वाईची देवालये, जमखंडी आणि मेहुणपुऱ्याचे रास्ते, आणि माधवराव व गिरजाबाई रास्ते यांच्या आठवणी.",
-  "source_mr": "गोखले कुलवृत्तान्त (१९७८), पृष्ठे १–२९, वंशावळीपूर्वी"
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), पृष्ठे १–२९, वंशावळीपूर्वी",
+  "origin": "book",
+  "pages": "pp. 1–29",
+  "author_en": "The Kulvruttant editors, drawing on the kaifiyats of Balwantrao Madhavrao Raste and Umabaisaheb Raste (1883) and the memoirs of Madhavrao Anandrao Raste and Girjabai Raste",
+  "author_mr": "कुलवृत्तान्ताचे संपादक; बळवंतराव माधवराव रास्ते व उमाबाईसाहेब रास्ते (१८८३) यांच्या कैफियती आणि माधवराव आनंदराव रास्ते व गिरजाबाई रास्ते यांच्या आठवणी यांवरून"
  }
 ]

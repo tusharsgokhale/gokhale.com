@@ -67,6 +67,11 @@ aside .soon{font-style:italic}
 /* English mode: no Devanagari display face for Latin text */
 article.en h1,article.en h2,.home.en h1,.home.en h2,.home.en .card h3,aside a.en .t{font-family:Mukta,system-ui,sans-serif;font-weight:600}
 article.en h1{font-size:clamp(28px,4vw,40px)}article.en h2{font-size:24px}aside a.en .t{font-size:17px}
+.credit{margin:6px 0 6px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;font-size:15px}
+.badge{display:inline-block;font:600 13px Mukta,"Tiro Devanagari Marathi",sans-serif;letter-spacing:.02em;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
+.badge.nw{border-color:var(--gold);background:transparent}
+.credit .by{color:var(--ink)}
+.home .card .badge{margin-bottom:6px}
 .menu{display:none}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}.sidecol{position:static}aside{max-height:none;display:none}aside.open{display:block}
 .menu{display:inline-block;font:600 15px Mukta,sans-serif;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);margin-bottom:12px}}
@@ -103,6 +108,12 @@ const gname=g=>{const x=GR[g]||[g,g];return LANG==='en'?esc(x[1]):LANG==='mr'?es
 const title=a=>LANG==='en'?a.title_en:a.title_mr;
 const groups=()=>{const o=[];IDX.forEach(a=>{const g=a.group||'other';let e=o.find(x=>x.g===g);if(!e)o.push(e={g,items:[]});e.items.push(a)});return o};
 const has=a=>LANG==='mixed'||!!(a.langs&&a.langs[LANG]);
+// Where an article comes from: the 1978 book (with its author where the book names one) or new for this edition.
+const credit=(a,short)=>{if(!a.origin)return'';const book=a.origin==='book';
+  const badge=LANG==='mr'?(book?'१९७८ च्या ग्रंथातून':'या आवृत्तीसाठी नवा लेख'):LANG==='en'?(book?'From the 1978 book':'New for this edition'):(book?'१९७८ च्या ग्रंथातून · From the 1978 book':'नवा लेख · New for this edition');
+  const pg=book&&a.pages?(LANG==='mr'?' · '+esc(a.pages_mr||a.pages):' · '+esc(a.pages)):'';
+  const who=LANG==='mr'?a.author_mr:a.author_en;const by=who?(LANG==='mr'?(book?'लेखक: ':''):(book?'By ':''))+esc(who):'';
+  return short?`<span class="badge ${book?'bk':'nw'}">${badge}</span>`:`<p class="credit"><span class="badge ${book?'bk':'nw'}">${badge}${pg}</span>${by?`<span class="by">${by}</span>`:''}</p>`};
 const tocOf=a=>LANG!=='mixed'&&has(a)?a['toc_'+LANG]:a.toc;
 const list=document.getElementById('list'),art=document.getElementById('art'),side=document.getElementById('side'),menu=document.getElementById('menu');
 const sw=document.getElementById('langsw');
@@ -118,7 +129,7 @@ function home(){
   art.className='home'+(LANG==='en'?' en':'');
   art.innerHTML=`<h1>${LANG==='en'?'Articles':'लेख'}</h1><p class="meta">${L.intro}</p>`+
     groups().map(G=>`<h2 class="mr">${gname(G.g)}</h2>`+G.items.map(a=>{const w=(LANG!=='mixed'&&has(a)?a['words_'+LANG]:a.words)||a.words,tc=tocOf(a);
-      return `<a class="card" href="#${esc(a.slug)}"><h3>${esc(title(a))}</h3>${LANG==='mixed'?`<p><b>${esc(a.title_en)}</b></p>`:''}<p>${esc(LANG==='mr'&&a.summary_mr?a.summary_mr:LANG==='en'&&a.summary_en?a.summary_en:a.summary||'')}</p><p>${tc?.length?(LANG==='mr'?MRN(tc.length):tc.length)+' '+L.secs+' · ':''}${L.about} ${LANG==='mr'?MRN(Math.max(1,Math.round(w/230))):Math.max(1,Math.round(w/230))} ${L.min}${has(a)?'':` · <i>${LANG==='en'?'translation coming':'अनुवाद लवकरच'}</i>`}</p></a>`}).join('')).join('');
+      return `<a class="card" href="#${esc(a.slug)}">${credit(a,1)}<h3>${esc(title(a))}</h3>${LANG==='mixed'?`<p><b>${esc(a.title_en)}</b></p>`:''}<p>${esc(LANG==='mr'&&a.summary_mr?a.summary_mr:LANG==='en'&&a.summary_en?a.summary_en:a.summary||'')}</p><p>${tc?.length?(LANG==='mr'?MRN(tc.length):tc.length)+' '+L.secs+' · ':''}${L.about} ${LANG==='mr'?MRN(Math.max(1,Math.round(w/230))):Math.max(1,Math.round(w/230))} ${L.min}${has(a)?'':` · <i>${LANG==='en'?'translation coming':'अनुवाद लवकरच'}</i>`}</p></a>`}).join('')).join('');
 }
 async function show(slug,sec){
   const i=IDX.findIndex(a=>a.slug===slug);if(i<0){home();return}
@@ -131,7 +142,7 @@ async function show(slug,sec){
     const pv=IDX[i-1],nx=IDX[i+1],how=a.langs&&a.langs[LANG];
     const note=LANG==='mixed'?'':!has(a)?`<p class="note">${L.none}</p>`:how==='auto'&&L.auto?`<p class="note">${L.auto}</p>`:'';
     const sub=LANG==='mixed'?`${esc(a.title_en)} · ${esc(a.source||'')}`:LANG==='en'?esc(a.source||''):esc(a.source_mr||a.source||'');
-    art.innerHTML=cache[path].replace(/<\/h1>/,`</h1><p class="meta">${sub}${a.family?` · <a href="tree.html#${encodeURIComponent(a.family)}">${L.tree(a.family)}</a>`:''}</p>${note}`)+
+    art.innerHTML=cache[path].replace(/<\/h1>/,`</h1>${credit(a)}<p class="meta">${sub}${a.family?` · <a href="tree.html#${encodeURIComponent(a.family)}">${L.tree(a.family)}</a>`:''}</p>${note}`)+
       `<nav class="pn" aria-label="More articles">${pv?`<a href="#${esc(pv.slug)}"><small>${L.prev}</small><span class="mr">${esc(title(pv))}</span></a>`:'<span></span>'}${nx?`<a class="nx" href="#${esc(nx.slug)}"><small>${L.next}</small><span class="mr">${esc(title(nx))}</span></a>`:''}</nav>`;
     document.title=`${title(a)}${LANG==='mixed'?' · '+a.title_en:''} · Gokhale Kulvruttant`;
     nav();
