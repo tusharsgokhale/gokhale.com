@@ -1,5 +1,60 @@
 [
  {
+  "slug": "gokhale-name",
+  "title_mr": "गोखले: एका आडनावाची कहाणी",
+  "title_en": "Where the Gokhale name comes from: a modern summary",
+  "summary": "New for the digital edition: the origin of the surname in plain language. The sixty Chitpavan names and the काश्यप gotra, five explanations of the word गोखले, वेळणेश्वर as the root, the oldest mentions (1488), Gokhales by other names (रास्ते, पालकर, बडे), and how the families moved from the Konkan to Pune and Mumbai, with sources.",
+  "source": "Written for the digital edition (2026), from the 1978 book and newer public sources",
+  "group": "intro",
+  "toc": [
+   {
+    "id": "in-one-paragraph",
+    "title": "In one paragraph"
+   },
+   {
+    "id": "a-surname-is-younger-than-the-family",
+    "title": "A surname is younger than the family"
+   },
+   {
+    "id": "gotra-veda-and-the-sixty-surnames",
+    "title": "Gotra, Veda and the sixty surnames"
+   },
+   {
+    "id": "what-does-gokhale-mean-five-explanations",
+    "title": "What does \"Gokhale\" mean? Five explanations"
+   },
+   {
+    "id": "velneshwar-the-root",
+    "title": "Velneshwar: the root"
+   },
+   {
+    "id": "the-oldest-mentions",
+    "title": "The oldest mentions"
+   },
+   {
+    "id": "gokhales-by-other-names",
+    "title": "Gokhales by other names"
+   },
+   {
+    "id": "the-wider-chitpavan-story",
+    "title": "The wider Chitpavan story"
+   },
+   {
+    "id": "how-the-gokhales-spread-what-the-digital-edition-shows",
+    "title": "How the Gokhales spread: what the digital edition shows"
+   },
+   {
+    "id": "what-we-still-don-t-know",
+    "title": "What we still don't know"
+   },
+   {
+    "id": "sources",
+    "title": "Sources"
+   }
+  ],
+  "words": 2119
+ },
+ {
   "slug": "intro-front",
   "title_mr": "ग्रंथारंभ: अर्पण, शुभेच्छा आणि कार्यकारी मंडळ",
   "title_en": "The book's opening: dedication, good wishes and the committee",
