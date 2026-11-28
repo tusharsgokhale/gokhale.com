@@ -1,0 +1,383 @@
+# Gazetteer for the family-tree maps. One row per place.
+# id	name_en	name_mr	region	lat	lon	conf	aliases (other spellings in the book, separated by |; "key@N" applies only to घराणे N)
+# conf: h = town or city, position certain; m = village, position from India Post / GeoNames or known within a few km; l = best guess, waiting for confirmation
+# --- Konkan: Ratnagiri district ---
+velneshwar	Velneshwar	वेळणेश्वर	konkan	17.376	73.204	m
+guhagar	Guhagar	गुहागर	konkan	17.484	73.193	h	ता. गुहागर
+palshet	Palshet	पालशेत	konkan	17.440	73.198	m
+velandul	Velandul	वेळंदूळ	konkan	17.430	73.215	l
+chiplun	Chiplun	चिपळूण	konkan	17.533	73.516	h	ता. चिपळूण
+tamhanmala	Tamhanmala	ताम्हनमळा	konkan	17.450	73.550	l
+ketaki-bivali	Ketaki-Bivali	केतकी-बिवली	konkan	17.550	73.450	l	केतकी
+karchunde	Karchunde	करचुंडे	konkan	17.420	73.260	l
+adur	Adur	अडूर	konkan	17.409	73.204	m
+narvan	Narvan	नरवण	konkan	17.338	73.248	m
+velamb	Velamb	वेळंब	konkan	17.480	73.195	m
+anjanvel	Anjanvel	अंजनवेल	konkan	17.510	73.170	m
+maldoli	Maldoli	मालदोली	konkan	17.530	73.480	l
+pophali	Pophali	पोफळी	konkan	17.420	73.620	m
+ambav	Ambav	आंबव	konkan	17.050	73.560	l
+avalas	Avalas	आवळस	konkan	17.450	73.260	l	आवळस
+dapoli	Dapoli	दापोली	konkan	17.758	73.186	h	पो. दापोली
+kolthare	Kolthare	कोळथरे	konkan	17.735	73.163	m
+harne	Harne	हर्णे	konkan	17.810	73.095	m	हर्णे-मुरुड
+murud-dapoli	Murud (Dapoli)	मुरुड	konkan	17.775	73.130	m	मुरुड
+anjarle	Anjarle	आंजर्ले	konkan	17.848	73.094	m
+aade	Aade-Padle	आडे-पाडले	konkan	17.890	73.080	m	आडे|पाडले
+asud	Asud	आसूद	konkan	17.795	73.135	m
+gimhavane	Gimhavane	गिम्हवणे	konkan	17.750	73.210	m
+ladghar	Ladghar	लाडघर	konkan	17.730	73.150	m
+kelshi	Kelshi	केळशी	konkan	17.930	73.060	m
+dabhol	Dabhol	दाभोळ	konkan	17.585	73.177	m
+palgad	Palgad	पालगड	konkan	17.830	73.330	m
+khed	Khed	खेड	konkan	17.718	73.397	m
+khadpoli	Khadpoli	खडपोली	konkan	17.680	73.380	m
+mandangad	Mandangad	मंडणगड	konkan	17.990	73.250	h
+ratnagiri	Ratnagiri	रत्नागिरी	konkan	16.990	73.312	h	district रत्नागिरी
+pawas	Pawas	पावस	konkan	16.880	73.326	m	मु. पो. पावस
+golap	Golap	गोळप	konkan	16.930	73.330	m	गोळप (रत्नागिरी)
+someshwar	Someshwar (Ratnagiri)	सोमेश्वर	konkan	17.020	73.310	m	सोमेश्वर (ता. जि. रत्नागिरी)
+nevare	Nevare	नेवरे	konkan	17.130	73.270	m
+ganpatipule	Ganpatipule	गणपतीपुळे	konkan	17.145	73.267	h	गणपती पुळे
+kelye	Kelye-Majgaon	केळ्ये-माजगाव	konkan	17.030	73.330	l	केळ्ये|माजगाव|मु. पो. केळ्ये
+mavlange	Mavlange	मावळंगे	konkan	17.060	73.360	l
+sangameshwar	Sangameshwar	संगमेश्वर	konkan	17.187	73.552	h
+adivare	Adivare	आडिवरे	konkan	16.718	73.354	m
+rajapur	Rajapur	राजापूर	konkan	16.654	73.519	h	ता. राजापूर|मु. पो. राजापूर
+dongar	Dongar (Rajapur)	डोंगर	konkan	16.620	73.480	m
+holi	Holi	होळी	konkan	16.620	73.430	l	होळी-दळे
+dale	Dale	दळे	konkan	16.599	73.394	m
+jaitapur	Jaitapur	जैतापूर	konkan	16.628	73.371	h
+kuveshi	Kuveshi	कुवेशी	konkan	16.610	73.450	l
+ansure	Ansure	अणसुरे	konkan	16.690	73.380	l
+dhaulvalli	Dhaulvalli	धाऊलवल्ली	konkan	16.730	73.300	l	धाउलवल्ली
+nate-rajapur	Nate (Rajapur)	नाटे	konkan	16.735	73.310	l	नाटे
+taral	Taral	तारळ	konkan	16.640	73.470	l
+juvathi	Juvathi	जुवाठी	konkan	16.690	73.550	l
+goval	Goval	गोवळ	konkan	16.620	73.550	l
+devache-gothane	Devache Gothane	देवाचे गोठणे	konkan	16.630	73.470	l
+wada-marvel	Wada-Marvel	वाडा-मारवेल	konkan	16.690	73.420	l	वाडा@78
+oni	Oni	ओणी	konkan	16.724	73.576	m
+korle	Korle	कोर्ले	konkan	16.700	73.600	l
+mithgavane	Mithgavane	मिठगवाणे	konkan	16.700	73.400	l
+talekhajan	Talekhajan	तळेखाजण	konkan	16.650	73.500	l
+atdhar	Atdhar	अटधार	india	25.600	79.900	l
+# --- Konkan: Sindhudurg district ---
+devgad	Devgad	देवगड	konkan	16.383	73.380	h	ता. देवगड|मु. पो. देवगड
+vijaydurg	Vijaydurg	विजयदुर्ग	konkan	16.555	73.335	h
+gire	Gire	गिरे	konkan	16.530	73.355	l	गिर्ये
+khol	Khol	खोल	konkan	16.540	73.380	l
+umbargothan	Umbargothan	उंबरगोठण	konkan	16.545	73.400	l
+mutat	Mutat	मुटाट	konkan	16.494	73.478	m	मुटाट (वाडाभेंडी)
+manche	Manche	मणचे	konkan	16.504	73.496	m
+pombhurle	Pombhurle	पोंभुर्ले	konkan	16.504	73.539	m	पोंबुर्ले
+baparde	Baparde	बापर्डे	konkan	16.430	73.450	l	post बापर्डे
+dahibav	Dahibav	दहिबाव	konkan	16.310	73.450	m
+padel	Padel	पडेल	konkan	16.471	73.390	m
+kharepatan	Kharepatan	खारेपाटण	konkan	16.556	73.620	m
+nadhavade	Nadhavade	नाधवडे	konkan	16.489	73.659	m
+achare	Achare	आचरे	konkan	16.217	73.469	m
+malvan	Malvan	मालवण	konkan	16.059	73.468	h
+kandal	Kandal (Malvan)	कांदळ	konkan	16.110	73.520	l
+vengurle	Vengurle	वेंगुर्ले	konkan	15.861	73.632	h	ता. वेंगुर्ले|ता. वेंगुर्ला
+ajgaon	Ajgaon	आजगाव	konkan	15.840	73.700	m
+dabholi	Dabholi	दाभोली	konkan	15.878	73.603	m	दाभोली (वेंगुर्ले)|मु. पो. दाभोली
+vetore	Vetore	वेतोरे	konkan	15.910	73.653	m
+kavathi	Kavathi	कवठी	konkan	15.994	73.564	m
+asoli	Asoli	असोली	konkan	15.880	73.660	l
+sawantwadi	Sawantwadi	सावंतवाडी	konkan	15.905	73.821	h
+chandgad	Chandgad	चंदगड	west	15.950	74.190	m
+# --- Konkan: Raigad (Kulaba) district ---
+alibag	Alibag	अलिबाग	konkan	18.641	72.872	h	अलीबाग
+akshi	Akshi	अक्षी	konkan	18.629	72.882	m
+nagaon	Nagaon (Alibag)	नागाव	konkan	18.610	72.910	m	नागांव
+kihim	Kihim	किहीम	konkan	18.740	72.860	m
+thal	Thal	थळ	konkan	18.700	72.860	m
+awas	Awas	आवास	konkan	18.772	72.856	m
+revdanda	Revdanda	रेवदंडा	konkan	18.550	72.930	h
+chaul	Chaul	चौल	konkan	18.560	72.930	m
+korlai	Korlai	कोर्लई	konkan	18.530	72.902	m
+murud-janjira	Murud (Janjira)	मुरूड	konkan	18.327	72.964	h
+mithekhar	Mithekhar	मिठेखार	konkan	18.370	72.940	l
+pen	Pen	पेण	konkan	18.737	73.096	h
+roha	Roha	रोहे	konkan	18.437	73.119	h	रोहा
+mahad	Mahad	महाड	konkan	18.083	73.417	h	ता. महाड
+varandh	Varandh	वरंध	konkan	18.133	73.573	m
+birwadi	Birwadi (Mahad)	बिरवाडी	konkan	18.100	73.498	m	बीरवाडी
+nate-mahad	Nate (Mahad)	नाते	konkan	18.140	73.391	m
+sakadi	Sakadi	साकडी	konkan	18.050	73.450	l
+borwadi	Borwadi (Mangaon)	बोरवाडी	konkan	18.340	73.394	m
+mangaon	Mangaon	माणगाव	konkan	18.233	73.283	h
+tala	Tala	तळे	konkan	18.290	73.130	m	तळे घोसाळे
+girne	Girne	गिरणे	konkan	18.300	73.160	l
+shrivardhan	Shrivardhan	श्रीवर्धन	konkan	18.045	73.015	h
+harihareshwar	Harihareshwar	हरेश्वर	konkan	17.993	73.024	h
+pali	Pali (Sudhagad)	पाली	konkan	18.542	73.220	m
+jambhulpada	Jambhulpada	जांभुळपाडा	konkan	18.580	73.240	l	जांभूळपाडा
+panvel	Panvel	पनवेल	mumbai	18.989	73.117	h
+palaspe	Palaspe	पळस्पे	mumbai	18.950	73.120	m
+karjat	Karjat	कर्जत	konkan	18.910	73.326	h
+mohopada	Mohopada	मोहोपाडा	konkan	18.897	73.185	m
+apte	Apte (Apta)	आपटे	konkan	18.880	73.180	l
+khopoli	Khopoli	खोपोली	konkan	18.788	73.345	h
+khalapur	Khalapur	खालापूर	konkan	18.830	73.280	h
+dahivali	Dahivali (Karjat)	दहिवली	konkan	19.040	73.320	m
+varsai	Varsai	वरसई	konkan	18.700	73.150	l
+# --- Mumbai and Thane ---
+mumbai	Mumbai	मुंबई	mumbai	18.990	72.835	h	मुंबई  A.S|मुंबई (विक्रोळी)|मुंबई (घाटकोपर)|विलेपार्ले|विलेपार्ले (पूर्व)|पार्ले|दादर|मालाड|गोरेगाव|गोरेगांव|मुलुंड|घाटकोपर|चेंबूर|अंधेरी|माहीम|विक्रोळी|कुर्ला|भांडूप|माटुंगा|कांदिवली|बांद्रा|वांद्रा|वांद्रे|बांद्रे|भायखळा|गिरगाव|बोरिवली|सायन|ठाकुरद्वार|पंतनगर|now मुंबई|मुंबई)|मुंबई (मुलुंड)
+thane	Thane	ठाणे	mumbai	19.197	72.964	h	ठाणा|ठाणे (East)|ठाणे (पूर्व)|नौपाडा|district ठाणे
+kalyan	Kalyan	कल्याण	mumbai	19.243	73.135	h	मोहने (कल्याण)|मोहने
+dombivli	Dombivli	डोंबिवली	mumbai	19.218	73.087	h	डोंबिवली (East)|डोंबिवली (West)|डोंबिवली पूर्व
+ambernath	Ambernath	अंबरनाथ	mumbai	19.209	73.186	h	अंबरनाथ (ठाणे)
+badlapur	Badlapur	बदलापूर	mumbai	19.155	73.265	h
+kulgaon	Kulgaon	कुळगाव	mumbai	19.163	73.240	m	post कुळगाव
+ulhasnagar	Ulhasnagar	उल्हासनगर	mumbai	19.218	73.163	h
+bhiwandi	Bhiwandi	भिवंडी	mumbai	19.296	73.063	h
+bhayandar	Bhayandar	भायंदर	mumbai	19.301	72.851	h	भाइंदर|भाईंदर
+vasai	Vasai	वसई	mumbai	19.391	72.839	h	वसई रोड
+agashi	Agashi	आगाशी	mumbai	19.461	72.777	m
+murbad	Murbad	मुरबाड	mumbai	19.254	73.390	h
+shahapur-thane	Shahapur (Thane)	शहापूर	mumbai	19.450	73.330	h	शहापूर (जि. ठाणे)
+vajreshwari	Vajreshwari	वज्रेश्वरी	mumbai	19.490	73.030	h
+wada-thane	Wada (Thane)	वाडा	mumbai	19.650	73.130	h	वाडा (ठाणे)
+palghar	Palghar	पालघर	mumbai	19.697	72.765	h
+dahanu	Dahanu	डहाणू	mumbai	19.970	72.730	h	डहाणू रोड|पो. डहाणू
+narpad	Narpad	नरपड	mumbai	20.010	72.720	m
+tarapur	Tarapur	तारापूर	mumbai	19.860	72.680	h
+umbergaon	Umbergaon	उंबरगाव	gujarat	20.200	72.750	m
+# --- Western Maharashtra ---
+pune	Pune	पुणे	west	18.520	73.856	h	now पुणे|then पुणे|पुणे)|दापोडी|हडपसर|नारायण पेठ|मुंढवा|पिरंगुट
+chinchwad	Chinchwad	चिंचवड	west	18.627	73.800	h
+khadakwasla	Khadakwasla	खडकवासला	west	18.440	73.770	h
+talegaon	Talegaon Dabhade	तळेगाव	west	18.735	73.675	h
+vadgaon-maval	Vadgaon Maval	वडगाव (मावळ)	west	18.740	73.640	h	वडगाव@2
+lonavla	Lonavla	लोणावळा	west	18.754	73.405	h	लोणावळे
+kamshet	Kamshet	कामशेत	west	18.760	73.550	h
+chakan	Chakan	चाकण	west	18.760	73.860	h
+junnar	Junnar	जुन्नर	west	19.200	73.875	h
+narayangaon	Narayangaon	नारायणगाव	west	19.110	73.970	h
+ale	Ale	आळे	west	19.150	74.120	m
+avsari	Avsari	अवसरी	west	18.990	73.950	m
+bhor	Bhor	भोर	west	18.149	73.844	h	ता. भोर
+bhatghar	Bhatghar	भाटघर	west	18.165	73.856	m
+rawadi	Rawadi	रावडी	west	18.050	74.280	l
+shirwal	Shirwal	शिरवळ	west	18.150	73.980	h
+sangvi-bhor	Sangvi (Bhor)	सांगवी	west	18.120	73.870	l
+ambere	Ambere	अंबेरे	konkan	17.950	73.400	l
+saswad	Saswad	सासवड	west	18.343	74.031	h
+garade	Garade	गराडे	west	18.350	73.950	m
+karanje	Karanje	करंजे	west	18.300	74.070	l
+margasani	Margasani	मार्गासनी	west	18.280	73.740	m
+uruli-kanchan	Uruli Kanchan	उरुळी कांचन	west	18.483	74.133	h	उरुळीकांचन
+daund	Daund	दौंड	west	18.464	74.583	h
+bhigwan	Bhigwan	भिगवण	west	18.300	74.760	m
+baramati	Baramati	बारामती	west	18.152	74.577	h
+someshwarnagar	Someshwarnagar	सोमेश्वरनगर	west	18.110	74.280	m
+walchandnagar	Walchandnagar	वालचंदनगर	west	18.040	74.790	m
+satara	Satara	सातारा	west	17.680	74.018	h	सातारा)
+wai	Wai	वाई	west	17.952	73.891	h	गंगापुरी (वाई)
+pachwad	Pachwad	पाचवड	west	17.890	73.950	m
+limb	Limb	लिंब	west	17.770	73.980	m	लिंबगोवे
+mahagaon	Mahagaon (Satara)	महागाव	west	17.730	74.000	l
+jakatwadi	Jakatwadi	जकातवाडी	west	17.650	74.000	m	जकातवाडी (near सातारा)
+medhe	Medha	मेढे	west	17.790	73.830	m
+vaduth	Vaduth	वडूथ	west	17.753	74.057	m
+rahimatpur	Rahimatpur	रहिमतपूर	west	17.590	74.200	h	रहीमतपूर
+koregaon	Koregaon	कोरेगाव	west	17.700	74.160	h
+phaltan	Phaltan	फलटण	west	17.990	74.430	h
+sakharwadi	Sakharwadi	साखरवाडी	west	18.050	74.340	m
+aundh	Aundh (Satara)	औंध	west	17.545	74.335	h
+masur	Masur	मसूर	west	17.430	74.130	m
+karad	Karad	कराड	west	17.289	74.181	h	कऱ्हाड
+umbraj	Umbraj	उंब्रज	west	17.400	74.060	h
+chaphal	Chaphal	चाफळ	west	17.380	73.950	m
+khatav	Khatav	खटाव	west	17.650	74.360	h
+ogalewadi	Ogalewadi	ओगलेवाडी	west	17.320	74.220	m
+kirloskarwadi	Kirloskarwadi	किर्लोस्करवाडी	west	17.090	74.420	m
+sangli	Sangli	सांगली	west	16.854	74.564	h	district सांगली|सांगलवाडी
+miraj	Miraj	मिरज	west	16.822	74.646	h
+madhavnagar	Madhavnagar	माधवनगर	west	16.885	74.588	m	माधवनगर (सांगली)
+budhgaon	Budhgaon	बुधगाव	west	16.890	74.620	m
+haripur	Haripur	हरिपूर	west	16.840	74.550	m
+digraj	Digraj	डिग्रज	west	16.870	74.500	m
+tasgaon	Tasgaon	तासगाव	west	17.036	74.602	h
+chinchani	Chinchani (Tasgaon)	चिंचणी	west	17.060	74.650	m
+upalavi	Upalavi	उपळावी	west	16.980	74.670	m
+vite	Vita	विटे	west	17.270	74.540	h
+palus	Palus	पलूस	west	17.100	74.450	h
+bhavaninagar	Bhavaninagar	भवानीनगर	west	17.156	74.313	l
+ashta	Ashta	अष्टे	west	16.950	74.410	m
+vategaon	Vategaon	वाटेगाव	west	17.120	74.260	m
+narsobawadi	Narsobawadi	नरसोबाची वाडी	west	16.695	74.598	h
+kurundwad	Kurundwad	कुरुंदवाड	west	16.685	74.588	h
+shirol	Shirol	शिरोळ	west	16.735	74.600	h
+ichalkaranji	Ichalkaranji	इचलकरंजी	west	16.691	74.460	h
+kolhapur	Kolhapur	कोल्हापूर	west	16.705	74.243	h
+gaganbawda	Gaganbawda	गगनबावडा	west	16.550	73.830	h
+kagal	Kagal	कागल	west	16.577	74.315	h
+ajra	Ajra	आजरे	west	16.115	74.210	h
+sangole	Sangola	सांगोले	west	17.437	75.194	h
+solapur	Solapur	सोलापूर	west	17.660	75.906	h
+pandharpur	Pandharpur	पंढरपूर	west	17.678	75.331	h
+mangalvedha	Mangalvedha	मंगळवेढे	west	17.516	75.453	h	मंगळवेढा
+barshi	Barshi	बार्शी	west	18.234	75.692	h
+malshiras	Malshiras	माळशिरस	west	17.860	74.900	h	ता. माळशिरस
+natepute	Natepute	नातेपुते	west	17.900	74.750	m
+# --- Rest of Maharashtra ---
+nashik	Nashik	नाशिक	mh	19.998	73.790	h	नासिक|नाशिक रोड|नाशिकरोड|नाशिक, मुंबई
+yeola	Yeola	येवला	mh	20.040	74.490	h
+igatpuri	Igatpuri	इगतपुरी	mh	19.695	73.560	h
+trimbak	Trimbakeshwar	त्र्यंबकेश्वर	mh	19.932	73.530	h	त्र्यंबक
+bhagur	Bhagur	भगूर	mh	19.880	73.830	m
+ozar	Ozar	ओझर	mh	20.090	73.930	m
+satana	Satana	सटाणा	mh	20.600	74.200	h
+malegaon	Malegaon	मालेगाव	mh	20.550	74.530	h
+manmad	Manmad	मनमाड	mh	20.250	74.440	h
+kopargaon	Kopargaon	कोपरगाव	mh	19.880	74.480	h
+sangamner	Sangamner	संगमनेर	mh	19.567	74.211	h
+shrirampur	Shrirampur	श्रीरामपूर	mh	19.620	74.660	h
+rahuri	Rahuri	राहुरी	mh	19.390	74.650	h
+vambori	Vambori	वांबोरी	mh	19.290	74.730	m
+ahmednagar	Ahmednagar	अहमदनगर	mh	19.095	74.749	h	नगर
+dhule	Dhule	धुळे	mh	20.902	74.775	h
+amalner	Amalner	अमळनेर	mh	21.040	75.060	h
+jalgaon	Jalgaon	जळगाव	mh	21.004	75.563	h
+bhusawal	Bhusawal	भुसावळ	mh	21.045	75.785	h
+chalisgaon	Chalisgaon	चाळीसगाव	mh	20.460	75.010	h
+raver	Raver	रावेर	mh	21.240	76.030	h
+aurangabad	Aurangabad	औरंगाबाद	mh	19.877	75.343	h
+nanded	Nanded	नांदेड	mh	19.150	77.320	h
+ambajogai	Ambajogai	आंबेजोगाई	mh	18.730	76.380	h
+partur	Partur	परतूर	mh	19.587	76.211	h
+nagpur	Nagpur	नागपूर	mh	21.146	79.088	h	नागपूर)|मु. नागपूर
+saoner	Saoner	सावनेर	mh	21.390	78.920	h
+amravati	Amravati	अमरावती	mh	20.932	77.752	h	उमरावती|अमरावती (विदर्भ)
+akola	Akola	अकोला	mh	20.706	77.000	h
+yavatmal	Yavatmal	यवतमाळ	mh	20.389	78.130	h
+wardha	Wardha	वर्धा	mh	20.745	78.602	h
+washim	Washim	वाशीम	mh	20.110	77.133	h
+mangrulpir	Mangrulpir	मंगरूळपीर	mh	20.310	77.340	h
+khamgaon	Khamgaon	खामगाव	mh	20.708	76.564	h
+pusad	Pusad	पुसद	mh	19.913	77.575	h
+umarkhed	Umarkhed	उमरखेड	mh	19.600	77.690	h
+daryapur	Daryapur	दर्यापूर	mh	20.930	77.330	h
+balapur	Balapur	बाळापूर	mh	20.670	76.780	h
+darwha	Darwha	दारव्हा	mh	20.310	77.770	h
+ralegaon	Ralegaon	राळेगाव	mh	20.420	78.550	h
+narkhed	Narkhed	नरखेड	mh	21.470	78.530	h
+pulgaon	Pulgaon	पुलगाव	mh	20.720	78.320	h
+seloo	Seloo	सेलू	mh	20.850	78.710	m
+bhandara	Bhandara	भंडारा	mh	21.167	79.650	h
+gondia	Gondia	गोंदिया	mh	21.460	80.195	h
+gadchiroli	Gadchiroli	गडचिरोली	mh	20.180	80.000	h
+# --- North Karnataka ---
+belgaum	Belgaum	बेळगाव	karnataka	15.850	74.498	h	शहापूर (बेळगाव)|शहापूर@16
+jamkhandi	Jamkhandi	जमखंडी	karnataka	16.504	75.291	h	जमखिंडी
+tadalbagi	Tadalbagi	तदलबागी	karnataka	16.530	75.330	m
+savalgi	Savalgi	सावळगी	karnataka	16.670	75.350	m
+bijapur	Bijapur	विजापूर	karnataka	16.830	75.710	h
+honwad	Honwad	होनवाड	karnataka	16.810	75.420	m
+inchageri	Inchageri	इंचगेरी	karnataka	17.050	75.970	l
+talikot	Talikot	तालीकोट	karnataka	16.470	76.310	h
+bagalkot	Bagalkot	बागलकोट	karnataka	16.180	75.700	h
+mudhol	Mudhol	मुधोळ	karnataka	16.330	75.280	h
+hubli	Hubli	हुबळी	karnataka	15.364	75.124	h
+dharwad	Dharwad	धारवाड	karnataka	15.458	75.008	h
+gadag	Gadag	गदग	karnataka	15.430	75.630	h
+nargund	Nargund	नरगुंद	karnataka	15.720	75.380	h
+jalihal	Jalihal	जालिहाल	karnataka	15.870	75.650	l
+shirhatti	Shirhatti	शिरहट्टी	karnataka	15.230	75.580	m
+kundgol	Kundgol	कुंदगोळ	karnataka	15.260	75.250	h
+hawanur	Havanur	हवनूर	karnataka	14.860	75.690	m	हावनूर
+ramdurg	Ramdurg	रामदुर्ग	karnataka	15.950	75.290	h
+gurlhosur	Gurlhosur	गुर्लहोसूर	karnataka	15.840	75.130	l
+dodwad	Dodwad	दोडवाड	karnataka	15.680	74.960	m
+kagwad	Kagwad	कागवाड	karnataka	16.695	74.719	m
+shedbal	Shedbal	शेडबाळ	karnataka	16.690	74.760	m
+ugar	Ugar Khurd	उगार खुर्द	karnataka	16.650	74.820	m	उगार|उगारखुर्द
+raybag	Raybag	रायबाग	karnataka	16.490	74.780	h
+chikodi	Chikodi	चिकोडी	karnataka	16.430	74.600	h
+bangalore	Bangalore	बंगलोर	india	12.972	77.594	h	Bangalore
+# --- Goa ---
+goa	Goa	गोवा	konkan	15.497	73.828	m	पणजी
+mangeshi	Mangeshi	मंगेशी	konkan	15.440	74.000	m	मंगेश(ी)
+# --- Madhya Pradesh and Chhattisgarh ---
+indore	Indore	इंदूर	mp	22.719	75.857	h	इंदोर|इंदौर|इन्दोर|इन्दूर
+mhow	Mhow	महू	mp	22.550	75.760	h
+dewas	Dewas	देवास	mp	22.970	76.050	h
+ujjain	Ujjain	उज्जैन	mp	23.179	75.784	h	(उज्जयिनीकडे होते)
+ratlam	Ratlam	रतलाम	mp	23.330	75.040	h
+nagda	Nagda	नागदा	mp	23.460	75.420	h	बिर्लाग्राम
+sendhwa	Sendhwa	सेंधवा	mp	21.690	75.100	h
+khargone	Khargone	खरगोण	mp	21.820	75.610	h
+mandleshwar	Mandleshwar	मंडलेश्वर	mp	22.180	75.660	h
+khandwa	Khandwa	खांडवा	mp	21.820	76.350	h
+burhanpur	Burhanpur	बऱ्हाणपूर	mp	21.310	76.230	h
+harda	Harda	हरदा	mp	22.340	77.090	h
+timarni	Timarni	टिमरनी	mp	22.370	77.220	h
+itarsi	Itarsi	इटारसी	mp	22.610	77.760	h
+hoshangabad	Hoshangabad	हुशंगाबाद	mp	22.750	77.720	h
+bhopal	Bhopal	भोपाळ	mp	23.260	77.413	h
+chhindwara	Chhindwara	छिंदवाडा	mp	22.060	78.940	h
+junnardeo	Junnardeo	जुन्नारदेव	mp	22.200	78.580	h
+jabalpur	Jabalpur	जबलपूर	mp	23.181	79.986	h
+mandla	Mandla	मंडला	mp	22.600	80.370	h
+guna	Guna	गुणा	mp	24.650	77.310	h
+gwalior	Gwalior	ग्वाल्हेर	mp	26.218	78.182	h	ग्वालेर|ग्वालियर|लष्कर|लष्कर-ग्वाल्हेर
+sagar	Sagar	सागर	mp	23.840	78.740	h
+chhatarpur	Chhatarpur	छत्रपूर	mp	24.920	79.580	h
+bhilai	Bhilai	भिलाई	india	21.210	81.380	h	भिलई|भिलाईनगर|भिलईनगर
+raipur	Raipur	रायपूर	india	21.250	81.630	h
+bilaspur	Bilaspur	बिलासपूर	india	22.080	82.150	h
+# --- Gujarat ---
+baroda	Baroda (Vadodara)	बडोदे	gujarat	22.307	73.181	h	बडोदा
+ahmedabad	Ahmedabad	अहमदाबाद	gujarat	23.022	72.571	h
+surat	Surat	सुरत	gujarat	21.170	72.831	h
+godhra	Godhra	गोध्रा	gujarat	22.780	73.610	h	गोधरा
+sevaliya	Sevaliya	सेवालिया	gujarat	22.820	73.330	m
+dhuvaran	Dhuvaran	धुवारण	gujarat	22.230	72.750	m
+navsari	Navsari	नवसारी	gujarat	20.950	72.920	h
+vapi	Vapi	वापी	gujarat	20.370	72.900	h
+atul	Atul	अतुल	gujarat	20.530	72.930	m
+songadh	Songadh	सोनगड	gujarat	21.170	73.560	m
+bhavnagar	Bhavnagar	भावनगर	gujarat	21.760	72.150	h
+porbandar	Porbandar	पोरबंदर	gujarat	21.640	69.610	h
+dhrangadhra	Dhrangadhra	ध्रांगध्रा	gujarat	22.990	71.470	h
+gondal	Gondal	गोंडळ	gujarat	21.960	70.800	h
+siddhpur	Siddhpur	सिद्धपूर	gujarat	23.920	72.370	h
+# --- Elsewhere in India ---
+delhi	Delhi	दिल्ली	india	28.613	77.209	h	नवी दिल्ली|New Delhi|now दिल्ली
+chandigarh	Chandigarh	चंदीगड	india	30.730	76.780	h
+kanpur	Kanpur	कानपूर	india	26.449	80.331	h
+kolkata	Kolkata	कलकत्ता	india	22.572	88.364	h
+hyderabad	Hyderabad	हैद्राबाद	india	17.385	78.487	h	हैदराबाद
+chennai	Chennai (Madras)	मद्रास	india	13.083	80.270	h
+jamshedpur	Jamshedpur	जमशेटपूर	india	22.800	86.200	h
+allahabad	Allahabad	अलाहाबाद	india	25.435	81.846	h	प्रयाग
+varanasi	Varanasi	वाराणसी	india	25.317	82.974	h	काशी
+jhansi	Jhansi	झांशी	india	25.448	78.568	h
+banda	Banda (U.P.)	बांदा	india	25.480	80.330	m
+mathura	Mathura	मथुरा	india	27.490	77.670	h
+dehradun	Dehradun	डेहराडून	india	30.320	78.030	h
+bareilly	Bareilly	बरेली	india	28.370	79.430	h
+gorakhpur	Gorakhpur	गोरखपूर	india	26.760	83.370	h
+ghazipur	Ghazipur	गाझीपूर	india	25.580	83.580	h
+begusarai	Begusarai	बेगूसराई	india	25.420	86.130	h	बेगूसराई (मोंगीर)|बेगूसराई (बिहार)
+visakhapatnam	Visakhapatnam	विजागापट्टम	india	17.690	83.220	h
+pilani	Pilani	पिलानी	india	28.370	75.600	h
+mount-abu	Mount Abu	माउंट अबू	india	24.590	72.710	h
+lalru	Lalru	लालरू	india	30.480	76.800	m
+# --- Abroad (shown at country or city level) ---
+usa	U.S.A.	अमेरिका	abroad	39.500	-98.350	m	U.S.A|America|both now in America
+new-york	New York	न्यूयॉर्क	abroad	40.713	-74.006	h	New York
+new-jersey	New Jersey	न्यूजर्सी	abroad	40.817	-74.210	m	न्यूजर्सी (माँटक्लेअर)|New Jersey
+canada	Canada	कॅनडा	abroad	45.420	-75.690	m	Canada
+british-columbia	British Columbia	British Columbia	abroad	49.280	-123.120	m
+london	London	लंडन	abroad	51.507	-0.128	h	London|England
+kenya	Kenya / East Africa	East Africa	abroad	-1.286	36.817	m	Kenya
+singapore	Singapore	Singapore	abroad	1.352	103.820	h
+malaysia	Malaysia	मलेशिया	abroad	3.140	101.690	m	Malaysia
+australia	Australia	ऑस्ट्रेलिया	abroad	-33.870	151.210	m	Australia
+karachi	Karachi	कराची	abroad	24.860	67.010	h
+colombo	Colombo	Colombo (Ceylon)	abroad	6.930	79.850	h
+dar-es-salaam	Dar es Salaam	Dar es Salaam	abroad	-6.790	39.210	h
