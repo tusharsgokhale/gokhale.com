@@ -262,6 +262,9 @@ def main():
             search.append([num, p["id"], p.get("full_name_mr") or p["name_mr"], p.get("full_name_en") or p.get("name_en", ""),
                            p.get("alias_mr", ""), p.get("gen", ""), 1 if p.get("living") else 0, p["gender"], p.get("kind", "")])
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    pp = ROOT / "source/articles/place-photos.json"   # photos of places (Velneshwar), shown first in the gallery
+    if pp.exists():
+        gallery[:0] = [{"g": "", "id": ""} | p for p in json.loads(pp.read_text(encoding="utf-8"))]
     (out / "photos.json").write_text(json.dumps(gallery, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     import build_map

@@ -43,6 +43,10 @@ _(The printed page breaks off here.)_
 
 ## Appeal: the Shri Velneshwar daily worship trust
 
+![The gate of the Velneshwar temple, with the deepmal (lamp tower) and the temple domes among coconut palms.](img/velneshwar-gate.jpg)
+
+![The shivling of Shri Velneshwar in the inner shrine, with the nag hood, the brass mukhavta (face), flowers and a samai lamp.](img/velneshwar-shivling.jpg)
+
 Against the lovely backdrop of the Konkan stands the temple of Velneshwar, about a thousand or twelve hundred years old, self-manifested (swayambhu) and a place where devotees have felt the god's presence. Velneshwar is the family deity (kulaswami) of about eight families: Gadgil, Gokhale, Savarkar, Khare, Velankar, Chaphekar and, as exceptions, Dev and Lele. Some Gokhale and Gadgil men wished that this family deity should be worshipped regularly every day. They took the lead, each gave 1,000 rupees, and so created a trust of fifteen thousand rupees. The trust is registered with The Maharashtra Executor and Trustee Company (536 Sadashiv Peth, Pune 30).
 
 With this first, modest arrangement for money in place, daily worship began on 28 July. The Rudrabhishek has also begun. Though these important things have started, many aims are still to be achieved, and for them the 25,000 rupees now with the trust will not be enough.

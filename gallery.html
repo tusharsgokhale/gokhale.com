@@ -73,7 +73,7 @@ footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1
 <nav class="topnav" aria-label="Site"><a class="brand" href="index.html">Gokhale Kulavruttanta · गोखले कुलवृत्तान्त</a><span><a href="index.html#families">घराणी · Family trees</a><a href="gallery.html" aria-current="page">छायाचित्रे · Photos</a><a href="map.html">नकाशा · Map</a><a href="articles.html">लेख · Articles</a></span></nav>
 <header>
   <h1>छायाचित्रे · Photos</h1>
-  <p class="lede">Every photograph printed in the 1978 <i>Kulavruttanta</i>. Choose a photo to see it larger and to open that person in their family tree.</p>
+  <p class="lede">Every photograph printed in the 1978 <i>Kulavruttanta</i>, with pictures of the Velneshwar temple first. Choose a photo to see it larger and to open that person in their family tree.</p>
 </header>
 <main id="main">
   <div class="controls">
@@ -107,11 +107,11 @@ function filter(){
 function more(){
   const end=Math.min(VIEW.length,SHOWN+PAGE);let h='';
   for(let i=SHOWN;i<end;i++){const p=VIEW[i];
-    h+=`<button class="card" data-i="${i}"><span class="ph"><img data-i="${i}" src="${esc(pick(p))}" alt="${esc(p.n)}" loading="lazy"></span><span class="t"><b class="mr">${esc(label(p))}</b><span>${p.c&&p.c!==p.n?'with '+esc(p.e):esc(p.e)} · घराणे ${esc(p.g)}</span></span></button>`}
+    h+=`<button class="card" data-i="${i}"><span class="ph"><img data-i="${i}" src="${esc(pick(p))}" alt="${esc(p.n)}" loading="lazy"></span><span class="t"><b class="mr">${esc(label(p))}</b><span>${!p.g?esc(p.e):(p.c&&p.c!==p.n?'with '+esc(p.e):esc(p.e))+' · घराणे '+esc(p.g)}</span></span></button>`}
   $('grid').insertAdjacentHTML('beforeend',h);SHOWN=end;$('more').hidden=SHOWN>=VIEW.length}
 function open(i){CUR=(i+VIEW.length)%VIEW.length;const p=VIEW[CUR];
-  $('big').src=pick(p);$('big').alt=p.n;$('nm').textContent=p.c&&p.c!==p.n?p.c:p.n;$('en').textContent=`${p.c&&p.c!==p.n?'In the tree under '+p.e:p.e} · घराणे ${p.g}`;
-  $('go').href=`tree.html#${encodeURIComponent(p.g)}:${encodeURIComponent(p.id)}`;
+  $('big').src=pick(p);$('big').alt=p.n;$('nm').textContent=p.c&&p.c!==p.n?p.c:p.n;$('en').textContent=!p.g?p.e:`${p.c&&p.c!==p.n?'In the tree under '+p.e:p.e} · घराणे ${p.g}`;
+  $('go').href=p.a||`tree.html#${encodeURIComponent(p.g)}:${encodeURIComponent(p.id)}`;$('go').textContent=p.al||'Open in family tree →';
   if(!$('dlg').open)$('dlg').showModal()}
 $('grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(+c.dataset.i)});
 $('more').onclick=more;$('q').oninput=filter;$('fam').onchange=()=>{history.replaceState(null,'',$('fam').value?'#'+$('fam').value:location.pathname);filter()};
