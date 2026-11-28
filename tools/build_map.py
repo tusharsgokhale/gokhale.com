@@ -271,6 +271,22 @@ def main():
             rows.append([fam, i, name_en, name_mr, b, 1 if i in hard else 0, death,
                          pidx[cp] if cp else -1, pidx[ap] if ap else -1, HOW[how], 1 if living else 0])
 
+    # Write each person's estimated lifetime back into the built family file so tree.html can show it.
+    est = defaultdict(dict)
+    for r in rows:
+        est[r[0]][r[1]] = (r[4], r[5], r[6], r[10])
+    for src in (ROOT / "data/gharane").iterdir():
+        f = src / "data.json"
+        if not f.exists():
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        e = est.get(d["meta"]["number"], {})
+        for p in d["people"]:
+            if p["id"] in e:
+                b, book, death, living = e[p["id"]]
+                p["life"] = [b, death if not living else None, book]
+        f.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
     used = sorted(({r[7] for r in rows} | {r[8] for r in rows}) - {-1})
     remap = {old: new for new, old in enumerate(used)}
     places_out = [[R.places[i][k] for k in ("id", "en", "mr", "region", "lat", "lon", "conf")] for i in used]
