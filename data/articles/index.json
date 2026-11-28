@@ -1123,9 +1123,45 @@
   ],
   "words": 3369,
   "langs": {
+   "en": "full",
    "mr": "orig"
   },
   "summary_en": "The original home of the Gokhales at Velneshwar and how the kul spread, the later list of donors, and the \"trimurti\" of the kul: Naravir Bapu Gokhale, Vishnubuva Brahmachari and Gopal Krishna Gokhale.",
+  "toc_en": [
+   {
+    "id": "how-the-gokhale-kul-grew",
+    "title": "How the Gokhale kul grew"
+   },
+   {
+    "id": "the-original-home-of-the-gokhale-kul",
+    "title": "The original home of the Gokhale kul"
+   },
+   {
+    "id": "gangadhar-ramchandra-pathak",
+    "title": "Gangadhar Ramchandra Pathak"
+   },
+   {
+    "id": "supplementary-list-of-donors-to-the-gokhale-kulvruttant",
+    "title": "Supplementary list of donors to the Gokhale Kulvruttant"
+   },
+   {
+    "id": "the-three-great-men-of-the-gokhale-kul",
+    "title": "The three great men of the Gokhale kul"
+   },
+   {
+    "id": "naravir-bapu-gokhale",
+    "title": "Naravir Bapu Gokhale"
+   },
+   {
+    "id": "vishnubuva-brahmachari",
+    "title": "Vishnubuva Brahmachari"
+   },
+   {
+    "id": "gopal-krishna-gokhale",
+    "title": "Gopal Krishna Gokhale"
+   }
+  ],
+  "words_en": 4164,
   "toc_mr": [
    {
     "id": "गोखले-कुलाचा-विकास",
