@@ -9,7 +9,7 @@
 | Dabholi (दाभोली) | Sindhudurg | [25](tree.html#25) |
 | Dale (दळे) | Ratnagiri | [111](tree.html#111) |
 | Devache Gothane (देवाचे गोठणे) * | Ratnagiri | [80](tree.html#80), [89](tree.html#89) |
-| Dhaulvalli (धाऊलवल्ली) * | Ratnagiri | [40](tree.html#40), [47](tree.html#47), [64](tree.html#64), [81](tree.html#81), [109](tree.html#109), [114](tree.html#114), [142](tree.html#142), [144](tree.html#144), [146](tree.html#146), [150](tree.html#150), [151](tree.html#151), [152](tree.html#152), [153](tree.html#153) |
+| Dhaulvalli (धाऊलवल्ली) | Ratnagiri | [40](tree.html#40), [47](tree.html#47), [64](tree.html#64), [81](tree.html#81), [109](tree.html#109), [114](tree.html#114), [142](tree.html#142), [144](tree.html#144), [146](tree.html#146), [150](tree.html#150), [151](tree.html#151), [152](tree.html#152), [153](tree.html#153) |
 | Dongar (Rajapur) (डोंगर) | Ratnagiri | [26](tree.html#26), [84](tree.html#84) |
 | Gimavane (Malvan) (गिमवणे) * | Sindhudurg | [116](tree.html#116) |
 | Gimhavane (गिम्हवणे) | Ratnagiri | [37](tree.html#37) |
