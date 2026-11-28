@@ -12,7 +12,7 @@ Besides copying, the build:
   * turns every wife, every daughter's husband, and their fathers into separate linked people
     (kind = spouse / husband / inlaw), so the site can show anyone's ancestors bottom-up;
   * links each child to a mother when the book makes it clear which wife that was.
-Upload index.html, tree.html, map.html, articles.html, assets/ and data/ to the web server. Do NOT upload source/ or tools/.
+Upload index.html, tree.html, map.html, articles.html, gallery.html, families/, articles/, sitemap.xml, robots.txt, assets/ and data/ to the web server. Do NOT upload source/ or tools/.
 """
 import argparse, json, re, shutil, sys
 from pathlib import Path
@@ -203,10 +203,13 @@ def main():
     ap.add_argument("--mode", choices=["public", "full"], default="full")
     a = ap.parse_args()
     out = ROOT / "data"
+    keep = {n: (out / n).read_bytes() for n in ("india.geojson",) if (out / n).exists()}  # hand-made files, not built here
     if out.exists():
         shutil.rmtree(out)
     (out / "gharane").mkdir(parents=True)
-    index, search = [], []
+    for n, b in keep.items():
+        (out / n).write_bytes(b)
+    index, search, gallery = [], [], []
     for src in sorted((ROOT / "source" / "gharane").iterdir(), key=lambda p: (len(p.name), p.name)):
         f = src / "data.json"
         if not f.exists():
@@ -230,11 +233,24 @@ def main():
         if a.mode == "public":
             people = [redact(p) for p in people]
             meta = dict(meta, privacy="For privacy, exact birth dates and addresses of people who may still be alive are not shown.")
+        for p in people:  # restored copies made by tools/restore_photos.py
+            for f in p.get("photos", []):
+                enh = Path(f["src"]).parent / "enhanced" / Path(f["src"]).name
+                if (src / enh).is_file():
+                    f["enhanced"] = enh.as_posix()
         dst = out / "gharane" / num
         dst.mkdir()
         (dst / "data.json").write_text(json.dumps({"meta": meta, "people": people}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         if (src / "photos").is_dir():
             shutil.copytree(src / "photos", dst / "photos")
+        seen = set()
+        for p in people:
+            for f in p.get("photos", []):
+                if f["src"] in seen:
+                    continue
+                seen.add(f["src"])
+                gallery.append({"g": num, "id": p["id"], "n": p.get("full_name_mr") or p["name_mr"], "e": p.get("full_name_en") or p.get("name_en", ""),
+                                "c": f.get("caption", ""), "s": f"data/gharane/{num}/{f['src']}"} | ({"r": f"data/gharane/{num}/{f['enhanced']}"} if f.get("enhanced") else {}))
         members = [p for p in people if p["gender"] in ("M", "F") and "kind" not in p]
         index.append({k: meta.get(k) for k in ("number", "number_mr", "village_mr", "village_en", "title_mr", "region", "source", "branches", "kuldev", "kuldevi", "places", "articles")}
                      | {"people": len(members), "spouses": sum(1 for p in people if p.get("kind") in ("spouse", "husband")),
@@ -245,11 +261,14 @@ def main():
             search.append([num, p["id"], p.get("full_name_mr") or p["name_mr"], p.get("full_name_en") or p.get("name_en", ""),
                            p.get("alias_mr", ""), p.get("gen", ""), 1 if p.get("living") else 0, p["gender"], p.get("kind", "")])
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / "photos.json").write_text(json.dumps(gallery, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     import build_articles
     build_articles.main()
     import build_map
     build_map.main()
+    import build_seo
+    build_seo.main()
     print(f"{a.mode} build: {len(index)} घराणी, {sum(g['people'] for g in index)} family members, {len(search)} searchable names -> {out}")
 
 
