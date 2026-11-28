@@ -16,7 +16,7 @@ Velneshwar is the first home of today's Gokhales. We hold today that the Gokhale
 
 The name of Ratnagiri district is apt: the Ratnagiri region is a treasure-house of jewels (_ratna_), and this land has given India many jewels among men. Ratnagiri is part of the Konkan. A map of India is given on page 133, showing India's railways; from it one can see where Ratnagiri district and the Velneshwar shrine are. Gokhales have spread all over India. In the north there are Gokhale houses at Baroda, Gwalior, Delhi, Indore, Ujjain, Kashi and other places, and likewise in the south. It is worth noting that these Gokhales are not only in salaried service. Many of them are big businessmen, some are social and political workers, and many shine in education. In this way Gokhales have settled far and wide across India and have made their mark in all these cities. In modern times many people move for their jobs and settle far away, and Gokhales too are found to have gone far for work; that belongs to our own time. But in earlier times too, many Gokhales crossed the borders of Ratnagiri district, the Konkan coast and Maharashtra, and went far across India in every direction, on their own enterprise. Many went north in politics, as sardars and as bankers, and farming as men of means was their occupation. Many Gokhale families are found settled at Baroda, Gwalior, Indore, Atdhar and other places in the north. Even a quick look through this book shows this trait of the Gokhales.
 
-![New map (2026), in place of the book's p. 133 railway map of India: the yellow area is Ratnagiri district as it was in 1978, the red star is Velneshwar, and the blue circles show where family members were living in 1978.](img/map-india.svg)
+![The book's p. 133 map of India, redrawn on a modern map (2026): the main places where Gokhales lived and the railway routes from them to Velneshwar, as the book shows them. The yellow area is Ratnagiri district as it was in 1978, the red star is Velneshwar, and the blue circles (new here) show where family members were living in 1978.](img/map-india.svg)
 
 Open the [map](map.html) to explore.
 
@@ -30,9 +30,9 @@ Today Gokhales are spread everywhere, in India and abroad. This is a testimony t
 
 A map of Ratnagiri district is given on page 134 of this book, and on page 135 the villages where Gokhales live in Ratnagiri district. Velneshwar is the original centre of the Gokhale kul, and with this map one can study how the kul spread around that centre. Most of the villages named on page 135 are mentioned in this book. Although there are about 157 such families, they are not all separate and distinct. Many of them have information for only a few generations; on the other hand some families are very old. This is important, and an ornament to the Gokhales. There are Shiva temples all over India, and most of them have villages; many of these villages are named after their Shiva temples.
 
-![New map (2026), in place of the book's p. 134 map of Ratnagiri district: the district as it was in 1978 (today Ratnagiri and Sindhudurg) with the home village of each family on this site. Bigger circles mean more families came from that village.](img/map-ratnagiri.svg)
+![The book's p. 134 map of Ratnagiri district, redrawn (2026): the district as it was in 1978 (today Ratnagiri and Sindhudurg). Filled circles are the home villages of the families on this site (bigger means more families); hollow circles are the other villages with Gokhale households in the book's p. 135 list.](img/map-ratnagiri.svg)
 
-**In place of p. 135: home villages of the Gokhale families in Ratnagiri district** (built from the families on this site; * = position still to be confirmed. Click a family number to open its tree.)
+**Page 135: villages in Ratnagiri district with Gokhale households** (the book's list, by taluka. The last column gives the families whose home village it is; click a number to open the tree. * = position still to be confirmed.)
 
 {{include ratnagiri-villages.en.md}}
 
@@ -46,7 +46,9 @@ In the overall history of the Gokhale kul, farming Gokhales are found to be in t
 
 A map of the village of Dhaulvalli is given on page 136. Dhaulvalli is the largest Gokhale family, and the map shows how Gokhale settlement grew in that village. From it one gets an idea of what a Konkan village was once like, and of the place of the Gokhales in it. The Dhaulvalli family is one of the old Gokhale families. In village after village we find that the Gokhale kul did important work in earlier times.
 
-![New map (2026): Dhaulvalli (Rajapur taluka) and where the families from it went. The book's p. 136 plan of the village itself, showing how the Gokhale settlement grew, is not in the copy we have, so it is not redrawn here.](img/map-dhaulvalli.svg)
+![Page 136: the plan of Dhaulvalli village, redrawn from the book's hand-drawn sketch (2026). Gokhales coming from Jaitapur harbour settled first at Parwadi, then at Dasurewadi, and then at Pailtadkar, Varche Vathar and Madhle Vathar. A few wadi names are hard to read in the scan.](img/map-dhaulvalli-plan.svg)
+
+![New map (2026): where the families from Dhaulvalli went.](img/map-dhaulvalli.svg)
 
 This is only a quick review of the achievements and growth of the Gokhale kul. Times have changed: India has begun to move from villages to cities, and the Gokhales have changed with the times. This is a matter of great pride for the Gokhales. A look at today's Gokhale kul would gladden anyone. The Gokhales heard the message of the new age long ago and have begun their modern advance; anyone glancing through this family history will notice it. In every walk of life the Gokhales have made praiseworthy progress. They have pursued both culture and prosperity as aims of life. We Gokhales are successful in many occupations; those in service hold positions of authority in large numbers. The Gokhales' pursuit of learning is admirable.
 
