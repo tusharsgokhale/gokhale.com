@@ -1,0 +1,6 @@
+# gokhale.com: everyone welcome. source/ and tools/ are the working files behind the site.
+User-agent: *
+Disallow: /source/
+Disallow: /tools/
+
+Sitemap: https://www.gokhale.com/sitemap.xml

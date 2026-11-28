@@ -5,7 +5,13 @@
   "title_en": "Where the Gokhale name comes from: a modern summary",
   "summary": "New for the digital edition: the origin of the surname in plain language. The sixty Chitpavan names and the काश्यप gotra, five explanations of the word गोखले, वेळणेश्वर as the root, the oldest mentions (1488), Gokhales by other names (रास्ते, पालकर, बडे), and how the families moved from the Konkan to Pune and Mumbai, with sources.",
   "source": "Written for the digital edition (2026), from the 1978 book and newer public sources",
-  "group": "intro"
+  "group": "intro",
+  "orig": "en",
+  "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: आडनावाचे मूळ सोप्या भाषेत. चित्पावनांची साठ आडनावे आणि काश्यप गोत्र, गोखले या शब्दाचे पाच अर्थ, मूळ स्थान वेळणेश्वर, सर्वांत जुने उल्लेख (१४८८), इतर नावांनी ओळखले जाणारे गोखले (रास्ते, पालकर, बडे), आणि कोकणातून पुणे-मुंबईकडे झालेले स्थलांतर, स्रोतांसह.",
+  "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६), १९७८ चा ग्रंथ आणि नव्या सार्वजनिक स्रोतांवरून",
+  "origin": "new",
+  "author_en": "Written for this digital edition, 2026",
+  "author_mr": "या डिजिटल आवृत्तीसाठी नव्याने लिहिलेला, २०२६"
  },
  {
   "slug": "intro-front",
@@ -13,7 +19,13 @@
   "title_en": "The book's opening: dedication, good wishes and the committee",
   "summary": "The title page of the 1978 edition, the dedication to श्री वेळणेश्वर, the stuti and मंगलाचरण, letters of good wishes (सिद्धेश्वरशास्त्री चित्राव, Dr. Matthew Ledle), the committee's own account of how the book was made, its members and photograph, the accounts and the list of donors.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
-  "group": "intro"
+  "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "The Kulvruttant editorial committee (कार्यकारी मंडळ); publisher Sakharam Shankar Gokhale, Pune",
+  "author_mr": "कार्यकारी मंडळ, गोखले कुलवृत्तान्त; प्रकाशक: सखाराम शंकर गोखले, पुणे"
  },
  {
   "slug": "intro-trust",
@@ -21,7 +33,13 @@
   "title_en": "The Velneshwar temple trust, and great Gokhales",
   "summary": "Portraits of नरवीर बापू गोखले, विष्णुबुवा ब्रह्मचारी and नामदार गोपाळ कृष्ण गोखले, Lokmanya Tilak's words on family histories, and the appeal of the श्री वेळणेश्वर नित्य पूजा-अर्चा trust with its aims and trustees.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
-  "group": "intro"
+  "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "The Kulvruttant editorial committee, with the appeal of the Velneshwar trust and its trustees",
+  "author_mr": "कार्यकारी मंडळ; श्री वेळणेश्वर ट्रस्टचे आवाहन, विश्वस्तांतर्फे"
  },
  {
   "slug": "intro-kulvruttant-bharati",
@@ -29,7 +47,13 @@
   "title_en": "Why family histories matter: the Gokhale name, gotra and the Konkanasthas",
   "summary": "A long essay by समाजभूषण पुरुषोत्तम पांडुरंग गोखले of कऱ्हाड: the purpose of a kulavruttant, how the surname गोखले arose, the काश्यप gotra and its three pravaras, the कृष्ण यजुर्वेद तैत्तिरीय शाखा, the origins of the कोकणस्थ चित्पावन, family life and family gatherings.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
-  "group": "intro"
+  "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Samajbhushan Purushottam Pandurang Gokhale, Karad",
+  "author_mr": "समाजभूषण पुरुषोत्तम पांडुरंग गोखले, कऱ्हाड"
  },
  {
   "slug": "intro-historical",
@@ -37,7 +61,13 @@
   "title_en": "Gokhales in history",
   "summary": "By Dr. कमल श्रीकृष्ण गोखले: धोंडोपंत गोखले, आनंदीबाई, लक्ष्मीबाई, नरवीर बापू गोखले and the last Anglo-Maratha war (खडकी, अष्टी), यमुनाबाई, यशोदाबाई पेशवे, भास्कर संभाजी and विठ्ठल रघुनाथ गोखले; then historical letters (लेखांक), the कैफियत of विश्वास भास्कर गोखले, and a list of Gokhales in Peshwa service.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
-  "group": "intro"
+  "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Dr. Sau. Kamal Shrikrishna Gokhale; the notable people and papers compiled by Tryambak Mahadev Gokhale",
+  "author_mr": "डॉ. सौ. कमल श्रीकृष्ण गोखले; विशेष व्यक्ती व कागद संकलक: त्र्यंबक महादेव गोखले"
  },
  {
   "slug": "intro-kul",
@@ -45,7 +75,13 @@
   "title_en": "About the kul: Veda, gotra, family names and family deities",
   "summary": "The Vedas and the कृष्ण यजुर्वेद, what शाखाध्ययन means, gotra and pravara, कुलनामे and the oldest mention of the Gokhale name, कश्यप and परशुराम, महादेव शिव as the first deity of the Gokhale kul, शिवरात्री and its symbols, and श्री जोगेश्वरी.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
-  "group": "intro"
+  "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Tryambak Mahadev Gokhale (compiler)",
+  "author_mr": "संकलक: त्र्यंबक महादेव गोखले"
  },
  {
   "slug": "intro-kulachar",
@@ -53,7 +89,13 @@
   "title_en": "Family customs of the Gokhales",
   "summary": "The बोडण ritual, its rangoli and its old songs, देवदीपावली, the श्री महालक्ष्मी vrat, the खंडोबा नवरात्र, भंडारा and गोंधळ, and the daily rites (आचमन, प्राणायाम, मार्जन, अर्घ्य, जप, उपस्थान).",
   "source": "Gokhale Kulavruttant (1978), opening pages",
-  "group": "intro"
+  "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Tryambak Mahadev Gokhale (compiler)",
+  "author_mr": "संकलक: त्र्यंबक महादेव गोखले"
  },
  {
   "slug": "intro-temples",
@@ -61,7 +103,13 @@
   "title_en": "Temples built by Gokhales and Rastes, institutions and Vedic scholars",
   "summary": "Temples founded by the Gokhales and Rastes (श्री अंजनेश्वर and others), the Servants of India Society (भारत सेवक समाज), and short lives of Gokhale Vedic scholars of सांगली, डोंगर, राजापूर and विलेपार्ले.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
-  "group": "intro"
+  "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Tryambak Mahadev Gokhale (compiler)",
+  "author_mr": "संकलक: त्र्यंबक महादेव गोखले"
  },
  {
   "slug": "intro-vikas",
@@ -69,7 +117,13 @@
   "title_en": "How the Gokhale kul grew, and its three great men",
   "summary": "The original home of the Gokhales at वेळणेश्वर and how the kul spread, the later list of donors, and the \"trimurti\" of the kul: नरवीर बापू गोखले, विष्णुबुवा ब्रह्मचारी and गोपाळ कृष्ण गोखले.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
-  "group": "intro"
+  "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
+  "origin": "book",
+  "pages": "opening pages",
+  "author_en": "Gangadhar Ramchandra Pathak; Bapu Gokhale by Purushottam Pandurang Gokhale; Vishnubuva Brahmachari by Shankar Vishnu Gokhale",
+  "author_mr": "गंगाधर रामचंद्र पाठक; बापू गोखले: पुरुषोत्तम पांडुरंग गोखले; विष्णुबुवा ब्रह्मचारी: शंकर विष्णु गोखले"
  },
  {
   "slug": "how-to-read",
@@ -77,7 +131,14 @@
   "title_en": "How to read the vanshavalis",
   "summary": "The book's own guide to the family-tree section: generation numbers, adoption marks, the living-star, and how names are written.",
   "source": "Gokhale Kulavruttant (1978), opening of the वंशावळी आणि व्यक्तिपरिचय section",
-  "group": "guide"
+  "group": "guide",
+  "orig": "en",
+  "summary_mr": "वंशावळी विभागासाठी ग्रंथाचे स्वतःचे मार्गदर्शन: पिढी क्रमांक, दत्तकाच्या खुणा, हयात असल्याची ★ खूण आणि नावे कशी लिहिली आहेत.",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), वंशावळी आणि व्यक्तिपरिचय विभागाचा प्रारंभ",
+  "origin": "book",
+  "pages": "opening of the vanshavali section",
+  "author_en": "The Kulvruttant editors",
+  "author_mr": "कुलवृत्तान्ताचे संपादक"
  },
  {
   "slug": "g1-history",
@@ -86,6 +147,13 @@
   "family": "1",
   "summary": "The origins at वेळणेश्वर, how the Gokhales became Rastes, the Raste-Peshwa marriage, the कैफियती of 1833 and 1883, the वाई temples, the जमखंडी and मेहुणपुरा branches, and the memoirs of माधवराव रावसाहेब and गिरजाबाई रास्ते.",
   "source": "Gokhale Kulavruttant (1978), book pp. 1–29, before the vanshavali",
-  "group": "families"
+  "group": "families",
+  "orig": "en",
+  "summary_mr": "वेळणेश्वर येथील मूळ, गोखले रास्ते कसे झाले, रास्ते-पेशवे विवाहसंबंध, १८३३ आणि १८८३ च्या कैफियती, वाईची देवालये, जमखंडी आणि मेहुणपुऱ्याचे रास्ते, आणि माधवराव व गिरजाबाई रास्ते यांच्या आठवणी.",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), पृष्ठे १–२९, वंशावळीपूर्वी",
+  "origin": "book",
+  "pages": "pp. 1–29",
+  "author_en": "The Kulvruttant editors, drawing on the kaifiyats of Balwantrao Madhavrao Raste and Umabaisaheb Raste (1883) and the memoirs of Madhavrao Anandrao Raste and Girjabai Raste",
+  "author_mr": "कुलवृत्तान्ताचे संपादक; बळवंतराव माधवराव रास्ते व उमाबाईसाहेब रास्ते (१८८३) यांच्या कैफियती आणि माधवराव आनंदराव रास्ते व गिरजाबाई रास्ते यांच्या आठवणी यांवरून"
  }
 ]
