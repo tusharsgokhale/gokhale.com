@@ -8,7 +8,7 @@ _An English translation, made for the digital edition, of the opening pages prin
 
 ![](intro/image3.png)
 
-**Gokhale Kulvruttant**
+**Gokhale Kulavruttanta**
 
 Edited by the members of the executive committee (_karyakari mandal_)
 
@@ -60,11 +60,11 @@ Sau. Nirmala Gokhale, Goregaon, taluka Mangaon, district Kulaba
 
 14 April 1978
 
-To Shri Sakharam Shankar Gokhale, secretary, _Gokhale Kulvruttant_,
+To Shri Sakharam Shankar Gokhale, secretary, _Gokhale Kulavruttanta_,
 
 With loving greetings.
 
-I was glad to hear that you are publishing the second edition of the Gokhale Kulvruttant. I had seen the first edition. You have added a great deal to it, and you have tried to make your history useful for study. You also have as writer of the foreword a great social worker of Maharashtra. You will surely benefit from his scholarly outlook, and his foreword will make your history last.
+I was glad to hear that you are publishing the second edition of the Gokhale Kulavruttanta. I had seen the first edition. You have added a great deal to it, and you have tried to make your history useful for study. You also have as writer of the foreword a great social worker of Maharashtra. You will surely benefit from his scholarly outlook, and his foreword will make your history last.
 
 Among the Brahmin families that came up the ghats from the Konkan, there is no other family as large as the Gokhales. A family history cannot give information for more than twelve or fifteen generations; within that, the Gokhale family is foremost in numbers and in merit.
 
@@ -78,13 +78,13 @@ Yours,
 
 Siddheshwarshastri Chitrav
 
-## Dr. Matthew Lederle's thoughts on the Gokhale Kulvruttant
+## Dr. Matthew Lederle's thoughts on the Gokhale Kulavruttanta
 
 Dr. Matthew Lederle was born in Germany in 1926 and spent his childhood in Bavaria. In the last phase of the Second World War he served as a soldier. He has been a member of the Jesuit order since 1947 and has lived in India since 1951. In 1965 the University of Poona gave him a Ph.D. for his book _Philosophical Trends in Modern Maharashtra_. He became an Indian citizen in 1966. He is the director of Snehasadan in Pune.
 
 Germany is Dr. Lederle's land of birth and India his land of work, and he knows both cultures closely. Here are some thoughts of this scholar on writing family histories.
 
-"I looked through the _Gokhale Kulvruttant_. That so much information about the Gokhale kul has been brought together is something for them to be proud of. Earlier, the _Illustrated Weekly of India_ published similar information about various peoples of India. If I were a Gokhale I would be proud to keep this book. Such information should certainly be published.
+"I looked through the _Gokhale Kulavruttanta_. That so much information about the Gokhale kul has been brought together is something for them to be proud of. Earlier, the _Illustrated Weekly of India_ published similar information about various peoples of India. If I were a Gokhale I would be proud to keep this book. Such information should certainly be published.
 
 "My great-uncle, Shri Matthew Lederle, collected about four hundred years of information on the Lederle family.
 
@@ -106,7 +106,7 @@ The family goddess (kulaswamini) of the Gokhale family
 
 ## The executive committee's review
 
-By the grace of our family deities, with the blessings of our elders and the eminent, and with the goodwill, help and cooperation of the members of the kul, this Gokhale Kulvruttant is being published. We are very glad to present it to you all.
+By the grace of our family deities, with the blessings of our elders and the eminent, and with the goodwill, help and cooperation of the members of the kul, this Gokhale Kulavruttanta is being published. We are very glad to present it to you all.
 
 Shri Govind Vinayak Apte published a history of the Gokhale-Raste family in 1922. Since many years had passed since then, a Gokhale family history had become necessary.
 
@@ -124,9 +124,9 @@ So the work began. From the beginning it had the guidance of Dajishastri Paranjp
 
 Most of those who gave their minds to this work were elderly, and the work was enormous. Young people naturally do not feel drawn to such work. For such reasons the work slowed down for a time. In truth a break in work on a family history is not desirable, because what has been written begins to go out of date; and so it began to happen with this one. But such work cannot be got done quickly by just anyone. Never mind.
 
-In this period Sau. Shantabai Gokhale's novel _Tapasvini_, on the life of the "vahini" (sister-in-law) of Swatantryaveer Savarkar, was published. Its printing and design were done by Shri Abhaykumar Gangadhar Pathak of the Abhay press. Through this acquaintance it was decided to give the printing of the Gokhale Kulvruttant to the Abhay press.
+In this period Sau. Shantabai Gokhale's novel _Tapasvini_, on the life of the "vahini" (sister-in-law) of Swatantryaveer Savarkar, was published. Its printing and design were done by Shri Abhaykumar Gangadhar Pathak of the Abhay press. Through this acquaintance it was decided to give the printing of the Gokhale Kulavruttanta to the Abhay press.
 
-Through this we came to know Shri Gangadhar Ramchandra Pathak, a well-known man of letters and a scholar. We began to discuss the Gokhale Kulvruttant with him. Since the book was to be printed at his son's press, he naturally took an interest in the work, and later the whole responsibility for editing the book fell on him of itself.
+Through this we came to know Shri Gangadhar Ramchandra Pathak, a well-known man of letters and a scholar. We began to discuss the Gokhale Kulavruttanta with him. Since the book was to be printed at his son's press, he naturally took an interest in the work, and later the whole responsibility for editing the book fell on him of itself.
 
 Shri G. R. Pathak worked very hard on this book, and methodically. Information leaflets about the history were sent twice to about seventeen hundred and fifty members of the kul, and they were very useful. From May 1974 the work began almost afresh. Shri G. R. Pathak completed the work the executive committee entrusted to him.
 
@@ -144,7 +144,7 @@ Our vice-president, Samajbhushan Padmashri Purushottam Pandurang alias Baburaoji
 
 We are also indebted to Shri Govind Hari alias Baburao Gokhale, a respected citizen and well-known lawyer of Pune, who skilfully conducted the meetings of the executive committee and carried the office of working president very well. Our treasurer, Shri Gangadhar Kashinath Gokhale, kept all the accounts exactly and handled much correspondence. We are indebted to him.
 
-Shri Tryambak Mahadev Gokhale worked with great devotion for this book. He handled the correspondence and the whole office very well, and compiled the cultural material in this book. His labour deserves special mention in its success. Shri Tryambak Mahadev is one of the secretaries of the Gokhale Kulvruttant.
+Shri Tryambak Mahadev Gokhale worked with great devotion for this book. He handled the correspondence and the whole office very well, and compiled the cultural material in this book. His labour deserves special mention in its success. Shri Tryambak Mahadev is one of the secretaries of the Gokhale Kulavruttanta.
 
 Dr. Sau. Kamalabai Gokhale is well known to all. She wrote the historical information about the Gokhales for this book, and she intends to do more historical research on the Gokhale family. We are grateful to her.
 
@@ -166,9 +166,9 @@ Members of the Gokhale kul are spread everywhere, and these distant members have
 
 > _May all be happy; may all be free from illness; may all see what is good; may no one come to sorrow._
 
-The Executive Committee, Gokhale Kulvruttant
+The Executive Committee, Gokhale Kulavruttanta
 
-## The executive committee of the Gokhale Kulvruttant
+## The executive committee of the Gokhale Kulavruttanta
 
 ## President
 
@@ -224,7 +224,7 @@ Shri Ramchandra Ganesh Gokhale, president of the executive committee
 
 ![](intro/image9.png)
 
-The executive committee of the Gokhale Kulvruttant
+The executive committee of the Gokhale Kulavruttanta
 
 Seated, from left: Shri Dattatray Janardan Gokhale, Shri Govind Hari Gokhale, Sau. Kamalabai Gokhale, Shri Purushottam Pandurang Gokhale, Shri Sadashiv Ramchandra Gokhale, Shri Gangadhar Kashinath Gokhale, Shri Gangadhar Ramchandra Pathak.
 
@@ -263,7 +263,7 @@ Kala (Time), Parashuram, Kama
 
 \* Though this amount is now in the bank, much work on the book remains: the rest of the printing, a picture for the cover, its blocks, paper and printing, the binding, and the cost of the release function. About sixteen thousand rupees more are needed for these, so the book's accounts may show a deficit of about five or six thousand rupees. We firmly trust that the members of the Gokhale kul will make it up.
 
-## List of donors to the publication of the Gokhale Kulvruttant
+## List of donors to the publication of the Gokhale Kulavruttanta
 
 One look at the whole of this book gives an idea of the money its publication needed. Many members of the Gokhale kul have helped this enormous work in their own way. Many daughters of the Gokhale kul, and people closely related to it, have also helped with money. With the help of them all this Govardhan has been lifted. Of course the finger of the Lord's blessing was surely there with them all in this work, and it is by the grace of Harihar that this book has been completed.
 

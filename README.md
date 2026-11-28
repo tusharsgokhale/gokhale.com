@@ -57,7 +57,7 @@ Create `source/gharane/<number>/data.json` in this shape (see `source/gharane/48
 {
   "meta": {
     "number": "48", "number_mr": "४८", "village_mr": "आजगाव", "village_en": "Ajgaon",
-    "region": "वेंगुर्ले, सिंधुदुर्ग", "source": "Gokhale Kulavruttant (1978), pages 623–636",
+    "region": "वेंगुर्ले, सिंधुदुर्ग", "source": "Gokhale Kulavruttanta (1978), pages 623–636",
     "branches": ["शाखा १ कृष्णभट"], "kuldev": ["..."], "kuldevi": ["..."], "places": ["..."],
     "intro": ["Paragraph about the village and family history"],
     "vanshavali": [{"id": "1", "label_mr": "वंशावळ १", "label_en": "Krishnabhat → Narayan"}]

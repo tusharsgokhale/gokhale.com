@@ -56,7 +56,7 @@ Long-lived Gokhales must also be mentioned. Between seventy and eighty years, 20
 
 ## Gangadhar Ramchandra Pathak
 
-## Supplementary list of donors to the Gokhale Kulvruttant
+## Supplementary list of donors to the Gokhale Kulavruttanta
 
 The list of donors up to 13 March 1978 is printed earlier in this book. The supplementary list of donors up to 30 April 1978 is given here.
 

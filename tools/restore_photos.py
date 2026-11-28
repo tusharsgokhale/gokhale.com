@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Restore the portrait photos scanned from the 1978 Kulvruttant.
+"""Restore the portrait photos scanned from the 1978 Kulavruttanta.
 
 For every photo in source/gharane/<n>/photos/<name>.jpg this writes
 source/gharane/<n>/photos/enhanced/<name>.jpg and never touches the original.
