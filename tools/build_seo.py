@@ -349,7 +349,11 @@ def article(a, frag, slugs, lang_v=None):
     desc = clip(desc or f'{a["title_en"]}, from the 1978 Gokhale Kulvruttant.')
     meta = f'<p class="note">{E(a["title_en"]) + " · " if not lang_v else ""}{mr(source or "")}</p>'
     if author:
-        meta += f'<p class="note">{"लेखन" if lang_v == "mr" else "By"}: {mr(author)}</p>'
+        if lang_v == "mr":
+            what = "१९७८ च्या ग्रंथातून" if a.get("origin") == "book" else "नवा लेख, २०२६"
+        else:
+            what = "From the 1978 book" + (f', {E(a["pages"])}' if a.get("pages") else "") if a.get("origin") == "book" else "New article, 2026"
+        meta += f'<p class="note">{what} · {mr(author)}</p>'
     vers = article_versions(a)
     if len(vers) > 1:
         names = {None: "Mixed · मिश्र", "en": "English", "mr": "मराठी"}

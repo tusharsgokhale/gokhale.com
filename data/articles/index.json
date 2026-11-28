@@ -204,9 +204,73 @@
   ],
   "words": 5439,
   "langs": {
+   "en": "full",
    "mr": "orig"
   },
   "summary_en": "The title page of the 1978 edition, the dedication to Shri Velneshwar, the stuti and Mangalacharan, letters of good wishes (Siddheshvarashastri Chitrav, Dr. Matthew Ledle), the committee's own account of how the book was made, its members and photograph, the accounts and the list of donors.",
+  "toc_en": [
+   {
+    "id": "hymn-to-shri-velneshwar",
+    "title": "Hymn to Shri Velneshwar"
+   },
+   {
+    "id": "mangalacharan-invocation",
+    "title": "Mangalacharan (invocation)"
+   },
+   {
+    "id": "a-letter-of-good-wishes",
+    "title": "A letter of good wishes"
+   },
+   {
+    "id": "dr-matthew-lederle-s-thoughts-on-the-gokhale-kulvruttant",
+    "title": "Dr. Matthew Lederle's thoughts on the Gokhale Kulvruttant"
+   },
+   {
+    "id": "the-executive-committee-s-review",
+    "title": "The executive committee's review"
+   },
+   {
+    "id": "the-executive-committee-of-the-gokhale-kulvruttant",
+    "title": "The executive committee of the Gokhale Kulvruttant"
+   },
+   {
+    "id": "president",
+    "title": "President"
+   },
+   {
+    "id": "vice-presidents",
+    "title": "Vice-presidents"
+   },
+   {
+    "id": "working-president",
+    "title": "Working president"
+   },
+   {
+    "id": "treasurer",
+    "title": "Treasurer"
+   },
+   {
+    "id": "secretaries",
+    "title": "Secretaries"
+   },
+   {
+    "id": "members",
+    "title": "Members"
+   },
+   {
+    "id": "representative",
+    "title": "Representative"
+   },
+   {
+    "id": "accounts-from-the-start-10-april-1967-to-8-april-1978",
+    "title": "Accounts from the start (10 April 1967) to 8 April 1978"
+   },
+   {
+    "id": "list-of-donors-to-the-publication-of-the-gokhale-kulvruttant",
+    "title": "List of donors to the publication of the Gokhale Kulvruttant"
+   }
+  ],
+  "words_en": 5991,
   "toc_mr": [
    {
     "id": "अध्यक्ष",
@@ -1348,7 +1412,7 @@
     "title": "गोपाळ कृष्ण गोखलें"
    }
   ],
-  "words": 3369,
+  "words": 3502,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -1388,7 +1452,7 @@
     "title": "Gopal Krishna Gokhale"
    }
   ],
-  "words_en": 4164,
+  "words_en": 4334,
   "toc_mr": [
    {
     "id": "गोखले-कुलाचा-विकास",
@@ -1423,7 +1487,7 @@
     "title": "गोपाळ कृष्ण गोखलें"
    }
   ],
-  "words_mr": 3369
+  "words_mr": 3502
  },
  {
   "slug": "how-to-read",

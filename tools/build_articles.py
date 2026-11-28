@@ -46,6 +46,8 @@ ALT = {}  # source/articles/alt.json: alt text for uncaptioned images, loaded in
 
 def render(md, slug):
     out, toc, used = [], [], set()
+    # {{include file.md}} pulls in a generated fragment (e.g. the village list written by build_article_maps.py)
+    md = re.sub(r"^\{\{include ([\w./-]+)\}\}$", lambda m: (SRC / m.group(1)).read_text().rstrip() if (SRC / m.group(1)).exists() else "", md, flags=re.M)
     lines = md.split("\n")
     i = 0
     def flush_para(buf):
@@ -73,6 +75,11 @@ def render(md, slug):
         m = re.match(r"^!\[(.*?)\]\((.*?)\)$", ln.strip())
         if m:
             flush_para(buf); buf = []
+            if m.group(2).endswith(".svg") and (SRC / m.group(2)).exists():
+                # maps drawn by build_article_maps.py: inline them so their Marathi labels use the page's fonts
+                cap = f"<figcaption class=\"mr\">{inline(m.group(1))}</figcaption>" if m.group(1) else ""
+                out.append(f"<figure class=\"map\">{(SRC / m.group(2)).read_text()}{cap}</figure>")
+                i += 1; continue
             src = f"data/articles/{m.group(2)}" if not m.group(2).startswith("http") else m.group(2)
             cap = f"<figcaption class=\"mr\">{inline(m.group(1))}</figcaption>" if m.group(1) else ""
             alt = m.group(1) or ALT.get(m.group(2), "")
