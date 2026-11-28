@@ -346,6 +346,12 @@ def main():
         links = ", ".join(f"[{n}](tree.html#{n})" for n in sorted(fams, key=int))
         rows.append(f"| {p['mr']}{' *' if p['conf'] == 'l' else ''} | {dist} | {links} |")
     (ROOT / "source/articles/ratnagiri-villages.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
+    rows = ["| Village | District today | घराणी (family no.) |", "|---|---|---|"]
+    for p, fams in sorted(vil, key=lambda v: v[0]["en"]):
+        dist = which(p["lon"], p["lat"])
+        links = ", ".join(f"[{n}](tree.html#{n})" for n in sorted(fams, key=int))
+        rows.append(f"| {p['en']} ({p['mr']}){' *' if p['conf'] == 'l' else ''} | {dist} | {links} |")
+    (ROOT / "source/articles/ratnagiri-villages.en.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
     print(f"article maps: 3 SVGs, {len(vil)} home villages in the old Ratnagiri district")
 
 

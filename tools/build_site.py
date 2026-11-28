@@ -263,10 +263,12 @@ def main():
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / "photos.json").write_text(json.dumps(gallery, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    import build_articles
-    build_articles.main()
     import build_map
     build_map.main()
+    import build_article_maps
+    build_article_maps.main()
+    import build_articles
+    build_articles.main()
     import build_seo
     build_seo.main()
     print(f"{a.mode} build: {len(index)} घराणी, {sum(g['people'] for g in index)} family members, {len(search)} searchable names -> {out}")
