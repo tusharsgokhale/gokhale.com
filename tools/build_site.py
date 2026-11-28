@@ -198,7 +198,7 @@ def validate(num, people):
 
 
 def main():
-    import supplement
+    import supplement, dates
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["public", "full"], default="full")
     a = ap.parse_args()
@@ -218,6 +218,7 @@ def main():
         meta = d["meta"]
         num = meta["number"]
         supplement.apply(num, d["people"])
+        d["people"] = dates.scrub(d["people"])  # month and year only, never the day
         tp = src / "tree_places.json"
         if tp.exists():
             places = json.loads(tp.read_text(encoding="utf-8"))

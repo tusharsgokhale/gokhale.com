@@ -216,7 +216,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "5-9-1912",
+   "born": "September 1912",
    "education": "Matric",
    "occupation": "Retired teacher",
    "address": "86 कृष्णपुरा, देवास, म. प्र.",
@@ -234,7 +234,7 @@
      "parent_or_maiden": "father सखाराम विश्वनाथ बापट, अमरावती",
      "living": true,
      "education": "8th standard",
-     "note": "Born 27-4-1927."
+     "note": "Born April 1927."
     }
    ]
   },
@@ -246,7 +246,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "11-5-1943",
+   "born": "May 1943",
    "education": "M.Sc. (Physics)",
    "occupation": "Teacher, Higher Secondary High School",
    "address": "शहापूर, पूर्व निमाड, मध्यप्रदेश",
@@ -260,7 +260,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "16-4-1946",
+   "born": "April 1946",
    "education": "B.Com.",
    "occupation": "Typist in a bank",
    "address": "कृष्णपुरा, देवास, मध्यप्रदेश",
@@ -274,7 +274,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "7-12-1954",
+   "born": "December 1954",
    "education": "Student",
    "page": "944"
   },
@@ -286,7 +286,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "18-12-1958",
+   "born": "December 1958",
    "education": "Student",
    "page": "944"
   },
@@ -298,7 +298,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "6-3-1961",
+   "born": "March 1961",
    "education": "Student",
    "page": "944"
   },
@@ -310,7 +310,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "14-3-1964",
+   "born": "March 1964",
    "page": "944"
   },
   {
@@ -352,7 +352,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "22-12-1920",
+   "born": "December 1920",
    "education": "Matric",
    "occupation": "Head clerk, D.S. office, Central Railway, नागपूर",
    "address": "पटवर्धन वाडा, सोनी लेन, सीता बर्डी, नागपूर",
@@ -376,7 +376,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "18-12-1947",
+   "born": "December 1947",
    "education": "B.Com.",
    "occupation": "Cashier, State Bank",
    "address": "भंडारा",
@@ -390,7 +390,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "23-11-1954",
+   "born": "November 1954",
    "education": "Matric",
    "page": "944"
   },
@@ -483,7 +483,7 @@
    "gender": "M",
    "living": true,
    "alias_mr": "दीपक",
-   "born": "22-3-1961",
+   "born": "March 1961",
    "education": "Student",
    "page": "944"
   },
@@ -496,7 +496,7 @@
    "gender": "M",
    "living": true,
    "alias_mr": "संदीप",
-   "born": "20-9-1967",
+   "born": "September 1967",
    "page": "944"
   },
   {
@@ -574,7 +574,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "9-11-1949",
+   "born": "November 1949",
    "education": "10th standard",
    "page": "943",
    "source": "text"
@@ -587,7 +587,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "30-8-1952",
+   "born": "August 1952",
    "education": "B.A.",
    "page": "943",
    "source": "text"
@@ -600,7 +600,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "30-6-1957",
+   "born": "June 1957",
    "education": "Student",
    "page": "943",
    "notes": [
@@ -706,7 +706,7 @@
    "gender": "F",
    "alias_mr": "मंगला",
    "living": true,
-   "born": "27-7-1954",
+   "born": "July 1954",
    "education": "Matric",
    "husband": "अभय मधुसूदन बापट",
    "page": "944",
@@ -720,7 +720,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "19-8-1956",
+   "born": "August 1956",
    "page": "944",
    "notes": [
     "A sports champion and an artist; she also sings."
@@ -735,7 +735,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "1-1-1959",
+   "born": "January 1959",
    "education": "Inter",
    "page": "944",
    "notes": [

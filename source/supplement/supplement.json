@@ -52,7 +52,7 @@
    {
     "name_mr": "स्मिता",
     "living": true,
-    "born": "16-5-1972"
+    "born": "May 1972"
    }
   ]
  },
@@ -61,8 +61,8 @@
   "page": "1105",
   "id": "g2-dattatreya8",
   "set": {
-   "born": "17-7-1883",
-   "died": "2-9-1953",
+   "born": "July 1883",
+   "died": "September 1953",
    "education": "7th standard",
    "address": "ताम्हनमळा",
    "occupation": "Farming"
@@ -121,7 +121,7 @@
   "page": "1105",
   "id": "g2-vasudev9",
   "set": {
-   "born": "10-6-1918",
+   "born": "June 1918",
    "occupation": "Service, Port Trust",
    "address": "लतिफ building, डॉ. आंबेडकर रोड, room 50, मुंबई 24"
   },
@@ -139,7 +139,7 @@
    {
     "name_mr": "सुरेखा",
     "living": true,
-    "born": "7-1-1960",
+    "born": "January 1960",
     "education": "Student"
    }
   ]
@@ -152,7 +152,7 @@
    "parent": "g2-vasudev9",
    "name_mr": "अशोक",
    "living": true,
-   "born": "18-4-1950",
+   "born": "April 1950",
    "education": "B.Sc."
   }
  },
@@ -164,7 +164,7 @@
    "parent": "g2-vasudev9",
    "name_mr": "हेमंत",
    "living": true,
-   "born": "2-7-1968"
+   "born": "July 1968"
   }
  },
  {
@@ -175,7 +175,7 @@
    "parent": "g2-dattatreya8",
    "name_mr": "कमलाकर",
    "living": true,
-   "born": "8-9-1931",
+   "born": "September 1931",
    "education": "B.A.",
    "occupation": "Service, Telecom Factory, देवनार, मुंबई 88",
    "address": "हरिछाया, बिरवाडकर वाडी, नौपाडा, ठाणे"
@@ -221,7 +221,7 @@
   "page": "1106",
   "id": "g2-prabhakar9g",
   "set": {
-   "born": "5-10-1905",
+   "born": "October 1905",
    "address": "मु. पो. शीर, taluka गुहागर"
   },
   "spouses": [
@@ -251,7 +251,7 @@
    "parent": "g2-prabhakar9g",
    "name_mr": "बळवंत",
    "living": true,
-   "born": "18-9-1939",
+   "born": "September 1939",
    "education": "S.S.C.",
    "occupation": "Primary teacher, Zilla Parishad, रत्नागिरी",
    "address": "मु. पो. शीर, taluka गुहागर"
@@ -269,7 +269,7 @@
    {
     "name_mr": "भारती",
     "living": true,
-    "born": "17-3-1973"
+    "born": "March 1973"
    }
   ]
  },
@@ -281,7 +281,7 @@
    "parent": "g2-balvant10pg-p",
    "name_mr": "भालचंद्र",
    "living": true,
-   "born": "15-3-1970"
+   "born": "March 1970"
   }
  },
  {
@@ -292,10 +292,10 @@
    "parent": "g2-ashok10d",
    "name_mr": "अक्षयदीप",
    "living": true,
-   "born": "1?-9-1974"
+   "born": "September 1974"
   },
   "uncertain": [
-   "The day of birth is blurred (1?-9-1974)."
+   "The day of birth is blurred (September 1974)."
   ]
  },
  {
@@ -416,7 +416,7 @@
    }
   ],
   "uncertain": [
-   "The supplement gives his birth date as 14-6-1913 and his address as नौपाडा, ठाणे; the main entry has 13-7-1903 and कुर्ला."
+   "The supplement gives his birth date as June 1913 and his address as नौपाडा, ठाणे; the main entry has July 1903 and कुर्ला."
   ]
  },
  {
@@ -427,7 +427,7 @@
    "parent": "g2-sitaram9",
    "name_mr": "विनायक",
    "living": true,
-   "born": "16-9-1939",
+   "born": "September 1939",
    "education": "Up to B.Sc.",
    "occupation": "Assistant branch manager, L.I.C. branch 931, मुंबई 20",
    "address": "32/853 नेहरूनगर, कुर्ला, मुंबई 24"
@@ -439,19 +439,19 @@
     "parent_or_maiden": "father शंकर गणेश दाबके, पुणे",
     "living": true,
     "education": "B.Sc., B.Ed.; teacher, New English School, भांडुप",
-    "note": "Born 27-9-1944."
+    "note": "Born September 1944."
    }
   ],
   "daughters": [
    {
     "name_mr": "गीता",
     "living": true,
-    "born": "25-10-1973"
+    "born": "October 1973"
    },
    {
     "name_mr": "गौरी",
     "living": true,
-    "born": "6-6-1975"
+    "born": "June 1975"
    }
   ]
  },
@@ -463,7 +463,7 @@
    "parent": "g2-sitaram9",
    "name_mr": "विश्वास",
    "living": true,
-   "born": "25-1-1946",
+   "born": "January 1946",
    "education": "S.S.C., P.T.C., N.T.C.",
    "occupation": "Primary teacher, Bombay Municipal Corporation, वरळी"
   },
@@ -474,14 +474,14 @@
     "parent_or_maiden": "father केशव अनंत वैद्य, दादर",
     "living": true,
     "education": "S.S.C., D.Ed.; teacher, Thane Zilla Parishad",
-    "note": "Born 19-7-1947."
+    "note": "Born July 1947."
    }
   ],
   "daughters": [
    {
     "name_mr": "वर्षा",
     "living": true,
-    "born": "20-12-1976"
+    "born": "December 1976"
    }
   ]
  },
@@ -493,7 +493,7 @@
    "parent": "g2-vishwas10s-p",
    "name_mr": "विनय",
    "living": true,
-   "born": "11-11-1974"
+   "born": "November 1974"
   }
  },
  {
@@ -504,7 +504,7 @@
    "parent": "g2-sitaram9",
    "name_mr": "विलास",
    "living": true,
-   "born": "5-11-1947",
+   "born": "November 1947",
    "education": "Matric"
   }
  },
@@ -516,7 +516,7 @@
    "parent": "g2-sitaram9",
    "name_mr": "वासुदेव",
    "living": true,
-   "born": "31-7-1949",
+   "born": "July 1949",
    "education": "Inter Commerce, G.C.D."
   }
  },
@@ -575,7 +575,7 @@
   "page": "1108",
   "id": "g2-ramchandra9vm",
   "set": {
-   "born": "28-12-1928",
+   "born": "December 1928",
    "education": "Matric",
    "occupation": "Clerk, General Post Office, मुंबई"
   },
@@ -586,7 +586,7 @@
     "parent_or_maiden": "father शिवराम अनंत गद्रे, जयगड",
     "living": true,
     "education": "4th standard",
-    "note": "Born 28-10-1934."
+    "note": "Born October 1934."
    }
   ]
  },
@@ -627,7 +627,7 @@
   "page": "1108",
   "id": "g2-manohar9p",
   "set": {
-   "died": "23-7-1973 (heart disease)"
+   "died": "July 1973 (heart disease)"
   }
  },
  {
@@ -638,7 +638,7 @@
    {
     "name_mr": "भारती",
     "living": true,
-    "born": "26-2-1974"
+    "born": "February 1974"
    }
   ]
  },
@@ -668,12 +668,12 @@
    {
     "name_mr": "ज्योती",
     "living": true,
-    "born": "?-3-1975"
+    "born": "March 1975"
    },
    {
     "name_mr": "शीतल",
     "living": true,
-    "born": "29-4-1976"
+    "born": "April 1976"
    }
   ]
  },
@@ -711,7 +711,7 @@
    "parent": "g7-bhaskar5",
    "name_mr": "नारायण",
    "living": true,
-   "born": "28-8-1900",
+   "born": "August 1900",
    "education": "M.A.",
    "occupation": "Retired secondary-school teacher; teaches English privately",
    "address": "ताम्हनकर वाडा, खाडीलकर गल्ली, सांगली"
@@ -734,7 +734,7 @@
     "name_mr": "कुसुम",
     "alias_mr": "कुसुम",
     "living": true,
-    "born": "25-7-1925",
+    "born": "July 1925",
     "education": "Matric; teacher's certificate",
     "husband": "माधव नारायण मेहेंदळे, इचलकरंजी"
    },
@@ -742,7 +742,7 @@
     "name_mr": "विजया",
     "alias_mr": "विजया",
     "living": true,
-    "born": "14-3-1930",
+    "born": "March 1930",
     "education": "Matric; two years' training",
     "husband": "नारायण चिंतामण फडके, पुणे"
    },
@@ -750,7 +750,7 @@
     "name_mr": "सुधा",
     "alias_mr": "निवेदिता",
     "living": true,
-    "born": "2-1-1937",
+    "born": "January 1937",
     "education": "B.A.",
     "husband": "राजाभाऊ दामोदर देवधर, बडोदे"
    },
@@ -758,7 +758,7 @@
     "name_mr": "निर्मला",
     "alias_mr": "संजीवनी",
     "living": true,
-    "born": "?7-2-1940",
+    "born": "?February 1940",
     "education": "Matric",
     "husband": "गजानन अनंत पटवर्धन, मुलुंड"
    }
@@ -772,7 +772,7 @@
    "parent": "g7-narayan6b-p",
    "name_mr": "श्रीकृष्ण",
    "living": true,
-   "born": "30-9-1933",
+   "born": "September 1933",
    "education": "B.Sc.",
    "occupation": "Service, Kirloskar Brothers",
    "address": "किर्लोस्करवाडी, c/o Kirloskar Brothers"
@@ -791,7 +791,7 @@
    {
     "name_mr": "सुहासिनी",
     "living": true,
-    "born": "21-10-1964"
+    "born": "October 1964"
    }
   ]
  },
@@ -803,7 +803,7 @@
    "parent": "g7-shrikrishna7b-p",
    "name_mr": "संतोष",
    "living": true,
-   "born": "3-10-1967"
+   "born": "October 1967"
   }
  },
  {
@@ -814,7 +814,7 @@
    "parent": "g7-narayan6b-p",
    "name_mr": "चिंतामणी",
    "living": true,
-   "born": "19-2-1946",
+   "born": "February 1946",
    "education": "B.A.",
    "occupation": "Service, State Bank of India",
    "address": "699 गावभाग, सांगली"
@@ -826,7 +826,7 @@
     "parent_or_maiden": "father रघुनाथ नारायण खरे, पेण",
     "living": true,
     "education": "B.A.",
-    "note": "Born 19-1-1952."
+    "note": "Born January 1952."
    }
   ]
  },
@@ -838,7 +838,7 @@
    "parent": "g7-chintamani7b-p",
    "name_mr": "परेश",
    "living": true,
-   "born": "31-10-1975"
+   "born": "October 1975"
   }
  },
  {
@@ -849,7 +849,7 @@
    "parent": "g7-narayan6b-p",
    "name_mr": "नरसिंह",
    "living": true,
-   "born": "21-5-1948",
+   "born": "May 1948",
    "education": "M.A.",
    "occupation": "Service, State Bank of India, Industrial Estate, सांगली",
    "address": "699 गावभाग, सांगली"
@@ -860,7 +860,7 @@
     "alias_mr": "उषा",
     "parent_or_maiden": "father परशुराम वासुदेव दिवेकर, औंध",
     "living": true,
-    "note": "Born 11-3-1952."
+    "note": "Born March 1952."
    }
   ]
  },
@@ -869,13 +869,13 @@
   "page": "1109",
   "id": "g7-atmaram7",
   "set": {
-   "died": "14-5-1971"
+   "died": "May 1971"
   },
   "notes": [
    "His सहस्रचंद्र दर्शन शांती (the rite for having seen a thousand full moons, at about 80 years 8 months) was performed in 1970, blessed by his guru वामनराव दत्तात्रेय गुळवणी. The supplement adds a short account of this rite."
   ],
   "uncertain": [
-   "The supplement gives his wife सावित्री's death as 17-4-1977."
+   "The supplement gives his wife सावित्री's death as April 1977."
   ]
  },
  {
@@ -1032,7 +1032,7 @@
    {
     "name_mr": "अमृता",
     "living": true,
-    "born": "12-9-1974"
+    "born": "September 1974"
    }
   ]
  },
@@ -1041,7 +1041,7 @@
   "page": "1114",
   "id": "g7-savlaram7",
   "notes": [
-   "The supplement lists a daughter सुनति (स्मृति), born 26-8-1935; she may be the daughter सुमती of the main entry."
+   "The supplement lists a daughter सुनति (स्मृति), born August 1935; she may be the daughter सुमती of the main entry."
   ]
  },
  {
@@ -1060,7 +1060,7 @@
   "page": "1114",
   "id": "g7-laxmikant8s",
   "set": {
-   "born": "19-12-1933"
+   "born": "December 1933"
   },
   "notes": [
    "Passed Hindi and Sanskrit examinations; active in the railway's Bharat Scouts, taking part in many camps and competitions. Collects photographs, stamps, banknotes and coins, and cuttings of useful information."
@@ -1072,7 +1072,7 @@
   "id": "g7-sadashiv9l",
   "set": {
    "alias_mr": "संजय",
-   "born": "8-3-1959",
+   "born": "March 1959",
    "education": "Higher Secondary"
   }
  },
@@ -1082,7 +1082,7 @@
   "id": "g7-purushottam9l",
   "set": {
    "alias_mr": "अजय",
-   "born": "21-7-1966",
+   "born": "July 1966",
    "education": "Student"
   }
  },
@@ -1094,7 +1094,7 @@
    "parent": "g7-laxmikant8s",
    "name_mr": "मनीष",
    "living": true,
-   "born": "19-4-1971",
+   "born": "April 1971",
    "education": "Balmandir, जुळे बंधू (twin)"
   }
  },
@@ -1106,7 +1106,7 @@
    "parent": "g7-laxmikant8s",
    "name_mr": "आशीष",
    "living": true,
-   "born": "19-4-1971",
+   "born": "April 1971",
    "education": "Balmandir"
   },
   "notes": [
@@ -1119,7 +1119,7 @@
   "id": "g7-narayan8s",
   "set": {
    "living": true,
-   "born": "11-10-1945",
+   "born": "October 1945",
    "education": "M.A."
   },
   "notes": [
@@ -1221,7 +1221,7 @@
   "page": "1116-1117",
   "id": "g9-govind8",
   "set": {
-   "born": "31-3-1898",
+   "born": "March 1898",
    "education": "Up to Inter",
    "occupation": "Retired joint editor, \"Tarun Bharat\"",
    "address": "house of श्री करंदीकर, शिवाजीनगर, नागपूर 10"
@@ -1235,14 +1235,14 @@
     "alias_mr": "मथुरा",
     "parent_or_maiden": "father रघुनाथ लक्ष्मण काळे, ठाणे",
     "education": "5th standard",
-    "died": "7-7-1937"
+    "died": "July 1937"
    }
   ],
   "daughters": [
    {
     "name_mr": "कुमुद",
     "alias_mr": "सुशीला",
-    "born": "18-11-1925",
+    "born": "November 1925",
     "education": "Up to B.A.",
     "husband": "प्रभाकर हरी जोगळेकर",
     "notes": [
@@ -1256,7 +1256,7 @@
   "page": "1117",
   "id": "g9-vishwas9",
   "set": {
-   "born": "23-5-1930",
+   "born": "May 1930",
    "education": "M.Sc.",
    "occupation": "Lecturer in mathematics, Hislop College, नागपूर",
    "address": "78 शिवाजीनगर, नागपूर 10"
@@ -1280,7 +1280,7 @@
    "parent": "g9-vishwas9",
    "name_mr": "राजीव",
    "living": true,
-   "born": "29-2-1960",
+   "born": "February 1960",
    "education": "Student"
   }
  },
@@ -1292,7 +1292,7 @@
    "parent": "g9-vishwas9",
    "name_mr": "अजय",
    "living": true,
-   "born": "4-10-1966",
+   "born": "October 1966",
    "education": "Student"
   }
  },
@@ -1304,7 +1304,7 @@
    "parent": "g9-govind8",
    "name_mr": "मुकुंद",
    "living": true,
-   "born": "9-10-1933",
+   "born": "October 1933",
    "education": "B.A.",
    "occupation": "Government service, research assistant, Bureau of Economics and Statistics, मुंबई",
    "address": "11 ओवळवाडी, 4th floor, विठ्ठलवाडी, काळबादेवी रोड, मुंबई 2"
@@ -1323,7 +1323,7 @@
    {
     "name_mr": "वीणा",
     "living": true,
-    "born": "7-3-1963",
+    "born": "March 1963",
     "education": "Student"
    }
   ]
@@ -1336,7 +1336,7 @@
    "parent": "g9-mukund9-p",
    "name_mr": "विश्वास",
    "living": true,
-   "born": "24-7-1964",
+   "born": "July 1964",
    "education": "Student"
   }
  },
@@ -1348,7 +1348,7 @@
    "parent": "g9-govind8",
    "name_mr": "मुरलीधर",
    "living": true,
-   "born": "29-7-1935",
+   "born": "July 1935",
    "education": "B.Com.",
    "occupation": "Accounts officer, central workshop and stores, नागपूर (Maharashtra Accounts and Finance Service, class 2)",
    "address": "78 शिवाजीनगर, करंदीकर बंगला, नागपूर 10"
@@ -1367,19 +1367,19 @@
    {
     "name_mr": "स्मिता",
     "living": true,
-    "born": "18-5-1963",
+    "born": "May 1963",
     "education": "Student"
    },
    {
     "name_mr": "मनीषा",
     "living": true,
-    "born": "8-7-1965",
+    "born": "July 1965",
     "education": "Student"
    },
    {
     "name_mr": "आरती",
     "living": true,
-    "born": "5-2-1973"
+    "born": "February 1973"
    }
   ]
  },
@@ -1388,8 +1388,8 @@
   "page": "1118-1120",
   "id": "g9-jagannath8",
   "set": {
-   "born": "26-7-1890",
-   "died": "16-8-1939, at नागपूर"
+   "born": "July 1890",
+   "died": "August 1939, at नागपूर"
   },
   "notes": [
    "Born at his maternal grandfather's house in असंडोली near पन्हाळगड. His father गोपाळराव, an austere दत्त devotee, died in 1898, and his mother brought the children up through great hardship; schooling at धारवाड, matric 1907 from Victoria High School. B.A. 1911 from Fergusson College, B.Sc. 1913 (physics and chemistry) from St. Xavier's, मुंबई, with a दक्षिणा fellowship, missing a first class by three marks; M.A. in physics 1914, and assistant professor at St. Xavier's. He married a daughter of राजश्री लिमये, a life member of the Deccan Education Society.",
@@ -1484,7 +1484,7 @@
   "page": "1121",
   "id": "g15-anant9",
   "set": {
-   "born": "14-9-1920",
+   "born": "September 1920",
    "education": "B.A., B.T., D.P.Ed., B.Ed.",
    "occupation": "Government service, education department; deputy education officer, Zilla Parishad, पुणे"
   },
@@ -1510,7 +1510,7 @@
    "parent": "g15-anant9",
    "gen": 10,
    "living": true,
-   "born": "13-5-1951",
+   "born": "May 1951",
    "education": "M.Sc. (I), B.Ed. (I)",
    "occupation": "Teacher, higher secondary school, संगमनेर"
   },
@@ -1526,7 +1526,7 @@
    "parent": "g15-anant9",
    "name_mr": "अजित",
    "living": true,
-   "born": "14-9-1953",
+   "born": "September 1953",
    "education": "M.B.B.S."
   }
  },
@@ -1575,8 +1575,8 @@
   "page": "1122",
   "id": "g15-vitthal8",
   "set": {
-   "born": "8-6-1902",
-   "died": "24-6-1959",
+   "born": "June 1902",
+   "died": "June 1959",
    "education": "Matric",
    "occupation": "Service, Bombay Municipal Corporation"
   },
@@ -1588,7 +1588,7 @@
     "name_mr": "सुमती",
     "alias_mr": "सुनीता",
     "living": true,
-    "born": "25-5-1932",
+    "born": "May 1932",
     "education": "Matric",
     "husband": "कृष्णराव महादेव गोडबोले, पेण"
    },
@@ -1596,7 +1596,7 @@
     "name_mr": "शकुंतला",
     "alias_mr": "मनीषा",
     "living": true,
-    "born": "26-6-1938",
+    "born": "June 1938",
     "education": "Up to S.S.C.",
     "husband": "जयंत कानडे, नागाव"
    }
@@ -1610,7 +1610,7 @@
    "parent": "g15-vitthal8",
    "name_mr": "श्रीहरी",
    "living": true,
-   "born": "31-3-1928",
+   "born": "March 1928",
    "education": "M.Sc. (मुंबई)",
    "occupation": "Government service, Superintendent of Salt, Salt Department, Government of India",
    "address": "block 8, श्रीनिकेतन, पांडुरंगवाडी, गोरेगाव (पूर्व), मुंबई 63"
@@ -1634,7 +1634,7 @@
    "parent": "g15-shrihari9-p",
    "name_mr": "संजीव",
    "living": true,
-   "born": "24-1-1961",
+   "born": "January 1961",
    "education": "Student"
   }
  },
@@ -1646,7 +1646,7 @@
    "parent": "g15-vitthal8",
    "name_mr": "माधव",
    "living": true,
-   "born": "21-6-1929",
+   "born": "June 1929",
    "education": "B.Com.",
    "address": "48 A, पालन सोजपाल building, एस. के. बोले रोड, दादर, मुंबई 28"
   }
@@ -1656,7 +1656,7 @@
   "page": "1122-1123",
   "id": "g15-keshav7",
   "set": {
-   "died": "11-4-1939, at पुणे, aged 69",
+   "died": "April 1939, at पुणे, aged 69",
    "education": "B.A., S.T.C.",
    "occupation": "Government service; headmaster, G.S. High School, जळगाव"
   },
@@ -1680,7 +1680,7 @@
     "education": "4th standard",
     "husband": "गंगाधर गणेश खरे, जमखंडी",
     "notes": [
-     "Died 21-1-1947."
+     "Died January 1947."
     ]
    }
   ]
@@ -1704,7 +1704,7 @@
    "parent": "g15-keshav7",
    "name_mr": "श्रीकृष्ण",
    "living": true,
-   "born": "1-9-1911",
+   "born": "September 1911",
    "education": "B.A.",
    "occupation": "Government service, Accountant General, मुंबई, and the education department"
   },
@@ -1723,14 +1723,14 @@
     "name_mr": "यमुना",
     "alias_mr": "उर्मिला",
     "living": true,
-    "born": "31-1-1945",
+    "born": "January 1945",
     "education": "S.S.C.",
     "husband": "सोमकांत लिमये, चेंबूर"
    },
    {
     "name_mr": "विमल",
     "living": true,
-    "born": "6-8-1948",
+    "born": "August 1948",
     "education": "B.Com."
    }
   ]
@@ -1743,7 +1743,7 @@
    "parent": "g15-shrikrishna8k-p",
    "name_mr": "शशीकांत",
    "living": true,
-   "born": "4-8-1951",
+   "born": "August 1951",
    "education": "B.Com.",
    "address": "गंगापुरी, जोगवाडा, वाई"
   }
@@ -1773,7 +1773,7 @@
   "page": "1123",
   "id": "g17-anant10",
   "set": {
-   "born": "12-12-1922",
+   "born": "December 1922",
    "education": "M.Sc.",
    "occupation": "Professor of chemistry, Chandibai College, उल्हासनगर (taught at Ruia, K.C. and Siddharth colleges from 1948)",
    "address": "A 14, Alka Co-op. Society, शिवाजी पार्क, दादर, मुंबई 28"
@@ -1787,7 +1787,7 @@
     "alias_mr": "प्रमोदिनी",
     "parent_or_maiden": "father सीताराम दामोदर ओक",
     "education": "B.A., B.T.",
-    "died": "8-9-1970"
+    "died": "September 1970"
    }
   ]
  },
@@ -1799,12 +1799,12 @@
    {
     "name_mr": "वर्षा",
     "living": true,
-    "born": "14-6-1972"
+    "born": "June 1972"
    },
    {
     "name_mr": "तृप्ती",
     "living": true,
-    "born": "2-1-1974"
+    "born": "January 1974"
    }
   ]
  },
@@ -1861,7 +1861,7 @@
    {
     "name_mr": "शिल्पा",
     "living": true,
-    "born": "10-3-1974"
+    "born": "March 1974"
    }
   ]
  },
@@ -1873,7 +1873,7 @@
    "parent": "g17a-prakash5",
    "name_mr": "संदीप",
    "living": true,
-   "born": "5-10-1972"
+   "born": "October 1972"
   }
  },
  {
@@ -1884,12 +1884,12 @@
    {
     "name_mr": "उषा",
     "living": true,
-    "born": "2-8-1938"
+    "born": "August 1938"
    },
    {
     "name_mr": "नीलप्रभा",
     "living": true,
-    "born": "26-10-1944",
+    "born": "October 1944",
     "education": "B.A."
    }
   ]
@@ -1912,7 +1912,7 @@
    {
     "name_mr": "प्रिया",
     "living": true,
-    "born": "24-7-1974"
+    "born": "July 1974"
    }
   ]
  },
@@ -1945,7 +1945,7 @@
     "name_mr": "मीना",
     "living": true,
     "education": "M.A.",
-    "note": "Born 12-5-1951. Schooled at St. Columba High School and Elphinstone College, मुंबई; B.A. 1971 and M.A. 1973, both first class and first rank, with several scholarships, the दादोबा पांडुरंग तर्खडकर gold medal and रामभाऊ गुंजीकर prize (B.A.) and the न. चिं. केळकर gold medal (M.A.)."
+    "note": "Born May 1951. Schooled at St. Columba High School and Elphinstone College, मुंबई; B.A. 1971 and M.A. 1973, both first class and first rank, with several scholarships, the दादोबा पांडुरंग तर्खडकर gold medal and रामभाऊ गुंजीकर prize (B.A.) and the न. चिं. केळकर gold medal (M.A.)."
    }
   ]
  },
@@ -1957,7 +1957,7 @@
    {
     "name_mr": "अनिता",
     "living": true,
-    "born": "17-3-1969"
+    "born": "March 1969"
    }
   ]
  },
@@ -1974,7 +1974,7 @@
   "page": "1124",
   "id": "g19-dattatraya11n",
   "set": {
-   "died": "11-7-1975, aged 75"
+   "died": "July 1975, aged 75"
   },
   "notes": [
    "A son-in-law of बाळकाका कानिटकर; lived in the वाडा of the late सोनोपंत दांडेकर."
@@ -1999,7 +1999,7 @@
    {
     "name_mr": "रीता",
     "living": true,
-    "born": "6-3-1975"
+    "born": "March 1975"
    }
   ]
  },
@@ -2047,12 +2047,12 @@
    {
     "name_mr": "पद्मजा",
     "living": true,
-    "born": "7-3-1972"
+    "born": "March 1972"
    },
    {
     "name_mr": "दीपाली",
     "living": true,
-    "born": "29-10-1974"
+    "born": "October 1974"
    }
   ]
  },
@@ -2091,7 +2091,7 @@
   "page": "1126",
   "id": "g19-shankar9n",
   "notes": [
-   "Practised wrestling (कुस्ती and मल्लखांब). The supplement gives his daughter लीला's birth date as 11-11-1931."
+   "Practised wrestling (कुस्ती and मल्लखांब). The supplement gives his daughter लीला's birth date as November 1931."
   ]
  },
  {
@@ -2205,7 +2205,7 @@
   "page": "1126",
   "id": "g19-vijay10n",
   "set": {
-   "born": "2-10-1935",
+   "born": "October 1935",
    "occupation": "Service, Vima Press, सातारा"
   },
   "spouses": [
@@ -2230,7 +2230,7 @@
     "parent_or_maiden": "father रामकृष्ण सदाशिव पेंडसे, श्रीवर्धन",
     "living": true,
     "education": "B.Sc.; clerk, State Bank, Horniman Circle, Fort, मुंबई",
-    "note": "Born 29-3-1949."
+    "note": "Born March 1949."
    }
   ]
  },
@@ -2240,7 +2240,7 @@
   "id": "g22-raghunath4",
   "set": {
    "living": true,
-   "born": "10-3-1928",
+   "born": "March 1928",
    "education": "B.A., B.Ed.; Sanskrit काव्यकोविद",
    "occupation": "Secondary-school teacher",
    "address": "76/2 उदय Co-op. Housing Society, Aarey Road, गोरेगाव, मुंबई 400062"
@@ -2262,7 +2262,7 @@
    {
     "name_mr": "सुषमा",
     "living": true,
-    "born": "9-7-1966",
+    "born": "July 1966",
     "education": "Student"
    }
   ]
@@ -2275,7 +2275,7 @@
    "parent": "g22-raghunath4",
    "name_mr": "सुधीर",
    "living": true,
-   "born": "22-7-1962",
+   "born": "July 1962",
    "education": "S.S.C."
   }
  },
@@ -2305,7 +2305,7 @@
   "id": "g23-kashinath7",
   "set": {
    "living": true,
-   "born": "12-4-1934",
+   "born": "April 1934",
    "education": "Up to B.A.",
    "occupation": "Clerk, B.E.S.T. Undertaking, मुंबई",
    "address": "31-1346 खेर नगर, बांद्रा (पूर्व), मुंबई 51"
@@ -2363,12 +2363,12 @@
    {
     "name_mr": "प्रज्ञा",
     "living": true,
-    "born": "5-9-1962",
+    "born": "September 1962",
     "education": "10th standard"
    }
   ],
   "uncertain": [
-   "The supplement gives his birth date as 3-5-1932; the main entry has 3-5-1929."
+   "The supplement gives his birth date as May 1932; the main entry has May 1929."
   ]
  },
  {
@@ -2384,13 +2384,13 @@
   "page": "1126-1127",
   "id": "g26-govind8kv",
   "notes": [
-   "The supplement gives daughter नीलिमा's birth date as 15-10-1947 (education 11th standard) and सीमा's as 18-11-1963 (5th standard)."
+   "The supplement gives daughter नीलिमा's birth date as October 1947 (education 11th standard) and सीमा's as November 1963 (5th standard)."
   ],
   "spouses": [
    {
     "name_mr": "सुनंदा",
     "living": true,
-    "note": "Born 3-1-1934."
+    "note": "Born January 1934."
    }
   ]
  },
@@ -2402,7 +2402,7 @@
    "parent": "g26-govind8kv",
    "name_mr": "स्वरूप",
    "living": true,
-   "born": "18-10-1972"
+   "born": "October 1972"
   }
  },
  {
@@ -2410,7 +2410,7 @@
   "page": "1127",
   "id": "g26-shripad10",
   "notes": [
-   "The supplement gives his birth date as 12-11-1972."
+   "The supplement gives his birth date as November 1972."
   ]
  },
  {
@@ -2432,7 +2432,7 @@
    {
     "name_mr": "गीता",
     "living": true,
-    "born": "2-12-1975"
+    "born": "December 1975"
    }
   ]
  },
@@ -2444,7 +2444,7 @@
    "parent": "g26-moreshwar9r",
    "name_mr": "प्रसाद",
    "living": true,
-   "born": "11-7-1973"
+   "born": "July 1973"
   }
  },
  {
@@ -2486,10 +2486,10 @@
   "page": "1127-1128",
   "id": "g26-keshav9g",
   "set": {
-   "died": "19-5-1952"
+   "died": "May 1952"
   },
   "notes": [
-   "His father was a senior government officer, but Lokmanya Tilak's Kesari moved him as a student to join the struggle against British rule. After his B.A. in 1919 he refused government service, joined law college and taught at a Mumbai night school; when Tilak died and Gandhi's politics began he left his studies for the movement. Master of both Marathi and Kannada, he moved from Mumbai to बेळगाव and stirred audiences everywhere with his speeches. He was tried and sentenced to a year's rigorous imprisonment and was paraded in chains through बेळगाव; he was jailed again in 1930, 1932, 1934, 1941 and 1942. In 1937 he was elected to the Bombay Legislative Assembly for the Congress with the largest majority, and was secretary of the Congress legislature party. A member of the A.I.C.C. and secretary of the Karnataka Pradesh Congress; he wrote widely in Kannada, Marathi and English, and published many books, notably the seven-volume \"सोव्हियेट रशियाचा सर्वांगीण सर्वोदय\". A close friend of आचार्य अत्रे; loved music and drama, and played Othello in the play झुंजारराव at school. Fearless, selfless and honest. He married in 1917; his wife रमाबाई, born 24-11-1905 in the फाटक family, grew up in comfort but fully shared his life of sacrifice."
+   "His father was a senior government officer, but Lokmanya Tilak's Kesari moved him as a student to join the struggle against British rule. After his B.A. in 1919 he refused government service, joined law college and taught at a Mumbai night school; when Tilak died and Gandhi's politics began he left his studies for the movement. Master of both Marathi and Kannada, he moved from Mumbai to बेळगाव and stirred audiences everywhere with his speeches. He was tried and sentenced to a year's rigorous imprisonment and was paraded in chains through बेळगाव; he was jailed again in 1930, 1932, 1934, 1941 and 1942. In 1937 he was elected to the Bombay Legislative Assembly for the Congress with the largest majority, and was secretary of the Congress legislature party. A member of the A.I.C.C. and secretary of the Karnataka Pradesh Congress; he wrote widely in Kannada, Marathi and English, and published many books, notably the seven-volume \"सोव्हियेट रशियाचा सर्वांगीण सर्वोदय\". A close friend of आचार्य अत्रे; loved music and drama, and played Othello in the play झुंजारराव at school. Fearless, selfless and honest. He married in 1917; his wife रमाबाई, born November 1905 in the फाटक family, grew up in comfort but fully shared his life of sacrifice."
   ]
  },
  {
@@ -2497,7 +2497,7 @@
   "page": "1128",
   "id": "g26-bhaskar9g",
   "set": {
-   "born": "20-1-1907",
+   "born": "January 1907",
    "education": "B.Sc., LL.B.",
    "occupation": "Lawyer",
    "address": "धारवाड"
@@ -2648,7 +2648,7 @@
    "parent": "g26-prabhakar8j",
    "name_mr": "प्रसाद",
    "living": true,
-   "born": "11-7-1968"
+   "born": "July 1968"
   }
  },
  {
@@ -2659,7 +2659,7 @@
    "parent": "g26-prabhakar8j",
    "name_mr": "सौमित्र",
    "living": true,
-   "born": "18-5-1972"
+   "born": "May 1972"
   }
  },
  {
@@ -2667,7 +2667,7 @@
   "page": "1129",
   "id": "g26-bhalchandra7n",
   "notes": [
-   "His wife सौ. इंदिरा (photo on book page 387) died on 12-10-1973. Born in the family of solicitor दिवेकर of पडघवली, eldest daughter of श्री नारायणराव दिवेकर; after marriage she passed matric and took the home-science diploma of Sophia College, and studied Indian classical music for about twelve years. She was active all her life in public work: the Arya Mahila Samaj, Hind Mahila Samaj, Mumbai Marathi Sahitya Sangh, Naigaon Social Service League, the Mumbai south-region women's organisation and the All India Women's Conference; she presided over the Arya Mahila Sangh and its golden jubilee. She travelled abroad three times."
+   "His wife सौ. इंदिरा (photo on book page 387) died in October 1973. Born in the family of solicitor दिवेकर of पडघवली, eldest daughter of श्री नारायणराव दिवेकर; after marriage she passed matric and took the home-science diploma of Sophia College, and studied Indian classical music for about twelve years. She was active all her life in public work: the Arya Mahila Samaj, Hind Mahila Samaj, Mumbai Marathi Sahitya Sangh, Naigaon Social Service League, the Mumbai south-region women's organisation and the All India Women's Conference; she presided over the Arya Mahila Sangh and its golden jubilee. She travelled abroad three times."
   ]
  },
  {
@@ -2748,7 +2748,7 @@
   "page": "1132",
   "id": "g27-shivram8",
   "notes": [
-   "His wife सौ. सुलोचनाबाई died on Wednesday, 2-4-1975."
+   "His wife सौ. सुलोचनाबाई died on Wednesday, April 1975."
   ]
  },
  {
@@ -2756,7 +2756,7 @@
   "page": "1132",
   "id": "g27h-nilkanth3",
   "set": {
-   "died": "16-2-1974, aged 86"
+   "died": "February 1974, aged 86"
   },
   "notes": [
    "The supplement names his daughters as सौ. लीला गजानन पराडकर (teacher, Bombay Municipal Corporation), सौ. शकुंतला अनंत साने (service, Central Railway) and सौ. वंदना रमेश कित्तूर."
@@ -2775,7 +2775,7 @@
   "page": "1132",
   "id": "g27h-chandrakant4",
   "notes": [
-   "In 1967 his company sent him to England for technical experience in research and development. His daughter वर्षा (born 16-5-1957) won the national scholarship in the school-final examination at हुजूरपागा, पुणे; active in elocution, play-reading and drama (Hindi, Marathi, Sanskrit) with many prizes, including first prize for individual acting in the Sanskrit play \"गजगौरीव्रतम्\" in the 1969-70 Maharashtra State drama competition, and acts in मानापमान, शाकुंतल, स्वयंवर and अभोगी with शिलेदार's \"मराठी रंगभूमी\" company; she also writes poetry."
+   "In 1967 his company sent him to England for technical experience in research and development. His daughter वर्षा (born May 1957) won the national scholarship in the school-final examination at हुजूरपागा, पुणे; active in elocution, play-reading and drama (Hindi, Marathi, Sanskrit) with many prizes, including first prize for individual acting in the Sanskrit play \"गजगौरीव्रतम्\" in the 1969-70 Maharashtra State drama competition, and acts in मानापमान, शाकुंतल, स्वयंवर and अभोगी with शिलेदार's \"मराठी रंगभूमी\" company; she also writes poetry."
   ]
  },
  {
@@ -2840,7 +2840,7 @@
   "page": "1133",
   "id": "g29-gajanan8",
   "set": {
-   "born": "2-7-1921",
+   "born": "July 1921",
    "education": "B.Sc. (Hons.)",
    "occupation": "Divisional accountant, जळगाव",
    "address": "block 16, नवभाग्यश्री Society, महात्मा फुले मार्ग, मुलुंड (पूर्व), मुंबई 81"
@@ -2852,7 +2852,7 @@
     "parent_or_maiden": "father कृष्णाजी पुरुषोत्तम पेठे",
     "living": true,
     "education": "Inter Arts",
-    "note": "Born 24-7-1924."
+    "note": "Born July 1924."
    }
   ],
   "daughters": [
@@ -2860,7 +2860,7 @@
     "name_mr": "सुनीती",
     "alias_mr": "सुनीती",
     "living": true,
-    "born": "3-12-1952",
+    "born": "December 1952",
     "education": "B.Com.",
     "husband": "सुधीर चक्रदेव"
    }
@@ -2874,7 +2874,7 @@
    "parent": "g29-gajanan8",
    "name_mr": "सुरेश",
    "living": true,
-   "born": "11-7-1949",
+   "born": "July 1949",
    "education": "D.M.E., D.D.E.E.",
    "occupation": "Engineer, Voltas Ltd.",
    "address": "block 16, नवभाग्यश्री Society, म. फुले मार्ग, मुलुंड (पूर्व), मुंबई 81"
@@ -2886,7 +2886,7 @@
     "parent_or_maiden": "father रामचंद्र आत्माराम भावे, सुडकोली",
     "living": true,
     "education": "B.Sc.; clerk, State Bank of India",
-    "note": "Born 20-11-1951."
+    "note": "Born November 1951."
    }
   ]
  },
@@ -2898,7 +2898,7 @@
    "parent": "g29-gajanan8",
    "name_mr": "सुधीर",
    "living": true,
-   "born": "19-3-1951",
+   "born": "March 1951",
    "education": "D.C.E."
   }
  },
@@ -2910,7 +2910,7 @@
    "parent": "g29-gajanan8",
    "name_mr": "सुहास",
    "living": true,
-   "born": "3-12-1952",
+   "born": "December 1952",
    "education": "B.Com."
   }
  },
@@ -2959,20 +2959,20 @@
     "parent_or_maiden": "father हरी विनायक साठ्ये, केळशी",
     "living": true,
     "education": "Final",
-    "note": "Born 20-5-1941."
+    "note": "Born May 1941."
    }
   ],
   "daughters": [
    {
     "name_mr": "सुरेखा",
     "living": true,
-    "born": "28-7-1961",
+    "born": "July 1961",
     "education": "10th standard"
    },
    {
     "name_mr": "भारती",
     "living": true,
-    "born": "16-12-1966",
+    "born": "December 1966",
     "education": "Student"
    }
   ]
@@ -2985,7 +2985,7 @@
    "parent": "g29-vinayak8",
    "name_mr": "राजेंद्र",
    "living": true,
-   "born": "30-10-1962",
+   "born": "October 1962",
    "education": "Student"
   }
  },
@@ -2994,7 +2994,7 @@
   "page": "1134",
   "id": "g30-mukund9",
   "set": {
-   "born": "2-12-1948",
+   "born": "December 1948",
    "education": "B.A.",
    "occupation": "Clerk, Punjab National Bank, Fort, मुंबई 1",
    "address": "सन्मित्र Co-op. Society, आदित्यसदन, 3rd floor"
@@ -3008,14 +3008,14 @@
     "alias_mr": "उर्मिला",
     "living": true,
     "education": "B.A.; Income Tax office, New C.G.O. Building Annexe, Maharshi Karve Road",
-    "note": "Born 20-9-1950."
+    "note": "Born September 1950."
    }
   ],
   "daughters": [
    {
     "name_mr": "मानसी",
     "living": true,
-    "born": "14-11-1974"
+    "born": "November 1974"
    }
   ]
  },
@@ -3024,7 +3024,7 @@
   "page": "1135",
   "id": "g27-ramchandra9g",
   "notes": [
-   "The address of 5 November 1976, from his colleagues, calls him the father of personnel management in India. It credits him with shaping industrial relations in the textile industry through collective bargaining and voluntary arbitration; starting workers' education over thirty years earlier and many classes under the central Workers' Education Scheme; securing a large donation to expand the Mafatlal Gagalbhai Textile Technical Institute; the sports stadium and swimming pool on Senapati Bapat Marg; founding the Industrial Safety Council; and founding the National Institute of Labour Management."
+   "The address of November 1976, from his colleagues, calls him the father of personnel management in India. It credits him with shaping industrial relations in the textile industry through collective bargaining and voluntary arbitration; starting workers' education over thirty years earlier and many classes under the central Workers' Education Scheme; securing a large donation to expand the Mafatlal Gagalbhai Textile Technical Institute; the sports stadium and swimming pool on Senapati Bapat Marg; founding the Industrial Safety Council; and founding the National Institute of Labour Management."
   ]
  },
  {
@@ -3064,7 +3064,7 @@
   "page": "1136",
   "id": "g29-shankar7",
   "set": {
-   "died": "6-3-1931, aged 52",
+   "died": "March 1931, aged 52",
    "education": "English 4th",
    "address": "महाड",
    "occupation": "Trade and farming"
@@ -3102,7 +3102,7 @@
   "page": "1136",
   "id": "g29-gangadhar8",
   "set": {
-   "died": "19-1-1937",
+   "died": "January 1937",
    "education": "L.C.P.S.",
    "address": "महाड"
   },
@@ -3125,7 +3125,7 @@
   "id": "g29-sadashiv8",
   "set": {
    "living": true,
-   "born": "12-11-1903",
+   "born": "November 1903",
    "education": "Up to matric",
    "occupation": "Typewriting and book-binding",
    "address": "मु. पो. महाड, चवदार तळे, district कुलाबा"
@@ -3145,7 +3145,7 @@
     "name_mr": "कुसुम",
     "alias_mr": "कुसुम",
     "living": true,
-    "born": "21-1-1934",
+    "born": "January 1934",
     "education": "7th standard",
     "husband": "यशवंत शंकर गाडगीळ"
    },
@@ -3153,7 +3153,7 @@
     "name_mr": "सुशीला",
     "alias_mr": "सुगंधा",
     "living": true,
-    "born": "11-2-1936",
+    "born": "February 1936",
     "education": "Matric, trained, D.Ed.",
     "husband": "किशोर लक्ष्मण भागवत, ठाणे"
    },
@@ -3161,7 +3161,7 @@
     "name_mr": "रागिणी",
     "alias_mr": "शैलजा",
     "living": true,
-    "born": "11-2-1938",
+    "born": "February 1938",
     "education": "Marathi 7th",
     "husband": "विनायक पुरुषोत्तम जोशी, चिपळूण"
    },
@@ -3169,7 +3169,7 @@
     "name_mr": "मंदाकिनी",
     "alias_mr": "कल्पना",
     "living": true,
-    "born": "10-9-1945",
+    "born": "September 1945",
     "education": "Matric",
     "husband": "हरी गोविंद गद्रे, ठाणे"
    },
@@ -3177,7 +3177,7 @@
     "name_mr": "श्यामला",
     "alias_mr": "स्नेहा",
     "living": true,
-    "born": "16-9-1951",
+    "born": "September 1951",
     "education": "Matric",
     "husband": "सुरेश शंकर जोशी, मुलुंड (पूर्व)"
    },
@@ -3185,7 +3185,7 @@
     "name_mr": "नीलिमा",
     "alias_mr": "अनघा",
     "living": true,
-    "born": "22-6-1953",
+    "born": "June 1953",
     "education": "Matric",
     "husband": "अनिल महादेव सप्रे, गोरेगाव"
    }
@@ -3199,7 +3199,7 @@
    "parent": "g29-sadashiv8",
    "name_mr": "अशोक",
    "living": true,
-   "born": "18-12-1939",
+   "born": "December 1939",
    "education": "M.A."
   },
   "notes": [
@@ -3214,7 +3214,7 @@
    "parent": "g29-sadashiv8",
    "name_mr": "विनायक",
    "living": true,
-   "born": "8-7-1943",
+   "born": "July 1943",
    "education": "Matric"
   }
  },
@@ -3226,7 +3226,7 @@
    "parent": "g29-sadashiv8",
    "name_mr": "वसंत",
    "living": true,
-   "born": "3-8-1948",
+   "born": "August 1948",
    "education": "B.Com."
   }
  },
@@ -3237,7 +3237,7 @@
    "id": "g29-rajaram8s-p",
    "parent": "g29-shankar7",
    "name_mr": "राजाराम",
-   "died": "12-9-1939"
+   "died": "September 1939"
   },
   "notes": [
    "Unmarried."
@@ -3250,7 +3250,7 @@
    "id": "g29-purushottam8s-p",
    "parent": "g29-shankar7",
    "name_mr": "पुरुषोत्तम",
-   "died": "12-7-1962"
+   "died": "July 1962"
   },
   "notes": [
    "Unmarried."
@@ -3310,7 +3310,7 @@
   "page": "1136",
   "id": "g31-arun7",
   "set": {
-   "born": "19-9-1946"
+   "born": "September 1946"
   },
   "spouses": [
    {
@@ -3326,7 +3326,7 @@
    {
     "name_mr": "योगिता",
     "living": true,
-    "born": "8-6-1976"
+    "born": "June 1976"
    }
   ]
  },
@@ -3335,7 +3335,7 @@
   "page": "1136-1137",
   "id": "g31-purushottam5",
   "set": {
-   "died": "13-6-1969, aged 80"
+   "died": "June 1969, aged 80"
   },
   "notes": [
    "Originally of पेण. At 20 he came to भिवंडी as a mechanical apprentice in दांडेकर's factory, later a partner in the मुंदडा rice mill on Bhadrakali Road, नाशिक. A follower of स्वातंत्र्यवीर सावरकर, he was sentenced to three years in the नाशिक murder case and served time in धुळे and हैद्राबाद (Sind) jails. His first wife was a daughter of the जोशी family of ओझर."
@@ -3367,7 +3367,7 @@
    "parent": "g31-purushottam5",
    "name_mr": "गजानन",
    "living": true,
-   "born": "22-11-1933",
+   "born": "November 1933",
    "education": "S.S.C.",
    "occupation": "Service, मुंदडा Rice Mill, म. गांधी मार्ग, नाशिक",
    "address": "गोळे colony, डॉ. परचुरे bungalow, Agra Road, नाशिक"
@@ -3386,13 +3386,13 @@
    {
     "name_mr": "वर्षा",
     "living": true,
-    "born": "17-6-1957",
+    "born": "June 1957",
     "education": "F.Y."
    },
    {
     "name_mr": "रोहिणी",
     "living": true,
-    "born": "26-12-1959",
+    "born": "December 1959",
     "education": "S.Y."
    }
   ]
@@ -3405,7 +3405,7 @@
    "parent": "g31-gajanan6p-p",
    "name_mr": "दिलीप",
    "living": true,
-   "born": "13-11-1961",
+   "born": "November 1961",
    "education": "10th standard"
   }
  },
@@ -3428,8 +3428,8 @@
   "page": "1137-1138",
   "id": "g33-hari6",
   "set": {
-   "born": "22-8-1889",
-   "died": "10-7-1970"
+   "born": "August 1889",
+   "died": "July 1970"
   },
   "notes": [
    "Educated on scholarships. Joined the रत्नागिरी collector's office in 1908; first in the Revenue Department examination in 1910; moved to the education department at पुणे in 1922. Thanked by government in 1935 for fixing the datum line of Gujarat and Sind. Gazetted officer in Civil Supplies 1944-1952. Never cared for money and always helped needy students; deeply respected श्री गुळवणी महाराज, श्री स्वरूपानंद and श्री सोनोपंत दांडेकर. Religious and gentle, a devotee of राम, he gave every year to religious and social causes."
@@ -3454,7 +3454,7 @@
    "alias_mr": "नाना पालकर"
   },
   "notes": [
-   "Born at रत्नागिरी on 26 August 1918; schooled at रत्नागिरी and पुणे, matric 1936. At the नूतन मराठी school he joined the Rashtriya Swayamsevak Sangh; he entered S.P. College but illness ended his studies, and he travelled widely for the Sangh, ending as its प्रांत कार्यवाह for Maharashtra. A fine speaker and poet; he wrote about 250 poems and lives of खंडो बल्लाळ and संताजी घोरपडे, and wrote in a short time a 250-page book on सरसंघचालक रा. स. गोळवलकर, published on his fiftieth birthday. He spent four years gathering and checking memories of Dr. Hedgewar, founder of the Sangh, village by village, to write his biography, which स्वातंत्र्यवीर सावरकर praised as free of exaggeration and omission. \"मंदिराची कथा आणि व्यथा\" suggests how temples can be made clean and better kept; \"छळाकडून बळाकडे\" tells the rise of Israel."
+   "Born at रत्नागिरी in August 1918; schooled at रत्नागिरी and पुणे, matric 1936. At the नूतन मराठी school he joined the Rashtriya Swayamsevak Sangh; he entered S.P. College but illness ended his studies, and he travelled widely for the Sangh, ending as its प्रांत कार्यवाह for Maharashtra. A fine speaker and poet; he wrote about 250 poems and lives of खंडो बल्लाळ and संताजी घोरपडे, and wrote in a short time a 250-page book on सरसंघचालक रा. स. गोळवलकर, published on his fiftieth birthday. He spent four years gathering and checking memories of Dr. Hedgewar, founder of the Sangh, village by village, to write his biography, which स्वातंत्र्यवीर सावरकर praised as free of exaggeration and omission. \"मंदिराची कथा आणि व्यथा\" suggests how temples can be made clean and better kept; \"छळाकडून बळाकडे\" tells the rise of Israel."
   ]
  },
  {
@@ -3462,7 +3462,7 @@
   "page": "1138",
   "id": "g33-narayan7",
   "set": {
-   "died": "1-1-1967, at मुंबई"
+   "died": "January 1967, at मुंबई"
   },
   "notes": [
    "The Jewish community of Maharashtra and the Israeli consulate in मुंबई honoured his book on Israel, and a street in Israel is named after him. He left notes for many other books, helped edit \"विविधवृत्त\", wrote for the daily Tarun Bharat and the weekly Vivek, and published his own annual \"उत्तम\". He never married and gave his life to national work."
@@ -3476,12 +3476,12 @@
    {
     "name_mr": "सुचित्रा",
     "living": true,
-    "born": "9-9-1973"
+    "born": "September 1973"
    },
    {
     "name_mr": "राजश्री",
     "living": true,
-    "born": "21-6-1975"
+    "born": "June 1975"
    }
   ]
  },
@@ -3501,7 +3501,7 @@
   "page": "1138",
   "id": "g33i-dinkar4",
   "set": {
-   "died": "6-10-1974"
+   "died": "October 1974"
   },
   "notes": [
    "An independent engineer and contractor; for 15 years a government-approved valuer (estate duty, wealth tax and so on), valuer to the Maharashtra State Financial Corporation and panel valuer of the Life Insurance Corporation. For 35 years agent for Kirloskar's लकाकी paints. President of the Sangli Lions Club for a year."
@@ -3581,7 +3581,7 @@
   "page": "1138",
   "id": "g33p-ganesh4",
   "set": {
-   "born": "28-4-1904"
+   "born": "April 1904"
   }
  },
  {
@@ -3589,7 +3589,7 @@
   "page": "1139",
   "id": "g33p-anant5",
   "set": {
-   "born": "29-9-1932"
+   "born": "September 1932"
   },
   "spouses": [
    {
@@ -3606,7 +3606,7 @@
   "page": "1139",
   "id": "g33p-madhav6",
   "set": {
-   "born": "5-2-1966"
+   "born": "February 1966"
   }
  },
  {
@@ -3614,7 +3614,7 @@
   "page": "1139",
   "id": "g33p-ravindra6",
   "set": {
-   "born": "5-7-1968"
+   "born": "July 1968"
   }
  },
  {
@@ -3628,7 +3628,7 @@
    {
     "name_mr": "मृणाल",
     "living": true,
-    "born": "14-1-1974"
+    "born": "January 1974"
    }
   ]
  },
@@ -3681,7 +3681,7 @@
    {
     "name_mr": "यशोधरा",
     "living": true,
-    "born": "23-4-1969"
+    "born": "April 1969"
    }
   ]
  },
@@ -3693,7 +3693,7 @@
    "parent": "g33i-vaman5",
    "name_mr": "मल्हार",
    "living": true,
-   "born": "3-2-1975"
+   "born": "February 1975"
   }
  },
  {
@@ -3704,7 +3704,7 @@
    {
     "name_mr": "शीला",
     "living": true,
-    "born": "5-10-1950",
+    "born": "October 1950",
     "education": "M.Sc.",
     "husband": "दिलीप साने, नागपूर; lives in New Mumbai"
    }
@@ -3737,7 +3737,7 @@
   "page": "1141",
   "id": "g38-dattatray5",
   "set": {
-   "died": "25-10-1975"
+   "died": "October 1975"
   },
   "notes": [
    "A devotee of श्री दत्त; wrote \"आऊतनय\", a life of शिवाजी in ओवी verse, praised by म. म. दत्तो वामन पोतदार. He took part in the freedom struggle; secretary of the चिकोडी taluka Congress committee 1944-1951, and founded the शीलबलसंवर्धक व्यायाम मंडळ. Left politics in 1951 and became a teacher. He took part in the श्री नृसिंह सरस्वती 500th-anniversary festival, did many पारायण of the श्रीगुरुचरित्र standing on one foot, and studied the ज्ञानेश्वरी; 1962-64 he held a सहस्रचंडी with havan at home and 1,100 गुरुचरित्र पारायण at the रानडे hall near the श्री रामेश्वर temple. He regularly performed worship at गोकर्ण महाबळेश्वर, श्रीशैल, गाणगापूर and नृसिंहवाडी, and at the family deity श्री वेळणेश्वर each Shravan; in 1975 he held six week-long readings of the श्रीमद् भागवत. In a vision during worship he was told to gild three कळस at the गाणगापूर temple; the copper कळस were made by वामन हरी पेठे of मुंबई, but the Gold Control Act stopped the gilding."
@@ -3748,7 +3748,7 @@
   "page": "1142",
   "id": "g38-narayan6",
   "set": {
-   "born": "12-9-1914",
+   "born": "September 1914",
    "address": "323 गावभाग, नवले वाडा, near the Jain temple, सांगली",
    "occupation": "Retired; mechanical fitter at Chittaranjan Locomotive Works 1950-1974"
   },
@@ -3774,7 +3774,7 @@
    "parent": "g38-narayan6",
    "name_mr": "उदय",
    "living": true,
-   "born": "14-5-1950",
+   "born": "May 1950",
    "education": "S.S.C."
   }
  },
@@ -3786,7 +3786,7 @@
    "parent": "g38-narayan6",
    "name_mr": "विजय",
    "living": true,
-   "born": "19-1-1953",
+   "born": "January 1953",
    "education": "B.Com."
   }
  },
@@ -3798,7 +3798,7 @@
    "parent": "g38-narayan6",
    "name_mr": "दीपक",
    "living": true,
-   "born": "30-12-1954",
+   "born": "December 1954",
    "education": "B.E."
   }
  },
@@ -3813,7 +3813,7 @@
     "parent_or_maiden": "father शिवराम दत्तात्रेय बापट",
     "living": true,
     "education": "P.D.; skilled in sewing and embroidery",
-    "note": "Born 19-6-1952."
+    "note": "Born June 1952."
    }
   ]
  },
@@ -3853,7 +3853,7 @@
     "parent_or_maiden": "father विश्वनाथ कृष्ण काळे, दादर, मुंबई 28",
     "living": true,
     "education": "S.S.C.",
-    "note": "Born 20-2-1950."
+    "note": "Born February 1950."
    }
   ]
  },
@@ -3865,7 +3865,7 @@
    "parent": "g42k-vinayak5",
    "name_mr": "केदार",
    "living": true,
-   "born": "8-5-1976"
+   "born": "May 1976"
   }
  },
  {
@@ -3879,7 +3879,7 @@
     "parent_or_maiden": "father भास्कर महेश्वर केतकर, गिरगाव, मुंबई 4",
     "living": true,
     "education": "S.S.C.",
-    "note": "Born 29-12-1953."
+    "note": "Born December 1953."
    }
   ]
  },
@@ -3891,7 +3891,7 @@
    "parent": "g42k-anand5",
    "name_mr": "अतुल",
    "living": true,
-   "born": "27-1-1976"
+   "born": "January 1976"
   }
  },
  {
@@ -3899,7 +3899,7 @@
   "page": "1142",
   "id": "g43-vyankatesh5",
   "notes": [
-   "His book \"अंतरिक्ष दर्शन\" won the Maharashtra government's prize for the best literary work of 1974-75, presented with a memento and citation by Governor अलियावर जंग on 31 March 1976 (Gudi Padwa). Another book, \"भौगोलिक शोध आणि शोधक\", is in press. His wife सौ. शालिनी was a member of the Maharashtra State Social Welfare Advisory Board, 1974-1976, and of the Pune district small-savings committee."
+   "His book \"अंतरिक्ष दर्शन\" won the Maharashtra government's prize for the best literary work of 1974-75, presented with a memento and citation by Governor अलियावर जंग in March 1976 (Gudi Padwa). Another book, \"भौगोलिक शोध आणि शोधक\", is in press. His wife सौ. शालिनी was a member of the Maharashtra State Social Welfare Advisory Board, 1974-1976, and of the Pune district small-savings committee."
   ]
  },
  {
@@ -3947,7 +3947,7 @@
    "parent": "g45-ketan8",
    "name_mr": "निखिल",
    "living": true,
-   "born": "21-5-1974"
+   "born": "May 1974"
   }
  },
  {
@@ -3983,7 +3983,7 @@
   "id": "g45-ram7",
   "set": {
    "alias_mr": "रामचंद्र",
-   "born": "22-8-1919",
+   "born": "August 1919",
    "education": "B.A., LL.B.",
    "occupation": "Lawyer"
   },
@@ -4002,7 +4002,7 @@
     "name_mr": "सुरेखा",
     "alias_mr": "वसुधा",
     "living": true,
-    "born": "6-3-1948",
+    "born": "March 1948",
     "education": "S.S.C.",
     "husband": "वसंत रामचंद्र गोवंडे, इचलकरंजी"
    },
@@ -4018,14 +4018,14 @@
     "name_mr": "पुष्पलता",
     "alias_mr": "अनघा",
     "living": true,
-    "born": "8-7-1954",
+    "born": "July 1954",
     "education": "B.A.",
     "husband": "अशोक रामचंद्र गोवंडे, इचलकरंजी"
    },
    {
     "name_mr": "हेमलता",
     "living": true,
-    "born": "7-9-1956",
+    "born": "September 1956",
     "education": "B.A."
    }
   ]
@@ -4136,7 +4136,7 @@
   "page": "1143",
   "id": "g46b-ashok8",
   "set": {
-   "born": "21-9-1948",
+   "born": "September 1948",
    "education": "B.Sc."
   },
   "notes": [
@@ -4194,7 +4194,7 @@
   "page": "1144",
   "id": "g46c-prabhakar8",
   "set": {
-   "died": "30-4-1975"
+   "died": "April 1975"
   },
   "notes": [
    "Deputy superintendent, Mazagaon Docks; an excellent officer of generous nature and vice-president of the Shipyard Technical Staff Association, 1974-75. He died in his prime."
@@ -4286,13 +4286,13 @@
    {
     "name_mr": "जयश्री",
     "living": true,
-    "born": "18-3-1955",
+    "born": "March 1955",
     "education": "S.S.C."
    },
    {
     "name_mr": "रेखा",
     "living": true,
-    "born": "8-12-1958",
+    "born": "December 1958",
     "education": "F.Y. Arts"
    }
   ]
@@ -4305,7 +4305,7 @@
    "parent": "g51-govind9",
    "name_mr": "मकरंद",
    "living": true,
-   "born": "31-10-1957",
+   "born": "October 1957",
    "education": "F.Y. Science"
   }
  },
@@ -4317,7 +4317,7 @@
    "parent": "g51-govind9",
    "name_mr": "नितिन",
    "living": true,
-   "born": "15-6-1969",
+   "born": "June 1969",
    "education": "Student"
   }
  },
@@ -4326,7 +4326,7 @@
   "page": "1146",
   "id": "g51-sadashiv9",
   "notes": [
-   "The supplement gives his birth date as 25-2-1931."
+   "The supplement gives his birth date as February 1931."
   ]
  },
  {
@@ -4375,7 +4375,7 @@
     "parent_or_maiden": "father कमलाकर जनार्दन गुण, लोणंद, कराड",
     "living": true,
     "education": "S.S.C.",
-    "note": "Born 1-10-1957."
+    "note": "Born October 1957."
    }
   ]
  },
@@ -4489,7 +4489,7 @@
    "parent": "g51-dattatray6c",
    "name_mr": "महादेव",
    "living": true,
-   "born": "21-10-1920",
+   "born": "October 1920",
    "education": "Matric, S.T.C.",
    "occupation": "Secondary teacher, Vidyamandir Prashala, मिरज",
    "address": "house of अ. पां. देशपांडे, pleader, 4202 ब्राह्मणपुरी, मिरज"
@@ -4505,7 +4505,7 @@
    {
     "name_mr": "रंजना",
     "living": true,
-    "born": "26-8-1964"
+    "born": "August 1964"
    }
   ]
  },
@@ -4517,7 +4517,7 @@
    "parent": "g51-mahadev7cd-p",
    "name_mr": "दत्तात्रय",
    "living": true,
-   "born": "8-7-1958",
+   "born": "July 1958",
    "education": "Student"
   }
  },
@@ -4529,7 +4529,7 @@
    "parent": "g51-mahadev7cd-p",
    "name_mr": "दीपक",
    "living": true,
-   "born": "12-9-1961",
+   "born": "September 1961",
    "education": "Student"
   }
  },
@@ -4591,7 +4591,7 @@
    "parent": "g53-anant9",
    "name_mr": "प्रभाकर",
    "living": true,
-   "born": "30-4-1937",
+   "born": "April 1937",
    "occupation": "Clerk, Miraj State Bank Ltd., मिरज",
    "address": "ब्राह्मणपुरी, गोखले वाडा, मुरलीधर मंदिर, house 4608/9, मिरज"
   },
@@ -4602,7 +4602,7 @@
     "parent_or_maiden": "father बाबूराव कृष्ण बर्वे, कुल्हळ्ळी, जमखंडी",
     "living": true,
     "education": "10th standard",
-    "note": "Born 4-3-1940."
+    "note": "Born March 1940."
    }
   ],
   "daughters": [
@@ -4610,7 +4610,7 @@
     "name_mr": "द्वारावती",
     "alias_mr": "आश्विनी",
     "living": true,
-    "born": "1-5-1975"
+    "born": "May 1975"
    }
   ]
  },
@@ -4623,7 +4623,7 @@
    "name_mr": "महादेव",
    "alias_mr": "प्रशांत",
    "living": true,
-   "born": "3-9-1967"
+   "born": "September 1967"
   }
  },
  {
@@ -4634,7 +4634,7 @@
    "parent": "g53-anant9",
    "name_mr": "प्रकाश",
    "living": true,
-   "born": "25-11-1948",
+   "born": "November 1948",
    "education": "M.Sc.",
    "occupation": "Lecturer, Shantiniketan Mahavidyalaya, सांगली; holds a fellowship from the University Grants Commission at Shivaji University",
    "address": "सांगली"
@@ -4657,7 +4657,7 @@
    "parent": "g53-prakash10a-p",
    "name_mr": "गंधार",
    "living": true,
-   "born": "24-4-1976"
+   "born": "April 1976"
   }
  },
  {
@@ -4665,7 +4665,7 @@
   "page": "1148",
   "id": "g46c-bhikaji7",
   "set": {
-   "born": "17-5-1931",
+   "born": "May 1931",
    "education": "Matric",
    "address": "गौरी प्रसाद, राधाकृष्ण वसाहत, सांगली"
   },
@@ -4725,7 +4725,7 @@
    "parent": "g54-keshav9d",
    "name_mr": "सुरेंद्र",
    "living": true,
-   "born": "9-10-1974"
+   "born": "October 1974"
   }
  },
  {
@@ -4736,7 +4736,7 @@
    {
     "name_mr": "शुभदा",
     "living": true,
-    "born": "26-3-1969"
+    "born": "March 1969"
    }
   ]
  },
@@ -4771,11 +4771,11 @@
     "name_mr": "वैशाली",
     "alias_mr": "मृणाल",
     "living": true,
-    "born": "9-1-1974"
+    "born": "January 1974"
    }
   ],
   "uncertain": [
-   "The supplement gives his birth date as 8-8-1942; the main entry has 8-8-1943."
+   "The supplement gives his birth date as August 1942; the main entry has August 1943."
   ]
  },
  {
@@ -4786,7 +4786,7 @@
    "parent": "g59-avinash8",
    "name_mr": "राहुल",
    "living": true,
-   "born": "14-11-1976"
+   "born": "November 1976"
   }
  },
  {
@@ -4815,11 +4815,11 @@
    {
     "name_mr": "वैशाली",
     "living": true,
-    "born": "2-11-1975"
+    "born": "November 1975"
    }
   ],
   "uncertain": [
-   "The supplement gives his birth date as 2-11-1944; the main entry has 1-10-1945."
+   "The supplement gives his birth date as November 1944; the main entry has October 1945."
   ]
  },
  {
@@ -4862,8 +4862,8 @@
    "id": "g53-laxman8bn-p",
    "parent": "g53-narayan7b",
    "name_mr": "लक्ष्मण",
-   "born": "26-4-1892",
-   "died": "31-12-1973",
+   "born": "April 1892",
+   "died": "December 1973",
    "education": "Marathi 3rd",
    "address": "आगाशी",
    "occupation": "Hotel, farming and orchards"
@@ -4892,7 +4892,7 @@
     "name_mr": "रेवती",
     "alias_mr": "सुनीता",
     "living": true,
-    "born": "8-9-1935",
+    "born": "September 1935",
     "education": "Up to S.S.C.",
     "husband": "श्रीकांत श्रीराम ओगले, उज्जैन"
    },
@@ -4900,7 +4900,7 @@
     "name_mr": "उषा",
     "alias_mr": "शैलजा",
     "living": true,
-    "born": "7-8-1939",
+    "born": "August 1939",
     "education": "S.S.C., P.T.C.",
     "husband": "रामचंद्र गणेश धारप, गोरेगाव"
    },
@@ -4908,21 +4908,21 @@
     "name_mr": "सुमती",
     "alias_mr": "सुनीता",
     "living": true,
-    "born": "24-1-1943",
+    "born": "January 1943",
     "education": "S.S.C.",
     "husband": "मधुसूदन कृष्ण मराठे, दादर"
    },
    {
     "name_mr": "प्रभावती",
     "living": true,
-    "born": "7-5-1945",
+    "born": "May 1945",
     "education": "S.S.C., P.T.C."
    },
    {
     "name_mr": "नलिनी",
     "alias_mr": "मनीषा",
     "living": true,
-    "born": "26-3-1947",
+    "born": "March 1947",
     "education": "S.S.C.",
     "husband": "प्रभाकर शंकर शिधये, गोरेगाव"
    }
@@ -4947,7 +4947,7 @@
    "parent": "g53-laxman8bn-p",
    "name_mr": "वसंत",
    "living": true,
-   "born": "2-5-1932",
+   "born": "May 1932",
    "education": "S.S.C.",
    "occupation": "Clerk, Claims Section, Western Railway commercial branch, head office, मुंबई 20; astrologer",
    "address": "c/o तात्या जोशी, opposite the gram panchayat, चंदनसार via विरार, district ठाणे"
@@ -4966,7 +4966,7 @@
    {
     "name_mr": "पद्माराणी",
     "living": true,
-    "born": "28-7-1973"
+    "born": "July 1973"
    }
   ]
  },
@@ -4989,7 +4989,7 @@
    "parent": "g53-laxman8bn-p",
    "name_mr": "विश्वास",
    "living": true,
-   "born": "1-7-1937",
+   "born": "July 1937",
    "education": "Up to B.A.",
    "address": "आगाशी, taluka वसई, district ठाणे"
   }
@@ -5002,7 +5002,7 @@
    "parent": "g53-laxman8bn-p",
    "name_mr": "विश्वनाथ",
    "living": true,
-   "born": "26-4-1941",
+   "born": "April 1941",
    "education": "S.S.C.",
    "address": "आगाशी"
   }
@@ -5015,7 +5015,7 @@
    "parent": "g53-laxman8bn-p",
    "name_mr": "विजय",
    "living": true,
-   "born": "26-8-1949",
+   "born": "August 1949",
    "education": "S.S.C.",
    "address": "आगाशी"
   }
@@ -5028,7 +5028,7 @@
    "parent": "g53-laxman8bn-p",
    "name_mr": "विनायक",
    "living": true,
-   "born": "8-10-1951",
+   "born": "October 1951",
    "education": "S.S.C.",
    "address": "आगाशी, पुणे"
   }
@@ -5041,7 +5041,7 @@
    "parent": "g53-laxman8bn-p",
    "name_mr": "विश्राम",
    "living": true,
-   "born": "11-3-1954",
+   "born": "March 1954",
    "education": "S.S.C.; studying at the Vedic school (वेदपाठशाळा), पुणे",
    "address": "पुणे"
   }
@@ -5071,12 +5071,12 @@
    {
     "name_mr": "माधवी",
     "living": true,
-    "born": "7-10-1970"
+    "born": "October 1970"
    },
    {
     "name_mr": "मनीषा",
     "living": true,
-    "born": "30-3-1974"
+    "born": "March 1974"
    }
   ]
  },
@@ -5085,7 +5085,7 @@
   "page": "1151",
   "id": "g63-vinay9",
   "set": {
-   "born": "10-6-1946",
+   "born": "June 1946",
    "education": "B.A. (Hons.) History, B.Com. (Banking), M.A. History",
    "occupation": "Junior officer, Sangli Bank Ltd., head office, राजवाडा चौक",
    "address": "751-3, opposite City High School, गावभाग, सांगली"
@@ -5112,7 +5112,7 @@
    "parent": "g63-vinay9",
    "name_mr": "विश्वास",
    "living": true,
-   "born": "30-7-1976"
+   "born": "July 1976"
   }
  },
  {
@@ -5120,7 +5120,7 @@
   "page": "1152",
   "id": "g63-shankar7",
   "set": {
-   "died": "30-7-1975"
+   "died": "July 1975"
   }
  },
  {
@@ -5180,7 +5180,7 @@
    {
     "name_mr": "माधुरी",
     "living": true,
-    "born": "22-2-1962",
+    "born": "February 1962",
     "education": "Student"
    }
   ]
@@ -5190,7 +5190,7 @@
   "page": "1152",
   "id": "g63-rajaram9",
   "set": {
-   "born": "2-10-1956",
+   "born": "October 1956",
    "education": "B.Com."
   }
  },
@@ -5199,7 +5199,7 @@
   "page": "1152",
   "id": "g63-shrikant9",
   "set": {
-   "born": "14-6-1958",
+   "born": "June 1958",
    "education": "S.S.C."
   }
  },
@@ -5230,7 +5230,7 @@
   "page": "1153",
   "id": "g60-chintaman8",
   "set": {
-   "born": "21-4-1938",
+   "born": "April 1938",
    "education": "G.F.A.M.",
    "occupation": "Doctor",
    "address": "E 120 बुधवार पेठ, फोंडा, गोवा"
@@ -5249,7 +5249,7 @@
    {
     "name_mr": "स्वरूपा",
     "living": true,
-    "born": "5-10-1967"
+    "born": "October 1967"
    }
   ]
  },
@@ -5261,7 +5261,7 @@
    "parent": "g60-chintaman8",
    "name_mr": "आदित्य",
    "living": true,
-   "born": "18-8-1973"
+   "born": "August 1973"
   }
  },
  {
@@ -5269,7 +5269,7 @@
   "page": "1153",
   "id": "g73-dattatray8",
   "set": {
-   "died": "10-9-1975"
+   "died": "September 1975"
   }
  },
  {
@@ -5280,7 +5280,7 @@
    "parent": "g73-prabhakar8",
    "name_mr": "महेश",
    "living": true,
-   "born": "4-9-1972"
+   "born": "September 1972"
   }
  },
  {
@@ -5318,7 +5318,7 @@
   "page": "1154",
   "id": "g79-ramkrishna4",
   "set": {
-   "born": "10-10-1919",
+   "born": "October 1919",
    "education": "Matric",
    "occupation": "Government service; auditor, Defence Accounts Department",
    "address": "flat 22, Type 3, Central Government Servants' Colony, घाटकोपर"
@@ -5338,7 +5338,7 @@
     "name_mr": "प्रभा",
     "alias_mr": "शोभना",
     "living": true,
-    "born": "2-9-1948",
+    "born": "September 1948",
     "education": "Higher Secondary",
     "husband": "पद्माकर अमृत बोडस, डोंबिवली"
    }
@@ -5352,7 +5352,7 @@
    "parent": "g79-ramkrishna4",
    "name_mr": "विजय",
    "living": true,
-   "born": "14-11-1946",
+   "born": "November 1946",
    "education": "Matric",
    "occupation": "Government service, Defence accounts section office, चंद्रपूर",
    "address": "Ordnance Factory, चंद्रपूर"
@@ -5394,7 +5394,7 @@
    "parent": "g79-ramkrishna4",
    "name_mr": "जयंत",
    "living": true,
-   "born": "11-9-1950",
+   "born": "September 1950",
    "education": "B.Sc.",
    "occupation": "Service, State Bank of India",
    "address": "Type 3, house 22, Central Government Servants' Colony, घाटकोपर, मुंबई 400086"
@@ -5417,7 +5417,7 @@
    "parent": "g79-ramkrishna4",
    "name_mr": "विलास",
    "living": true,
-   "born": "6-8-1953",
+   "born": "August 1953",
    "education": "B.Com."
   }
  },
@@ -5429,7 +5429,7 @@
    "parent": "g79-ramkrishna4",
    "name_mr": "मुकुंद",
    "living": true,
-   "born": "25-10-1958",
+   "born": "October 1958",
    "education": "Inter Commerce"
   }
  },
@@ -5474,7 +5474,7 @@
    {
     "name_mr": "प्रीती",
     "living": true,
-    "born": "10-12-1975"
+    "born": "December 1975"
    }
   ]
  },
@@ -5499,7 +5499,7 @@
    {
     "name_mr": "मेधा",
     "living": true,
-    "born": "14-1-1975"
+    "born": "January 1975"
    }
   ]
  },
@@ -5546,8 +5546,8 @@
   "page": "1156",
   "id": "g15-avadhut9",
   "set": {
-   "born": "22-7-1913",
-   "died": "16-8-1974",
+   "born": "July 1913",
+   "died": "August 1974",
    "education": "10th standard",
    "address": "पुणे",
    "occupation": "Service, Diwanji"
@@ -5566,7 +5566,7 @@
     "name_mr": "शांता",
     "alias_mr": "प्रिया",
     "living": true,
-    "born": "1-3-1951",
+    "born": "March 1951",
     "education": "10th standard",
     "husband": "अरविंद पाटणकर, पुणे"
    },
@@ -5588,7 +5588,7 @@
    "parent": "g15-avadhut9",
    "name_mr": "वासुदेव",
    "living": true,
-   "born": "21-5-1946",
+   "born": "May 1946",
    "education": "Mechanical draughtsman",
    "occupation": "Service, Ammunition Factory, खडकी",
    "address": "310/क नारायण पेठ, लाहोटी building, पुणे"
@@ -5603,7 +5603,7 @@
     "parent_or_maiden": "father रामचंद्र नारायण विद्वांस, बदलापूर",
     "living": true,
     "education": "B.A. (Hons.)",
-    "note": "Born 10-8-1952."
+    "note": "Born August 1952."
    }
   ]
  },
@@ -5641,7 +5641,7 @@
    {
     "name_mr": "ज्योती",
     "living": true,
-    "born": "14-2-1976"
+    "born": "February 1976"
    }
   ]
  },
@@ -5653,7 +5653,7 @@
    "parent": "g26-heramb9",
    "name_mr": "भालचंद्र",
    "living": true,
-   "born": "22-1-1974"
+   "born": "January 1974"
   }
  },
  {
@@ -5672,7 +5672,7 @@
   "page": "1156",
   "id": "g59-gopal6",
   "notes": [
-   "His second wife लक्ष्मी (गंगू), born February 1914 in the फडके family, died 17-12-1973. Brought up at आडिवरे and married at fifteen, she was widowed at 29. She then studied at the Seva Sadan, finished a training course in 1949, ran sewing classes in Purandare Colony and took in tailoring, and from 1951 worked at the सीताराम Free School, खडकमाळ आळी, rising to assistant superintendent. She earned the ज्योतिष प्रवीण title in 1972, arranged marriages as social work, served श्री अक्कलकोट स्वामी devotedly all her life, and educated and married her daughters by her own efforts."
+   "His second wife लक्ष्मी (गंगू), born February 1914 in the फडके family, died December 1973. Brought up at आडिवरे and married at fifteen, she was widowed at 29. She then studied at the Seva Sadan, finished a training course in 1949, ran sewing classes in Purandare Colony and took in tailoring, and from 1951 worked at the सीताराम Free School, खडकमाळ आळी, rising to assistant superintendent. She earned the ज्योतिष प्रवीण title in 1972, arranged marriages as social work, served श्री अक्कलकोट स्वामी devotedly all her life, and educated and married her daughters by her own efforts."
   ]
  },
  {
@@ -5699,7 +5699,7 @@
    {
     "name_mr": "नंदिता",
     "living": true,
-    "born": "29-7-1974"
+    "born": "July 1974"
    }
   ]
  },
@@ -5861,7 +5861,7 @@
   "page": "1157",
   "id": "g149-vyankatesh9c",
   "set": {
-   "died": "29-1-1972"
+   "died": "January 1972"
   }
  },
  {
@@ -5869,7 +5869,7 @@
   "page": "1157",
   "id": "g149-mohan10c",
   "set": {
-   "born": "24-10-1948",
+   "born": "October 1948",
    "education": "Non-matric",
    "address": "136 मंगळवार, बारणे रोड, बारणे वाडा",
    "occupation": "Service, 512 Army Base Workshop, खडकी, पुणे 3"
@@ -5888,12 +5888,12 @@
    {
     "name_mr": "अपर्णा",
     "living": true,
-    "born": "15-2-1974"
+    "born": "February 1974"
    },
    {
     "name_mr": "ललिता",
     "living": true,
-    "born": "18-11-1975"
+    "born": "November 1975"
    }
   ]
  },
@@ -5920,7 +5920,7 @@
    "parent": "g23-govind7",
    "name_mr": "हर्षल",
    "living": true,
-   "born": "26-7-1976"
+   "born": "July 1976"
   }
  },
  {
@@ -5933,7 +5933,7 @@
    "occupation": "Senior draughtsman, TELCO, चिंचवड"
   },
   "notes": [
-   "Fond of painting. The supplement gives his birth date as 26-9-1949."
+   "Fond of painting. The supplement gives his birth date as September 1949."
   ],
   "spouses": [
    {
@@ -5966,8 +5966,8 @@
   "page": "1158",
   "id": "g72-purushottam5",
   "set": {
-   "born": "11-9-1898",
-   "died": "4-4-1945"
+   "born": "September 1898",
+   "died": "April 1945"
   },
   "notes": [
    "Very good at cricket and tennis."
@@ -6038,11 +6038,11 @@
     "parent_or_maiden": "father लक्ष्मण भीमराव आपटे, जमखंडी",
     "living": true,
     "education": "B.Sc.",
-    "note": "Born 2?-6-1954 (first digit of day unclear)"
+    "note": "Born June 1954 (first digit of day unclear)"
    }
   ],
   "uncertain": [
-   "Wife शीतल's birth day is unclear in the scan (2?-6-1954)."
+   "Wife शीतल's birth day is unclear in the scan (June 1954)."
   ]
  },
  {
@@ -6053,7 +6053,7 @@
    "parent": "g117-arun5",
    "name_mr": "गिरीश",
    "living": true,
-   "born": "14-2-1976"
+   "born": "February 1976"
   }
  },
  {
@@ -6073,7 +6073,7 @@
   "id": "g27-vishnu8b",
   "set": {
    "born": "1864",
-   "died": "11-12-1903",
+   "died": "December 1903",
    "education": "M.A. (1897)",
    "occupation": "First principal of Maharashtra College (1896–1899); life member of the Maharashtra Education Society and its secretary from 1900"
   },
@@ -6099,7 +6099,7 @@
   "id": "g98-vaman2",
   "set": {
    "born": "1898",
-   "died": "5-9-1957"
+   "died": "September 1957"
   },
   "notes": [
    "The supplement lists his daughters with birth years: विमल 1931, इंदुमती 1933, मालती 1939, प्रभावती 1941, नलिनी 1943, शालिनी 1945 (husband श्रीकांत शंकर कुसुरकर), लीलावती (लीलावती) 1947 (husband नारायण वैशंपायन)."
@@ -6110,7 +6110,7 @@
   "page": "1159",
   "id": "g98-dattatray3",
   "set": {
-   "born": "4-7-1935",
+   "born": "July 1935",
    "education": "Up to S.S.C.",
    "address": "शिवाजी रोड, फणसे वाडा, पनवेल",
    "occupation": "Eating house (खाणावळ)"
@@ -6131,8 +6131,8 @@
   "page": "1160",
   "id": "g6-vasudev5",
   "set": {
-   "born": "30-11-1896",
-   "died": "12-6-1964",
+   "born": "November 1896",
+   "died": "June 1964",
    "education": "B.A. (Sanskrit Hons.), Wilson College, मुंबई, 1925; M.A. (Marathi, Sanskrit; 2nd class), St. Xavier's, 1931; B.T., कोल्हापूर, 1938; Ph.D.",
    "occupation": "Professor of Sanskrit (ना. दा. ठा. महाविद्यालय, then मुंबई and पुणे); principal, Gandhi Training College, पुणे (1939–1942); secretary (कार्यवाह) of the साहित्य परिषद for 12 years"
   },
@@ -6140,7 +6140,7 @@
    "The supplement replaces \"No information available\": born at वेंगुर्ले and proud of his village, the Konkan and the चित्पावनी dialect; a study of चित्पावनी was among the research projects he could not finish. Schooled at वेंगुर्ले, where he was known as a bright student. The family was poor, so he taught while studying, and his career grew from teaching. At sixty he earned a Ph.D. with the thesis 'मराठीतील संस्कृत शब्दऋण : भाषाशास्त्रीय विचिकित्सा'.",
    "A hard-working, honest and devoted teacher of language, grammar, philosophy and psychology, known for making dry subjects easy. After retiring he turned to literary research. His 12 years of unpaid service as कार्यवाह of the साहित्य परिषद are recorded with honour in its history. Generous with public and educational bodies; worked for a time with प्रि. कै. दोंदे in the teachers' movement; in later years turned to spiritual life through the study of saint literature.",
    "Books: biographies स्वराज्यातील गृहांगना, अहिल्याबाई होळकर, मालाकार चिपळूणकर and हिंदवी स्वराज्याचे जनक; मानसशास्त्र प्रवेश (with प्रि. शरयू बाळ); co-edited आजकालचे गद्य, साहित्य आणि साहित्यिक, मतिनिकार and संस्कृतविहार; edited अवचितसुत काशीकृत 'द्रौपदीस्वयंवर' (published by the साहित्य परिषद) with a long critical introduction; the small book 'खंडोबाची पदे'. He planned a large work on the दत्त सम्प्रदाय but set it aside to edit श्रीज्ञानदेव's अनुभवामृत in two volumes, praised by सोनोपंत दांडेकर and डॉ. शं. दा. पेंडसे.",
-   "He had little family happiness and spent his life on service, study, writing and public work. He died at पुणे on 12 June 1964; the साहित्य परिषद held a public memorial meeting, and वेंगुर्ले municipality named a road 'कै. वा. दा. गोखले मार्ग'."
+   "He had little family happiness and spent his life on service, study, writing and public work. He died at पुणे in June 1964; the साहित्य परिषद held a public memorial meeting, and वेंगुर्ले municipality named a road 'कै. वा. दा. गोखले मार्ग'."
   ]
  },
  {
@@ -6185,7 +6185,7 @@
    "name_mr": "आशीष",
    "alias_mr": "गणेश",
    "living": true,
-   "born": "24-5-1976"
+   "born": "May 1976"
   }
  },
  {
@@ -6205,7 +6205,7 @@
   "page": "1161",
   "id": "g149-vidyadhar9g",
   "set": {
-   "born": "15-5-1931",
+   "born": "May 1931",
    "education": "B.A. (Hons.), LL.B.",
    "address": "ब 15/158, सुंदरनगर, कलीना, सांताक्रूझ (पूर्व), मुंबई 29",
    "occupation": "Personnel manager, R. H. Windsor (India) Ltd., वागळे इस्टेट, ठाणे"
@@ -6233,7 +6233,7 @@
    {
     "name_mr": "मंजूषा",
     "living": true,
-    "born": "15-12-1964",
+    "born": "December 1964",
     "education": "Student"
    }
   ]
@@ -6246,7 +6246,7 @@
    "parent": "g149-vidyadhar9g",
    "name_mr": "राजेंद्र",
    "living": true,
-   "born": "4-4-1962",
+   "born": "April 1962",
    "education": "Student"
   }
  },
@@ -6258,7 +6258,7 @@
    "parent": "g149-vidyadhar9g",
    "name_mr": "मनोज",
    "living": true,
-   "born": "14-4-1968"
+   "born": "April 1968"
   }
  },
  {
@@ -6269,7 +6269,7 @@
    "parent": "g149-vidyadhar9g",
    "name_mr": "मंदार",
    "living": true,
-   "born": "12-10-1976"
+   "born": "October 1976"
   }
  },
  {
@@ -6277,7 +6277,7 @@
   "page": "1161",
   "id": "g149-prabhakar9h",
   "set": {
-   "born": "18-4-1933",
+   "born": "April 1933",
    "education": "B.E. (Civil)",
    "address": "971 आगरकर नगर, पुणे 1",
    "occupation": "Service, Irrigation Department"
@@ -6289,26 +6289,26 @@
     "parent_or_maiden": "father वामन केशव भागवत, नाशिक",
     "living": true,
     "education": "B.A.",
-    "note": "Born 22-2-1940"
+    "note": "Born February 1940"
    }
   ],
   "daughters": [
    {
     "name_mr": "वैशाली",
     "living": true,
-    "born": "11-2-1963",
+    "born": "February 1963",
     "education": "10th standard"
    },
    {
     "name_mr": "मृदुला",
     "living": true,
-    "born": "24-7-1964",
+    "born": "July 1964",
     "education": "Student"
    },
    {
     "name_mr": "शलाका",
     "living": true,
-    "born": "30-3-1973"
+    "born": "March 1973"
    }
   ]
  },
@@ -6325,7 +6325,7 @@
   "page": "1162",
   "id": "g46-ganesh7v",
   "set": {
-   "died": "3-11-1925",
+   "died": "November 1925",
    "age": "55 at death",
    "occupation": "Astrologer"
   },
@@ -6355,7 +6355,7 @@
   "id": "g46-dhundiraj8v",
   "set": {
    "living": true,
-   "born": "5-12-1916",
+   "born": "December 1916",
    "education": "Matric",
    "address": "54 पाच पांडव को-ऑप. हाउसिंग सोसायटी, पुणे 16",
    "occupation": "Building contractor; trade"
@@ -6378,7 +6378,7 @@
     "name_mr": "नलिनी",
     "alias_mr": "अनीता",
     "living": true,
-    "born": "6-5-1953",
+    "born": "May 1953",
     "education": "B.Com.",
     "husband": "प्रकाश प्रभाकर दातार, नाशिक"
    }
@@ -6392,7 +6392,7 @@
    "parent": "g46-dhundiraj8v",
    "name_mr": "बाळकृष्ण",
    "living": true,
-   "born": "27-8-1948",
+   "born": "August 1948",
    "education": "B.Sc. (1st class)"
   }
  },
@@ -6404,7 +6404,7 @@
    "parent": "g46-dhundiraj8v",
    "name_mr": "मेघश्याम",
    "living": true,
-   "born": "25-1-1951",
+   "born": "January 1951",
    "education": "B.Sc. (1st class)"
   }
  },
@@ -6416,7 +6416,7 @@
    "parent": "g46-dhundiraj8v",
    "name_mr": "रामचंद्र",
    "living": true,
-   "born": "15-4-1956",
+   "born": "April 1956",
    "education": "S.Y. B.Sc."
   }
  },
@@ -6447,7 +6447,7 @@
   "page": "1163",
   "id": "g26-krishnaji9h",
   "set": {
-   "born": "8-8-1906",
+   "born": "August 1906",
    "education": "L.E.E., D.C.E.E.",
    "occupation": "Engineer, विजापूर"
   },
@@ -6469,7 +6469,7 @@
     "name_mr": "पुष्पा",
     "alias_mr": "पुष्पा",
     "living": true,
-    "born": "25-11-1936",
+    "born": "November 1936",
     "education": "B.A.",
     "husband": "श्रीरंग हरी फडके, पुणे"
    },
@@ -6477,7 +6477,7 @@
     "name_mr": "हेमा",
     "alias_mr": "हेमा",
     "living": true,
-    "born": "18-4-1944",
+    "born": "April 1944",
     "education": "M.A.",
     "husband": "प्रकाश अंबादास काळे, नगर"
    }
@@ -6491,7 +6491,7 @@
    "parent": "g26-krishnaji9h",
    "name_mr": "मोहन",
    "living": true,
-   "born": "1-3-1934",
+   "born": "March 1934",
    "education": "Matric",
    "address": "223 सहकारनगर नं. 2, राजेंद्र सोसायटी, पुणे 9",
    "occupation": "Sergeant, Indian Air Force, पठाणकोट; retired October 1968"
@@ -6502,31 +6502,31 @@
     "parent_or_maiden": "father श्रीधर जनार्दन जोशी, पुणे",
     "living": true,
     "education": "Matric",
-    "note": "Born 15-5-1940"
+    "note": "Born May 1940"
    }
   ],
   "daughters": [
    {
     "name_mr": "बागेश्री",
     "living": true,
-    "born": "11-10-1963",
+    "born": "October 1963",
     "education": "Student"
    },
    {
     "name_mr": "गीता",
     "living": true,
-    "born": "13-9-1970",
+    "born": "September 1970",
     "education": "Student"
    },
    {
     "name_mr": "रासमणी",
     "living": true,
-    "born": "7-3-1974"
+    "born": "March 1974"
    },
    {
     "name_mr": "पौर्णिमा",
     "living": true,
-    "born": "4-4-1977"
+    "born": "April 1977"
    }
   ]
  },
@@ -6555,7 +6555,7 @@
    "parent": "g7-gangadhar8",
    "name_mr": "निरंजन",
    "living": true,
-   "born": "27-11-1952",
+   "born": "November 1952",
    "education": "M.Sc.",
    "occupation": "Service, C.I.B.A."
   },
@@ -6577,7 +6577,7 @@
    "parent": "g7-gangadhar8",
    "name_mr": "नितिन",
    "living": true,
-   "born": "23-8-1959",
+   "born": "August 1959",
    "education": "Student, Commerce College, अहमदाबाद"
   }
  }

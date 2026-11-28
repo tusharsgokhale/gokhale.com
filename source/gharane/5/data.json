@@ -167,7 +167,7 @@
    "gen": 6,
    "vanshaval": "1",
    "gender": "M",
-   "born": "श्रावण व. 4, Shake 1810 (1888), पुणे",
+   "born": "श्रावण व, Shake 1810 (1888), पुणे",
    "died": "1940",
    "page": "130, 131, 132",
    "notes": [
@@ -289,7 +289,7 @@
    "gender": "M",
    "living": true,
    "alias_mr": "मधुकर",
-   "born": "13-3-1925",
+   "born": "March 1925",
    "education": "Mechanic (mistri) course",
    "occupation": "Seasonal businesses",
    "address": "चाळ नं. 631/7 अ, पर्वती दर्शन, पुणे 9",
@@ -317,7 +317,7 @@
    "gender": "M",
    "living": true,
    "residence": "भोर",
-   "born": "10-9-1917",
+   "born": "September 1917",
    "occupation": "Started a spring factory, 'Gopal Industries', at भोर; also makes tailoring tapes",
    "address": "535/2 नागोबा आळी, भोर",
    "page": "133",
@@ -340,7 +340,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "28-4-1928",
+   "born": "April 1928",
    "education": "Up to Matric",
    "occupation": "Proofreader, Sangam Press",
    "address": "344 नारायण पेठ, बिडवे वाडा, near मोदी गणपती, पुणे 30",
@@ -393,7 +393,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "28-9-1925",
+   "born": "September 1925",
    "education": "Matric",
    "occupation": "Office of the Director of Education, Maharashtra State",
    "address": "544 नारायण पेठ, पुणे",
@@ -405,7 +405,7 @@
      "parent_or_maiden": "father दत्तात्रेय परशुराम पटवर्धन, अडूर",
      "living": true,
      "education": "Vernacular final; tailoring diploma",
-     "note": "Born 9-8-1930"
+     "note": "Born August 1930"
     }
    ]
   },
@@ -417,7 +417,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "28-7-1932",
+   "born": "July 1932",
    "education": "Matric",
    "occupation": "Rasta Peth Education Society",
    "address": "566 नारायण पेठ, near Kesari office, पुणे",
@@ -441,7 +441,7 @@
    "gender": "M",
    "living": true,
    "residence": "पुणे",
-   "born": "14-10-1942",
+   "born": "October 1942",
    "education": "Matric",
    "occupation": "City Post Office",
    "address": "30 नारायण पेठ, behind the police chowky, पुणे 30",
@@ -464,8 +464,8 @@
    "gen": 8,
    "vanshaval": "1",
    "gender": "M",
-   "born": "15-8-1948",
-   "died": "24-2-1972",
+   "born": "August 1948",
+   "died": "February 1972",
    "education": "Matric",
    "page": "132",
    "photos": [
@@ -512,7 +512,7 @@
    "gender": "M",
    "living": true,
    "residence": "पुणे",
-   "born": "13-11-1951",
+   "born": "November 1951",
    "education": "Up to Matric",
    "page": "133"
   },
@@ -525,7 +525,7 @@
    "gender": "M",
    "living": true,
    "residence": "पुणे",
-   "born": "26-4-1956",
+   "born": "April 1956",
    "education": "Up to Matric",
    "page": "133"
   },
@@ -538,7 +538,7 @@
    "gender": "M",
    "living": true,
    "residence": "भोर",
-   "born": "10-2-1955",
+   "born": "February 1955",
    "education": "S.S.C. class",
    "page": "133"
   },
@@ -551,7 +551,7 @@
    "gender": "M",
    "living": true,
    "residence": "पुणे",
-   "born": "31-1-1950",
+   "born": "January 1950",
    "education": "S.S.C.",
    "occupation": "TELCO, चिंचवड",
    "page": "133"
@@ -565,7 +565,7 @@
    "gender": "M",
    "living": true,
    "residence": "पुणे",
-   "born": "18-2-1956",
+   "born": "February 1956",
    "education": "10th",
    "page": "133"
   },
@@ -591,7 +591,7 @@
    "gender": "M",
    "living": true,
    "residence": "पुणे",
-   "born": "27-11-1970",
+   "born": "November 1970",
    "page": "132"
   },
   {
@@ -603,7 +603,7 @@
    "gender": "M",
    "living": true,
    "residence": "पुणे",
-   "born": "5-3-1972",
+   "born": "March 1972",
    "page": "132"
   },
   {
@@ -754,7 +754,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "13-7-1954",
+   "born": "July 1954",
    "education": "10th",
    "page": "132",
    "source": "text"
@@ -820,7 +820,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "17-1-1966",
+   "born": "January 1966",
    "page": "133",
    "source": "text"
   },
@@ -857,7 +857,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "26-9-1958",
+   "born": "September 1958",
    "education": "7th",
    "page": "133",
    "source": "text"

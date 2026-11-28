@@ -163,8 +163,8 @@
    "gen": 5,
    "vanshaval": "1",
    "gender": "M",
-   "born": "3-10-1864",
-   "died": "8-5-1954",
+   "born": "October 1864",
+   "died": "May 1954",
    "occupation": "Post office, 40 years; retired",
    "residence": "पुणे",
    "page": "179",
@@ -176,7 +176,7 @@
     }
    ],
    "notes": [
-    "A long-lived and fortunate householder; his family celebrated his birth centenary with religious ceremonies on 8 October 1964."
+    "A long-lived and fortunate householder; his family celebrated his birth centenary with religious ceremonies in October 1964."
    ],
    "photos": [
     {
@@ -192,8 +192,8 @@
    "gen": 6,
    "vanshaval": "1",
    "gender": "M",
-   "born": "2-6-1893",
-   "died": "1-7-1970",
+   "born": "June 1893",
+   "died": "July 1970",
    "education": "Up to Matric",
    "occupation": "Printer; ran his own Ganesh Printing Press in पुणे for many years, and was for many years manager of the Karnatak press",
    "residence": "पुणे",
@@ -204,7 +204,7 @@
      "alias_mr": "गोदावरी",
      "parent_or_maiden": "father वामन विष्णु साने, तळेगाव दाभाडे",
      "living": true,
-     "note": "Born 10-12-1904. Lives with her daughter सौ. सिंधूताई गोडसे, 1206/1 शिवाजीनगर, अभ्यंकर बंगला, पुणे 5."
+     "note": "Born December 1904. Lives with her daughter सौ. सिंधूताई गोडसे, 1206/1 शिवाजीनगर, अभ्यंकर बंगला, पुणे 5."
     }
    ],
    "notes": [
@@ -231,7 +231,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "19-7-1897",
+   "born": "July 1897",
    "education": "School Final (1916)",
    "occupation": "Military Accounts department for 37 years, rising from Rs 25 a month to Assistant Controller of Defence Accounts (Rs 1100 a month); retired",
    "address": "38 स्वप्ननगरी, कर्वे रोड, पुणे 4",
@@ -244,7 +244,7 @@
      "parent_or_maiden": "father नारायण रामचंद्र रानडे, वाई, now गोंदिया",
      "living": true,
      "education": "Marathi 6th",
-     "note": "Born 9-8-1906."
+     "note": "Born August 1906."
     }
    ],
    "notes": [
@@ -261,7 +261,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "29-8-1923",
+   "born": "August 1923",
    "education": "B.Sc.",
    "occupation": "Shift chemist, National Rayon Corporation",
    "address": "Quarter E.N. 10/112, N.R.C. Colony, मोहने (कल्याण)",
@@ -285,7 +285,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "23-1-1956",
+   "born": "January 1956",
    "education": "College student",
    "page": "181"
   },
@@ -297,7 +297,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "17-12-1931",
+   "born": "December 1931",
    "education": "Inter Science; Diploma in Electrical Engineering",
    "occupation": "Technical Assistant, office of the Chief Electrical Engineer, Central Railway, मुंबई",
    "address": "कुलकर्णी बंगला, सारस्वत कॉलनी, डोंबिवली (ठाणे)",
@@ -327,7 +327,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "8-7-1970",
+   "born": "July 1970",
    "page": "181",
    "notes": [
     "Text adds \"(पुणे)\" after his birth date."
@@ -341,7 +341,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "23-1-1943",
+   "born": "January 1943",
    "education": "B.E. (Telecom)",
    "occupation": "Lecturer, engineering college, औरंगाबाद",
    "address": "13 वृंदावन कॉलनी, पुष्पनगरी, opposite S.T. workshop, औरंगाबाद",
@@ -371,7 +371,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "19-11-1900",
+   "born": "November 1900",
    "education": "B.A. (Hons), B.T.",
    "occupation": "Principal of Agarkar High School until 1938; now retired",
    "address": "287 नारायण पेठ, धनगर आळी, पुणे 30",
@@ -397,7 +397,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "29-4-1938",
+   "born": "April 1938",
    "education": "Up to Matric",
    "occupation": "Siemens Electrical Company, अंधेरी, मुंबई",
    "address": "C/o विद्यांस, A/14 सोपान, Thane Housing Society, सावरकर मार्ग, ठाणे 2",
@@ -424,7 +424,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "29-7-1969",
+   "born": "July 1969",
    "page": "182"
   },
   {
@@ -435,7 +435,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "30-1-1945",
+   "born": "January 1945",
    "page": "182"
   },
   {
@@ -446,7 +446,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "7-2-1949",
+   "born": "February 1949",
    "education": "B.Com.",
    "page": "182"
   },
@@ -458,7 +458,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "14-5-1908",
+   "born": "May 1908",
    "education": "Up to Matric",
    "address": "1206/1 B शिवाजीनगर, पुणे 4",
    "residence": "पुणे",
@@ -476,8 +476,8 @@
    "gen": 5,
    "vanshaval": "2",
    "gender": "M",
-   "born": "Bhadrapad vadya 2, Shake 1795 (1873)",
-   "died": "8-2-1930",
+   "born": "Bhadrapad vadya, Shake 1795 (1873)",
+   "died": "February 1930",
    "education": "Up to Matric",
    "occupation": "Head Coaching Clerk, G.I.P. Railway, कल्याण",
    "residence": "कल्याण",
@@ -504,7 +504,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "6-8-1905",
+   "born": "August 1905",
    "education": "Matric",
    "occupation": "Revenue department, 37 years; retired as Deputy Collector",
    "address": "भातखंडे आंबराई, near the South Post Office, अंबरनाथ (ठाणे)",
@@ -532,7 +532,7 @@
    "gender": "M",
    "living": true,
    "alias_mr": "प्रभाकर",
-   "born": "13-2-1944",
+   "born": "February 1944",
    "education": "B.Sc.",
    "page": "182"
   },
@@ -544,7 +544,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "3-1-1946",
+   "born": "January 1946",
    "education": "Commercial Arts course",
    "page": "182"
   },
@@ -556,7 +556,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "5-1-1956",
+   "born": "January 1956",
    "education": "Student",
    "page": "182"
   },
@@ -619,7 +619,7 @@
    "gender": "F",
    "alias_mr": "पार्वती",
    "living": false,
-   "born": "27-5-1895",
+   "born": "May 1895",
    "husband": "परशुराम गंगाधर आगाशे, मांगदरी (भोर)",
    "page": "179",
    "source": "text"
@@ -633,7 +633,7 @@
    "gender": "F",
    "alias_mr": "सरस्वती",
    "living": false,
-   "born": "15-1-1904",
+   "born": "January 1904",
    "husband": "चिंतामण हरि गोरे, खोपोली",
    "page": "179",
    "source": "text"
@@ -647,7 +647,7 @@
    "gender": "F",
    "alias_mr": "लक्ष्मी",
    "living": true,
-   "born": "30-4-1906",
+   "born": "April 1906",
    "husband": "डॉ. भास्कर गोविंद घाणेकर, राजुरी, now पुणे",
    "page": "179",
    "source": "text"
@@ -661,7 +661,7 @@
    "gender": "F",
    "alias_mr": "इंदिरा",
    "living": true,
-   "born": "15-12-1922",
+   "born": "December 1922",
    "education": "B.A.",
    "husband": "गोपाळ विनायक गोडसे, पुणे",
    "page": "179",
@@ -676,7 +676,7 @@
    "gender": "F",
    "alias_mr": "मालती",
    "living": true,
-   "born": "2-3-1927",
+   "born": "March 1927",
    "education": "B.A.",
    "husband": "माधव दत्तात्रेय गांगल, B.Sc., कोहिळ, now घाटकोपर",
    "page": "180",
@@ -691,7 +691,7 @@
    "gender": "F",
    "alias_mr": "सुधा",
    "living": true,
-   "born": "19-5-1929",
+   "born": "May 1929",
    "education": "B.Sc.",
    "husband": "Major General अनंत विश्वनाथ नातू, अकोला, now जोधपूर",
    "page": "180",
@@ -708,7 +708,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "8-5-1960",
+   "born": "May 1960",
    "education": "Student",
    "page": "181",
    "source": "text"
@@ -721,7 +721,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "23-10-1959",
+   "born": "October 1959",
    "education": "Student",
    "page": "181",
    "source": "text"
@@ -735,7 +735,7 @@
    "gender": "F",
    "alias_mr": "वासंती",
    "living": true,
-   "born": "2-8-1930",
+   "born": "August 1930",
    "husband": "वसंत नरहर देवधर, पुणे",
    "page": "181",
    "source": "text"
@@ -749,7 +749,7 @@
    "gender": "F",
    "alias_mr": "सुहासिनी",
    "living": true,
-   "born": "23-8-1932",
+   "born": "August 1932",
    "husband": "गोपाळ पांडुरंग लिमये, पुणे",
    "page": "181-182",
    "source": "text"
@@ -763,7 +763,7 @@
    "gender": "F",
    "alias_mr": "वसुधा",
    "living": true,
-   "born": "12-8-1936",
+   "born": "August 1936",
    "husband": "शरच्चंद्र वासुदेव आपटे, उल्हासनगर",
    "page": "182",
    "source": "text"
@@ -777,7 +777,7 @@
    "gender": "F",
    "alias_mr": "मेदिनी",
    "living": true,
-   "born": "4-1-1940",
+   "born": "January 1940",
    "education": "Up to Matric",
    "husband": "परशुराम सीताराम आठवले, वर्धा",
    "page": "182",
@@ -792,7 +792,7 @@
    "gender": "F",
    "alias_mr": "आशा",
    "living": true,
-   "born": "15-8-1941",
+   "born": "August 1941",
    "husband": "सुरेश शंकर कापरेकर, ठाणे",
    "page": "182",
    "source": "text"
@@ -819,7 +819,7 @@
    "gender": "F",
    "alias_mr": "रजनी",
    "living": true,
-   "born": "15-12-1941",
+   "born": "December 1941",
    "husband": "गजानन विश्वनाथ जोशी, जालगाव (दापोली), now मुंबई",
    "page": "182",
    "source": "text"
@@ -832,7 +832,7 @@
    "vanshaval": "2",
    "gender": "F",
    "living": true,
-   "born": "1-1-1954",
+   "born": "January 1954",
    "education": "Student",
    "page": "182",
    "source": "text"

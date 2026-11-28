@@ -210,7 +210,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "26-12-1965",
+   "born": "December 1965",
    "education": "Student",
    "page": "889"
   },
@@ -222,7 +222,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "9-5-1952",
+   "born": "May 1952",
    "education": "B.Sc.",
    "page": "889",
    "source": "text"
@@ -235,7 +235,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "26-11-1958",
+   "born": "November 1958",
    "education": "Student",
    "page": "889",
    "source": "text"

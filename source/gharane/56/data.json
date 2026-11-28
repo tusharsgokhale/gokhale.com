@@ -318,7 +318,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "22-5-1923",
+   "born": "May 1923",
    "education": "Diploma in Mechanical and Electrical Engineering",
    "occupation": "Government service, Technical Education department; head of department and instrument engineer, शासकीय तंत्र निकेतन, खामगाव",
    "address": "1170 सदाशिव, टिळक रस्ता, पुणे 2; कोठारे bungalow, Civil Lines, खामगाव",
@@ -333,7 +333,7 @@
      "parent_or_maiden": "father महादेव लक्ष्मण महाबळ, सांगली",
      "living": true,
      "education": "S.S.C.",
-     "note": "Born 10-6-1930."
+     "note": "Born June 1930."
     }
    ]
   },
@@ -345,7 +345,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "21-1-1926",
+   "born": "January 1926",
    "education": "B.Sc.",
    "occupation": "Junior scientific assistant, Chief Inspectorate of Military Explosives",
    "address": "1170 सदाशिव, टिळक रोड, पुणे 2",
@@ -384,7 +384,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "19-11-1936",
+   "born": "November 1936",
    "education": "B.A.",
    "occupation": "Second engineer, Merchant Navy",
    "address": "1170 सदाशिव, पुणे 30",
@@ -435,7 +435,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "20-5-1947",
+   "born": "May 1947",
    "education": "N.D.A. course",
    "occupation": "Flying Lieutenant, Indian Air Force",
    "page": "747",
@@ -458,7 +458,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "9-5-1955",
+   "born": "May 1955",
    "education": "Student",
    "page": "748",
    "uncertain": [
@@ -473,7 +473,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "21-8-1963",
+   "born": "August 1963",
    "education": "Student",
    "page": "748"
   },
@@ -541,7 +541,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "2-11-1914",
+   "born": "November 1914",
    "education": "M.Sc. (मुंबई); Doktor-Ingenieur (Germany)",
    "occupation": "Designs and makes scientific and technical instruments, especially optical; consultant in science and engineering. Earlier in industrial service, government laboratories, college teaching and the instrument trade.",
    "address": "5 शिवशक्ती (60 E), दादर",
@@ -580,7 +580,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "19-2-1918",
+   "born": "February 1918",
    "education": "B.Sc.; fellowship of the agricultural institute at पुसा",
    "occupation": "Short-story writer; earlier professor at the Agricultural College, पुणे, and in service with Dharamsi Morarji Chemical Co., मुंबई",
    "address": "साहित्य सहवास, विलेपार्ले, मुंबई",
@@ -607,7 +607,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "24-6-1932",
+   "born": "June 1932",
    "education": "M.D., F.A.C.C.",
    "occupation": "Heart specialist, Sassoon Hospital and B.J. Medical College, पुणे; consulting cardiologist. Special training in this field in New York.",
    "address": "1131 नवा सदाशिव",
@@ -631,7 +631,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "27-4-1944",
+   "born": "April 1944",
    "education": "B.E. (Electrical)",
    "occupation": "Makes electrical and electronic instruments; earlier in service",
    "address": "5 शिवशक्ती, 60 दादर",
@@ -667,7 +667,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "11-7-1956",
+   "born": "July 1956",
    "education": "Student",
    "page": "748"
   },
@@ -679,7 +679,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "24-11-1961",
+   "born": "November 1961",
    "education": "Student",
    "page": "749"
   },
@@ -791,7 +791,7 @@
    "gen": 11,
    "vanshaval": "3",
    "gender": "M",
-   "died": "24-8-1975",
+   "died": "August 1975",
    "age": "79",
    "education": "Matric",
    "occupation": "Retired railway servant",
@@ -846,7 +846,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "23-3-1913",
+   "born": "March 1913",
    "education": "Matric",
    "occupation": "Assistant accountant, Accounts Department, Bombay Municipal Corporation",
    "address": "316 D, हेमराजवाडी, room 25, ठाकूरद्वार, मुंबई 2",
@@ -873,7 +873,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "22-6-1916",
+   "born": "June 1916",
    "education": "Matric",
    "occupation": "Clerk, A.G. Office, मुंबई",
    "address": "Building 8, room 63, Type 3 Special, Central Government Colony, घाटकोपर, मुंबई 76",
@@ -907,7 +907,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "14-5-1927",
+   "born": "May 1927",
    "education": "Matric",
    "occupation": "Accounts clerk, Esso Standard Eastern Inc., Churchgate, मुंबई 1",
    "address": "Third lane, आगरकर रोड, गोखले bungalow, डोंबिवली",
@@ -931,7 +931,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "1-8-1929",
+   "born": "August 1929",
    "education": "Matric",
    "occupation": "Senior clerk, Central Railway, माटुंगा",
    "address": "Third lane, आगरकर रोड, गोखले bungalow, डोंबिवली",
@@ -955,7 +955,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "13-7-1934",
+   "born": "July 1934",
    "education": "Matric",
    "occupation": "Dena Bank",
    "address": "गोखले bungalow, third lane, आगरकर रोड, डोंबिवली",
@@ -979,7 +979,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "24-2-1941",
+   "born": "February 1941",
    "education": "Matric",
    "occupation": "Cashier, Bank of Maharashtra",
    "address": "623 (new) सदाशिव, कानिटकर वाडा, पुणे 2",
@@ -1016,7 +1016,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "16-5-1946",
+   "born": "May 1946",
    "education": "Diploma in Electrical Engineering",
    "address": "316 हेमराजवाडी, D 25, ठाकूरद्वार, मुंबई",
    "page": "749"
@@ -1029,7 +1029,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "15-12-1957",
+   "born": "December 1957",
    "education": "Student",
    "page": "749"
   },
@@ -1041,7 +1041,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "16-4-1954",
+   "born": "April 1954",
    "education": "Student",
    "page": "749"
   },
@@ -1053,7 +1053,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "10-5-1957",
+   "born": "May 1957",
    "education": "Student",
    "page": "749"
   },
@@ -1065,7 +1065,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "23-2-1963",
+   "born": "February 1963",
    "education": "Student",
    "page": "750"
   },
@@ -1077,7 +1077,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "14-3-1963",
+   "born": "March 1963",
    "page": "750"
   },
   {
@@ -1088,7 +1088,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "20-6-1966",
+   "born": "June 1966",
    "page": "750"
   },
   {
@@ -1102,7 +1102,7 @@
    "uncertain": [
     "The chart's connecting line is ambiguous (it can be read as under सीताराम विनायक), but the text (p. 750) lists him as a son of त्र्यंबक विनायक and his first wife पार्वती; the text is followed."
    ],
-   "born": "1-9-1924",
+   "born": "September 1924",
    "education": "Matric",
    "occupation": "Hindustan Petroleum Corporation",
    "address": "12 मुकुंद निवास, 1st floor, राम मारुती रोड, दादर",
@@ -1208,7 +1208,7 @@
    "vanshaval": "3",
    "gender": "M",
    "living": true,
-   "born": "6-4-1932",
+   "born": "April 1932",
    "education": "Vernacular final",
    "occupation": "Salesman",
    "address": "तेले गल्ली, रुक्मिणी चाळ no. 3/51, अंधेरी पूर्व, मुंबई 69",
@@ -1232,7 +1232,7 @@
    "vanshaval": "3",
    "gender": "M",
    "living": true,
-   "born": "10-12-1934",
+   "born": "December 1934",
    "education": "S.S.C., Senior Trained (Basic)",
    "occupation": "Primary teacher",
    "address": "भगवान Talkies, कर्जत",
@@ -1256,7 +1256,7 @@
    "vanshaval": "3",
    "gender": "M",
    "living": true,
-   "born": "4-6-1940",
+   "born": "June 1940",
    "education": "S.S.C.",
    "occupation": "Typewriter repair work, Messrs. दोराबजी and Company, पुणे 1",
    "address": "481/2 सदाशिव पेठ, पुणे 2",
@@ -1280,7 +1280,7 @@
    "vanshaval": "3",
    "gender": "M",
    "living": true,
-   "born": "22-6-1950",
+   "born": "June 1950",
    "education": "S.S.C.",
    "address": "House no. 20, गोवईकर चाळ, near the gate, नारायण पेठ",
    "page": "751"
@@ -1293,7 +1293,7 @@
    "vanshaval": "3",
    "gender": "M",
    "living": true,
-   "born": "26-9-1954",
+   "born": "September 1954",
    "education": "M.Sc., I.I.T. Powai",
    "page": "750"
   },
@@ -1305,8 +1305,8 @@
    "vanshaval": "3",
    "gender": "M",
    "living": false,
-   "born": "14-1-1952",
-   "died": "28-6-1969",
+   "born": "January 1952",
+   "died": "June 1969",
    "education": "Inter Commerce",
    "page": "750"
   },
@@ -1353,7 +1353,7 @@
    "vanshaval": "3",
    "gender": "M",
    "living": true,
-   "born": "26-9-1966",
+   "born": "September 1966",
    "education": "Student",
    "page": "751"
   },
@@ -1365,7 +1365,7 @@
    "vanshaval": "3",
    "gender": "M",
    "living": true,
-   "born": "13-11-1966",
+   "born": "November 1966",
    "page": "751"
   },
   {
@@ -1514,7 +1514,7 @@
    "vanshaval": "4",
    "gender": "M",
    "living": true,
-   "born": "25-7-1935",
+   "born": "July 1935",
    "education": "Up to B.A.",
    "occupation": "Clerk, Reserve Bank of India, Fort branch, मुंबई",
    "address": "D 264, Reserve Bank Staff Quarters, Club Road, मुंबई 8",
@@ -1541,7 +1541,7 @@
    "vanshaval": "4",
    "gender": "M",
    "living": true,
-   "born": "22-5-1969",
+   "born": "May 1969",
    "page": "751"
   },
   {
@@ -1629,7 +1629,7 @@
    "vanshaval": "4",
    "gender": "M",
    "living": true,
-   "born": "23-4-1936",
+   "born": "April 1936",
    "education": "L.E.E.",
    "occupation": "Assistant Engineer, Load Despatch, Tata Electric Company (main controlling station for all the company's power stations and the western Maharashtra power system, ट्रॉम्बे)",
    "address": "505, परिमल, मेहता रोड, घाटकोपर पूर्व, मुंबई 77",
@@ -1685,7 +1685,7 @@
    "vanshaval": "4",
    "gender": "M",
    "living": true,
-   "born": "24-9-1949",
+   "born": "September 1949",
    "education": "D.M.E.",
    "page": "752"
   },
@@ -1697,7 +1697,7 @@
    "vanshaval": "4",
    "gender": "M",
    "living": true,
-   "born": "19-4-1965",
+   "born": "April 1965",
    "page": "752"
   },
   {
@@ -1708,7 +1708,7 @@
    "vanshaval": "4",
    "gender": "M",
    "living": true,
-   "born": "21-4-1967",
+   "born": "April 1967",
    "page": "752"
   },
   {
@@ -1718,7 +1718,7 @@
    "gen": 10,
    "vanshaval": "5",
    "gender": "M",
-   "died": "25-6-1963",
+   "died": "June 1963",
    "age": "85",
    "education": "4th standard",
    "occupation": "Trade",
@@ -1785,7 +1785,7 @@
    "vanshaval": "5",
    "gender": "M",
    "living": true,
-   "born": "4-7-1909",
+   "born": "July 1909",
    "education": "Non-Matric",
    "occupation": "Cloth and tailoring business 1938 to 1968, then retired",
    "address": "\"अशोक भुवन\", 2239 मधील होळी, नाशिक",
@@ -1819,7 +1819,7 @@
    "vanshaval": "5",
    "gender": "M",
    "living": true,
-   "born": "11-1-1912",
+   "born": "January 1912",
    "education": "Matric",
    "occupation": "Supervisor, Income Tax Department, मुंबई",
    "address": "श्री स्वामी समर्थ नगर, 74/61 D, मुगभाट, मुंबई 4",
@@ -1843,7 +1843,7 @@
    "vanshaval": "5",
    "gender": "M",
    "living": true,
-   "born": "30-1-1918",
+   "born": "January 1918",
    "education": "Up to Matric",
    "occupation": "Tailoring and a cloth shop",
    "address": "गोखले Cloth Stores, फडके रोड, डोंबिवली",
@@ -1907,7 +1907,7 @@
    "vanshaval": "5",
    "gender": "M",
    "living": true,
-   "born": "31-5-1940",
+   "born": "May 1940",
    "education": "B.A.",
    "occupation": "Aircraft repair, technical school of the Indian Air Force",
    "address": "House no. 2239, मधील होळी, नाशिक",
@@ -1931,7 +1931,7 @@
    "vanshaval": "5",
    "gender": "M",
    "living": true,
-   "born": "10-2-1942",
+   "born": "February 1942",
    "education": "G.D. Arts course completed; R.I.B.A. part 1",
    "occupation": "Architect's office, Atomic Energy, ट्रॉम्बे",
    "page": "753"
@@ -1944,7 +1944,7 @@
    "vanshaval": "5",
    "gender": "M",
    "living": true,
-   "born": "9-3-1944",
+   "born": "March 1944",
    "education": "Inter Science, then L.M.E. diploma from V.J.T.I., माटुंगा",
    "occupation": "Production engineering",
    "page": "753"
@@ -1957,7 +1957,7 @@
    "vanshaval": "5",
    "gender": "M",
    "living": true,
-   "born": "29-5-1902",
+   "born": "May 1902",
    "education": "Up to Matric",
    "occupation": "High Court government servant, retired",
    "address": "Opposite हंगाम Printing Press, रामनगर, डोंबिवली",
@@ -1983,7 +1983,7 @@
    "gen": 11,
    "vanshaval": "5",
    "gender": "M",
-   "born": "20-12-1906",
+   "born": "December 1906",
    "died": "1963",
    "education": "Matric",
    "occupation": "Service",
@@ -2005,7 +2005,7 @@
    "gen": 12,
    "vanshaval": "5",
    "gender": "M",
-   "born": "12-8-1932",
+   "born": "August 1932",
    "died": "June 1970",
    "education": "Up to B.Sc.",
    "occupation": "Central Railway service",
@@ -2029,7 +2029,7 @@
    "vanshaval": "5",
    "gender": "M",
    "living": true,
-   "born": "25-3-1934",
+   "born": "March 1934",
    "education": "English 5th",
    "occupation": "Partner in his father's business",
    "address": "Opposite हंगाम Printing Press, रामनगर, डोंबिवली पूर्व",
@@ -2054,7 +2054,7 @@
    "gender": "M",
    "living": true,
    "alias_mr": "मिलिंद",
-   "born": "4-9-1969",
+   "born": "September 1969",
    "page": "753"
   },
   {
@@ -2065,7 +2065,7 @@
    "vanshaval": "5",
    "gender": "M",
    "living": true,
-   "born": "27-10-1938",
+   "born": "October 1938",
    "education": "Inter Science",
    "address": "सुंदर भुवन, 4th floor, room A 24, गिरगाव, मुंबई 4",
    "page": "753",
@@ -2364,8 +2364,8 @@
    "gen": 10,
    "vanshaval": "6",
    "gender": "M",
-   "born": "9-8-1862",
-   "died": "7-12-1924",
+   "born": "August 1862",
+   "died": "December 1924",
    "education": "Non-Matric",
    "occupation": "Foreman, Government Press",
    "address": "मुंबई",
@@ -2449,8 +2449,8 @@
    "gen": 11,
    "vanshaval": "6",
    "gender": "M",
-   "born": "1-3-1894",
-   "died": "10-2-1970",
+   "born": "March 1894",
+   "died": "February 1970",
    "education": "Matric",
    "occupation": "Head clerk, Bombay Municipal Corporation, retired",
    "address": "ठाकूर Blocks, नौपाडा, ठाणे",
@@ -2461,7 +2461,7 @@
      "alias_mr": "द्वारका",
      "parent_or_maiden": "father वामन विनोद",
      "education": "English 5th",
-     "died": "21-11-1948"
+     "died": "November 1948"
     }
    ]
   },
@@ -2473,7 +2473,7 @@
    "vanshaval": "6",
    "gender": "M",
    "living": true,
-   "born": "22-5-1922",
+   "born": "May 1922",
    "education": "M.B.B.S.",
    "occupation": "Own dispensary, बावर मंझील, सयानी रोड, दादर, मुंबई 28",
    "address": "117 B, जयराम जगमल चाळ, माहीम, मुंबई 16",
@@ -2545,7 +2545,7 @@
    "vanshaval": "6",
    "gender": "M",
    "living": true,
-   "born": "27-8-1924",
+   "born": "August 1924",
    "education": "M.A., Dip. Lib.",
    "occupation": "Librarian",
    "address": "\"स्वावलंबन\", विष्णु नगर, नौपाडा, ठाणे",
@@ -2564,7 +2564,7 @@
      "parent_or_maiden": "father रामकृष्ण प्रभाकर सोवनी, नाशिक",
      "living": true,
      "education": "S.S.C.",
-     "note": "Born 4-9-1935."
+     "note": "Born September 1935."
     }
    ],
    "photos": [
@@ -2582,7 +2582,7 @@
    "vanshaval": "6",
    "gender": "M",
    "living": true,
-   "born": "31-3-1937",
+   "born": "March 1937",
    "education": "S.S.C.",
    "occupation": "Typist, Thane District Central Co-operative Bank, ठाणे; has inherited knowledge of herbal medicine and uses it in massage therapy with success",
    "address": "श्रीकृष्ण निवास, ठाकूर Blocks, नौपाडा",
@@ -2593,7 +2593,7 @@
      "alias_mr": "इंदुमती",
      "parent_or_maiden": "father शंकर विष्णु धारप, पनवेल",
      "living": true,
-     "note": "Born 8-11-1945."
+     "note": "Born November 1945."
     }
    ]
   },
@@ -2605,12 +2605,12 @@
    "vanshaval": "6",
    "gender": "M",
    "living": true,
-   "born": "30-2-1941",
+   "born": "February 1941",
    "education": "S.S.C.",
    "occupation": "Senior instructor, Industrial Training Institute, पनवेल",
    "page": "755",
    "uncertain": [
-    "Birth date printed as 30-2-1941, which is not a valid date."
+    "Birth date printed as February 1941, which is not a valid date."
    ],
    "spouses": [
     {
@@ -2630,7 +2630,7 @@
    "vanshaval": "6",
    "gender": "M",
    "living": true,
-   "born": "5-8-1969",
+   "born": "August 1969",
    "page": "755"
   },
   {
@@ -2695,7 +2695,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "19-7-1974",
+   "born": "July 1974",
    "page": "747",
    "source": "text"
   },
@@ -2708,7 +2708,7 @@
    "gender": "F",
    "alias_mr": "मंजिरी",
    "living": true,
-   "born": "5-4-1951",
+   "born": "April 1951",
    "education": "B.Sc.",
    "husband": "मदन बाळकृष्ण खुर्जेकर",
    "page": "747",
@@ -2722,7 +2722,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "1-9-1956",
+   "born": "September 1956",
    "education": "B.A.",
    "page": "747",
    "source": "text"
@@ -2735,7 +2735,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "15-2-1961",
+   "born": "February 1961",
    "education": "Student",
    "page": "747",
    "source": "text"
@@ -2933,7 +2933,7 @@
    "gender": "F",
    "alias_mr": "जयश्री",
    "living": true,
-   "born": "5-8-1942",
+   "born": "August 1942",
    "education": "Inter",
    "husband": "सुधाकर वामन गद्रे, पुणे",
    "page": "749",
@@ -2947,7 +2947,7 @@
    "vanshaval": "2",
    "gender": "F",
    "living": true,
-   "born": "27-6-1952",
+   "born": "June 1952",
    "education": "Student",
    "page": "749",
    "source": "text"
@@ -2960,7 +2960,7 @@
    "vanshaval": "2",
    "gender": "F",
    "living": true,
-   "born": "10-8-1955",
+   "born": "August 1955",
    "education": "Student",
    "page": "749",
    "source": "text"
@@ -2973,7 +2973,7 @@
    "vanshaval": "2",
    "gender": "F",
    "living": true,
-   "born": "5-3-1961",
+   "born": "March 1961",
    "education": "Student",
    "page": "749",
    "source": "text"
@@ -2986,7 +2986,7 @@
    "vanshaval": "2",
    "gender": "F",
    "living": true,
-   "born": "17-1-1967",
+   "born": "January 1967",
    "page": "750",
    "source": "text"
   },
@@ -3042,7 +3042,7 @@
    "vanshaval": "3",
    "gender": "F",
    "living": true,
-   "born": "15-12-1956",
+   "born": "December 1956",
    "education": "B.A. (Marathi, Sanskrit)",
    "page": "750",
    "source": "text"
@@ -3139,7 +3139,7 @@
    "vanshaval": "3",
    "gender": "F",
    "living": true,
-   "born": "18-5-1963",
+   "born": "May 1963",
    "education": "Student",
    "page": "751",
    "source": "text"
@@ -3179,7 +3179,7 @@
    "vanshaval": "4",
    "gender": "F",
    "living": true,
-   "born": "18-8-1967",
+   "born": "August 1967",
    "page": "751",
    "source": "text"
   },
@@ -3357,7 +3357,7 @@
    "gender": "F",
    "alias_mr": "सविता",
    "living": true,
-   "born": "14-5-1946",
+   "born": "May 1946",
    "education": "Matric",
    "husband": "मुरलीधर सदाशिव नामजोशी, मुरबाड",
    "page": "752",
@@ -3371,7 +3371,7 @@
    "vanshaval": "5",
    "gender": "F",
    "living": true,
-   "born": "1-8-1956",
+   "born": "August 1956",
    "page": "752",
    "source": "text"
   },
@@ -3396,7 +3396,7 @@
    "vanshaval": "5",
    "gender": "F",
    "living": true,
-   "born": "29-7-1946",
+   "born": "July 1946",
    "education": "B.A.",
    "page": "753",
    "source": "text"
@@ -3424,7 +3424,7 @@
    "gender": "F",
    "alias_mr": "माधवी",
    "living": true,
-   "born": "9-9-1940",
+   "born": "September 1940",
    "education": "B.A. (S.N.D.T.)",
    "husband": "अरविंद विष्णु आपरकर, मालाड",
    "page": "753",
@@ -3438,7 +3438,7 @@
    "vanshaval": "5",
    "gender": "F",
    "living": true,
-   "born": "15-5-1973",
+   "born": "May 1973",
    "page": "753",
    "source": "text"
   },
@@ -3450,7 +3450,7 @@
    "vanshaval": "5",
    "gender": "F",
    "living": true,
-   "born": "5-2-1950",
+   "born": "February 1950",
    "education": "B.Sc.",
    "page": "753",
    "source": "text"
@@ -3599,7 +3599,7 @@
    "gender": "F",
    "alias_mr": "कुमुदिनी",
    "living": true,
-   "born": "4-10-1928",
+   "born": "October 1928",
    "education": "Matric",
    "husband": "व्यंकटेश दामोदर आचार्य, नौपाडा",
    "page": "755",
@@ -3614,7 +3614,7 @@
    "gender": "F",
    "alias_mr": "शांता",
    "living": true,
-   "born": "13-3-1934",
+   "born": "March 1934",
    "education": "Matric",
    "husband": "शंकर रामकृष्ण फाटक",
    "page": "755",
@@ -3628,7 +3628,7 @@
    "vanshaval": "6",
    "gender": "F",
    "living": true,
-   "born": "12-3-1963",
+   "born": "March 1963",
    "education": "Student",
    "page": "755",
    "source": "text"
@@ -3641,7 +3641,7 @@
    "vanshaval": "6",
    "gender": "F",
    "living": true,
-   "born": "15-10-1966",
+   "born": "October 1966",
    "page": "755",
    "source": "text"
   }

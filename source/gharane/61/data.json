@@ -213,7 +213,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "6-6-1914",
+   "born": "June 1914",
    "education": "B.A.",
    "occupation": "Retired office superintendent, Phaltan Sugar Works; now a retainer of the company",
    "page": "792",
@@ -248,7 +248,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "28-10-1897",
+   "born": "October 1897",
    "education": "Matric",
    "occupation": "Central Railway, retired",
    "address": "बागडे Building, मानपाडा रोड, डोंबिवली, जि. ठाणे",
@@ -271,7 +271,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "11-11-1947",
+   "born": "November 1947",
    "education": "Pre-professional",
    "occupation": "Clerk, Maharashtra State Electricity Board",
    "address": "625 सदाशिव पेठ, दातेवाडी, पुणे 30",
@@ -283,7 +283,7 @@
      "parent_or_maiden": "father दामोदर महादेव कोल्हटकर, पुणे",
      "living": true,
      "education": "S.S.C.",
-     "note": "Born 15-2-1953."
+     "note": "Born February 1953."
     }
    ]
   },
@@ -295,7 +295,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "30-11-1930",
+   "born": "November 1930",
    "education": "Matric",
    "occupation": "Motor mechanic",
    "address": "The Phaltan Sugar Works Ltd., पो. साखरवाडी",
@@ -319,7 +319,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "14-12-1936",
+   "born": "December 1936",
    "education": "B.Sc.",
    "occupation": "Kirloskar Pneumatic, पुणे",
    "address": "1301 B सदाशिव, पुणे 30",
@@ -343,7 +343,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "19-8-1931",
+   "born": "August 1931",
    "education": "Matric",
    "occupation": "Senior clerk, Railway, मुंबई",
    "address": "गोविंद स्मृती, रामनगर, डोंबिवली, ठाणे",
@@ -367,7 +367,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "13-12-1932",
+   "born": "December 1932",
    "education": "Up to B.Sc.",
    "occupation": "Radio officer, South East Asia Shipping Company, मुंबई",
    "address": "बागडे Building, मानपाडा रोड, डोंबिवली",
@@ -391,7 +391,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "10-11-1969",
+   "born": "November 1969",
    "page": "792"
   },
   {
@@ -402,7 +402,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "8-9-1957",
+   "born": "September 1957",
    "page": "792"
   },
   {
@@ -413,7 +413,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "15-4-1961",
+   "born": "April 1961",
    "page": "792"
   },
   {
@@ -449,7 +449,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "30-4-1957",
+   "born": "April 1957",
    "education": "Student",
    "page": "791",
    "source": "text"
@@ -462,7 +462,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "27-6-1964",
+   "born": "June 1964",
    "education": "Student",
    "page": "791",
    "source": "text"
@@ -475,7 +475,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "2-9-1967",
+   "born": "September 1967",
    "page": "791",
    "source": "text"
   },
@@ -517,7 +517,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "19-11-1967",
+   "born": "November 1967",
    "page": "792",
    "source": "text"
   },
@@ -543,7 +543,7 @@
    "gender": "F",
    "alias_mr": "पार्वती",
    "living": true,
-   "born": "22-10-1922",
+   "born": "October 1922",
    "education": "Matric",
    "husband": "शंभुराव साने, रावळगाव",
    "page": "792",
@@ -558,7 +558,7 @@
    "gender": "F",
    "alias_mr": "मीना",
    "living": true,
-   "born": "1-10-1935",
+   "born": "October 1935",
    "education": "Matric",
    "husband": "मधुकर कापरेकर, डोंबिवली",
    "page": "792",

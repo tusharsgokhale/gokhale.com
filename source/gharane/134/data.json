@@ -161,7 +161,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "18-9-1929",
+   "born": "September 1929",
    "education": "B.Com. (Bombay)",
    "occupation": "Accountant, Bombay University",
    "address": "रूम नं. 4, आपटे बिल्डिंग, ब्लॉक नं. 3, बी. गोरेगाव (पूर्व), मुंबई 63",
@@ -185,7 +185,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "29-10-1939",
+   "born": "October 1939",
    "education": "D.M.E., D.E.E.",
    "occupation": "Assistant lecturer in mechanical engineering, Polytechnic, M.S. University, बडोदे",
    "address": "ब्रम्हपुरी, दांडिया बाजार, बडोदे",
@@ -209,7 +209,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "21-12-1967",
+   "born": "December 1967",
    "education": "Student",
    "page": "921"
   },
@@ -221,7 +221,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "14-9-1902",
+   "born": "September 1902",
    "education": "B.A., S.T.C.",
    "occupation": "Retired headmaster",
    "address": "हाथी पोळ नाका, बडोदे",
@@ -341,7 +341,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "13-9-1904 (गणेशचतुर्थी)",
+   "born": "September 1904 (गणेशचतुर्थी)",
    "education": "L.M.",
    "occupation": "Medical officer in मुंबई, बडोदे and Gujarat State; retired",
    "address": "गोखलेनिवास, रतन पोळ, पाटण, गुजरात",
@@ -360,7 +360,7 @@
      "parent_or_maiden": "father विष्णु बळवंत फणसे (पटवर्धन), विजापूर (उत्तर गुजरात)",
      "education": "Matric",
      "note": "Died aged 62.",
-     "died": "15-11-1973"
+     "died": "November 1973"
     }
    ],
    "photos": [
@@ -378,7 +378,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "1-2-1938",
+   "born": "February 1938",
    "education": "G.F.A.M.",
    "occupation": "Medical officer, Gujarat State",
    "address": "हिंमतनगर, साबरकाठा",
@@ -527,7 +527,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "10-12-1968",
+   "born": "December 1968",
    "education": "Student",
    "page": "920",
    "source": "text"

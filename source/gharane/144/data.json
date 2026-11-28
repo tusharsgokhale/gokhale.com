@@ -125,7 +125,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "24-12-1895",
+   "born": "December 1895",
    "education": "L.C.P.S., मुंबई",
    "occupation": "Government service, Bombay Medical Services",
    "address": "रामचंद्र निवास, भांडुप (पूर्व), मुंबई 78",
@@ -149,7 +149,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "13-5-1925",
+   "born": "May 1925",
    "education": "Matric (1946)",
    "occupation": "Godown keeper, Stores department, Haffkine Institute, परळ, मुंबई 12",
    "address": "वनकांती बिल्डिंग, ब्लॉक नं. 10/2, जयप्रकाश रोड नं. 2, गोरेगाव (पूर्व), मुंबई 63",
@@ -173,7 +173,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "15-10-1953",
+   "born": "October 1953",
    "education": "S.S.C. (1971); A.M.I.E.E.",
    "page": "936"
   },
@@ -185,7 +185,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "21-8-1955",
+   "born": "August 1955",
    "education": "S.S.C. (1972); science student",
    "page": "936"
   },
@@ -197,7 +197,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "23-2-1929",
+   "born": "February 1929",
    "education": "B.A.",
    "occupation": "Office assistant, The Indian Institute of Technology, मुंबई 76",
    "address": "रामचंद्र निवास, भांडुप (पूर्व), मुंबई 78",
@@ -221,7 +221,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "18-5-1963",
+   "born": "May 1963",
    "education": "Student",
    "page": "936"
   },
@@ -232,7 +232,7 @@
    "gen": 5,
    "vanshaval": "1",
    "gender": "M",
-   "died": "23-2-1936",
+   "died": "February 1936",
    "page": "936",
    "notes": [
     "Unmarried."
@@ -246,7 +246,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "26-1-1935",
+   "born": "January 1935",
    "education": "Matric; Inter Science",
    "occupation": "Assistant security officer, Bhabha Atomic Research Centre",
    "address": "रामचंद्र निवास, भांडुप, मुंबई 78",
@@ -257,7 +257,7 @@
      "alias_mr": "प्रभा",
      "parent_or_maiden": "father केशव दिवाकर गोडबोले, भुसावळ",
      "living": true,
-     "note": "Born 10-8-1944."
+     "note": "Born August 1944."
     }
    ]
   },
@@ -269,7 +269,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "10-2-1959",
+   "born": "February 1959",
    "education": "English 9th standard",
    "page": "936",
    "source": "text"
@@ -282,7 +282,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "28-6-1957",
+   "born": "June 1957",
    "education": "Student",
    "page": "936",
    "source": "text"
@@ -295,7 +295,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "5-12-1960",
+   "born": "December 1960",
    "education": "Student",
    "page": "936",
    "source": "text"

@@ -202,7 +202,7 @@
     "title": "प्रतिनिधी"
    }
   ],
-  "words": 5439,
+  "words": 5442,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -262,15 +262,15 @@
     "title": "Representative"
    },
    {
-    "id": "accounts-from-the-start-10-april-1967-to-8-april-1978",
-    "title": "Accounts from the start (10 April 1967) to 8 April 1978"
+    "id": "accounts-from-the-start-april-1967-to-april-1978",
+    "title": "Accounts from the start (April 1967) to April 1978"
    },
    {
     "id": "list-of-donors-to-the-publication-of-the-gokhale-kulavruttan",
     "title": "List of donors to the publication of the Gokhale Kulavruttanta"
    }
   ],
-  "words_en": 5991,
+  "words_en": 5983,
   "toc_mr": [
    {
     "id": "अध्यक्ष",
@@ -301,7 +301,7 @@
     "title": "प्रतिनिधी"
    }
   ],
-  "words_mr": 5439
+  "words_mr": 5442
  },
  {
   "slug": "intro-trust",
@@ -408,7 +408,7 @@
     "title": "पुरुषोत्तम पांडुरंग गोखले, कऱ्हाड"
    }
   ],
-  "words": 25409,
+  "words": 25403,
   "langs": {
    "mr": "orig"
   },
@@ -475,7 +475,7 @@
     "title": "पुरुषोत्तम पांडुरंग गोखले, कऱ्हाड"
    }
   ],
-  "words_mr": 25409
+  "words_mr": 25403
  },
  {
   "slug": "intro-historical",
@@ -580,7 +580,7 @@
     "title": "ऐतिहासिक कालातील गोखले"
    }
   ],
-  "words": 15516,
+  "words": 15518,
   "langs": {
    "mr": "orig"
   },
@@ -675,7 +675,7 @@
     "title": "ऐतिहासिक कालातील गोखले"
    }
   ],
-  "words_mr": 15516
+  "words_mr": 15518
  },
  {
   "slug": "intro-kul",
@@ -1200,7 +1200,7 @@
     "title": "वे. सीताराम बल्लाळ गोखले, राजापूर"
    }
   ],
-  "words": 3247,
+  "words": 3246,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -1316,7 +1316,7 @@
     "title": "Ve. Sitaram Ballal Gokhale, Rajapur"
    }
   ],
-  "words_en": 3830,
+  "words_en": 3828,
   "toc_mr": [
    {
     "id": "गोखले-आणि-रास्ते-यांनी-बांधलेली-देवालये",
@@ -1363,7 +1363,7 @@
     "title": "वे. सीताराम बल्लाळ गोखले, राजापूर"
    }
   ],
-  "words_mr": 3247
+  "words_mr": 3246
  },
  {
   "slug": "intro-vikas",
@@ -1412,7 +1412,7 @@
     "title": "गोपाळ कृष्ण गोखलें"
    }
   ],
-  "words": 3502,
+  "words": 3500,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -1452,7 +1452,7 @@
     "title": "Gopal Krishna Gokhale"
    }
   ],
-  "words_en": 4334,
+  "words_en": 4329,
   "toc_mr": [
    {
     "id": "गोखले-कुलाचा-विकास",
@@ -1487,7 +1487,7 @@
     "title": "गोपाळ कृष्ण गोखलें"
    }
   ],
-  "words_mr": 3502
+  "words_mr": 3500
  },
  {
   "slug": "notable-daughters",
@@ -1625,7 +1625,7 @@
     "title": "In my own words (माझ्या शब्दात मी): श्रीमंत सौ. गिरजाबाई रास्ते (pp. 26–29)"
    }
   ],
-  "words": 14061,
+  "words": 14032,
   "langs": {
    "en": "auto"
   },
@@ -1680,6 +1680,6 @@
     "title": "In my own words (Majhya Shabdat Mi): Shrimant Sau.. Girjabai Raste (pp. 26–29)"
    }
   ],
-  "words_en": 14069
+  "words_en": 14040
  }
 ]

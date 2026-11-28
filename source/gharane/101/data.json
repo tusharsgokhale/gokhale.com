@@ -159,7 +159,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "12-12-1936",
+   "born": "December 1936",
    "education": "B.Sc.",
    "occupation": "Cashier, Life Insurance Corporation",
    "address": "जोगवार यांचे घर, शिवाजीनगर, यवतमाळ",
@@ -222,7 +222,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "17-11-1967",
+   "born": "November 1967",
    "page": "887"
   },
   {
@@ -233,7 +233,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "4-6-1973",
+   "born": "June 1973",
    "page": "888"
   },
   {
@@ -305,7 +305,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "17-1-1935",
+   "born": "January 1935",
    "education": "Matric",
    "occupation": "State Bank of India",
    "address": "नातूवाडी, सिव्हिल लाईन, दारव्हा",
@@ -409,7 +409,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "17-11-1972",
+   "born": "November 1972",
    "page": "887",
    "source": "text"
   },

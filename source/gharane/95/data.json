@@ -244,7 +244,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "1-7-1903",
+   "born": "July 1903",
    "education": "Pre-matric",
    "occupation": "Train conductor, railway",
    "address": "पार्वती निवास, रामनगर, शिवमंदिर रोड, डोंबिवली",
@@ -304,7 +304,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "3-5-1940",
+   "born": "May 1940",
    "education": "F.Y. Science; four-year railway course",
    "occupation": "Train examiner, Carriage and Wagon Department, railway, कल्याण",
    "address": "पार्वती निवास, रामनगर, डोंबिवली",
@@ -328,7 +328,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "8-6-1942",
+   "born": "June 1942",
    "education": "Matric",
    "occupation": "Railway service",
    "address": "पार्वती निवास, डोंबिवली",
@@ -345,7 +345,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "16-1-1950",
+   "born": "January 1950",
    "education": "Commerce",
    "page": "882"
   },
@@ -379,7 +379,7 @@
    "vanshaval": "2",
    "gender": "M",
    "living": true,
-   "born": "3-5-1970",
+   "born": "May 1970",
    "page": "882"
   },
   {
@@ -510,7 +510,7 @@
    "gender": "F",
    "alias_mr": "उषा",
    "living": true,
-   "born": "25-2-1946",
+   "born": "February 1946",
    "education": "Matric",
    "husband": "अनंत नारायण फाटक, डोंबिवली",
    "page": "882",
@@ -524,7 +524,7 @@
    "vanshaval": "2",
    "gender": "F",
    "living": true,
-   "born": "19-11-1951",
+   "born": "November 1951",
    "education": "Student",
    "page": "882",
    "source": "text"
@@ -537,7 +537,7 @@
    "vanshaval": "2",
    "gender": "F",
    "living": true,
-   "born": "28-8-1968",
+   "born": "August 1968",
    "page": "882",
    "source": "text"
   }

@@ -105,7 +105,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "8-4-1919",
+   "born": "April 1919",
    "occupation": "Clerk, civil court",
    "address": "मोरे यांचे घर, 1770 मालवण",
    "page": "903",
@@ -131,7 +131,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "7-12-1943",
+   "born": "December 1943",
    "education": "D.C.E.",
    "occupation": "Extension Officer, Construction Department, Zilla Parishad",
    "address": "मराठे वाडा, आत्मेश्वराचे देवळाजवळ, सावंतवाडी",
@@ -143,7 +143,7 @@
      "parent_or_maiden": "father रामचंद्र पांडुरंग सोवनी, कोल्हापूर",
      "living": true,
      "education": "Matric",
-     "note": "Born 11-12-1948"
+     "note": "Born December 1948"
     }
    ]
   },
@@ -156,7 +156,7 @@
    "gender": "F",
    "alias_mr": "प्रज्ञा",
    "living": true,
-   "born": "30-6-1947",
+   "born": "June 1947",
    "education": "B.A.",
    "husband": "दिवाकर जनार्दन साठे, केसपुरी",
    "page": "903",
@@ -171,7 +171,7 @@
    "gender": "F",
    "alias_mr": "स्मिता",
    "living": true,
-   "born": "20-1-1950",
+   "born": "January 1950",
    "education": "S.S.C.",
    "husband": "श्रीकांत अनंत जोशी, देवरुख",
    "page": "903",
@@ -185,7 +185,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "4-4-1952",
+   "born": "April 1952",
    "education": "B.Sc.",
    "page": "903",
    "source": "text"
@@ -198,7 +198,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "24-5-1970",
+   "born": "May 1970",
    "page": "903",
    "source": "text"
   }

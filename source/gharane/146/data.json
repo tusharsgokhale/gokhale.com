@@ -137,7 +137,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "24-9-1903",
+   "born": "September 1903",
    "education": "B.A.",
    "occupation": "Retired, Railway Mail Service",
    "address": "2/23 मातानगर, रामनगर, डोंबिवली, ठाणे",
@@ -161,7 +161,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "13-6-1935",
+   "born": "June 1935",
    "education": "Matric",
    "page": "940"
   },
@@ -173,7 +173,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "27-5-1937",
+   "born": "May 1937",
    "education": "Matric",
    "occupation": "Processing operator, Wyeth Laboratories, घाटकोपर, मुंबई",
    "address": "2/23 मातानिवास, रामनगर, डोंबिवली, ठाणे",
@@ -230,7 +230,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "10-12-1918",
+   "born": "December 1918",
    "education": "B.Sc. (Bombay)",
    "occupation": "Assistant meteorologist, India Meteorological Department",
    "address": "1195 सदाशिव, चंद्रकिरण, लिमयेवाडी, पुणे 2",
@@ -258,7 +258,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "30-3-1947",
+   "born": "March 1947",
    "education": "B.Tech. (Metallurgy); M.S., Oklahoma State University (design engineer); M.S. (Industrial Engineering), Windsor, Ontario, Canada",
    "page": "940"
   },
@@ -270,7 +270,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "4-7-1954",
+   "born": "July 1954",
    "education": "M.Sc. (Physical Chemistry)",
    "page": "940"
   },
@@ -319,13 +319,13 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "24-11-1922",
+   "born": "November 1922",
    "education": "M.A. (Bombay University, 1947)",
    "occupation": "Journalist since 1946; director of the Department of Journalism, Poona University, from June 1968",
    "address": "हरिनिवास, 1330 शुक्रवार, नातूबाग, पुणे 2",
    "page": "941",
    "notes": [
-    "Worked on the dailies सकाळ (1946), काळ (1946–47 to 31-1-1948) and भारत (from its start to the end of 1950) as assistant editor; at केसरी from 1 January 1951 to 1 June 1964; then chief assistant editor of the Kirloskar monthlies, before joining Poona University in June 1968."
+    "Worked on the dailies सकाळ (1946), काळ (1946–47 to January 1948) and भारत (from its start to the end of 1950) as assistant editor; at केसरी from January 1951 to June 1964; then chief assistant editor of the Kirloskar monthlies, before joining Poona University in June 1968."
    ],
    "spouses": [
     {
@@ -346,7 +346,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "13-3-1953",
+   "born": "March 1953",
    "education": "B.Com., B.J.",
    "page": "941"
   },
@@ -357,7 +357,7 @@
    "gen": 5,
    "vanshaval": "1",
    "gender": "M",
-   "died": "28-9-1974",
+   "died": "September 1974",
    "age": "50",
    "education": "B.Sc. (Hons.), M.Ed.",
    "occupation": "Teacher, St. John's Secondary School, पुणे कँप",
@@ -394,7 +394,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "3-10-1927",
+   "born": "October 1927",
    "education": "D.A.S.F. (Mumbai); आयुर्विद्या विशारद",
    "occupation": "Doctor",
    "address": "'भाग्यश्री', 463 गणपती आळी, वाई",
@@ -410,7 +410,7 @@
      "parent_or_maiden": "father कृष्णाजी रामचंद्र थिटे, वाई",
      "living": true,
      "education": "B.A. (after marriage)",
-     "note": "Born 16-3-1934. Fond of acting, she has played roles in many amateur plays and won prizes at school."
+     "note": "Born March 1934. Fond of acting, she has played roles in many amateur plays and won prizes at school."
     }
    ],
    "photos": [
@@ -428,7 +428,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "11-1-1961",
+   "born": "January 1961",
    "education": "Student, junior college",
    "page": "942"
   },
@@ -464,7 +464,7 @@
    "vanshaval": "1",
    "gender": "M",
    "born": "1893",
-   "died": "17-1-1967",
+   "died": "January 1967",
    "education": "Diploma (civil)",
    "occupation": "Deputy engineer, Jalgaon district",
    "address": "पुणे",
@@ -498,7 +498,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "21-4-1935",
+   "born": "April 1935",
    "education": "B.A.",
    "occupation": "Accounts clerk, दैनिक तरुण भारत",
    "address": "484 नारायण, बावडेकर वाडा, पुणे 2",
@@ -510,7 +510,7 @@
      "parent_or_maiden": "father महादेव पटवर्धन, सातारा",
      "living": true,
      "education": "9th standard",
-     "note": "Born 19-8-1937."
+     "note": "Born August 1937."
     }
    ]
   },
@@ -522,7 +522,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "26-10-1972",
+   "born": "October 1972",
    "page": "942"
   },
   {
@@ -533,9 +533,9 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "24-7-1948",
+   "born": "July 1948",
    "education": "B.Com.",
-   "occupation": "Worked in West Germany, 15-8-1970 to 15-3-1973; then manager, Mail Order Sales Ltd., मुंबई",
+   "occupation": "Worked in West Germany, August 1970 to March 1973; then manager, Mail Order Sales Ltd., मुंबई",
    "address": "484 नारायण, पुणे 30",
    "page": "942",
    "spouses": [
@@ -596,7 +596,7 @@
    "gender": "F",
    "alias_mr": "सुशीला",
    "living": true,
-   "born": "8-11-1927",
+   "born": "November 1927",
    "education": "Matric",
    "husband": "दत्तात्रेय रामचंद्र भावे, बडोदे",
    "page": "940",
@@ -611,7 +611,7 @@
    "gender": "F",
    "alias_mr": "शैलजा",
    "living": true,
-   "born": "8-11-1929",
+   "born": "November 1929",
    "education": "Matric",
    "husband": "श्रीधर ग. बेंडेकर, मुंबई",
    "page": "940",
@@ -626,7 +626,7 @@
    "gender": "F",
    "alias_mr": "सुधा",
    "living": true,
-   "born": "3-2-1930",
+   "born": "February 1930",
    "education": "Matric",
    "husband": "जयंत रघुनाथ साठ्ये, डोंबिवली",
    "page": "940",
@@ -641,7 +641,7 @@
    "gender": "F",
    "alias_mr": "निर्मला",
    "living": true,
-   "born": "24-11-1932",
+   "born": "November 1932",
    "education": "Matric",
    "husband": "विष्णु ब. लिमये, बडोदे",
    "page": "940",
@@ -655,7 +655,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "23-9-1942",
+   "born": "September 1942",
    "education": "10th standard",
    "page": "940",
    "source": "text"
@@ -698,7 +698,7 @@
    "gender": "F",
    "alias_mr": "अनघा",
    "living": true,
-   "born": "15-3-1945",
+   "born": "March 1945",
    "education": "B.A., M.S.",
    "husband": "शिरीष माधव ढमढेरे",
    "page": "940",
@@ -712,7 +712,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "4-11-1960",
+   "born": "November 1960",
    "education": "Student",
    "page": "940",
    "source": "text"
@@ -725,7 +725,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "4-3-1960",
+   "born": "March 1960",
    "education": "Student",
    "page": "941",
    "notes": [
@@ -770,7 +770,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "1-5-1968",
+   "born": "May 1968",
    "page": "942",
    "source": "text"
   },
@@ -782,11 +782,11 @@
    "vanshaval": "1",
    "gender": "F",
    "living": false,
-   "born": "28-2-1921",
+   "born": "February 1921",
    "education": "B.A., B.T.",
    "page": "942",
    "notes": [
-    "Teacher, Agarkar High School, पुणे. Died 13-8-1973."
+    "Teacher, Agarkar High School, पुणे. Died August 1973."
    ],
    "source": "text"
   },
@@ -799,7 +799,7 @@
    "gender": "F",
    "alias_mr": "सुशीला",
    "living": true,
-   "born": "16-8-1928",
+   "born": "August 1928",
    "education": "8th standard",
    "husband": "पुरुषोत्तम श्रीपाद किल्लेदार (काळे), धुळे",
    "page": "942",
@@ -829,7 +829,7 @@
    "gender": "F",
    "alias_mr": "विजया",
    "living": true,
-   "born": "5-8-1933",
+   "born": "August 1933",
    "education": "S.S.C.",
    "husband": "मधुकर कृष्णाजी दातार, पुणे",
    "page": "942",
@@ -843,7 +843,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "13-4-1970",
+   "born": "April 1970",
    "page": "942",
    "source": "text"
   }
