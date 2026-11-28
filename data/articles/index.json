@@ -6,6 +6,9 @@
   "summary": "New for the digital edition: the origin of the surname in plain language. The sixty Chitpavan names and the काश्यप gotra, five explanations of the word गोखले, वेळणेश्वर as the root, the oldest mentions (1488), Gokhales by other names (रास्ते, पालकर, बडे), and how the families moved from the Konkan to Pune and Mumbai, with sources.",
   "source": "Written for the digital edition (2026), from the 1978 book and newer public sources",
   "group": "intro",
+  "orig": "en",
+  "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: आडनावाचे मूळ सोप्या भाषेत. चित्पावनांची साठ आडनावे आणि काश्यप गोत्र, गोखले या शब्दाचे पाच अर्थ, मूळ स्थान वेळणेश्वर, सर्वांत जुने उल्लेख (१४८८), इतर नावांनी ओळखले जाणारे गोखले (रास्ते, पालकर, बडे), आणि कोकणातून पुणे-मुंबईकडे झालेले स्थलांतर, स्रोतांसह.",
+  "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६), १९७८ चा ग्रंथ आणि नव्या सार्वजनिक स्रोतांवरून",
   "toc": [
    {
     "id": "in-one-paragraph",
@@ -52,7 +55,106 @@
     "title": "Sources"
    }
   ],
-  "words": 2119
+  "words": 2119,
+  "langs": {
+   "en": "full",
+   "mr": "full"
+  },
+  "summary_en": "New for the digital edition: the origin of the surname in plain language. The sixty Chitpavan names and the Kashyap gotra, five explanations of the word Gokhale, Velneshwar as the root, the oldest mentions (1488), Gokhales by other names (Raste, Palkar, Bade), and how the families moved from the Konkan to Pune and Mumbai, with sources.",
+  "toc_en": [
+   {
+    "id": "in-one-paragraph",
+    "title": "In one paragraph"
+   },
+   {
+    "id": "a-surname-is-younger-than-the-family",
+    "title": "A surname is younger than the family"
+   },
+   {
+    "id": "gotra-veda-and-the-sixty-surnames",
+    "title": "Gotra, Veda and the sixty surnames"
+   },
+   {
+    "id": "what-does-gokhale-mean-five-explanations",
+    "title": "What does \"Gokhale\" mean? Five explanations"
+   },
+   {
+    "id": "velneshwar-the-root",
+    "title": "Velneshwar: the root"
+   },
+   {
+    "id": "the-oldest-mentions",
+    "title": "The oldest mentions"
+   },
+   {
+    "id": "gokhales-by-other-names",
+    "title": "Gokhales by other names"
+   },
+   {
+    "id": "the-wider-chitpavan-story",
+    "title": "The wider Chitpavan story"
+   },
+   {
+    "id": "how-the-gokhales-spread-what-the-digital-edition-shows",
+    "title": "How the Gokhales spread: what the digital edition shows"
+   },
+   {
+    "id": "what-we-still-don-t-know",
+    "title": "What we still don't know"
+   },
+   {
+    "id": "sources",
+    "title": "Sources"
+   }
+  ],
+  "words_en": 2077,
+  "toc_mr": [
+   {
+    "id": "थोडक्यात",
+    "title": "थोडक्यात"
+   },
+   {
+    "id": "आडनाव-कुलापेक्षा-तरुण-आहे",
+    "title": "आडनाव कुलापेक्षा तरुण आहे"
+   },
+   {
+    "id": "गोत्र-वेद-आणि-साठ-आडनावे",
+    "title": "गोत्र, वेद आणि साठ आडनावे"
+   },
+   {
+    "id": "गोखले-म्हणजे-काय-पाच-तर्क",
+    "title": "\"गोखले\" म्हणजे काय? पाच तर्क"
+   },
+   {
+    "id": "वेळणेश्वर-मूळ",
+    "title": "वेळणेश्वर: मूळ"
+   },
+   {
+    "id": "सर्वांत-जुने-उल्लेख",
+    "title": "सर्वांत जुने उल्लेख"
+   },
+   {
+    "id": "इतर-नावांनी-ओळखले-जाणारे-गोखले",
+    "title": "इतर नावांनी ओळखले जाणारे गोखले"
+   },
+   {
+    "id": "चित्पावनांची-व्यापक-कहाणी",
+    "title": "चित्पावनांची व्यापक कहाणी"
+   },
+   {
+    "id": "गोखले-कसे-पसरले-डिजिटल-आवृत्ती-काय-दाखवते",
+    "title": "गोखले कसे पसरले: डिजिटल आवृत्ती काय दाखवते"
+   },
+   {
+    "id": "अजूनही-माहीत-नसलेले",
+    "title": "अजूनही माहीत नसलेले"
+   },
+   {
+    "id": "स्रोत",
+    "title": "स्रोत"
+   }
+  ],
+  "words_mr": 1660
  },
  {
   "slug": "intro-front",
@@ -61,6 +163,8 @@
   "summary": "The title page of the 1978 edition, the dedication to श्री वेळणेश्वर, the stuti and मंगलाचरण, letters of good wishes (सिद्धेश्वरशास्त्री चित्राव, Dr. Matthew Ledle), the committee's own account of how the book was made, its members and photograph, the accounts and the list of donors.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
   "toc": [
    {
     "id": "अध्यक्ष",
@@ -91,7 +195,42 @@
     "title": "प्रतिनिधी"
    }
   ],
-  "words": 5439
+  "words": 5439,
+  "langs": {
+   "mr": "orig"
+  },
+  "summary_en": "The title page of the 1978 edition, the dedication to Shri Velneshwar, the stuti and Mangalacharan, letters of good wishes (Siddheshvarashastri Chitrav, Dr. Matthew Ledle), the committee's own account of how the book was made, its members and photograph, the accounts and the list of donors.",
+  "toc_mr": [
+   {
+    "id": "अध्यक्ष",
+    "title": "अध्यक्ष"
+   },
+   {
+    "id": "उपाध्यक्ष",
+    "title": "उपाध्यक्ष"
+   },
+   {
+    "id": "कार्याध्यक्ष",
+    "title": "कार्याध्यक्ष"
+   },
+   {
+    "id": "कोषाध्यक्ष",
+    "title": "कोषाध्यक्ष"
+   },
+   {
+    "id": "कार्यवाह",
+    "title": "कार्यवाह"
+   },
+   {
+    "id": "सभासद",
+    "title": "सभासद"
+   },
+   {
+    "id": "प्रतिनिधी",
+    "title": "प्रतिनिधी"
+   }
+  ],
+  "words_mr": 5439
  },
  {
   "slug": "intro-trust",
@@ -100,8 +239,16 @@
   "summary": "Portraits of नरवीर बापू गोखले, विष्णुबुवा ब्रह्मचारी and नामदार गोपाळ कृष्ण गोखले, Lokmanya Tilak's words on family histories, and the appeal of the श्री वेळणेश्वर नित्य पूजा-अर्चा trust with its aims and trustees.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
   "toc": [],
-  "words": 754
+  "words": 754,
+  "langs": {
+   "mr": "orig"
+  },
+  "summary_en": "Portraits of Naravir Bapu Gokhale, Vishnubuva Brahmachari and Namadar Gopal Krishna Gokhale, Lokmanya Tilak's words on family histories, and the appeal of the Shri Velneshwar Nity Puja-Archa trust with its aims and trustees.",
+  "toc_mr": [],
+  "words_mr": 754
  },
  {
   "slug": "intro-kulvruttant-bharati",
@@ -110,6 +257,8 @@
   "summary": "A long essay by समाजभूषण पुरुषोत्तम पांडुरंग गोखले of कऱ्हाड: the purpose of a kulavruttant, how the surname गोखले arose, the काश्यप gotra and its three pravaras, the कृष्ण यजुर्वेद तैत्तिरीय शाखा, the origins of the कोकणस्थ चित्पावन, family life and family gatherings.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
   "toc": [
    {
     "id": "प्रेपन्नीतील-ब्रेधातिरपिटी",
@@ -172,7 +321,74 @@
     "title": "पुरुषोत्तम पांडुरंग गोखले, कऱ्हाड"
    }
   ],
-  "words": 25409
+  "words": 25409,
+  "langs": {
+   "mr": "orig"
+  },
+  "summary_en": "A long essay by Samajabhushan Purushottam Pandurang Gokhale of Kaऱ्had: the purpose of a kulavruttant, how the surname Gokhale arose, the Kashyap gotra and its three pravaras, the Krishna Yajurved Taittiriy Shakha, the origins of the Kokanasth Chitpavan, family life and family gatherings.",
+  "toc_mr": [
+   {
+    "id": "प्रेपन्नीतील-ब्रेधातिरपिटी",
+    "title": "प्रेपन्नीतील ब्रेधातिरपिटी"
+   },
+   {
+    "id": "गोखले-कुलवृत्तान्ताचा-सरपोत",
+    "title": "गोखले कुलवृत्तान्ताचा सरपोत"
+   },
+   {
+    "id": "गोखले-आडनाव-आले-कसे",
+    "title": "गोखले आडनाव आले कसे ?"
+   },
+   {
+    "id": "पात्रतासिद्धीची-पविन्नके",
+    "title": "पात्रतासिद्धीची पविन्नके"
+   },
+   {
+    "id": "कृष्ण-यजुर्वेद",
+    "title": "कृष्ण यजुर्वेद"
+   },
+   {
+    "id": "शिवाजी-नसले-तरी-जिंबाजी",
+    "title": "शिवाजी नसले तरी जिंबाजी"
+   },
+   {
+    "id": "महत्त्वमापनाची-साधना",
+    "title": "महत्त्वमापनाची साधना"
+   },
+   {
+    "id": "गोखले-कुलवृत्तांत-दर्शन",
+    "title": "गोखले कुलवृत्तांत दर्शन"
+   },
+   {
+    "id": "कृण्वन्तो-विइवमार्यम्-च-उदय-गृहशिक्षणात",
+    "title": "‘कृण्वन्तो विइवमार्यम् ’ च उदय गृहशिक्षणात"
+   },
+   {
+    "id": "आवश्यक-दक्षताकडे-लक्ष",
+    "title": "आवश्यक दक्षताकडे लक्ष"
+   },
+   {
+    "id": "भन-मेंदू-व-मनगट-बळकटच-हवे",
+    "title": "भन, मेंदू व मनगट बळकटच हवे"
+   },
+   {
+    "id": "सहकार-समन्वयतूिन-संवर्धन",
+    "title": "सहकार-समन्वयतूिन संवर्धन"
+   },
+   {
+    "id": "कुलसंमेलने",
+    "title": "कुलसंमेलने"
+   },
+   {
+    "id": "राष्ट्रीय-उभारणीत-सर्वसामान्याचे-महत्व",
+    "title": "राष्ट्रीय उभारणीत सर्वसामान्याचे महत्व"
+   },
+   {
+    "id": "पुरुषोत्तम-पांडुरंग-गोखले-कऱ्हाड",
+    "title": "पुरुषोत्तम पांडुरंग गोखले, कऱ्हाड"
+   }
+  ],
+  "words_mr": 25409
  },
  {
   "slug": "intro-historical",
@@ -181,6 +397,8 @@
   "summary": "By Dr. कमल श्रीकृष्ण गोखले: धोंडोपंत गोखले, आनंदीबाई, लक्ष्मीबाई, नरवीर बापू गोखले and the last Anglo-Maratha war (खडकी, अष्टी), यमुनाबाई, यशोदाबाई पेशवे, भास्कर संभाजी and विठ्ठल रघुनाथ गोखले; then historical letters (लेखांक), the कैफियत of विश्वास भास्कर गोखले, and a list of Gokhales in Peshwa service.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
   "toc": [
    {
     "id": "ऐतिहासिक-काळातील-गोखले",
@@ -271,7 +489,102 @@
     "title": "ऐतिहासिक कालातील गोखले"
    }
   ],
-  "words": 15516
+  "words": 15516,
+  "langs": {
+   "mr": "orig"
+  },
+  "summary_en": "By Dr. Kamal Shrikrishna Gokhale: Dhondopant Gokhale, Anandibai, Lakshmibai, Naravir Bapu Gokhale and the last Anglo-Maratha war (Khadaki, Ashti), Yamunabai, Yashodabai Peshwa, Bhaskar Sanbhaji and Vitthal Raghunath Gokhale; then historical letters (Lekhank), the kaifiyat of Vishwas Bhaskar Gokhale, and a list of Gokhales in Peshwa service.",
+  "toc_mr": [
+   {
+    "id": "ऐतिहासिक-काळातील-गोखले",
+    "title": "ऐतिहासिक काळातील गोखले"
+   },
+   {
+    "id": "धोंडोपंत-गोखले",
+    "title": "धोंडोपंत गोखले"
+   },
+   {
+    "id": "अानंदीबाई-गोखले",
+    "title": "अानंदीबाई गोखले"
+   },
+   {
+    "id": "लक्ष्मीबाई-गोखले",
+    "title": "लक्ष्मीबाई गोखले"
+   },
+   {
+    "id": "नरवीर-बापू-गोखले",
+    "title": "नरवीर बापू गोखले"
+   },
+   {
+    "id": "प्रतिनिधी-व-गोखले",
+    "title": "प्रतिनिधी व गोखले"
+   },
+   {
+    "id": "शनिवारवाडयास-अाग",
+    "title": "शनिवारवाडयास अाग"
+   },
+   {
+    "id": "बाजीराब-इंग्रज-तह-१३i६॥१८१७",
+    "title": "बाजीराब-इंग्रज तह : ( १३I६॥१८१७ )"
+   },
+   {
+    "id": "खडकीची-लढाई",
+    "title": "खडकीची लढाई"
+   },
+   {
+    "id": "गोपाळ-अष्टीची-लढाई",
+    "title": "गोपाळ अष्टीची लढाई"
+   },
+   {
+    "id": "यमुनाबाई-गोखले",
+    "title": "यमुनाबाई गोखले"
+   },
+   {
+    "id": "गोविदराव-गोखले",
+    "title": "गोविदराव गोखले"
+   },
+   {
+    "id": "मैनाबाई-ऊर्फ-राधाबाई-गोखले",
+    "title": "मैनाबाई ऊर्फ राधाबाई गोखले"
+   },
+   {
+    "id": "यशोदाबाई-पेशवे",
+    "title": "यशोदाबाई पेशवे"
+   },
+   {
+    "id": "यशोदाबाईचा-लोतया",
+    "title": "यशोदाबाईचा लोतया"
+   },
+   {
+    "id": "भास्कर-संभाजी-गोखले",
+    "title": "भास्कर संभाजी गोखले"
+   },
+   {
+    "id": "विठ्ठल-रघुनाथ-गोखले",
+    "title": "विठ्ठल रघुनाथ गोखले"
+   },
+   {
+    "id": "ऐतिहासिक-काळातील-गोखले-2",
+    "title": "ऐतिहासिक काळातील गोखले"
+   },
+   {
+    "id": "गोखले-घराण्यातील-विशेष-व्यक्ती",
+    "title": "गोखले घराण्यातील विशेष व्यक्ती"
+   },
+   {
+    "id": "काही-ऐतिहासिक-कागद",
+    "title": "काही ऐतिहासिक कागद"
+   },
+   {
+    "id": "बापू-गोखले-यांचे-घराणे-पुणे-विश्वास-भास्कर-गोखले-यांची-कैफिय",
+    "title": "बापू गोखले यांचे घराणे \\- पुणे विश्वास भास्कर गोखले यांची कैफियत"
+   },
+   {
+    "id": "ऐतिहासिक-कालातील-गोखले",
+    "title": "ऐतिहासिक कालातील गोखले"
+   }
+  ],
+  "words_mr": 15516
  },
  {
   "slug": "intro-kul",
@@ -280,6 +593,8 @@
   "summary": "The Vedas and the कृष्ण यजुर्वेद, what शाखाध्ययन means, gotra and pravara, कुलनामे and the oldest mention of the Gokhale name, कश्यप and परशुराम, महादेव शिव as the first deity of the Gokhale kul, शिवरात्री and its symbols, and श्री जोगेश्वरी.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
   "toc": [
    {
     "id": "कुलाविषयी-विशेष-माहिती",
@@ -374,7 +689,106 @@
     "title": "श्री जोगेश्वरी"
    }
   ],
-  "words": 10598
+  "words": 10598,
+  "langs": {
+   "mr": "orig"
+  },
+  "summary_en": "The Vedas and the Krishna Yajurved, what Shakhadhyayan means, gotra and pravara, Kulaname and the oldest mention of the Gokhale name, Kashyap and Parshuram, Mahadev Shiv as the first deity of the Gokhale kul, Shivaratri and its symbols, and Shri Jogeshvari.",
+  "toc_mr": [
+   {
+    "id": "कुलाविषयी-विशेष-माहिती",
+    "title": "कुलाविषयी विशेष माहिती"
+   },
+   {
+    "id": "वेद-व-वेदग्रंथ",
+    "title": "वेद व वेदग्रंथ"
+   },
+   {
+    "id": "कृष्ण-यजुर्वेद",
+    "title": "कृष्ण यजुर्वेद"
+   },
+   {
+    "id": "काही-सांस्कृतिक-संकलन",
+    "title": "काही सांस्कृतिक संकलन"
+   },
+   {
+    "id": "शाखाध्ययन-म्हणजे-काय",
+    "title": "शाखाध्ययन म्हणजे काय ?"
+   },
+   {
+    "id": "गोत्र-आणि-प्रवर",
+    "title": "गोत्र आणि प्रवर"
+   },
+   {
+    "id": "तीन-प्रवर",
+    "title": "तीन प्रवर"
+   },
+   {
+    "id": "कुलनामे",
+    "title": "कुलनामे"
+   },
+   {
+    "id": "गोखले-कुलनामाचा-प्राचीन-उल्लेख",
+    "title": "गोखले कुलनामाचा प्राचीन उल्लेख"
+   },
+   {
+    "id": "देव-पिता-कश्यप",
+    "title": "देव पिता कश्यप"
+   },
+   {
+    "id": "तेजस्वी-परशुराम",
+    "title": "तेजस्वी परशुराम"
+   },
+   {
+    "id": "महादेव-शिव-गोखले-कुलाचे-आद्य-दैवत",
+    "title": "महादेव शिव : गोखले कुलाचे आद्य दैवत"
+   },
+   {
+    "id": "शिवरात्री",
+    "title": "शिवरात्री"
+   },
+   {
+    "id": "शास्त्रोक्त-विधी-व-रूढी",
+    "title": "शास्त्रोक्त विधी व रूढी"
+   },
+   {
+    "id": "बिल्व-व्रत",
+    "title": "बिल्व-व्रत"
+   },
+   {
+    "id": "बैल",
+    "title": "बैल"
+   },
+   {
+    "id": "नंदिकेश्वर-शंकराचे-वाहन",
+    "title": "नंदिकेश्वर : शंकराचे वाहन"
+   },
+   {
+    "id": "डमरू-शंकराचे-वाद्य",
+    "title": "डमरू शंकराचे वाद्य"
+   },
+   {
+    "id": "त्रिशूळ-शंकराचे-आयुध",
+    "title": "त्रिशूळ : शंकराचे आयुध"
+   },
+   {
+    "id": "भस्म-शंकराचे-चंदन",
+    "title": "भस्म : शंकराचे चंदन"
+   },
+   {
+    "id": "रुद्राक्ष-शंकराचे-मोती",
+    "title": "रुद्राक्ष शंकराचे मोती"
+   },
+   {
+    "id": "श्री-जोगेश्वरी",
+    "title": "श्री जोगेश्वरी"
+   },
+   {
+    "id": "श्री-जोगेश्वरी-2",
+    "title": "श्री जोगेश्वरी"
+   }
+  ],
+  "words_mr": 10598
  },
  {
   "slug": "intro-kulachar",
@@ -383,6 +797,8 @@
   "summary": "The बोडण ritual, its rangoli and its old songs, देवदीपावली, the श्री महालक्ष्मी vrat, the खंडोबा नवरात्र, भंडारा and गोंधळ, and the daily rites (आचमन, प्राणायाम, मार्जन, अर्घ्य, जप, उपस्थान).",
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
   "toc": [
    {
     "id": "गोखले-घराण्याचे-काही-कुलाचार",
@@ -461,7 +877,90 @@
     "title": "उपस्थान"
    }
   ],
-  "words": 3813
+  "words": 3813,
+  "langs": {
+   "mr": "orig"
+  },
+  "summary_en": "The Bodan ritual, its rangoli and its old songs, Devadipavali, the Shri Mahalakshmi vrat, the Khandoba Navaratr, Bhandara and Gondhal, and the daily rites (Achaman, Pranayam, Marjan, Arghy, Jap, Upasthan).",
+  "toc_mr": [
+   {
+    "id": "गोखले-घराण्याचे-काही-कुलाचार",
+    "title": "गोखले घराण्याचे काही कुलाचार"
+   },
+   {
+    "id": "बोडण",
+    "title": "बोडण"
+   },
+   {
+    "id": "बोडणाची-रांगोळी",
+    "title": "बोडणाची रांगोळी"
+   },
+   {
+    "id": "बोडणाचे-प्राचीन-geet",
+    "title": "बोडणाचे प्राचीन Geet"
+   },
+   {
+    "id": "देवदीपावली",
+    "title": "देवदीपावली"
+   },
+   {
+    "id": "श्री-महालक्ष्मीचे-व्रत",
+    "title": "श्री महालक्ष्मीचे व्रत"
+   },
+   {
+    "id": "काही-कुलाचार",
+    "title": "काही कुलाचार"
+   },
+   {
+    "id": "श्रीखंडोबा-नवरात्र",
+    "title": "श्रीखंडोबा नवरात्र"
+   },
+   {
+    "id": "भंडारा-म्हणजे-हळद",
+    "title": "भंडारा म्हणजे हळद"
+   },
+   {
+    "id": "गोंधळ",
+    "title": "गोंधळ"
+   },
+   {
+    "id": "नित्यकर्म",
+    "title": "नित्यकर्म"
+   },
+   {
+    "id": "आचमन",
+    "title": "आचमन"
+   },
+   {
+    "id": "प्राणायाम",
+    "title": "प्राणायाम"
+   },
+   {
+    "id": "मार्जन",
+    "title": "मार्जन"
+   },
+   {
+    "id": "नित्यकर्म-2",
+    "title": "नित्यकर्म"
+   },
+   {
+    "id": "अर्घ्यप्रदान",
+    "title": "अर्घ्यप्रदान"
+   },
+   {
+    "id": "जप",
+    "title": "जप"
+   },
+   {
+    "id": "व्यास",
+    "title": "व्यास"
+   },
+   {
+    "id": "उपस्थान",
+    "title": "उपस्थान"
+   }
+  ],
+  "words_mr": 3813
  },
  {
   "slug": "intro-temples",
@@ -470,6 +969,8 @@
   "summary": "Temples founded by the Gokhales and Rastes (श्री अंजनेश्वर and others), the Servants of India Society (भारत सेवक समाज), and short lives of Gokhale Vedic scholars of सांगली, डोंगर, राजापूर and विलेपार्ले.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
   "toc": [
    {
     "id": "गोखले-आणि-रास्ते-यांनी-बांधलेली-देवालये",
@@ -516,7 +1017,58 @@
     "title": "वे. सीताराम बल्लाळ गोखले, राजापूर"
    }
   ],
-  "words": 3247
+  "words": 3247,
+  "langs": {
+   "mr": "orig"
+  },
+  "summary_en": "Temples founded by the Gokhales and Rastes (Shri Anjaneshvar and others), the Servants of India Society (Bharat Sevak Samaj), and short lives of Gokhale Vedic scholars of Sangli, Dongar, Rajapur and Vileparle.",
+  "toc_mr": [
+   {
+    "id": "गोखले-आणि-रास्ते-यांनी-बांधलेली-देवालये",
+    "title": "गोखले आणि रास्ते यांनी बांधलेली देवालये"
+   },
+   {
+    "id": "श्री-अंजनेश्वर",
+    "title": "श्री अंजनेश्वर"
+   },
+   {
+    "id": "श्री",
+    "title": "श्री"
+   },
+   {
+    "id": "भारत-सेवक-समाज",
+    "title": "भारत सेवक समाज"
+   },
+   {
+    "id": "स्वामी-योगेश्वरानंद-तीर्थं-श्री-शंकराचार्य-पुरी-मठ",
+    "title": "स्वामी योगेश्वरानंद तीर्थं (श्री शंकराचार्य, पुरी मठ)"
+   },
+   {
+    "id": "केशव-गोपाळ-गोखले",
+    "title": "केशव गोपाळ गोखले"
+   },
+   {
+    "id": "वे-गोपाळ-नारायण-गोखले-सांगली",
+    "title": "वे. गोपाळ नारायण गोखले, सांगली."
+   },
+   {
+    "id": "वे-गोपाळ-लक्ष्मण-गोखले-डोंगर",
+    "title": "वे. गोपाळ लक्ष्मण गोखले, डोंगर"
+   },
+   {
+    "id": "वें-वामन-गोपाळ-गोखले-राजापूर",
+    "title": "वें. वामन गोपाळ गोखले, राजापूर"
+   },
+   {
+    "id": "वे-भास्कर-परशुराम-गोखले-विलेपार्ले",
+    "title": "वे. भास्कर परशुराम गोखले, विलेपार्ले"
+   },
+   {
+    "id": "वे-सीताराम-बल्लाळ-गोखले-राजापूर",
+    "title": "वे. सीताराम बल्लाळ गोखले, राजापूर"
+   }
+  ],
+  "words_mr": 3247
  },
  {
   "slug": "intro-vikas",
@@ -525,6 +1077,8 @@
   "summary": "The original home of the Gokhales at वेळणेश्वर and how the kul spread, the later list of donors, and the \"trimurti\" of the kul: नरवीर बापू गोखले, विष्णुबुवा ब्रह्मचारी and गोपाळ कृष्ण गोखले.",
   "source": "Gokhale Kulavruttant (1978), opening pages",
   "group": "intro",
+  "orig": "mr",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), प्रारंभीची पृष्ठे",
   "toc": [
    {
     "id": "गोखले-कुलाचा-विकास",
@@ -559,7 +1113,46 @@
     "title": "गोपाळ कृष्ण गोखलें"
    }
   ],
-  "words": 3369
+  "words": 3369,
+  "langs": {
+   "mr": "orig"
+  },
+  "summary_en": "The original home of the Gokhales at Velneshwar and how the kul spread, the later list of donors, and the \"trimurti\" of the kul: Naravir Bapu Gokhale, Vishnubuva Brahmachari and Gopal Krishna Gokhale.",
+  "toc_mr": [
+   {
+    "id": "गोखले-कुलाचा-विकास",
+    "title": "गोखले कुलाचा विकास"
+   },
+   {
+    "id": "गोखले-कुलाचे-मूळ-निवासस्थान",
+    "title": "गोखले कुलाचे मूळ निवासस्थान"
+   },
+   {
+    "id": "गंगाधर-रामचंद्र-पाठक",
+    "title": "गंगाधर रामचंद्र पाठक"
+   },
+   {
+    "id": "गोखले-कुलवृत्तांत-देणगी-देणा-यांची-यादी",
+    "title": "गोखले कुलवृत्तांत देणगी देणा-यांची यादी"
+   },
+   {
+    "id": "गोखले-कुलाची-त्रिमूर्ती",
+    "title": "गोखले कुलाची त्रिमूर्ती"
+   },
+   {
+    "id": "नरवीर-बापू-गोखले",
+    "title": "नरवीर बापू गोखले"
+   },
+   {
+    "id": "विष्णुबुवा-ब्रह्मचारी",
+    "title": "विष्णुबुवा ब्रह्मचारी"
+   },
+   {
+    "id": "गोपाळ-कृष्ण-गोखलें",
+    "title": "गोपाळ कृष्ण गोखलें"
+   }
+  ],
+  "words_mr": 3369
  },
  {
   "slug": "how-to-read",
@@ -568,8 +1161,20 @@
   "summary": "The book's own guide to the family-tree section: generation numbers, adoption marks, the living-star, and how names are written.",
   "source": "Gokhale Kulavruttant (1978), opening of the वंशावळी आणि व्यक्तिपरिचय section",
   "group": "guide",
+  "orig": "en",
+  "summary_mr": "वंशावळी विभागासाठी ग्रंथाचे स्वतःचे मार्गदर्शन: पिढी क्रमांक, दत्तकाच्या खुणा, हयात असल्याची ★ खूण आणि नावे कशी लिहिली आहेत.",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), वंशावळी आणि व्यक्तिपरिचय विभागाचा प्रारंभ",
   "toc": [],
-  "words": 195
+  "words": 195,
+  "langs": {
+   "en": "full",
+   "mr": "full"
+  },
+  "summary_en": "The book's own guide to the family-tree section: generation numbers, adoption marks, the living-star, and how names are written.",
+  "toc_en": [],
+  "words_en": 200,
+  "toc_mr": [],
+  "words_mr": 156
  },
  {
   "slug": "g1-history",
@@ -579,6 +1184,9 @@
   "summary": "The origins at वेळणेश्वर, how the Gokhales became Rastes, the Raste-Peshwa marriage, the कैफियती of 1833 and 1883, the वाई temples, the जमखंडी and मेहुणपुरा branches, and the memoirs of माधवराव रावसाहेब and गिरजाबाई रास्ते.",
   "source": "Gokhale Kulavruttant (1978), book pp. 1–29, before the vanshavali",
   "group": "families",
+  "orig": "en",
+  "summary_mr": "वेळणेश्वर येथील मूळ, गोखले रास्ते कसे झाले, रास्ते-पेशवे विवाहसंबंध, १८३३ आणि १८८३ च्या कैफियती, वाईची देवालये, जमखंडी आणि मेहुणपुऱ्याचे रास्ते, आणि माधवराव व गिरजाबाई रास्ते यांच्या आठवणी.",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), पृष्ठे १–२९, वंशावळीपूर्वी",
   "toc": [
    {
     "id": "वेळणेश्वर-the-original-village-p-1",
@@ -629,6 +1237,61 @@
     "title": "In my own words (माझ्या शब्दात मी): श्रीमंत सौ. गिरजाबाई रास्ते (pp. 26–29)"
    }
   ],
-  "words": 14061
+  "words": 14061,
+  "langs": {
+   "en": "auto"
+  },
+  "summary_en": "The origins at Velneshwar, how the Gokhales became Rastes, the Raste-Peshwa marriage, the Kaiphiyati of 1833 and 1883, the Wai temples, the Jamkhandi and Mehunpura branches, and the memoirs of Madhavrao Raosaheb and Girjabai Raste.",
+  "toc_en": [
+   {
+    "id": "velneshwar-the-original-village-p-1",
+    "title": "Velneshwar, the original village (p. 1)"
+   },
+   {
+    "id": "the-rastes-and-the-chhatrapati-s-peshwas-p-2",
+    "title": "The Rastes and the Chhatrapati's Peshwas (p. 2)"
+   },
+   {
+    "id": "the-kaifiyat-of-shri-balwantrao-madhavrao-raste-summary-pp-3",
+    "title": "The kaifiyat of Shri Balwantrao Madhavrao Raste (summary) (pp. 3–5)"
+   },
+   {
+    "id": "the-kaifiyat-of-the-late-shri-umabaisaheb-raste-1883-pp-5-12",
+    "title": "The kaifiyat of the late Shri Umabaisaheb Raste, 1883 (pp. 5–12)"
+   },
+   {
+    "id": "the-name-raste-and-the-branches-of-the-gokhale-name-pp-12-13",
+    "title": "The name Raste and the branches of the Gokhale name (pp. 12–13)"
+   },
+   {
+    "id": "anandrao-bhikaji-the-karnatak-wai-and-dharmapuri-pp-14-16",
+    "title": "Anandrao Bhikaji: the Karnatak, Wai and Dharmapuri (pp. 14–16)"
+   },
+   {
+    "id": "after-madhavrao-anand-the-senior-house-pp-16-18",
+    "title": "After Madhavrao Anand: the senior house (pp. 16–18)"
+   },
+   {
+    "id": "the-goshale-raste-of-wai-pp-18-19",
+    "title": "The Goshale-Raste of Wai (pp. 18–19)"
+   },
+   {
+    "id": "the-rastes-of-jamkhandi-pp-20-21",
+    "title": "The Rastes of Jamkhandi (pp. 20–21)"
+   },
+   {
+    "id": "the-rastes-of-mehunpura-pune-pp-21-22",
+    "title": "The Rastes of Mehunpura, Pune (pp. 21–22)"
+   },
+   {
+    "id": "reminiscences-of-the-late-madhavrao-anandrao-raste-atmakatha",
+    "title": "Reminiscences of the late Madhavrao Anandrao Raste (Atmakathan) (pp. 23–26)"
+   },
+   {
+    "id": "in-my-own-words-majhya-shabdat-mi-shrimant-sau-girjabai-rast",
+    "title": "In my own words (Majhya Shabdat Mi): Shrimant Sau.. Girjabai Raste (pp. 26–29)"
+   }
+  ],
+  "words_en": 14069
  }
 ]
