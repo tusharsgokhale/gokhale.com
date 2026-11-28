@@ -42,6 +42,8 @@ def slugify(t, used):
     used.add(s)
     return s
 
+ALT = {}  # source/articles/alt.json: alt text for uncaptioned images, loaded in main()
+
 def render(md, slug):
     out, toc, used = [], [], set()
     lines = md.split("\n")
@@ -73,7 +75,8 @@ def render(md, slug):
             flush_para(buf); buf = []
             src = f"data/articles/{m.group(2)}" if not m.group(2).startswith("http") else m.group(2)
             cap = f"<figcaption class=\"mr\">{inline(m.group(1))}</figcaption>" if m.group(1) else ""
-            out.append(f"<figure><img src=\"{html.escape(src)}\" alt=\"{html.escape(m.group(1))}\" loading=\"lazy\">{cap}</figure>")
+            alt = m.group(1) or ALT.get(m.group(2), "")
+            out.append(f"<figure><img src=\"{html.escape(src)}\" alt=\"{html.escape(alt)}\" loading=\"lazy\">{cap}</figure>")
             i += 1; continue
         if ln.startswith("|"):
             flush_para(buf); buf = []
@@ -113,6 +116,8 @@ def main():
         shutil.rmtree(DST)
     DST.mkdir(parents=True)
     idx = json.loads((SRC / "index.json").read_text())
+    if (SRC / "alt.json").exists():
+        ALT.update(json.loads((SRC / "alt.json").read_text()))
     for a in idx:
         md = (SRC / f"{a['slug']}.md").read_text()
         body, toc = render(md, a["slug"])

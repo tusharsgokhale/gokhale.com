@@ -12,7 +12,7 @@ Besides copying, the build:
   * turns every wife, every daughter's husband, and their fathers into separate linked people
     (kind = spouse / husband / inlaw), so the site can show anyone's ancestors bottom-up;
   * links each child to a mother when the book makes it clear which wife that was.
-Upload index.html, tree.html, map.html, articles.html, assets/ and data/ to the web server. Do NOT upload source/ or tools/.
+Upload index.html, tree.html, map.html, articles.html, gallery.html, families/, articles/, sitemap.xml, robots.txt, assets/ and data/ to the web server. Do NOT upload source/ or tools/.
 """
 import argparse, json, re, shutil, sys
 from pathlib import Path
@@ -203,9 +203,12 @@ def main():
     ap.add_argument("--mode", choices=["public", "full"], default="full")
     a = ap.parse_args()
     out = ROOT / "data"
+    keep = {n: (out / n).read_bytes() for n in ("india.geojson",) if (out / n).exists()}  # hand-made files, not built here
     if out.exists():
         shutil.rmtree(out)
     (out / "gharane").mkdir(parents=True)
+    for n, b in keep.items():
+        (out / n).write_bytes(b)
     index, search, gallery = [], [], []
     for src in sorted((ROOT / "source" / "gharane").iterdir(), key=lambda p: (len(p.name), p.name)):
         f = src / "data.json"
@@ -264,6 +267,8 @@ def main():
     build_articles.main()
     import build_map
     build_map.main()
+    import build_seo
+    build_seo.main()
     print(f"{a.mode} build: {len(index)} घराणी, {sum(g['people'] for g in index)} family members, {len(search)} searchable names -> {out}")
 
 

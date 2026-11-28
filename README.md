@@ -15,7 +15,9 @@ This is a static website: plain HTML, JavaScript and JSON files. It needs no dat
 | `map.html` | Map of where the families lived: a decade slider, and every place with its count of people | Yes |
 | `source/map/` | Gazetteer (`places.tsv`), each घराणे's home village (`families.tsv`) and the list of place names not yet placed (`unresolved.tsv`) | **No** |
 | `tools/restore_photos.py` | Makes the restored copy of every photo in `source/gharane/<n>/photos/enhanced/` (straighten, descreen, enlarge, face cleanup, colour). Originals are never changed | **No** |
-| `tools/build_site.py` | Turns `source/` into `data/` (and runs `build_map.py` for `data/map.json`) | **No** |
+| `families/`, `articles/` | **Generated** plain HTML for search engines: one page per घराणे (`families/48/`) and per article (`articles/gokhale-name/`) | Yes |
+| `sitemap.xml`, `robots.txt` | **Generated** list of every page for Google and Bing, and crawler rules | Yes |
+| `tools/build_site.py` | Turns `source/` into `data/` (and runs `build_map.py` for `data/map.json` and `build_seo.py` for the search-engine pages) | **No** |
 
 ## Build
 
@@ -33,6 +35,19 @@ The build also checks every घराणे for broken parent and child links, a
 Upload `index.html`, `tree.html`, `assets/` and `data/` to the site's web root, for example `public_html/`. To put the trees under a sub-path such as `gokhale.com/vanshavali/`, upload the same files into that folder; all links are relative.
 
 When you add or correct a घराणे, run the build again and re-upload `data/`.
+
+## Search engines (SEO)
+
+`tree.html#48` and `articles.html#slug` are drawn by JavaScript, and Google does not index anything after a `#`. So `tools/build_seo.py` (run at the end of every build) also writes:
+
+- `families/index.html` and `families/<n>/index.html`: each घराणे's history, कुलदेव and कुलदेवी, photos and every name, generation by generation, with each name linking into the interactive tree. They show names, spouses' names and years only, never addresses or exact dates. `NAMES` at the top of the script can leave out people starred ★ (`"past"`) or all names (`"none"`).
+- `articles/<slug>/index.html`: each article as a plain page.
+- `sitemap.xml` and `robots.txt` (which keeps `source/` and `tools/` out of search results).
+- In `index.html`, `tree.html`, `map.html`, `articles.html` and `gallery.html`: the block between `<!-- seo:` and `<!-- /seo -->` (canonical URL, share card, structured data). Edit the page's `<title>` and `<meta name="description">` by hand; the build copies them into the block. Don't edit inside the block.
+
+Images in articles that have no caption get their alt text from `source/articles/alt.json`. The share image is `assets/og-image.jpg` (1200×630).
+
+After the first deploy, add `https://www.gokhale.com/` in [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters) and submit `sitemap.xml`.
 
 ## Adding a घराणे
 
