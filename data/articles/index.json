@@ -58,7 +58,7 @@
     "title": "Sources"
    }
   ],
-  "words": 2119,
+  "words": 2154,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -110,7 +110,7 @@
     "title": "Sources"
    }
   ],
-  "words_en": 2077,
+  "words_en": 2117,
   "toc_mr": [
    {
     "id": "थोडक्यात",
@@ -157,7 +157,7 @@
     "title": "स्रोत"
    }
   ],
-  "words_mr": 1660
+  "words_mr": 1681
  },
  {
   "slug": "intro-front",
@@ -317,7 +317,7 @@
   "author_en": "The Kulavruttanta editorial committee, with the appeal of the Velneshwar trust and its trustees",
   "author_mr": "कार्यकारी मंडळ; श्री वेळणेश्वर ट्रस्टचे आवाहन, विश्वस्तांतर्फे",
   "toc": [],
-  "words": 754,
+  "words": 775,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -329,9 +329,9 @@
     "title": "Appeal: the Shri Velneshwar daily worship trust"
    }
   ],
-  "words_en": 920,
+  "words_en": 960,
   "toc_mr": [],
-  "words_mr": 754
+  "words_mr": 775
  },
  {
   "slug": "intro-kulvruttant-bharati",
