@@ -136,6 +136,44 @@ def legend_box(x, y, rows, w=250):
         out.append(sym(x + 16, cy) + f'<text x="{x + 32}" y="{cy + 5}" font-size="14">{esc(text)}</text>')
     return "".join(out)
 
+RAIL = "#7a6a55"
+# Towns on the book's India map (p. 133). An empty Marathi name is an unlabelled junction the route passes through.
+BOOK_TOWNS = {
+    "amritsar": ("अमृतसर", 74.87, 31.63), "pathankot": ("पठाणकोट", 75.65, 32.27), "bathinda": ("भटिंडा", 74.95, 30.21),
+    "ambala": ("अंबाला", 76.78, 30.38), "kurukshetra": ("कुरुक्षेत्र", 76.85, 29.97), "panipat": ("पानिपत", 76.97, 29.39),
+    "delhi": ("दिल्ली", 77.21, 28.64), "ghaziabad": ("गाझियाबाद", 77.44, 28.67), "moradabad": ("मोरादाबाद", 78.77, 28.84),
+    "lucknow": ("लखनौ", 80.95, 26.85), "agra": ("आग्रा", 78.01, 27.18), "gwalior": ("ग्वाल्हेर", 78.18, 26.22),
+    "jhansi": ("", 78.57, 25.45), "allahabad": ("अलाहाबाद", 81.85, 25.44), "mughalsarai": ("मोगलसराई", 83.12, 25.28),
+    "kota": ("कोटा", 75.83, 25.18), "nagda": ("नागदा", 75.42, 23.46), "ratlam": ("रतलाम", 75.04, 23.33),
+    "ujjain": ("उज्जैन", 75.78, 23.18), "indore": ("इंदूर", 75.86, 22.72), "bhopal": ("भोपाळ", 77.41, 23.26),
+    "itarsi": ("इटारसी", 77.76, 22.61), "jabalpur": ("जबलपूर", 79.94, 23.18), "khandwa": ("खांडवा", 76.35, 21.83),
+    "bhusawal": ("भुसावळ", 75.78, 21.05), "chalisgaon": ("चाळीसगाव", 75.01, 20.46), "akola": ("अकोला", 77.0, 20.7),
+    "amravati": ("अमरावती", 77.75, 20.93), "nagpur": ("नागपूर", 79.09, 21.15), "raipur": ("रायपूर", 81.63, 21.25),
+    "bilaspur": ("बिलासपूर", 82.15, 22.08), "tatanagar": ("टाटानगर", 86.2, 22.8), "kolkata": ("कलकत्ता", 88.36, 22.57),
+    "vadodara": ("", 73.18, 22.3), "surat": ("", 72.83, 21.17),
+    "kalyan": ("कल्याण", 73.13, 19.24), "mumbai": ("मुंबई", 72.83, 18.94), "pune": ("पुणे", 73.86, 18.52),
+    "daund": ("दौंड", 74.58, 18.46), "solapur": ("सोलापूर", 75.91, 17.66), "wadi": ("", 76.98, 17.06),
+    "secunderabad": ("सिकंदराबाद", 78.5, 17.44), "kazipet": ("काझीपेट", 79.5, 17.98), "vijayawada": ("विजयवाडा", 80.62, 16.51),
+    "miraj": ("मिरज", 74.64, 16.82), "sangli": ("सांगली", 74.58, 16.85), "kolhapur": ("कोल्हापूर", 74.24, 16.7),
+    "londa": ("", 74.51, 15.46), "goa": ("गोवा", 73.95, 15.27), "guntakal": ("", 77.37, 15.17), "renigunta": ("", 79.51, 13.64),
+    "madras": ("मद्रास", 80.27, 13.08), "bangalore": ("बंगलोर", 77.59, 12.97), "mysore": ("म्हैसूर", 76.64, 12.3),
+    "mangalore": ("मंगलोर", 74.86, 12.87), "hassan": ("", 76.1, 13.0), "trichy": ("", 78.69, 10.8), "rameshwaram": ("रामेश्वर", 79.31, 9.29),
+    "ratnagiri": ("", 73.31, 16.99), "velneshwar": ("", 73.204, 17.376),
+}
+BOOK_ROUTES = [
+    ["pathankot", "amritsar", "ambala", "kurukshetra", "panipat", "delhi"], ["bathinda", "delhi"],
+    ["delhi", "ghaziabad", "moradabad", "lucknow", "mughalsarai", "kolkata"],
+    ["delhi", "agra", "gwalior", "jhansi", "bhopal", "itarsi"], ["agra", "kota", "nagda", "ujjain", "bhopal"],
+    ["nagda", "ratlam", "vadodara", "surat", "mumbai"], ["ujjain", "indore"], ["agra", "allahabad", "mughalsarai"],
+    ["allahabad", "jabalpur", "itarsi", "khandwa", "bhusawal", "chalisgaon", "kalyan", "mumbai"],
+    ["bhusawal", "akola", "amravati", "nagpur", "raipur", "bilaspur", "tatanagar", "kolkata"],
+    ["nagpur", "kazipet", "vijayawada", "madras"], ["kazipet", "secunderabad", "wadi"],
+    ["kalyan", "pune", "daund", "solapur", "wadi", "guntakal", "renigunta", "madras"],
+    ["pune", "miraj", "kolhapur"], ["miraj", "sangli"], ["miraj", "londa", "goa"],
+    ["madras", "bangalore", "mysore"], ["bangalore", "hassan", "mangalore"], ["madras", "trichy", "rameshwaram"],
+]
+BOOK_LAST_LEG = [["mumbai", "velneshwar"], ["kolhapur", "ratnagiri", "velneshwar"]]
+
 
 def map_india(P, M):
     india = json.loads((ROOT / "data/india.geojson").read_text())
@@ -167,6 +205,7 @@ def map_india(P, M):
         x, y = pr.xy(pl[5], pl[4])
         r = 1.6 + 9 * math.sqrt(n / mx)
         dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{BLUE}" fill-opacity=".55" stroke="#fff" stroke-width=".6"/>')
+    dots_at = len(b)
     b += dots
     vx, vy = pr.xy(P["velneshwar"]["lon"], P["velneshwar"]["lat"])
     b.append(f'<path d="M{vx:.1f},{vy - 9:.1f}l2.6,6.2 6.6.5-5 4.3 1.6 6.5-5.8-3.5-5.8 3.5 1.6-6.5-5-4.3 6.6-.5z" fill="{RED}" stroke="#fff" stroke-width="1"/>')
@@ -174,22 +213,38 @@ def map_india(P, M):
     lab = [L.place(vx, vy, "वेळणेश्वर", 15, 9, True)]
     rx, ry = pr.xy(73.6, 16.4)
     lab.append(L.place(rx + 4, ry, "रत्नागिरी जिल्हा (१९७८)", 13, 6))
-    for pid in ("pune", "mumbai", "baroda", "gwalior", "delhi", "indore", "ujjain", "varanasi", "nagpur", "belgaum", "jabalpur", "jhansi", "kolkata", "hyderabad", "bangalore", "chennai"):
-        p = P[pid]
-        x, y = pr.xy(p["lon"], p["lat"])
-        b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.4" fill="{INK}"/>')
-        L.block(x, y, 2.5)
-        lab.append(L.place(x, y, {"varanasi": "काशी"}.get(pid, p["mr"]), 13, 3))
+    # The book's own map (p. 133) names the towns where Gokhales mainly lived and the railway routes from
+    # there towards Velneshwar. Redrawn here on the modern outline; the routes follow the book, the lines are schematic.
+    xy = {k: pr.xy(lon, lat) for k, (_, lon, lat) in BOOK_TOWNS.items()}
+    rail = []
+    for chain in BOOK_ROUTES:
+        d = "M" + "L".join(f"{xy[k][0]:.1f},{xy[k][1]:.1f}" for k in chain)
+        rail.append(f'<path d="{d}" fill="none" stroke="{RAIL}" stroke-width="2.6" stroke-linejoin="round"/>'
+                    f'<path d="{d}" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="4 4" stroke-linejoin="round"/>')
+    for chain in BOOK_LAST_LEG:
+        d = "M" + "L".join(f"{xy[k][0]:.1f},{xy[k][1]:.1f}" for k in chain)
+        rail.append(f'<path d="{d}" fill="none" stroke="{RED}" stroke-width="1.8" stroke-dasharray="5 3"/>')
+    b[dots_at:dots_at] = rail
+    for k, (mr, lon, lat) in BOOK_TOWNS.items():
+        if not mr:
+            continue
+        x, y = xy[k]
+        b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="#fff" stroke="{INK}" stroke-width="1.3"/>')
+        L.block(x, y, 2.6)
+    for k, (mr, lon, lat) in BOOK_TOWNS.items():
+        if mr:
+            lab.append(L.place(*xy[k], mr, 12, 3))
     b += lab
-    b.append(legend_box(14, H - 104, [
+    b.append(legend_box(W - 330, H - 160, [
         (lambda x, y: f'<path d="M{x},{y - 8}l2.4,5.6 6,.5-4.6 3.9 1.5 5.9-5.3-3.2-5.3 3.2 1.5-5.9-4.6-3.9 6-.5z" fill="{RED}"/>', "वेळणेश्वर, गोखले कुलाचे मूळ स्थान"),
         (lambda x, y: f'<rect x="{x - 7}" y="{y - 6}" width="14" height="12" fill="{GOLD}" stroke="#9a6a10"/>', "रत्नागिरी जिल्हा (१९७८ च्या सीमा)"),
         (lambda x, y: f'<circle cx="{x}" cy="{y}" r="6" fill="{BLUE}" fill-opacity=".55"/>', "१९७८ मध्ये हयात गोखले (वर्तुळ = संख्या)"),
-        (lambda x, y: f'<circle cx="{x}" cy="{y}" r="2.4" fill="{INK}"/>', "लेखात उल्लेखलेली शहरे"),
-    ], 300))
+        (lambda x, y: f'<path d="M{x - 9},{y}h18" stroke="{RAIL}" stroke-width="2.6"/><path d="M{x - 9},{y}h18" stroke="#fff" stroke-width="1.2" stroke-dasharray="4 4"/><circle cx="{x}" cy="{y}" r="2.6" fill="#fff" stroke="{INK}" stroke-width="1.3"/>', "मूळ ग्रंथातील ठिकाणे व रेल्वे मार्ग"),
+        (lambda x, y: f'<path d="M{x - 9},{y}h18" stroke="{RED}" stroke-width="1.8" stroke-dasharray="5 3"/>', "शेवटचा टप्पा: मुंबई / कोल्हापूरहून वेळणेश्वर"),
+    ], 318))
     b.append(f'<text class="note" x="{W - 10:.0f}" y="{H - 10:.0f}" text-anchor="end">भारताची सीमा: Survey of India प्रमाणे (DataMeet, CC BY 4.0)</text>')
-    return svg(W, H, "".join(b), "भारताचा नकाशा: रत्नागिरी जिल्हा, वेळणेश्वर आणि १९७८ मधील गोखले वस्ती",
-               "Map of India with the undivided Ratnagiri district highlighted, Velneshwar marked, and circles showing where family members lived in 1978.")
+    return svg(W, H, "".join(b), "भारताचा नकाशा: गोखल्यांची निवासाची प्रमुख ठिकाणे आणि तेथून वेळणेश्वरला जाण्याचा मार्ग",
+               "Map of India redrawn from the book: the towns where Gokhales mainly lived, the railway routes from them towards Velneshwar, the undivided Ratnagiri district, and circles showing where family members lived in 1978.")
 
 
 def ratnagiri_area(dist):
@@ -227,6 +282,27 @@ TALUKAS = [("मंडणगड", 73.25, 17.99), ("दापोली", 73.186, 
            ("कणकवली", 73.71, 16.27), ("वैभववाडी", 73.83, 16.5), ("मालवण", 73.468, 16.059), ("कुडाळ", 73.69, 16.01), ("सावंतवाडी", 73.821, 15.905),
            ("वेंगुर्ले", 73.632, 15.861), ("दोडामार्ग", 74.0, 15.75)]
 
+# The book's list of villages with Gokhale households in Ratnagiri district (p. 135), by taluka, in the book's order.
+# The second item is the place id in source/map/places.tsv, or None where the village is not placed yet.
+BOOK_VILLAGES = [
+    ("दापोली", "Dapoli", [("आडे पाडले", "aade"), ("आंजर्ले", "anjarle"), ("मुरुड", "murud-dapoli"), ("गिम्हवणे", "gimhavane"), ("कोळथरे", "kolthare")]),
+    ("खेड", "Khed", []),
+    ("गुहागर", "Guhagar", [("वेळंदूर", "velandul"), ("पालशेत", "palshet"), ("वेळणेश्वर", "velneshwar")]),
+    ("चिपळूण", "Chiplun", [("केतकी", "ketaki-bivali"), ("बिवली", "ketaki-bivali"), ("ताम्हनमळा", "tamhanmala"), ("परशुराम", "parshuram"), ("रावतळे", "ravtale")]),
+    ("संगमेश्वर", "Sangameshwar", []),
+    ("रत्नागिरी", "Ratnagiri", [("नेवरे", "nevare"), ("केळ्ये माजगाव", "kelye"), ("रत्नागिरी", "ratnagiri"), ("सोमेश्वर", "someshwar"), ("कोळवे", None),
+                                ("गोळप", "golap"), ("पावस", "pawas"), ("मावळंगे", "mavlange")]),
+    ("राजापूर", "Rajapur", [("आडिवरे", "adivare"), ("नाटे", "nate-rajapur"), ("वाकाळे", None), ("अणसुरे", "ansure"), ("धाऊलवल्ली", "dhaulvalli"),
+                            ("वाडामारवेल", "wada-marvel"), ("दळे", "dale"), ("होळी", "holi"), ("कुवेशी", "kuveshi"), ("देवाचे गोठणे", "devache-gothane"),
+                            ("केळवडे", None), ("राजापूर", "rajapur"), ("गोवळ", "goval"), ("शेढे", None), ("डोंगर", "dongar"), ("तारळ", "taral"),
+                            ("जुवाठी", "juvathi"), ("ओणी", "oni"), ("तळेखाजण", "talekhajan"), ("पूंदावण", None)]),
+    ("देवगड", "Devgad", [("विजयदुर्ग", "vijaydurg"), ("गिर्ये", "gire"), ("खोल", "khol"), ("देवगड", "devgad"), ("सौंदळे", None), ("मुटाट", "mutat"),
+                          ("बापर्डे", "baparde"), ("मणचे", "manche"), ("पोंभुर्ले", "pombhurle"), ("कोर्ले", "korle")]),
+    ("मालवण", "Malvan", [("आचरे", "achare"), ("कांदळ (कांदळगाव)", "kandal")]),
+    ("वेंगुर्ले (पेटा)", "Vengurle (peta)", [("दाभोली", "dabholi"), ("वेंगुर्ले", "vengurle")]),
+    ("सावंतवाडी", "Sawantwadi", [("बेतोरे", None), ("आजगाव", "ajgaon")]),
+]
+
 
 def map_ratnagiri(P, H_):
     dist = json.loads((ROOT / "source/map/konkan-districts.geojson").read_text())
@@ -257,11 +333,21 @@ def map_ratnagiri(P, H_):
         dash = ' stroke-dasharray="3 2" stroke="#222"' if p["conf"] == "l" else ' stroke="#fff"'
         b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{col}" fill-opacity=".8"{dash} stroke-width="1.2"/>')
         L.block(x, y, r)
+    extra = []
+    for _, _, vs in BOOK_VILLAGES:
+        for name, pid in vs:
+            if pid and pid not in H_ and pid not in [e[1] for e in extra] and inside(P[pid]["lon"], P[pid]["lat"]):
+                x, y = pr.xy(P[pid]["lon"], P[pid]["lat"])
+                b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.6" fill="#fff" stroke="{BLUE}" stroke-width="1.6"/>')
+                L.block(x, y, 3.6)
+                extra.append((name, pid, x, y))
     for p, fams in vil:
         x, y = pr.xy(p["lon"], p["lat"])
         r = 4 + 3.2 * math.sqrt(len(fams))
         t = p["mr"] + (f" ({len(fams)})" if len(fams) > 1 else "")
         lab.append(L.place(x, y, t, 14 if len(fams) > 2 else 12.5, r, len(fams) > 2))
+    for name, pid, x, y in extra:
+        lab.append(L.place(x, y, name, 11.5, 3.6))
     for name, lon, lat in TALUKAS:
         x, y = pr.xy(lon, lat)
         lab.append(L.place(x, y, name, 12, 3))
@@ -270,6 +356,7 @@ def map_ratnagiri(P, H_):
         (lambda x, y: f'<circle cx="{x}" cy="{y}" r="7" fill="{BLUE}" fill-opacity=".8"/>', "घराण्याचे मूळ गाव (कंसात घराणी)"),
         (lambda x, y: f'<circle cx="{x}" cy="{y}" r="7" fill="{RED}" fill-opacity=".8"/>', "वेळणेश्वर"),
         (lambda x, y: f'<circle cx="{x}" cy="{y}" r="6" fill="none" stroke="#222" stroke-dasharray="3 2"/>', "जागा अंदाजे, निश्चित करायची"),
+        (lambda x, y: f'<circle cx="{x}" cy="{y}" r="3.6" fill="#fff" stroke="{BLUE}" stroke-width="1.6"/>', "ग्रंथाच्या यादीतील इतर गोखले वस्ती"),
         (lambda x, y: f'<rect x="{x - 3}" y="{y - 3}" width="6" height="6" fill="#fff" stroke="{INK}"/>', "तालुक्याचे गाव (आजचे)"),
     ], 278))
     b.append(f'<text class="note" x="10" y="{H - 10:.0f}">जिल्हा सीमा: जनगणना २०११ (DataMeet, CC BY 4.0). १९७८ चा रत्नागिरी जिल्हा = आजचे रत्नागिरी व सिंधुदुर्ग जिल्हे.</text>')
@@ -339,6 +426,122 @@ def map_dhaulvalli(P, H_):
                "Map showing Dhaulvalli in Rajapur taluka and lines to the places where the families that came from Dhaulvalli settled.")
 
 
+# ---- p. 136: the village plan of Dhaulvalli, redrawn from the book's hand-drawn sketch ----
+# Coordinates are pixel positions on the book's page (scan-maps/copy-p173.png), so the plan keeps the sketch's layout.
+# It is a sketch, not a survey: nothing here is to scale.
+DV_ROADS = [  # (points, kind)  kind: main road / village lane
+    ([(415, 343), (470, 368), (512, 396), (545, 410), (620, 418), (720, 432), (820, 447), (945, 463)], "main"),
+    ([(545, 410), (530, 460), (512, 520), (494, 590), (478, 640), (455, 705), (425, 770), (380, 830), (300, 900), (210, 975), (128, 1055)], "main"),
+    ([(522, 505), (538, 580), (552, 650), (560, 712), (562, 760)], "lane"),
+    ([(489, 630), (515, 670), (540, 712), (556, 750), (562, 768)], "lane"),
+    ([(562, 768), (556, 830), (545, 880), (530, 930), (505, 1000), (478, 1060), (450, 1110), (400, 1152), (345, 1176), (285, 1196)], "lane"),
+]
+DV_STREAMS = [
+    [(580, 470), (584, 540), (590, 620), (588, 690), (600, 720), (637, 748), (700, 655), (790, 560)],
+    [(975, 825), (880, 852), (780, 888), (680, 918), (620, 940), (575, 965), (532, 1004), (510, 1060), (496, 1106)],
+    [(610, 740), (598, 790), (585, 830), (580, 870), (560, 910), (545, 960), (536, 1000)],
+]
+# the creek: north bank from the frame edge to where the stream comes in, the stream's banks down to the frame,
+# then the south bank (Jaitapur side) back to the frame edge
+DV_CREEK = [(118, 1250), (178, 1232), (232, 1190), (274, 1214), (300, 1208), (382, 1190), (436, 1160), (496, 1106),
+            (470, 1160), (454, 1202), (460, 1262), (490, 1310), (508, 1418), (337, 1418), (330, 1360), (322, 1298), (298, 1262),
+            (268, 1244), (220, 1274), (160, 1304), (118, 1370)]
+DV_ISLAND = [(388, 1380), (400, 1366), (420, 1372), (434, 1392), (424, 1408), (400, 1410), (386, 1398)]
+DV_PATH = [(262, 1262), (290, 1222), (312, 1192), (360, 1172), (412, 1150), (450, 1118), (478, 1080), (500, 1022), (520, 960),
+           (540, 900), (556, 850), (568, 790), (578, 730), (586, 680), (590, 634)]
+DV_WADIS = {  # number: (x, y) of the dot on the sketch
+    1: (523, 955), 2: (519, 925), 3: (540, 925), 4: (546, 898), 5: (568, 935), 6: (607, 870), 7: (630, 835), 8: (594, 905),
+    9: (612, 812), 10: (655, 770), 11: (560, 752), 12: (554, 690), 13: (600, 655), 14: (585, 695), 15: (588, 628), 16: (543, 621),
+    17: (565, 548), 18: (530, 800),
+}
+DV_NAMES = ["विश्वेश्वर", "काळे वठार", "लिंगायतवठार", "नवलादेवी", "दसुरेवाडी", "तेलीवाडी", "गुरववाडी", "दळवीवाडी", "पैलतडकर (गोखले)",
+            "भाठले आंबेलकरवाडी", "जाखादेवी", "भाबलेवाडी", "ब्राह्मणदेव", "घडम", "वरचे वठार (गोखले)", "पोकळेवाडी", "आंबेलकरवाडी",
+            "मधले वठार (गोखले)"]
+DV_STAGE = {5: 2, 9: 3, 15: 3, 18: 3}  # second and third stages of Gokhale settlement; the first is at पारवाडी
+DV_PLACES = [("भालवली", 640, 382, "start"), ("कुंभारवाडी", 560, 462, "end"), ("जोगवाडी", 612, 462, "start"), ("पारवाडी", 400, 1104, "end"),
+             ("जैतापूर", 225, 1300, "middle"), ("जुने जैतापूर", 412, 1352, "middle"), ("तर बंदर", 238, 1172, "end")]
+
+
+def map_dhaulvalli_plan():
+    k = .74
+    X = lambda x: (x - 112) * k + 8
+    Y = lambda y: (y - 318) * k + 8
+    pts = lambda ps: " ".join(f"{X(x):.1f},{Y(y):.1f}" for x, y in ps)
+    MW, H, W = X(705), Y(1420), 780
+    b = [f'<rect width="{W}" height="{H + 8:.0f}" fill="#fff"/>',
+         f'<clipPath id="dvclip"><rect x="8" y="8" width="{MW - 8:.0f}" height="{H - 8:.0f}"/></clipPath>',
+         f'<rect x="8" y="8" width="{MW - 8:.0f}" height="{H - 8:.0f}" fill="{LAND}"/><g clip-path="url(#dvclip)">',
+         f'<polygon points="{pts(DV_CREEK)}" fill="{SEA}" stroke="#7aa7c7" stroke-width="1.2"/>',
+         f'<polygon points="{pts(DV_ISLAND)}" fill="{LAND}" stroke="#7aa7c7" stroke-width="1.2"/>']
+    for st in DV_STREAMS:
+        b.append(f'<polyline points="{pts(st)}" fill="none" stroke="#5b95c2" stroke-width="1.6" stroke-linejoin="round"/>')
+    for ps, kind in DV_ROADS:
+        w = 7 if kind == "main" else 5
+        b.append(f'<polyline points="{pts(ps)}" fill="none" stroke="#8a7a62" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"/>'
+                 f'<polyline points="{pts(ps)}" fill="none" stroke="#fffdf6" stroke-width="{w - 2.6:.1f}" stroke-linejoin="round" stroke-linecap="round"/>')
+    b.append(f'<polyline points="{pts(DV_PATH)}" fill="none" stroke="{RED}" stroke-width="2.2" stroke-dasharray="6 4"/>')
+    b.append(f'<polyline points="{pts([(408, 1107), (430, 1140)])}" fill="none" stroke="{RED}" stroke-width="2.2" stroke-dasharray="4 3"/>')
+    b.append(f'</g><rect x="8" y="8" width="{MW - 8:.0f}" height="{H - 8:.0f}" fill="none" stroke="{LINE}"/>')
+    ax, ay = X(500), Y(1022)
+    b.append(f'<path d="M{ax - 5:.1f},{ay + 6:.1f}L{ax + 1:.1f},{ay - 7:.1f}L{ax + 6:.1f},{ay + 7:.1f}z" fill="{RED}"/>')
+    L = Labels(W, H)
+    lab = []
+    for txt, x, y, rot in (("मुसाकाजी–राजापूर रस्ता", 420, 790, -58), ("← आडिवऱ्याकडे", 448, 384, 27), ("राजापूरकडे →", 640, 405, 7),
+                           ("मुसाकाजीकडे ↙", 175, 1015, -40), ("खाडी", 175, 1265, 0)):
+        lab.append(f'<text x="{X(x):.1f}" y="{Y(y):.1f}" font-size="12" fill="{MUTE}" font-style="italic" text-anchor="middle" transform="rotate({rot} {X(x):.1f} {Y(y):.1f})">{esc(txt)}</text>')
+    for txt, x, y, rot in (("जांभार नाडी", 556, 1060, -70), ("मारवेल नाडी", 478, 1225, -70)):
+        lab.append(f'<text x="{X(x):.1f}" y="{Y(y):.1f}" font-size="11" fill="#3f7fb0" text-anchor="middle" transform="rotate({rot} {X(x):.1f} {Y(y):.1f})">{esc(txt)}</text>')
+    for txt, x, y in (("फाटा क्र. १", 520, 500), ("फाटा क्र. २", 486, 630)):
+        b.append(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="2.5" fill="{INK}"/>')
+        lab.append(f'<text x="{X(x) - 7:.1f}" y="{Y(y) + 4:.1f}" font-size="11" text-anchor="end">{esc(txt)}</text>')
+    for txt, x, y, anc in DV_PLACES:
+        b.append(f'<circle cx="{X(x + (6 if anc == "end" else -6 if anc == "start" else 0)):.1f}" cy="{Y(y) - 4:.1f}" r="2.2" fill="{INK}"/>' if txt not in ("जैतापूर", "जुने जैतापूर", "तर बंदर", "पारवाडी") else "")
+        lab.append(f'<text x="{X(x):.1f}" y="{Y(y):.1f}" font-size="12.5" text-anchor="{anc}">{esc(txt)}</text>')
+    # Gokhale settlements
+    fx, fy = X(408), Y(1107)
+    b.append(f'<circle cx="{fx:.1f}" cy="{fy:.1f}" r="7" fill="{RED}" stroke="#fff" stroke-width="1.5"/>')
+    for n, (x, y) in DV_WADIS.items():
+        x, y = X(x), Y(y)
+        st = DV_STAGE.get(n)
+        if st == 2:
+            b.append(f'<rect x="{x - 6:.1f}" y="{y - 6:.1f}" width="12" height="12" fill="{GOLD}" stroke="#7a5200" stroke-width="1.4"/>')
+        elif st == 3:
+            b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7" fill="#fff" stroke="{BLUE}" stroke-width="2"/><circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="{BLUE}"/>')
+        else:
+            b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" fill="#fff" stroke="{INK}" stroke-width="1.3"/>')
+        L.block(x, y, 7 if st else 3.4)
+    for n, (x, y) in DV_WADIS.items():
+        st = DV_STAGE.get(n)
+        lab.append(L.place(X(x), Y(y), str(n).translate(str.maketrans("0123456789", "०१२३४५६७८९")), 12 if st else 11, 7 if st else 3.4, bool(st)))
+    b += lab
+    # compass
+    b.append(f'<g transform="translate(34 40)"><path d="M0,-22L8,6L0,0L-8,6z" fill="{INK}"/><text x="0" y="22" font-size="13" text-anchor="middle" font-weight="700">उ</text></g>')
+    # side panel: title, legend, list
+    px = MW + 22
+    side = [f'<text x="{px}" y="34" font-size="19" font-weight="700">धाऊळवल्ली गावाचा नकाशा</text>',
+            f'<text x="{px}" y="54" class="note">मूळ ग्रंथातील (पृ. १३६) रेखाटनावरून नव्याने काढलेला; प्रमाणात नाही.</text>']
+    rows = [(lambda x, y: f'<circle cx="{x}" cy="{y}" r="7" fill="{RED}"/>', "गोखल्यांची पहिली वस्ती (पारवाडी)"),
+            (lambda x, y: f'<rect x="{x - 6}" y="{y - 6}" width="12" height="12" fill="{GOLD}" stroke="#7a5200"/>', "दुसऱ्या टप्प्यातील वस्ती"),
+            (lambda x, y: f'<circle cx="{x}" cy="{y}" r="7" fill="#fff" stroke="{BLUE}" stroke-width="2"/><circle cx="{x}" cy="{y}" r="3" fill="{BLUE}"/>', "तिसऱ्या टप्प्यातील वस्ती"),
+            (lambda x, y: f'<path d="M{x - 10},{y}h20" stroke="{RED}" stroke-width="2.2" stroke-dasharray="6 4"/>', "वस्तीचा मार्ग (जैतापूर बंदरातून)"),
+            (lambda x, y: f'<path d="M{x - 10},{y}h20" stroke="#8a7a62" stroke-width="6"/><path d="M{x - 10},{y}h20" stroke="#fffdf6" stroke-width="3.4"/>', "रस्ता"),
+            (lambda x, y: f'<path d="M{x - 10},{y}h20" stroke="#5b95c2" stroke-width="1.6"/>', "नदी / नाला")]
+    for i, (sym, t) in enumerate(rows):
+        cy = 86 + 24 * i
+        side.append(sym(px + 10, cy) + f'<text x="{px + 28}" y="{cy + 5}" font-size="13.5">{esc(t)}</text>')
+    y0 = 86 + 24 * len(rows) + 22
+    side.append(f'<text x="{px}" y="{y0}" font-size="14" font-weight="700">वाड्या</text>')
+    for i, name in enumerate(DV_NAMES, 1):
+        cy = y0 + 8 + 21 * i
+        st = DV_STAGE.get(i)
+        side.append(f'<text x="{px + 22}" y="{cy}" font-size="13" text-anchor="end" font-weight="{700 if st else 400}">{str(i).translate(str.maketrans("0123456789", "०१२३४५६७८९"))}</text>'
+                    f'<text x="{px + 32}" y="{cy}" font-size="13"{" font-weight=\"700\"" if st else ""}>{esc(name)}</text>')
+    b += side
+    return svg(W, H + 8, "".join(b), "धाऊळवल्ली गावाचा नकाशा (मूळ ग्रंथ, पृ. १३६)",
+               "Sketch plan of Dhaulvalli village redrawn from the book: roads from Jaitapur creek, the eighteen numbered wadis, the first Gokhale settlement at Parwadi, "
+               "the second at Dasurewadi, and the third at Pailtadkar, Varche Vathar and Madhle Vathar, with the route of settlement from Jaitapur harbour.")
+
+
 def main():
     P = places()
     M = json.loads((ROOT / "data/map.json").read_text())
@@ -349,24 +552,40 @@ def main():
     which = ratnagiri_area(json.loads((ROOT / "source/map/konkan-districts.geojson").read_text()))
     (OUT / "map-ratnagiri.svg").write_text(s, encoding="utf-8")
     (OUT / "map-dhaulvalli.svg").write_text(map_dhaulvalli(P, H_), encoding="utf-8")
+    (OUT / "map-dhaulvalli-plan.svg").write_text(map_dhaulvalli_plan(), encoding="utf-8")
     fam_names = {}
     for f in (ROOT / "source/gharane").iterdir():
         if (f / "data.json").exists():
             m = json.loads((f / "data.json").read_text())["meta"]
             fam_names[m["number"]] = m.get("title_mr") or m.get("village_mr", "")
-    rows = ["| गाव | आजचा जिल्हा | घराणी |", "|---|---|---|"]
-    for p, fams in sorted(vil, key=lambda v: v[0]["mr"]):
-        dist = {"Sindhudurg": "सिंधुदुर्ग", "Ratnagiri": "रत्नागिरी"}[which(p["lon"], p["lat"])]
-        links = ", ".join(f"[{n}](tree.html#{n})" for n in sorted(fams, key=int))
-        rows.append(f"| {p['mr']}{' *' if p['conf'] == 'l' else ''} | {dist} | {links} |")
-    (ROOT / "source/articles/ratnagiri-villages.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
-    rows = ["| Village | District today | घराणी (family no.) |", "|---|---|---|"]
-    for p, fams in sorted(vil, key=lambda v: v[0]["en"]):
-        dist = which(p["lon"], p["lat"])
-        links = ", ".join(f"[{n}](tree.html#{n})" for n in sorted(fams, key=int))
-        rows.append(f"| {p['en']} ({p['mr']}){' *' if p['conf'] == 'l' else ''} | {dist} | {links} |")
-    (ROOT / "source/articles/ratnagiri-villages.en.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
-    print(f"article maps: 3 SVGs, {len(vil)} home villages in the old Ratnagiri district")
+    home_of = {p["id"]: fams for p, fams in vil}
+    link = lambda fams: ", ".join(f"[{n}](tree.html#{n})" for n in sorted(fams, key=int))
+    listed = {pid for _, _, vs in BOOK_VILLAGES for _, pid in vs if pid}
+    mr = ["| तालुका | ग्रंथातील गावे (पृ. १३५) | मूळ गाव असलेली घराणी |", "|---|---|---|"]
+    en = ["| Taluka | Villages in the book's list (p. 135) | Families whose home village it is |", "|---|---|---|"]
+    for tmr, ten, vs in BOOK_VILLAGES:
+        if not vs:
+            mr.append(f"| {tmr} | (यादीत गाव नाही) | |")
+            en.append(f"| {ten} | (none listed) | |")
+            continue
+        names_mr = ", ".join(f"{str(i).translate(str.maketrans('0123456789', '०१२३४५६७८९'))}. {n}" for i, (n, _) in enumerate(vs, 1))
+        names_en = ", ".join(f"{i}. {n}" + (f" ({P[pid]['en']})" if pid else "") for i, (n, pid) in enumerate(vs, 1))
+        seen, fl = set(), []
+        for n, pid in vs:
+            if pid in home_of and pid not in seen:
+                seen.add(pid)
+                fl.append(f"{n}: {link(home_of[pid])}")
+        mr.append(f"| {tmr} | {names_mr} | {'; '.join(fl)} |")
+        en.append(f"| {ten} | {names_en} | {'; '.join(fl)} |")
+    others = [(p, fams) for p, fams in vil if p["id"] not in listed]
+    if others:
+        mr.append("| यादीबाहेरील मूळ गावे | " + ", ".join(p["mr"] + (" *" if p["conf"] == "l" else "") for p, _ in sorted(others, key=lambda v: v[0]["mr"])) + " | "
+                  + "; ".join(f"{p['mr']}: {link(f)}" for p, f in sorted(others, key=lambda v: v[0]["mr"])) + " |")
+        en.append("| Home villages not in the list | " + ", ".join(f"{p['en']} ({p['mr']})" + (" *" if p["conf"] == "l" else "") for p, _ in sorted(others, key=lambda v: v[0]["en"])) + " | "
+                  + "; ".join(f"{p['mr']}: {link(f)}" for p, f in sorted(others, key=lambda v: v[0]["en"])) + " |")
+    (ROOT / "source/articles/ratnagiri-villages.md").write_text("\n".join(mr) + "\n", encoding="utf-8")
+    (ROOT / "source/articles/ratnagiri-villages.en.md").write_text("\n".join(en) + "\n", encoding="utf-8")
+    print(f"article maps: 4 SVGs, {len(vil)} home villages in the old Ratnagiri district")
 
 
 if __name__ == "__main__":
