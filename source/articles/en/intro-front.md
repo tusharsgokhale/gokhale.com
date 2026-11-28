@@ -58,7 +58,7 @@ Sau. Nirmala Gokhale, Goregaon, taluka Mangaon, district Kulaba
 
 ## A letter of good wishes
 
-14 April 1978
+April 1978
 
 To Shri Sakharam Shankar Gokhale, secretary, _Gokhale Kulavruttanta_,
 
@@ -114,7 +114,7 @@ Shri Vishnu Vinayak Paranjpe was a great authority on writing family histories; 
 
 The Gokhale family is large. Many great people were born in it in the past and still are. Paranjpe Shastri suggested that in these circumstances a Gokhale family history was needed, and he agreed to guide the work. So, at Shastribuva's initiative, the work of publishing a Gokhale family history got under way, and some Gokhales began it.
 
-A notice was then put in the newspapers inviting people to meet and consider a Gokhale family history. At first only four or five people responded. Not discouraged, we held a meeting of all Gokhale and Raste kinsmen and kinswomen at the Rani Laxmi Mandal on the auspicious day of Gudhi Padva, 10 April 1967. This meeting drew a good response, and the work began on that auspicious day. An executive committee was formed and the work got moving. Appeals signed by eminent people were printed, and forms (_takte_) for filling in information. These appeals and forms were sent to the members of the kul.
+A notice was then put in the newspapers inviting people to meet and consider a Gokhale family history. At first only four or five people responded. Not discouraged, we held a meeting of all Gokhale and Raste kinsmen and kinswomen at the Rani Laxmi Mandal on the auspicious day of Gudhi Padva, April 1967. This meeting drew a good response, and the work began on that auspicious day. An executive committee was formed and the work got moving. Appeals signed by eminent people were printed, and forms (_takte_) for filling in information. These appeals and forms were sent to the members of the kul.
 
 So the actual work on this book began. The Gokhale family is very large, and its members live far apart in many places, so the work met many difficulties. The forms were not filled in at once. Repeated reminders did not help. These efforts went on for two or three years. Then we began visiting local members in their homes. Shri Tryambak Mahadev and Shri Sakharam Shankar took special pains over this, and Shri Tryambak Mahadev Gokhale himself, with special care, got many forms filled in. So the problem of getting the information of local members was solved.
 
@@ -174,11 +174,11 @@ The Executive Committee, Gokhale Kulavruttanta
 
 Shri Ramchandra Ganesh Gokhale, Pune
 
-The late Shrimant Sardar Madhavrao Anandrao Raste, Pune (died 24 April 1974)
+The late Shrimant Sardar Madhavrao Anandrao Raste, Pune (died April 1974)
 
 ## Vice-presidents
 
-The late Bhalchandra Krishna Gokhale, Pune (died 10 October 1973)
+The late Bhalchandra Krishna Gokhale, Pune (died October 1973)
 
 Samajbhushan Purushottam Pandurang Gokhale, Karad
 
@@ -242,7 +242,7 @@ The Gokhales' Shri Ram temple, Aundh
 
 Kala (Time), Parashuram, Kama
 
-## Accounts from the start (10 April 1967) to 8 April 1978
+## Accounts from the start (April 1967) to April 1978
 
 | Item | Received (Rs.) | Spent (Rs.) |
 | :---- | :---- | :---- |
@@ -258,7 +258,7 @@ Kala (Time), Parashuram, Kama
 | Stationery | | 183.53 |
 | Bank commission | | 76.25 |
 | Total spent | | 56,477.30 |
-| Balance in bank, 8 April 1978 (Gudhi Padva) | | 10,407.17 |
+| Balance in bank, April 1978 (Gudhi Padva) | | 10,407.17 |
 | Total | 66,884.47 | 66,884.47 |
 
 \* Though this amount is now in the bank, much work on the book remains: the rest of the printing, a picture for the cover, its blocks, paper and printing, the binding, and the cost of the release function. About sixteen thousand rupees more are needed for these, so the book's accounts may show a deficit of about five or six thousand rupees. We firmly trust that the members of the Gokhale kul will make it up.
@@ -267,7 +267,7 @@ Kala (Time), Parashuram, Kama
 
 One look at the whole of this book gives an idea of the money its publication needed. Many members of the Gokhale kul have helped this enormous work in their own way. Many daughters of the Gokhale kul, and people closely related to it, have also helped with money. With the help of them all this Govardhan has been lifted. Of course the finger of the Lord's blessing was surely there with them all in this work, and it is by the grace of Harihar that this book has been completed.
 
-It had been decided to name in the book everyone who gave fifty-one rupees or more. With a slight change, those who gave fifty rupees or more are named below. Everyone will see for themselves how vast this undertaking was and how many hands it needed. We thank with gratitude all who gave financial help, whether named here or not. Since nearly all those named are members of the Gokhale kul, the surname Gokhale is not repeated. This list names those who gave up to 13 March 1978.
+It had been decided to name in the book everyone who gave fifty-one rupees or more. With a slight change, those who gave fifty rupees or more are named below. Everyone will see for themselves how vast this undertaking was and how many hands it needed. We thank with gratitude all who gave financial help, whether named here or not. Since nearly all those named are members of the Gokhale kul, the surname Gokhale is not repeated. This list names those who gave up to March 1978.
 
 
 _Names in the donor list below are in English letters, transliterated automatically from the printed list; some OCR errors in the original scan remain._

@@ -158,7 +158,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "9-10-1917",
+   "born": "October 1917",
    "education": "M.A., LL.B.",
    "occupation": "Professor of politics and economics, S.P. College, from 1944; also postgraduate teacher, Poona University",
    "address": "प्लॉट नं. 40, लक्ष्मीपार्क, नवी पेठ, पुणे 30",
@@ -199,7 +199,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "29-5-1946",
+   "born": "May 1946",
    "education": "B.Sc.",
    "occupation": "Production supervisor, Chloride India Ltd., पुणे",
    "address": "40 लक्ष्मीपार्क, नवीपेठ, पुणे 30",
@@ -240,8 +240,8 @@
    "gen": 7,
    "vanshaval": "1",
    "gender": "M",
-   "born": "9-2-1948",
-   "died": "26-7-1964",
+   "born": "February 1948",
+   "died": "July 1964",
    "page": "948",
    "notes": [
     "Schooled at सरस्वती मंदिर and नूतन मराठी विद्यालय. A brilliant student and an excellent sportsman, he died suddenly of heart failure while in the S.S.C. class."
@@ -347,7 +347,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "21-9-1972",
+   "born": "September 1972",
    "page": "948",
    "source": "text"
   },
@@ -406,7 +406,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "1-12-1962",
+   "born": "December 1962",
    "page": "948",
    "source": "text"
   }

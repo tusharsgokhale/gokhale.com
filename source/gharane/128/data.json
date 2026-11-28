@@ -130,7 +130,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "15-12-1929",
+   "born": "December 1929",
    "education": "Matric",
    "occupation": "Senior clerk, Revenue, अमरावती",
    "address": "समर्थ चौक, बुधवार, अमरावती",
@@ -194,7 +194,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "1-9-1970",
+   "born": "September 1970",
    "address": "पुणे",
    "page": "915"
   },
@@ -251,7 +251,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "10-4-1959",
+   "born": "April 1959",
    "education": "Student",
    "page": "915",
    "source": "text"
@@ -264,7 +264,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "5-3-1961",
+   "born": "March 1961",
    "education": "Student",
    "page": "915",
    "source": "text"
@@ -277,7 +277,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "22-2-1966",
+   "born": "February 1966",
    "page": "915",
    "source": "text"
   }

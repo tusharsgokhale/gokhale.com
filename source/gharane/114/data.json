@@ -158,7 +158,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "6-2-1946",
+   "born": "February 1946",
    "education": "Up to S.S.C.",
    "occupation": "Service",
    "page": "900"
@@ -171,7 +171,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "12-6-1948",
+   "born": "June 1948",
    "education": "9th standard",
    "occupation": "Service",
    "page": "900"
@@ -184,7 +184,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "16-8-1951",
+   "born": "August 1951",
    "education": "Up to S.S.C.",
    "occupation": "Service",
    "page": "900"
@@ -222,7 +222,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "12-1-1958",
+   "born": "January 1958",
    "education": "Student",
    "page": "900",
    "source": "text"

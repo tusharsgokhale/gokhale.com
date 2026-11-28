@@ -2,8 +2,10 @@
 """Render source/articles/*.md (listed in source/articles/index.json) to data/articles/.
 A small Markdown subset: [text](url) links, #/##/### headings, paragraphs, - and 1. lists, | tables |, > quotes,
 ---, ![alt](src), **bold**, *italic*, _italic_. Output: data/articles/index.json and <slug>.html fragments, plus en/ and mr/ versions (see LANGS)."""
-import html, json, re, shutil
+import html, json, re, shutil, sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dates import month_year  # month and year only, never the day
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC, DST = ROOT / "source" / "articles", ROOT / "data" / "articles"
@@ -152,7 +154,7 @@ def main():
     if (SRC / "alt.json").exists():
         ALT.update(json.loads((SRC / "alt.json").read_text()))
     for a in idx:
-        md = (SRC / f"{a['slug']}.md").read_text()
+        md = month_year((SRC / f"{a['slug']}.md").read_text())
         body, toc = render(md, a["slug"])
         (DST / f"{a['slug']}.html").write_text(body)
         a["toc"] = toc
@@ -164,7 +166,7 @@ def main():
         for l in LANGS:
             f = SRC / l / f"{a['slug']}.md"
             if f.exists():
-                lmd, how = f.read_text(), "full"
+                lmd, how = month_year(f.read_text()), "full"
             elif l == "en" and a.get("orig") == "en":
                 lmd, how = auto_en(md, a.get("title_en")), "auto"
             elif a.get("orig") == l:

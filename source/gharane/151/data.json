@@ -176,7 +176,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "2-5-1920",
+   "born": "May 1920",
    "education": "F.Y.",
    "occupation": "Service, Hindustan Construction Company",
    "page": "998",
@@ -189,7 +189,7 @@
      "alias_mr": "शालिनी",
      "parent_or_maiden": "father नरहर दत्तात्रेय गोगटे, मलकापूर",
      "living": true,
-     "note": "Born 19-1-1927."
+     "note": "Born January 1927."
     }
    ]
   },
@@ -201,7 +201,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "1-10-1946",
+   "born": "October 1946",
    "education": "B.E. (Civil), B.A. (Hons.)",
    "occupation": "Government service; assistant engineer, class II",
    "address": "पाण्याचे टाकीजवळ, यवतमाळ",
@@ -228,7 +228,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "20-5-1973",
+   "born": "May 1973",
    "page": "998"
   },
   {
@@ -435,7 +435,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "10-10-1920",
+   "born": "October 1920",
    "education": "Matric",
    "occupation": "Business",
    "address": "518/1451 गंजपेठ, शंकरशेट रोड, एकबोटे कॉलनी, पंडित बंगला, पुणे 9",
@@ -462,7 +462,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "30-11-1954",
+   "born": "November 1954",
    "education": "D.M.E.",
    "page": "999"
   },
@@ -474,7 +474,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "8-7-1964",
+   "born": "July 1964",
    "education": "Student",
    "page": "999"
   },
@@ -499,8 +499,8 @@
    "gen": 5,
    "vanshaval": "1",
    "gender": "M",
-   "born": "25-7-1881",
-   "died": "12-11-1951",
+   "born": "July 1881",
+   "died": "November 1951",
    "education": "B.A. (Deccan College)",
    "occupation": "Service, Bombay Corporation; secretary of the K.E.M. Hospital and Seth Gordhandas Sunderdas Medical College, whose whole construction he supervised; later office superintendent, Health Department",
    "page": "999-1000",
@@ -544,7 +544,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "28-11-1927",
+   "born": "November 1927",
    "education": "Matric",
    "occupation": "Accountant, Hans Prakashan, 474/1 टिळक रोड, पुणे 30",
    "address": "C/o श्रीमती रमाबाई नरहर लिमये, 890 (नवा) सदाशिव, वाडदेकर वाडा, पुणे 30",
@@ -664,7 +664,7 @@
    "gender": "F",
    "alias_mr": "सुनीती",
    "living": true,
-   "born": "29-3-1957",
+   "born": "March 1957",
    "education": "S.Y.B.Com.",
    "husband": "जयंत नारायण जोगळेकर",
    "page": "999",
@@ -678,7 +678,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "14-4-1959",
+   "born": "April 1959",
    "education": "S.S.C.",
    "page": "999",
    "source": "text"

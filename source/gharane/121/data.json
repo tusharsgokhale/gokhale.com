@@ -86,8 +86,8 @@
    "gen": 3,
    "vanshaval": "1",
    "gender": "M",
-   "born": "24-11-1891",
-   "died": "31-10-1960",
+   "born": "November 1891",
+   "died": "October 1960",
    "education": "9th standard",
    "occupation": "Commission agent; partner in Bapuji Narayan & Co.",
    "address": "मुंबई",
@@ -114,7 +114,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "13-4-1921",
+   "born": "April 1921",
    "education": "English 3rd standard",
    "occupation": "Cloth commission agent",
    "address": "उरणकरवाडी चाळ नं. 2, खोली नं. 21, दुसरा मजला, मुगभाट, मुंबई 4",
@@ -129,7 +129,7 @@
      "parent_or_maiden": "father विश्वनाथ हरी पेठे, रत्नागिरी",
      "living": true,
      "education": "Final",
-     "note": "Born 21-2-1933."
+     "note": "Born February 1933."
     }
    ]
   },
@@ -141,7 +141,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "20-5-1955",
+   "born": "May 1955",
    "education": "Student",
    "page": "910"
   },
@@ -153,7 +153,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "6-10-1960",
+   "born": "October 1960",
    "education": "Student",
    "page": "910"
   },
@@ -165,7 +165,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "12-8-1965",
+   "born": "August 1965",
    "education": "Student",
    "page": "910"
   },
@@ -177,7 +177,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "29-11-1928",
+   "born": "November 1928",
    "education": "Up to matric",
    "occupation": "Cloth commission agent at Mulji Jetha Market, मुंबई; partner in M/s Bapuji Narayan & Co., 25-27 अनंत वाडी, मुंबई 2",
    "address": "188 एफ, भीमराववाडी, ठाकूरद्वार, मुंबई 2",
@@ -201,7 +201,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "26-12-1958",
+   "born": "December 1958",
    "education": "Student",
    "page": "910"
   },
@@ -213,7 +213,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "8-2-1961",
+   "born": "February 1961",
    "education": "Student",
    "page": "910"
   },
@@ -225,7 +225,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "11-2-1933",
+   "born": "February 1933",
    "education": "S.S.C.",
    "occupation": "Cloth commission agent; partner in Bapuji Narayan & Co.",
    "address": "खोली क्र. 2, तळमजला, नारळकर बिल्डिंग, खाडीलकर रोड, गिरगाव, मुंबई 4",
@@ -249,7 +249,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "16-10-1965",
+   "born": "October 1965",
    "education": "Student",
    "page": "910"
   },
@@ -261,7 +261,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "3-5-1967",
+   "born": "May 1967",
    "education": "Student",
    "page": "910"
   },
@@ -274,7 +274,7 @@
    "gender": "F",
    "alias_mr": "पुष्पलता",
    "living": true,
-   "born": "4-5-1926",
+   "born": "May 1926",
    "education": "4th standard",
    "husband": "श्रीराम दत्तात्रेय म्हसकर",
    "page": "910",
@@ -289,7 +289,7 @@
    "gender": "F",
    "alias_mr": "सुनंदा",
    "living": true,
-   "born": "18-12-1930",
+   "born": "December 1930",
    "education": "4th standard",
    "husband": "गजानन त्र्यंबक मराठे, मुंबई",
    "page": "910",
@@ -303,7 +303,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "30-3-1953",
+   "born": "March 1953",
    "page": "910",
    "source": "text"
   },
@@ -315,7 +315,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "26-5-1958",
+   "born": "May 1958",
    "education": "Student",
    "page": "910",
    "source": "text"
@@ -329,7 +329,7 @@
    "gender": "F",
    "alias_mr": "मीनाक्षी",
    "living": true,
-   "born": "11-9-1954",
+   "born": "September 1954",
    "education": "Matric",
    "husband": "नंदकुमार नारायण जोगळेकर, हेदवी",
    "page": "910",
@@ -343,7 +343,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "1-12-1956",
+   "born": "December 1956",
    "education": "Matric",
    "page": "910",
    "source": "text"

@@ -97,7 +97,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "26-11-1900",
+   "born": "November 1900",
    "education": "Primary certificate",
    "occupation": "Retired primary teacher",
    "address": "महाड; काकरतळे",
@@ -124,7 +124,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "29-8-1926",
+   "born": "August 1926",
    "education": "Matric",
    "occupation": "Service, Reserve Bank, Issue (cash) Department",
    "address": "एच् 446, रिझर्व्ह बँक स्टाफ कॉलनी, मुंबई 4",
@@ -136,7 +136,7 @@
      "parent_or_maiden": "father नागेश महादेव लिमये",
      "living": true,
      "education": "Matric",
-     "note": "Born 5-3-1935."
+     "note": "Born March 1935."
     }
    ]
   },
@@ -148,7 +148,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "4-10-1928",
+   "born": "October 1928",
    "education": "Matric",
    "occupation": "Service, Posts and Telegraphs",
    "address": "10/339 योगानंद सोसायटी, वजिरा नाका, बोरिवली (पश्चिम)",
@@ -160,7 +160,7 @@
      "parent_or_maiden": "father पुरुषोत्तम वासुदेव बर्वे, गावखडी",
      "living": true,
      "education": "S.S.C.",
-     "note": "Born 5-1-1940."
+     "note": "Born January 1940."
     }
    ]
   },
@@ -320,7 +320,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "9-4-1970",
+   "born": "April 1970",
    "education": "Student",
    "page": "919",
    "source": "text"
@@ -359,7 +359,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "31-3-1970",
+   "born": "March 1970",
    "education": "Student",
    "page": "919",
    "source": "text"

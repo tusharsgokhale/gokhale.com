@@ -110,7 +110,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "10-6-1938",
+   "born": "June 1938",
    "education": "Non-matric",
    "occupation": "Primary school teacher",
    "address": "नाधवडे, district कोल्हापूर",
@@ -143,7 +143,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "6-6-1968",
+   "born": "June 1968",
    "page": "1101"
   },
   {
@@ -154,7 +154,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "15-1-1971",
+   "born": "January 1971",
    "page": "1101"
   },
   {
@@ -349,7 +349,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "31-8-1964",
+   "born": "August 1964",
    "education": "Student",
    "page": "1101",
    "source": "text"

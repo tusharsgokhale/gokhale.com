@@ -136,7 +136,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "28-8-1941",
+   "born": "August 1941",
    "education": "S.S.C.",
    "occupation": "Service, Pune Municipal Corporation (देवी विभाग)",
    "address": "141 शुक्रवार, शिंदे आळी, घारपुरे वाडा, पुणे 2",
@@ -193,7 +193,7 @@
     {
      "name_mr": "इंदिरा",
      "note": "Mother of श्रीधर.",
-     "died": "16-11-1965"
+     "died": "November 1965"
     },
     {
      "name_mr": "वंदना",
@@ -213,7 +213,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "26-3-1963",
+   "born": "March 1963",
    "education": "Student",
    "address": "सोलापूर",
    "page": "909"
@@ -252,7 +252,7 @@
    "gen": 4,
    "vanshaval": "1",
    "gender": "M",
-   "died": "4-5-1964",
+   "died": "May 1964",
    "age": "35",
    "education": "Up to B.A.",
    "occupation": "Clerk, Narsinggirji Mill, सोलापूर",
@@ -280,7 +280,7 @@
    "vanshaval": "1",
    "gender": "M",
    "living": true,
-   "born": "27-8-1964",
+   "born": "August 1964",
    "education": "Student",
    "address": "पुणे",
    "page": "909"
@@ -365,7 +365,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "11-10-1960",
+   "born": "October 1960",
    "education": "Student",
    "page": "909",
    "source": "text"
@@ -378,7 +378,7 @@
    "vanshaval": "1",
    "gender": "F",
    "living": true,
-   "born": "10-2-1962",
+   "born": "February 1962",
    "education": "Student",
    "page": "909",
    "source": "text"
