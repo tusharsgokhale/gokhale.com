@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gokhale Kulvruttant · छायाचित्रे · Photos</title>
+<meta name="description" content="Every photograph from the 1978 Gokhale Kulvruttant, restored, with a link to each person in the family trees.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6faff,#0c1622);--paper:light-dark(#fff,#132131);--ink:light-dark(#14213d,#e6eef8);--mute:light-dark(#5a6b80,#9fb2c8);
+--green:light-dark(#1769aa,#6cb8ff);--line:light-dark(#c9d8ea,#33506e);--gold:light-dark(#d08a00,#f5c451);--band:light-dark(#1769aa,#0f3d66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+.mr{font-family:"Tiro Devanagari Marathi",Mukta,serif}
+.topnav{background:var(--band);color:#fff;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;align-items:baseline;padding:14px max(5vw,16px)}
+.topnav a{color:#d6e8fa;text-decoration:none;font-weight:600;margin-left:18px}.topnav .brand{margin:0;color:#fff;font:400 24px "Tiro Devanagari Marathi",serif}
+.topnav a[aria-current]{color:#fff;text-decoration:underline;text-underline-offset:5px}
+@media (max-width:820px){.topnav span a{margin:0 14px 0 0}}
+header{max-width:1240px;margin:0 auto;padding:28px max(5vw,16px) 8px}
+h1{margin:0;font:400 clamp(32px,5vw,46px)/1.1 "Tiro Devanagari Marathi",serif;color:var(--green)}
+.lede{margin:8px 0 0;max-width:75ch;color:var(--mute)}
+main{max-width:1240px;margin:0 auto;padding:12px max(5vw,16px) 50px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:6px 0 16px}
+select,input[type=search]{font:16px Mukta,sans-serif;padding:8px 10px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);max-width:100%}
+input[type=search]{flex:1 1 220px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{font:600 15px Mukta,sans-serif;padding:8px 14px;min-height:44px;border:0;background:var(--paper);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--green);color:#fff}
+.count{color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+@media (max-width:420px){.grid{gap:10px}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;padding:0;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column}
+.card:hover,.card:focus-visible{border-color:var(--green);outline:none;box-shadow:0 0 0 2px var(--green)}
+.card .ph{aspect-ratio:4/5;background:light-dark(#e9eef4,#0f1c2a);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.orig .card img,.orig dialog img{filter:sepia(.15)}
+.card .t{padding:8px 10px 10px;font-size:15px;line-height:1.3}
+.card .t b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:400}
+.card .t span{color:var(--mute);font-size:13px}
+.more{display:block;margin:24px auto 0;font:600 16px Mukta,sans-serif;padding:10px 20px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+dialog{border:0;border-radius:14px;padding:0;background:var(--paper);color:var(--ink);max-width:min(960px,94vw);max-height:94vh;width:auto}
+dialog::backdrop{background:rgb(0 0 0/.75)}
+dialog .wrap{display:flex;flex-direction:column;max-height:94vh}
+dialog img{display:block;max-width:100%;max-height:calc(94vh - 130px);margin:0 auto;object-fit:contain;background:#000}
+dialog .cap{padding:12px 16px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline}
+dialog .cap .nm{font-size:20px}
+dialog .cap a{color:var(--green);font-weight:600}
+dialog .nav{margin-left:auto;display:flex;gap:6px}
+dialog .nav button{font:600 15px Mukta,sans-serif;min-width:44px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.note{color:var(--mute);font-size:14px;margin-top:14px}
+footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Site"><a class="brand" href="index.html">Gokhale Kulvruttant · गोखले कुलवृत्तान्त</a><span><a href="index.html#families">घराणी · Family trees</a><a href="gallery.html" aria-current="page">छायाचित्रे · Photos</a><a href="map.html">नकाशा · Map</a><a href="articles.html">लेख · Articles</a></span></nav>
+<header>
+  <h1>छायाचित्रे · Photos</h1>
+  <p class="lede">Every photograph printed in the 1978 <i>Kulvruttant</i>. Choose a photo to see it larger and to open that person in their family tree.</p>
+</header>
+<main id="main">
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search a name · नाव शोधा" aria-label="Search a name">
+    <select id="fam" aria-label="Family"><option value="">All families · सर्व घराणी</option></select>
+    <span class="seg" role="group" aria-label="Photo version"><button data-pm="e" aria-pressed="true">Restored</button><button data-pm="o" aria-pressed="false">Original scan</button></span>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+  <button class="more" id="more" hidden>Show more</button>
+  <p class="note">Restored photos are straightened, cleaned, enlarged and coloured by computer. The colours are a guess, not a record. Switch to <b>Original scan</b> to see each photo as printed in the book.</p>
+</main>
+<dialog id="dlg" aria-label="Photo"><div class="wrap"><img id="big" alt=""><div class="cap"><span class="nm mr" id="nm"></span><span id="en" class="count"></span><a id="go" href="#">Open in family tree →</a><span class="nav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button><button id="x" aria-label="Close">✕</button></span></div></div></dialog>
+<footer>Source: Gokhale Kulvruttant (1978), and the families who shared their photographs for it.</footer>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let ALL=[],VIEW=[],SHOWN=0,CUR=-1,PM='e';const PAGE=120;
+try{PM=localStorage.getItem('photoMode')||'e'}catch(_){}
+const label=p=>(p.c||p.n).replace(/\s*\((book )?p\. ?[\d–-]+\)\s*$/,'').replace(/;\s*book p\. ?[\d–-]+\)/,')');
+const pick=p=>PM==='o'||!p.r?p.s:p.r;
+function setPM(m){PM=m;try{localStorage.setItem('photoMode',m)}catch(_){}
+  document.body.classList.toggle('orig',m==='o');
+  document.querySelectorAll('[data-pm]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pm===m));
+  document.querySelectorAll('#grid img').forEach(i=>i.src=pick(VIEW[+i.dataset.i]));
+  if(CUR>=0)$('big').src=pick(VIEW[CUR])}
+function filter(){
+  const q=$('q').value.trim().toLowerCase(),g=$('fam').value;
+  VIEW=ALL.filter(p=>(!g||p.g===g)&&(!q||(p.n+' '+p.e+' '+p.c).toLowerCase().includes(q)));
+  $('grid').innerHTML='';SHOWN=0;more();
+  $('count').textContent=`${VIEW.length} photo${VIEW.length===1?'':'s'}`}
+function more(){
+  const end=Math.min(VIEW.length,SHOWN+PAGE);let h='';
+  for(let i=SHOWN;i<end;i++){const p=VIEW[i];
+    h+=`<button class="card" data-i="${i}"><span class="ph"><img data-i="${i}" src="${esc(pick(p))}" alt="${esc(p.n)}" loading="lazy"></span><span class="t"><b class="mr">${esc(label(p))}</b><span>${p.c&&p.c!==p.n?'with '+esc(p.e):esc(p.e)} · घराणे ${esc(p.g)}</span></span></button>`}
+  $('grid').insertAdjacentHTML('beforeend',h);SHOWN=end;$('more').hidden=SHOWN>=VIEW.length}
+function open(i){CUR=(i+VIEW.length)%VIEW.length;const p=VIEW[CUR];
+  $('big').src=pick(p);$('big').alt=p.n;$('nm').textContent=p.c&&p.c!==p.n?p.c:p.n;$('en').textContent=`${p.c&&p.c!==p.n?'In the tree under '+p.e:p.e} · घराणे ${p.g}`;
+  $('go').href=`tree.html#${encodeURIComponent(p.g)}:${encodeURIComponent(p.id)}`;
+  if(!$('dlg').open)$('dlg').showModal()}
+$('grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(+c.dataset.i)});
+$('more').onclick=more;$('q').oninput=filter;$('fam').onchange=()=>{history.replaceState(null,'',$('fam').value?'#'+$('fam').value:location.pathname);filter()};
+document.querySelectorAll('[data-pm]').forEach(b=>b.onclick=()=>setPM(b.dataset.pm));
+$('prev').onclick=()=>open(CUR-1);$('next').onclick=()=>open(CUR+1);$('x').onclick=()=>$('dlg').close();
+$('dlg').addEventListener('close',()=>CUR=-1);
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+document.addEventListener('keydown',e=>{if(!$('dlg').open)return;if(e.key==='ArrowLeft')open(CUR-1);if(e.key==='ArrowRight')open(CUR+1)});
+Promise.all([fetch('data/photos.json').then(r=>r.json()),fetch('data/index.json').then(r=>r.json())]).then(([ph,idx])=>{
+  ALL=ph;const n={};ph.forEach(p=>n[p.g]=(n[p.g]||0)+1);
+  $('fam').insertAdjacentHTML('beforeend',idx.filter(g=>n[g.number]).map(g=>`<option value="${esc(g.number)}">${esc(g.number_mr||g.number)} · ${esc(g.village_mr||'')} ${esc(g.village_en?'('+g.village_en+')':'')} · ${n[g.number]}</option>`).join(''));
+  const h=decodeURIComponent(location.hash.slice(1));if(h&&n[h])$('fam').value=h;
+  setPM(PM);filter()}).catch(()=>{$('grid').innerHTML='<p>Could not load the photos.</p>'});
+</script>
+</body>
+</html>
