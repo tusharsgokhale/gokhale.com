@@ -19,7 +19,7 @@ exact dates, education and work stay in the interactive tree. NAMES decides who 
           and anyone below a starred person who has no recorded death
   "none"  no names at all, only each family's summary
 """
-import html, json, re, subprocess
+import html, json, re, shutil, subprocess
 from datetime import date
 from pathlib import Path
 
@@ -126,7 +126,7 @@ figcaption{font-size:15px;color:var(--mute)}blockquote{margin:16px 0;padding:10p
 footer{color:var(--mute);font-size:14px;max-width:1100px;margin:0 auto;padding:0 max(5vw,16px) 40px}"""
 
 
-def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, image=OG_IMAGE):
+def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, image=OG_IMAGE, extra=""):
     up = "../" * path.count("/")
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -135,7 +135,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-{head(title, desc, path, og_type=og_type, jsonld=jsonld, image=image)}
+{head(title, desc, path, og_type=og_type, jsonld=jsonld, image=image)}{chr(10) + extra if extra else ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{up}assets/pages.css">
@@ -297,42 +297,84 @@ def families_index(index):
 
 # ---------- articles ----------
 
-def article(a, frag, slugs):
+def article_versions(a):
+    """[(lang or None for the mixed text, path)]. A version that is just the mixed text ("orig") gets no page of its own."""
+    v = [(None, f"articles/{a['slug']}/")]
+    for l, how in (a.get("langs") or {}).items():
+        if how != "orig" and (DATA / "articles" / l / f"{a['slug']}.html").exists():
+            v.append((l, f"articles/{a['slug']}/{l}/"))
+    return v
+
+
+def alternates(a, versions):
+    """hreflang links: each language to its own page, or to the mixed page when the mixed text is that language."""
+    by = dict(versions)
+    out = {}
+    for l, how in (a.get("langs") or {}).items():
+        out[l] = by.get(l) or by[None]
+    if a.get("orig") in ("en", "mr") and a["orig"] not in out:
+        out[a["orig"]] = by[None]
+    if not out:
+        return ""
+    out["x-default"] = by[None]
+    return "\n".join(f'<link rel="alternate" hreflang="{l}" href="{E(SITE + u)}">' for l, u in out.items())
+
+
+def article(a, frag, slugs, lang_v=None):
+    up = "../../../" if lang_v else "../../"
     def fix(m):
         attr, u = m.group(1), m.group(2)
         if u.startswith(("http", "mailto:", "/")):
             return m.group(0)
         if u.startswith("#"):
             s = u[1:].split("/")[0]
-            return f'{attr}="../{s}/"' if s in slugs else m.group(0)
+            return f'{attr}="{up}articles/{s}/"' if s in slugs else m.group(0)
         mm = re.match(r"articles\.html#([^/\"]+)(?:/(.*))?", u)
         if mm and mm.group(1) in slugs:
-            return f'{attr}="../{mm.group(1)}/' + (f'#{mm.group(2)}' if mm.group(2) else "") + '"'
-        return f'{attr}="../../{u}"'
+            return f'{attr}="{up}articles/{mm.group(1)}/' + (f'#{mm.group(2)}' if mm.group(2) else "") + '"'
+        return f'{attr}="{up}{u}"'
     body = re.sub(r'(href|src)="([^"]*)"', fix, frag)
     text = re.sub(r"<[^>]+>", " ", body)
     deva = len(DEVA.findall(text))
-    lang = "mr" if deva > 0.5 * len(re.findall(r"\w", text)) else "en"
-    title = f'{a["title_mr"]} · {a["title_en"]}'
-    desc = clip(a.get("summary") or f'{a["title_en"]}, from the 1978 Gokhale Kulvruttant.')
-    meta = f'<p class="note" lang="en">{E(a["title_en"])} · {E(a.get("source", ""))}</p>'
+    lang = lang_v or ("mr" if deva > 0.5 * len(re.findall(r"\w", text)) else "en")
+    if lang_v == "en":
+        title, desc = f'{a["title_en"]} · Gokhale Kulvruttant', a.get("summary_en") or a.get("summary")
+        author, source = a.get("author_en"), a.get("source")
+    elif lang_v == "mr":
+        title, desc = f'{a["title_mr"]} · गोखले कुलवृत्तान्त', a.get("summary_mr") or a.get("summary")
+        author, source = a.get("author_mr") or a.get("author_en"), a.get("source_mr") or a.get("source")
+    else:
+        title, desc = f'{a["title_mr"]} · {a["title_en"]}', a.get("summary")
+        author, source = a.get("author_en"), a.get("source")
+    desc = clip(desc or f'{a["title_en"]}, from the 1978 Gokhale Kulvruttant.')
+    meta = f'<p class="note">{E(a["title_en"]) + " · " if not lang_v else ""}{mr(source or "")}</p>'
+    if author:
+        meta += f'<p class="note">{"लेखन" if lang_v == "mr" else "By"}: {mr(author)}</p>'
+    vers = article_versions(a)
+    if len(vers) > 1:
+        names = {None: "Mixed · मिश्र", "en": "English", "mr": "मराठी"}
+        meta += '<p class="note">' + " · ".join(
+            f"<b>{names[l]}</b>" if l == lang_v else f'<a href="{up}{u}">{names[l]}</a>' for l, u in vers) + "</p>"
     if a.get("family"):
-        meta += f'<p><a class="btn" href="../../families/{E(a["family"])}/">Family {E(a["family"])} names and history →</a><a class="btn" href="../../tree.html#{E(a["family"])}">Open the family tree →</a></p>'
+        meta += f'<p><a class="btn" href="{up}families/{E(a["family"])}/">Family {E(a["family"])} names and history →</a><a class="btn" href="{up}tree.html#{E(a["family"])}">Open the family tree →</a></p>'
     body = re.sub(r"</h1>", "</h1>" + meta, body, count=1)
     if "<h1" not in body:
         body = f'<h1 lang="mr">{E(a["title_mr"])}</h1>' + meta + body
-    img = re.search(r'<img src="\.\./\.\./([^"]+)"', body)
+    img = re.search(r'<img src="(?:\.\./)+([^"]+)"', body)
     image = SITE + img.group(1) if img and a["slug"] != "intro-front" else OG_IMAGE
-    out = (f'<nav class="bc" aria-label="Breadcrumb" lang="en"><a href="../../index.html">Home</a> › <a href="../../articles.html">Articles</a> › {mr(a["title_mr"])}</nav>'
+    path = f"articles/{a['slug']}/" + (f"{lang_v}/" if lang_v else "")
+    out = (f'<nav class="bc" aria-label="Breadcrumb" lang="en"><a href="{up}index.html">Home</a> › <a href="{up}articles.html">Articles</a> › {mr(a["title_mr"])}</nav>'
            f'<article>{body}</article>'
-           f'<p lang="en"><a href="../../articles.html#{E(a["slug"])}">Read this in the article reader, with the contents list →</a></p>')
-    is_new = "2026" in (a.get("source") or "")
-    jsonld = [crumbs(("Home", ""), ("Articles", "articles.html"), (a["title_en"], f"articles/{a['slug']}/")),
+           f'<p lang="en"><a href="{up}articles.html#{E(a["slug"])}">Read this in the article reader, with the contents list →</a></p>')
+    src_md = ROOT / "source/articles" / (f"{lang_v}/" if lang_v else "") / f"{a['slug']}.md"
+    dm = git_date(src_md) if src_md.exists() else None
+    new = a.get("origin") == "new" or "2026" in (a.get("source") or "")
+    jsonld = [crumbs(("Home", ""), ("Articles", "articles.html"), (a["title_en"], path)),
               {"@context": "https://schema.org", "@type": "Article", "headline": clip(title, 110), "description": desc,
-               "inLanguage": lang, "url": f"{SITE}articles/{a['slug']}/", "image": image, "publisher": PUBLISHER,
-               "author": PUBLISHER if is_new else {"@type": "Organization", "name": "गोखले कुलवृत्तान्त कार्यकारी मंडळ (1978)"},
-               "isBasedOn": BOOK} | ({"dateModified": git_date(ROOT / "source/articles" / f"{a['slug']}.md")} if git_date(ROOT / "source/articles" / f"{a['slug']}.md") else {})]
-    return title, desc, out, jsonld, lang, image
+               "inLanguage": lang, "url": SITE + path, "image": image, "publisher": PUBLISHER,
+               "author": PUBLISHER if new else {"@type": "Organization", "name": a.get("author_en") or "गोखले कुलवृत्तान्त कार्यकारी मंडळ (1978)"},
+               "isBasedOn": BOOK} | ({"dateModified": dm} if dm else {})]
+    return title, desc, out, jsonld, lang, image, path, alternates(a, vers)
 
 
 # ---------- hand-written pages: <head> block ----------
@@ -405,16 +447,17 @@ def main():
     arts = ROOT / "articles"
     aidx = json.loads((DATA / "articles" / "index.json").read_text(encoding="utf-8")) if (DATA / "articles" / "index.json").exists() else []
     slugs = {a["slug"] for a in aidx}
-    for old in arts.glob("*/index.html") if arts.exists() else []:
-        if old.parent.name not in slugs:
-            old.unlink(); old.parent.rmdir()
+    if arts.exists():
+        shutil.rmtree(arts)  # wholly generated
     for a in aidx:
-        frag = (DATA / "articles" / f"{a['slug']}.html").read_text(encoding="utf-8")
-        title, desc, body, jsonld, lang, image = article(a, frag, slugs)
-        out = arts / a["slug"]
-        out.mkdir(parents=True, exist_ok=True)
-        (out / "index.html").write_text(page(f"articles/{a['slug']}/", title, desc, body, lang=lang, og_type="article", jsonld=jsonld, image=image), encoding="utf-8")
-        urls.append((f"articles/{a['slug']}/", git_date(f"source/articles/{a['slug']}.md")))
+        for l, _ in article_versions(a):
+            frag = (DATA / "articles" / (l or "") / f"{a['slug']}.html").read_text(encoding="utf-8")
+            title, desc, body, jsonld, lang, image, path, alt = article(a, frag, slugs, l)
+            out = ROOT / path
+            out.mkdir(parents=True, exist_ok=True)
+            (out / "index.html").write_text(page(path, title, desc, body, lang=lang, og_type="article", jsonld=jsonld, image=image, extra=alt), encoding="utf-8")
+            src_md = ROOT / "source/articles" / (l or "") / f"{a['slug']}.md"
+            urls.append((path, git_date(src_md) if src_md.exists() else None))
 
     for fn, (path, _) in STATIC.items():
         if stamp(fn, path, index):
@@ -432,7 +475,7 @@ def main():
         "# gokhale.com: everyone welcome. source/ and tools/ are the working files behind the site.\n"
         "User-agent: *\nDisallow: /source/\nDisallow: /tools/\n\n"
         f"Sitemap: {SITE}sitemap.xml\n", encoding="utf-8")
-    print(f"seo: {len(index)} family pages, {len(aidx)} article pages, {len(urls)} URLs in sitemap.xml (names: {NAMES})")
+    print(f"seo: {len(index)} family pages, {sum(1 for p, _ in urls if p.startswith("articles/"))} article pages, {len(urls)} URLs in sitemap.xml (names: {NAMES})")
 
 
 if __name__ == "__main__":

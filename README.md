@@ -41,7 +41,7 @@ When you add or correct a घराणे, run the build again and re-upload `da
 `tree.html#48` and `articles.html#slug` are drawn by JavaScript, and Google does not index anything after a `#`. So `tools/build_seo.py` (run at the end of every build) also writes:
 
 - `families/index.html` and `families/<n>/index.html`: each घराणे's history, कुलदेव and कुलदेवी, photos and every name, generation by generation, with each name linking into the interactive tree. They show names, spouses' names and years only, never addresses or exact dates. `NAMES` at the top of the script can leave out people starred ★ (`"past"`) or all names (`"none"`).
-- `articles/<slug>/index.html`: each article as a plain page.
+- `articles/<slug>/index.html`: each article as a plain page, plus `articles/<slug>/en/` and `articles/<slug>/mr/` for its English and Marathi versions, linked to each other with `hreflang` so Google shows each reader the right language. The author line comes from `author_en` / `author_mr` in `source/articles/index.json`.
 - `sitemap.xml` and `robots.txt` (which keeps `source/` and `tools/` out of search results).
 - In `index.html`, `tree.html`, `map.html`, `articles.html` and `gallery.html`: the block between `<!-- seo:` and `<!-- /seo -->` (canonical URL, share card, structured data). Edit the page's `<title>` and `<meta name="description">` by hand; the build copies them into the block. Don't edit inside the block.
 
