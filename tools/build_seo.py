@@ -475,18 +475,27 @@ def alternates(a, versions):
     return "\n".join(f'<link rel="alternate" hreflang="{l}" href="{E(SITE + u)}">' for l, u in out.items())
 
 
+_ART = {}
+
 def article(a, frag, slugs, lang_v=None):
     up = "../../../" if lang_v else "../../"
+    def page(s):
+        """Another article's page, in this page's language when that article has its own version in it."""
+        if lang_v and s in _ART and _ART[s].get("langs", {}).get(lang_v) not in (None, "orig"):
+            return f"{up}articles/{s}/{lang_v}/"
+        return f"{up}articles/{s}/"
     def fix(m):
         attr, u = m.group(1), m.group(2)
         if u.startswith(("http", "mailto:", "/")):
             return m.group(0)
-        if u.startswith("#"):
-            s = u[1:].split("/")[0]
-            return f'{attr}="{up}articles/{s}/"' if s in slugs else m.group(0)
-        mm = re.match(r"articles\.html#([^/\"]+)(?:/(.*))?", u)
+        mm = re.match(r"(?:articles\.html)?#([^/\"]+)(?:/(.*))?$", u)
         if mm and mm.group(1) in slugs:
-            return f'{attr}="{up}articles/{mm.group(1)}/' + (f'#{mm.group(2)}' if mm.group(2) else "") + '"'
+            sec = mm.group(2)
+            if mm.group(1) == a["slug"] and sec:     # a section of this same article
+                return f'{attr}="#{sec}"'
+            return f'{attr}="{page(mm.group(1))}' + (f'#{sec}' if sec else "") + '"'
+        if u.startswith("#"):
+            return m.group(0)
         return f'{attr}="{up}{u}"'
     body = re.sub(r'(href|src)="([^"]*)"', fix, frag)
     text = re.sub(r"<[^>]+>", " ", body)
@@ -622,6 +631,7 @@ def main():
 
     arts = ROOT / "articles"
     aidx = json.loads((DATA / "articles" / "index.json").read_text(encoding="utf-8")) if (DATA / "articles" / "index.json").exists() else []
+    _ART.update({x["slug"]: x for x in aidx})
     slugs = {a["slug"] for a in aidx}
     if arts.exists():
         shutil.rmtree(arts)  # wholly generated
