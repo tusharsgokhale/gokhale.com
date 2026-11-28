@@ -1,0 +1,211 @@
+{
+ "meta": {
+  "number": "113",
+  "number_mr": "११३",
+  "village_mr": "पुणे",
+  "village_en": "Pune",
+  "title_mr": "पुणे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "पुणे",
+  "source": "Gokhale Kulavruttant (1978), pages 899–900",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "पुणे",
+   "केम",
+   "कोल्हापूर",
+   "सांगली",
+   "पंढरपूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A small family of पुणे. Kuldev श्री वेळणेश्वर; kuldevi श्री अंबाबाई of कोल्हापूर. They keep the Ashvin Navaratra with पाठ, माळ, नंदादीप, सवाष्ण and ब्राह्मण, and perform बोडण every year and on occasion."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "विष्णु"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "पुणे गोखले घराणे (११३)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of पुणे."
+   ]
+  },
+  {
+   "id": "g113-vishnu1",
+   "parent": "root",
+   "name_mr": "विष्णु",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "900",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g113-ramchandra2",
+   "parent": "g113-vishnu1",
+   "name_mr": "रामचंद्र",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "पुणे",
+   "page": "900",
+   "notes": [
+    "Died at age 65."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "alias_mr": "वारिणी",
+     "parent_or_maiden": "father सखाराम कानिटकर"
+    }
+   ]
+  },
+  {
+   "id": "g113-vishnu3",
+   "parent": "g113-ramchandra2",
+   "name_mr": "विष्णु",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1958",
+   "age": "48",
+   "education": "Final",
+   "occupation": "Trade",
+   "address": "पुणे",
+   "page": "900",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "सुमन",
+     "parent_or_maiden": "father राजाराम विनायक दिवेकर, केम",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g113-anand4",
+   "parent": "g113-vishnu3",
+   "name_mr": "आनंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-6-1944",
+   "education": "Up to S.S.C.",
+   "occupation": "Scooter mechanic; his own cycle shop",
+   "address": "393 नारायण, मोदी गणपती रस्ता, पुणे 30",
+   "page": "900",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर and kuldevi श्री अंबाबाई of कोल्हापूर. They keep the Ashvin Navaratra with पाठ, माळ, नंदादीप, सवाष्ण and ब्राह्मण, and perform बोडण every year and on occasion."
+   ]
+  },
+  {
+   "id": "g113-vishnu3-d1",
+   "parent": "g113-vishnu3",
+   "name_mr": "विजया",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विजया",
+   "living": true,
+   "age": "33",
+   "education": "S.S.C.",
+   "husband": "अशोक पांडुरंग बर्वे, पुणे",
+   "page": "900",
+   "source": "text"
+  },
+  {
+   "id": "g113-vishnu3-d2",
+   "parent": "g113-vishnu3",
+   "name_mr": "मंदा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "साधना",
+   "living": true,
+   "age": "31",
+   "education": "S.S.C.",
+   "husband": "नारायण विष्णु मराठे, कोल्हापूर",
+   "page": "900",
+   "source": "text"
+  },
+  {
+   "id": "g113-vishnu3-d3",
+   "parent": "g113-vishnu3",
+   "name_mr": "कुंदा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मीना",
+   "living": true,
+   "age": "29",
+   "education": "S.S.C.",
+   "husband": "श्रीकृष्ण देशपांडे, पुणे",
+   "page": "900",
+   "source": "text"
+  },
+  {
+   "id": "g113-vishnu3-d4",
+   "parent": "g113-vishnu3",
+   "name_mr": "सुनंदा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मंगला",
+   "living": true,
+   "age": "23",
+   "education": "S.S.C.",
+   "husband": "विठ्ठल श्रीपाद गोगटे, सांगली",
+   "page": "900",
+   "source": "text"
+  },
+  {
+   "id": "g113-vishnu3-d5",
+   "parent": "g113-vishnu3",
+   "name_mr": "मंगला",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रेवती",
+   "living": true,
+   "age": "19",
+   "education": "9th standard",
+   "husband": "दत्तात्रेय आठवले, पंढरपूर",
+   "page": "900",
+   "source": "text"
+  },
+  {
+   "id": "g113-vishnu3-d6",
+   "parent": "g113-vishnu3",
+   "name_mr": "जयश्री",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "16",
+   "education": "S.S.C.",
+   "page": "900",
+   "source": "text"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "meta": {
+  "number": "112",
+  "number_mr": "११२",
+  "village_mr": "मिरज",
+  "village_en": "Miraj",
+  "title_mr": "मिरज",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "मिरज; कोल्हापूर; मुंबई; पुणे; बीड",
+  "source": "Gokhale Kulavruttant (1978), pages 898–899",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "मिरज",
+   "कोल्हापूर",
+   "मुंबई",
+   "विलेपार्ले",
+   "पुणे",
+   "बीड",
+   "सांगली",
+   "जोगेळ",
+   "कुरुंदवाड"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of मिरज, later कोल्हापूर, मुंबई, पुणे and बीड. Kuldev श्री वेळणेश्वर; kuldevi श्री अंबाबाई of कोल्हापूर. They observe अनंत चतुर्दशी, worship महालक्ष्मी, keep the Ashvin माळ and नंदादीप, and perform बोडण every year and on occasion."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "मोरेश्वर"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "मिरज गोखले घराणे (११२)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of मिरज."
+   ]
+  },
+  {
+   "id": "g112-moreshwar1",
+   "parent": "root",
+   "name_mr": "मोरेश्वर",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "898",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g112-vasudev2",
+   "parent": "g112-moreshwar1",
+   "name_mr": "वासुदेव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "भिक्षुकी (priestly work)",
+   "address": "मिरज",
+   "page": "898",
+   "spouses": [
+    {
+     "name_mr": "दुर्गा"
+    }
+   ]
+  },
+  {
+   "id": "g112-vishwanath3",
+   "parent": "g112-vasudev2",
+   "name_mr": "विश्वनाथ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1914",
+   "education": "4th standard",
+   "occupation": "Clerk",
+   "address": "कोल्हापूर",
+   "page": "898",
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा"
+    }
+   ]
+  },
+  {
+   "id": "g112-dattatray3",
+   "parent": "g112-vasudev2",
+   "name_mr": "दत्तात्रेय",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "898",
+   "notes": [
+    "Shown on the chart; the text has no entry for him."
+   ]
+  },
+  {
+   "id": "g112-narayan4",
+   "parent": "g112-vishwanath3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1885",
+   "died": "1973",
+   "education": "Second year (trained)",
+   "occupation": "Headmaster of a primary school",
+   "page": "898-899",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "गंगू",
+     "parent_or_maiden": "father गोविंद रामकृष्ण परांजपे",
+     "died": "16-2-1965"
+    }
+   ]
+  },
+  {
+   "id": "g112-bhaskar5",
+   "parent": "g112-narayan4",
+   "name_mr": "भास्कर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "7-11-1919",
+   "education": "Matric",
+   "occupation": "Inspector, Air India",
+   "address": "1/10 Co-op. Housing Society, दीक्षित रोड, एक्स्टेन्शन, विलेपार्ले (पूर्व), मुंबई 57",
+   "page": "899",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर and kuldevi श्री अंबाबाई of कोल्हापूर. They observe अनंत चतुर्दशी, worship महालक्ष्मी, keep the Ashvin माळ and नंदादीप with सवाष्ण at the उठता-बसता days, and perform बोडण every year and on occasion."
+   ],
+   "spouses": [
+    {
+     "name_mr": "छाया",
+     "alias_mr": "सुंदर",
+     "parent_or_maiden": "father हरी त्र्यंबक जोशी, जोगेळ",
+     "living": true,
+     "age": "47",
+     "education": "Vernacular Final, trained; runs a Montessori school"
+    }
+   ]
+  },
+  {
+   "id": "g112-dattatray5",
+   "parent": "g112-narayan4",
+   "name_mr": "दत्तात्रेय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "54",
+   "education": "Matric",
+   "address": "50 Brooke Bond India Ltd., depot no. 2, बीड",
+   "page": "899",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g112-vinayak5",
+   "parent": "g112-narayan4",
+   "name_mr": "विनायक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-11-1924",
+   "education": "Matric",
+   "occupation": "Timber and charcoal depot",
+   "address": "लकेरी मारुतीसमोर, 107–108 रास्ता पेठ, पुणे 11",
+   "page": "899",
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "सुमन",
+     "parent_or_maiden": "father विष्णु वासुदेव केळकर, कोल्हापूर",
+     "living": true,
+     "age": "41",
+     "education": "Matric, हिंदी रत्न, S.T.C."
+    }
+   ]
+  },
+  {
+   "id": "g112-chandrashekhar6",
+   "parent": "g112-bhaskar5",
+   "name_mr": "चंद्रशेखर",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-1-1962",
+   "education": "Student",
+   "page": "899"
+  },
+  {
+   "id": "g112-narayan4-d1",
+   "parent": "g112-narayan4",
+   "name_mr": "वेणू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रुक्मिणी",
+   "living": true,
+   "born": "20-5-1915",
+   "education": "4th standard",
+   "husband": "विठ्ठल गोपाळ लिमये, सांगली",
+   "page": "899",
+   "source": "text"
+  },
+  {
+   "id": "g112-narayan4-d2",
+   "parent": "g112-narayan4",
+   "name_mr": "सुमन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमन",
+   "living": true,
+   "born": "16-8-1935",
+   "education": "Matric",
+   "husband": "राजाराम गोविंद कुळकर्णी, कोल्हापूर",
+   "page": "899",
+   "source": "text"
+  },
+  {
+   "id": "g112-bhaskar5-d1",
+   "parent": "g112-bhaskar5",
+   "name_mr": "मीना",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुषमा",
+   "living": true,
+   "born": "16-11-1952",
+   "education": "B.A.",
+   "husband": "सुरेश भास्कर परांजपे, कुरुंदवाड",
+   "page": "899",
+   "source": "text"
+  },
+  {
+   "id": "g112-bhaskar5-d2",
+   "parent": "g112-bhaskar5",
+   "name_mr": "मेधा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "18-4-1957",
+   "education": "Student",
+   "page": "899",
+   "source": "text"
+  },
+  {
+   "id": "g112-bhaskar5-d3",
+   "parent": "g112-bhaskar5",
+   "name_mr": "शरयू",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "1-8-1959",
+   "education": "Student",
+   "page": "899",
+   "source": "text"
+  },
+  {
+   "id": "g112-vinayak5-d1",
+   "parent": "g112-vinayak5",
+   "name_mr": "सविता",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "31-12-1955",
+   "education": "Student",
+   "page": "899",
+   "source": "text"
+  }
+ ]
+}

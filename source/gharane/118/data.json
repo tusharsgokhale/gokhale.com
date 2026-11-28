@@ -1,0 +1,805 @@
+{
+ "meta": {
+  "number": "118",
+  "number_mr": "११८",
+  "village_mr": "तळेखाजण",
+  "village_en": "Talekhajan",
+  "title_mr": "तळेखाजण",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "तळेखाजण; मिरज; पुणे; खामगाव; अकोला; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 904–907",
+  "branches": [],
+  "kuldev": [
+   "श्री मल्लिकार्जुन (तळेखाजण), line 2",
+   "श्री वेळणेश्वर, line 3"
+  ],
+  "kuldevi": [],
+  "places": [
+   "तळेखाजण",
+   "मिरज",
+   "सांगली",
+   "इचलकरंजी",
+   "पुणे",
+   "गुलबर्गा",
+   "नाशिक",
+   "खामगाव",
+   "अकोला",
+   "बुलढाणा",
+   "डोंबिवली",
+   "दादर",
+   "मुंबई",
+   "गोरेगाव",
+   "राजापूर",
+   "केडगाव",
+   "हैद्राबाद",
+   "पेण",
+   "नागाव",
+   "शिरगाव",
+   "दारव्हा",
+   "अडूर",
+   "प्रिदावण",
+   "पडेल"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "Four unrelated lines recorded under तळेखाजण: one settled at मिरज (Income Tax service), one at पुणे (Kuldev श्री मल्लिकार्जुन of तळेखाजण), one at खामगाव and अकोला (Kuldev श्री वेळणेश्वर, with महालक्ष्मी पूजा), and one from राजापूर now in मुंबई."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "तळेखाजण (१)",
+    "label_en": "रामचंद्र"
+   },
+   {
+    "id": "2",
+    "label_mr": "तळेखाजण (२)",
+    "label_en": "पांडुरंग"
+   },
+   {
+    "id": "3",
+    "label_mr": "तळेखाजण (३)",
+    "label_en": "पांडुरंग"
+   },
+   {
+    "id": "4",
+    "label_mr": "तळेखाजण (४)",
+    "label_en": "हरी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "तळेखाजण गोखले घराणे (११८)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of तळेखाजण; four separate lines."
+   ]
+  },
+  {
+   "id": "g118-ramchandra1",
+   "parent": "root",
+   "name_mr": "रामचंद्र",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "905",
+   "notes": [
+    "Founder (मूळ पुरुष) of this line as far as the information goes."
+   ]
+  },
+  {
+   "id": "g118-vishwanath2",
+   "parent": "g118-ramchandra1",
+   "name_mr": "विश्वनाथ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "905",
+   "spouses": [
+    {
+     "name_mr": "भवानी"
+    }
+   ]
+  },
+  {
+   "id": "g118-ramchandra3",
+   "parent": "g118-vishwanath2",
+   "name_mr": "रामचंद्र",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "तैनातदार",
+   "address": "मिरज",
+   "page": "905",
+   "spouses": [
+    {
+     "name_mr": "जानकी"
+    }
+   ]
+  },
+  {
+   "id": "g118-vishwanath4",
+   "parent": "g118-ramchandra3",
+   "name_mr": "विश्वनाथ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1928",
+   "age": "60",
+   "occupation": "Service in सांगली संस्थान",
+   "address": "सांगली",
+   "page": "905",
+   "spouses": [
+    {
+     "name_mr": "भवानी",
+     "alias_mr": "बया",
+     "parent_or_maiden": "father रामचंद्र मराठे, मिरज"
+    }
+   ]
+  },
+  {
+   "id": "g118-ramchandra5",
+   "parent": "g118-vishwanath4",
+   "name_mr": "रामचंद्र",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "11-9-1921",
+   "education": "S.S.C.",
+   "occupation": "Central government service, Income Tax",
+   "address": "गोखले वाडा, मालगाव वेस, मिरज",
+   "page": "905",
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "alias_mr": "गोदावरी",
+     "parent_or_maiden": "father बाळकृष्ण गणेश जोशी, इचलकरंजी",
+     "living": true,
+     "age": "48",
+     "education": "10th standard"
+    }
+   ]
+  },
+  {
+   "id": "g118-vishwas6",
+   "parent": "g118-ramchandra5",
+   "name_mr": "विश्वास",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "4-9-1945",
+   "education": "D.M.E., D.E.E.",
+   "occupation": "Service",
+   "address": "मिरज",
+   "page": "905"
+  },
+  {
+   "id": "g118-keshav6",
+   "parent": "g118-ramchandra5",
+   "name_mr": "केशव",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "19-3-1948",
+   "education": "I.T.I. (machinist)",
+   "occupation": "Service",
+   "address": "मिरज",
+   "page": "905"
+  },
+  {
+   "id": "g118-suresh6",
+   "parent": "g118-ramchandra5",
+   "name_mr": "सुरेश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "13-6-1950",
+   "education": "B.Com.",
+   "page": "905"
+  },
+  {
+   "id": "g118-narayan6",
+   "parent": "g118-ramchandra5",
+   "name_mr": "नारायण",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "29-10-1954",
+   "education": "Student",
+   "page": "905"
+  },
+  {
+   "id": "g118-hemant6",
+   "parent": "g118-ramchandra5",
+   "name_mr": "हेमंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-7-1959",
+   "education": "Student",
+   "page": "905"
+  },
+  {
+   "id": "g118-pandurang1",
+   "parent": "root",
+   "name_mr": "पांडुरंग",
+   "gen": 1,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "906",
+   "notes": [
+    "Founder (मूळ पुरुष) of this line as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "मथुरा"
+    }
+   ]
+  },
+  {
+   "id": "g118-gopal2",
+   "parent": "g118-pandurang1",
+   "name_mr": "गोपाळ",
+   "gen": 2,
+   "vanshaval": "2",
+   "gender": "M",
+   "age": "55",
+   "notes": [
+    "Died aged 55."
+   ],
+   "occupation": "Government service",
+   "address": "गुलबर्गा",
+   "page": "906",
+   "spouses": [
+    {
+     "name_mr": "उमा",
+     "alias_mr": "साळू",
+     "parent_or_maiden": "father भिडे, पुणे"
+    }
+   ]
+  },
+  {
+   "id": "g118-shankar3",
+   "parent": "g118-gopal2",
+   "name_mr": "शंकर",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "1970",
+   "age": "77",
+   "education": "Matric",
+   "occupation": "Retired",
+   "address": "पुणे",
+   "page": "906",
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "alias_mr": "मथू",
+     "parent_or_maiden": "father रामचंद्र कृष्ण काळे, सौंदाळे गाव, पडेल",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g118-vinayak4",
+   "parent": "g118-shankar3",
+   "name_mr": "विनायक",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "1928",
+   "education": "B.A. (English, 2nd class, Hansraj Pragji Thackersey College, नाशिक, 1948); B.T. (पुणे, 1952); M.A. Hindi (Poona University, 2nd class, 1959); M.Ed. (1964); diploma, Leeds University",
+   "occupation": "Teacher at Modern High School, पुणे 5 from 1952; life member of the Progressive Education Society from 1962; vice-principal after returning from England in 1967, headmaster from 1972, and Secretary of the Society from 1-5-1975",
+   "address": "1891 सदाशिव पेठ, पुणे 2",
+   "page": "906",
+   "notes": [
+    "Schooled up to the B.A. at नाशिक.",
+    "In 1967 he won a British Council scholarship to study the teaching of English at Leeds University; the book says he was the first foreign student there to be awarded its diploma.",
+    "Kuldev श्री मल्लिकार्जुन of तळेखाजण. They do a घागरी फुंकणे, keep the Ashvin Navaratra, and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुधा",
+     "alias_mr": "सुधा",
+     "parent_or_maiden": "father विनायक महादेव मोडक",
+     "living": true,
+     "age": "44",
+     "education": "B.A."
+    }
+   ]
+  },
+  {
+   "id": "g118-suresh5",
+   "parent": "g118-vinayak4",
+   "name_mr": "सुरेश",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "age": "16",
+   "education": "Student, P.D. Science",
+   "address": "पुणे",
+   "page": "906"
+  },
+  {
+   "id": "g118-pandurang1b",
+   "parent": "root",
+   "name_mr": "पांडुरंग",
+   "gen": 1,
+   "vanshaval": "3",
+   "gender": "M",
+   "page": "906",
+   "notes": [
+    "Founder (मूळ पुरुष) of this line as far as the information goes."
+   ]
+  },
+  {
+   "id": "g118-tryambak2",
+   "parent": "g118-pandurang1b",
+   "name_mr": "त्र्यंबक",
+   "gen": 2,
+   "vanshaval": "3",
+   "gender": "M",
+   "occupation": "खोती and farming",
+   "address": "तळेखाजण",
+   "page": "906",
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा",
+     "parent_or_maiden": "father बापट, प्रिदावण"
+    }
+   ]
+  },
+  {
+   "id": "g118-narayan3",
+   "parent": "g118-tryambak2",
+   "name_mr": "नारायण",
+   "gen": 3,
+   "vanshaval": "3",
+   "gender": "M",
+   "died": "1940",
+   "age": "85",
+   "occupation": "कुलमुखत्यार of श्रीराम शालीग्राम",
+   "address": "खामगाव",
+   "page": "906",
+   "spouses": [
+    {
+     "name_mr": "सावित्री",
+     "alias_mr": "बयो",
+     "parent_or_maiden": "father नारायणराव दाते"
+    }
+   ]
+  },
+  {
+   "id": "g118-krishnaji3",
+   "parent": "g118-tryambak2",
+   "name_mr": "कृष्णाजी",
+   "gen": 3,
+   "vanshaval": "3",
+   "gender": "M",
+   "page": "907",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g118-laxman3",
+   "parent": "g118-tryambak2",
+   "name_mr": "लक्ष्मण",
+   "gen": 3,
+   "vanshaval": "3",
+   "gender": "M",
+   "page": "907",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g118-gopal3",
+   "parent": "g118-tryambak2",
+   "name_mr": "गोपाळ",
+   "gen": 3,
+   "vanshaval": "3",
+   "gender": "M",
+   "page": "907",
+   "notes": [
+    "His sons live in हैद्राबाद."
+   ]
+  },
+  {
+   "id": "g118-ram3",
+   "parent": "g118-tryambak2",
+   "name_mr": "राम",
+   "gen": 3,
+   "vanshaval": "3",
+   "gender": "M",
+   "page": "907",
+   "notes": [
+    "Known as the महाराज of केडगाव."
+   ]
+  },
+  {
+   "id": "g118-hari4",
+   "parent": "g118-narayan3",
+   "name_mr": "हरी",
+   "gen": 4,
+   "vanshaval": "3",
+   "gender": "M",
+   "living": true,
+   "born": "3-9-1905",
+   "education": "10th standard",
+   "occupation": "Many businesses",
+   "address": "खामगाव",
+   "page": "906",
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "यमू",
+     "parent_or_maiden": "father अनंत धोंडो रानडे, अकोला",
+     "living": true,
+     "age": "65",
+     "education": "4th standard"
+    }
+   ]
+  },
+  {
+   "id": "g118-bhargavram5",
+   "parent": "g118-hari4",
+   "name_mr": "भार्गवराम",
+   "gen": 5,
+   "vanshaval": "3",
+   "gender": "M",
+   "living": true,
+   "born": "19-12-1935",
+   "address": "खामगाव",
+   "page": "906"
+  },
+  {
+   "id": "g118-govind4",
+   "parent": "g118-narayan3",
+   "name_mr": "गोविंद",
+   "gen": 4,
+   "vanshaval": "3",
+   "gender": "M",
+   "age": "61",
+   "education": "Matric",
+   "occupation": "Petromax business",
+   "address": "अकोला",
+   "page": "906",
+   "notes": [
+    "Died aged 61.",
+    "Kuldev श्री वेळणेश्वर; they have महालक्ष्मी पूजा, perform बोडण and keep the Ashvin Navaratra."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सरला",
+     "alias_mr": "द्रौपदी",
+     "parent_or_maiden": "father काशीनाथ नारायण जोगळेकर, अडूर",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g118-vasant5",
+   "parent": "g118-govind4",
+   "name_mr": "वसंत",
+   "gen": 5,
+   "vanshaval": "3",
+   "gender": "M",
+   "living": true,
+   "born": "5-2-1938",
+   "education": "Matric",
+   "occupation": "Government service, accountant, Industrial Training Institute, अकोला (Technical Education department)",
+   "address": "विठ्ठल मंदिर संस्थानचा वाडा, जुने शहर, अकोला",
+   "page": "906",
+   "spouses": [
+    {
+     "name_mr": "वंदना",
+     "alias_mr": "सुनंदा",
+     "parent_or_maiden": "father विनायक रामकृष्ण पटवर्धन, दारव्हा",
+     "living": true,
+     "age": "32",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g118-mahesh5",
+   "parent": "g118-govind4",
+   "name_mr": "महेश",
+   "gen": 5,
+   "vanshaval": "3",
+   "gender": "M",
+   "living": true,
+   "born": "1-7-1940",
+   "education": "Matric; fitter course",
+   "occupation": "Service, Premier Automobiles Pvt. Ltd., कुर्ला, मुंबई 70",
+   "address": "श्रीनिकेतन, शिवमंदिर रोड, रामनगर, डोंबिवली, ठाणे",
+   "page": "906-907",
+   "spouses": [
+    {
+     "name_mr": "मीना",
+     "alias_mr": "मीना",
+     "parent_or_maiden": "father श्रीराम लक्ष्मण पुरोहित, दादर",
+     "living": true,
+     "age": "31",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g118-shrikant5",
+   "parent": "g118-govind4",
+   "name_mr": "श्रीकांत",
+   "gen": 5,
+   "vanshaval": "3",
+   "gender": "M",
+   "living": true,
+   "born": "10-8-1953",
+   "education": "Commerce",
+   "page": "907"
+  },
+  {
+   "id": "g118-hari1",
+   "parent": "root",
+   "name_mr": "हरी",
+   "gen": 1,
+   "vanshaval": "4",
+   "gender": "M",
+   "page": "907",
+   "notes": [
+    "Founder (मूळ पुरुष) of this line as far as the information goes."
+   ]
+  },
+  {
+   "id": "g118-vasudev2",
+   "parent": "g118-hari1",
+   "name_mr": "वासुदेव",
+   "gen": 2,
+   "vanshaval": "4",
+   "gender": "M",
+   "died": "1929",
+   "occupation": "School master",
+   "address": "राजापूर",
+   "page": "907"
+  },
+  {
+   "id": "g118-shripad3",
+   "parent": "g118-vasudev2",
+   "name_mr": "श्रीपाद",
+   "gen": 3,
+   "vanshaval": "4",
+   "gender": "M",
+   "page": "907",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g118-narhar3",
+   "parent": "g118-vasudev2",
+   "name_mr": "नरहर",
+   "gen": 3,
+   "vanshaval": "4",
+   "gender": "M",
+   "page": "907",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g118-ramesh3",
+   "parent": "g118-vasudev2",
+   "name_mr": "रमेश",
+   "gen": 3,
+   "vanshaval": "4",
+   "gender": "M",
+   "page": "907",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g118-vitthal3",
+   "parent": "g118-vasudev2",
+   "name_mr": "विठ्ठल",
+   "gen": 3,
+   "vanshaval": "4",
+   "gender": "M",
+   "died": "1956",
+   "education": "Matric",
+   "occupation": "Service",
+   "address": "मुंबई",
+   "page": "907",
+   "spouses": [
+    {
+     "name_mr": "रखमा",
+     "alias_mr": "द्रौपदी",
+     "parent_or_maiden": "father सदाशिव आगाशे, शिरगाव"
+    }
+   ]
+  },
+  {
+   "id": "g118-shrihari4",
+   "parent": "g118-vitthal3",
+   "name_mr": "श्रीहरी",
+   "gen": 4,
+   "vanshaval": "4",
+   "gender": "M",
+   "living": true,
+   "age": "46",
+   "education": "S.S.C.",
+   "address": "8-9 गुरुसेवा सोसायटी, पांडुरंगवाडी, गोरेगाव (पूर्व), मुंबई 62",
+   "page": "907",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g118-madhav4",
+   "parent": "g118-vitthal3",
+   "name_mr": "माधव",
+   "gen": 4,
+   "vanshaval": "4",
+   "gender": "M",
+   "living": true,
+   "born": "21-6-1929",
+   "education": "B.Com.",
+   "occupation": "Income tax and sales tax consultant",
+   "address": "48 ए पालन सोजपाल बिल्डिंग, बोले रोड, दादर, मुंबई 28",
+   "page": "907"
+  },
+  {
+   "id": "g118-vinayak4-d1",
+   "parent": "g118-vinayak4",
+   "name_mr": "सुलभा",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "मनीषा",
+   "living": true,
+   "age": "21",
+   "education": "B.A.",
+   "husband": "गिरीश कृष्ण भागवत, पुणे",
+   "page": "906",
+   "source": "text"
+  },
+  {
+   "id": "g118-vinayak4-d2",
+   "parent": "g118-vinayak4",
+   "name_mr": "शोभा",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "age": "20",
+   "education": "B.Sc.",
+   "page": "906",
+   "source": "text"
+  },
+  {
+   "id": "g118-vinayak4-d3",
+   "parent": "g118-vinayak4",
+   "name_mr": "सुनंदा",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "age": "11",
+   "education": "Student, 8th standard",
+   "page": "906",
+   "source": "text"
+  },
+  {
+   "id": "g118-narayan3-d1",
+   "parent": "g118-narayan3",
+   "name_mr": "मनू",
+   "gen": 4,
+   "vanshaval": "3",
+   "gender": "F",
+   "alias_mr": "रमा",
+   "living": false,
+   "husband": "माधव परांजपे, बुलढाणा",
+   "page": "906",
+   "source": "text"
+  },
+  {
+   "id": "g118-hari4-d1",
+   "parent": "g118-hari4",
+   "name_mr": "मंदाकिनी",
+   "gen": 5,
+   "vanshaval": "3",
+   "gender": "F",
+   "living": true,
+   "born": "14-9-1933",
+   "education": "Matric",
+   "page": "906",
+   "notes": [
+    "Head teacher in a primary school; unmarried."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g118-govind4-d1",
+   "parent": "g118-govind4",
+   "name_mr": "तारामती",
+   "gen": 5,
+   "vanshaval": "3",
+   "gender": "F",
+   "alias_mr": "सुधा",
+   "living": true,
+   "born": "10-8-1942",
+   "education": "Non-matric; basic training",
+   "husband": "दिनकर मोरेश्वर गोगटे, मुंबई",
+   "page": "906",
+   "source": "text"
+  },
+  {
+   "id": "g118-vasant5-d1",
+   "parent": "g118-vasant5",
+   "name_mr": "शुभांगी",
+   "gen": 6,
+   "vanshaval": "3",
+   "gender": "F",
+   "living": true,
+   "born": "30-4-1970",
+   "page": "906",
+   "source": "text"
+  },
+  {
+   "id": "g118-vasudev2-d1",
+   "parent": "g118-vasudev2",
+   "name_mr": "दुर्गा",
+   "gen": 3,
+   "vanshaval": "4",
+   "gender": "F",
+   "living": false,
+   "husband": "देवधर",
+   "page": "907",
+   "source": "text"
+  },
+  {
+   "id": "g118-vitthal3-d1",
+   "parent": "g118-vitthal3",
+   "name_mr": "सुमती",
+   "gen": 4,
+   "vanshaval": "4",
+   "gender": "F",
+   "alias_mr": "सुमती",
+   "living": true,
+   "age": "42",
+   "education": "Matric",
+   "husband": "कृष्णाजी महादेव गोडबोले, पेण",
+   "page": "907",
+   "source": "text"
+  },
+  {
+   "id": "g118-vitthal3-d2",
+   "parent": "g118-vitthal3",
+   "name_mr": "शकुंतला",
+   "gen": 4,
+   "vanshaval": "4",
+   "gender": "F",
+   "alias_mr": "शकुंतला",
+   "living": true,
+   "age": "36",
+   "education": "Up to matric",
+   "husband": "कमलाकर भास्कर कानडे, नागाव",
+   "page": "907",
+   "source": "text"
+  }
+ ]
+}

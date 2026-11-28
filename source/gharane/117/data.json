@@ -1,0 +1,353 @@
+{
+ "meta": {
+  "number": "117",
+  "number_mr": "११७",
+  "village_mr": "सोनी",
+  "village_en": "Soni",
+  "title_mr": "सोनी",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "सोनी; चिंचणी; तासगाव; सांगली; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 903–904",
+  "branches": [],
+  "kuldev": [
+   "श्री विठ्ठल (पंढरपूर)"
+  ],
+  "kuldevi": [],
+  "places": [
+   "सोनी",
+   "चिंचणी",
+   "तासगाव",
+   "सांगली",
+   "मुंबई",
+   "वडाळा",
+   "मिरज",
+   "आष्टे",
+   "बिसापूर",
+   "कल्याण",
+   "तुंग",
+   "केळये"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of सोनी, later at चिंचणी (तासगाव taluka), सांगली and मुंबई. Kuldev श्री विठ्ठल of पंढरपूर. They perform बोडण after a कार्य and keep the Ashvin Navaratra; a newly married couple goes for the दर्शन of श्री पांडुरंग."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "नारायण"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "सोनी गोखले घराणे (११७)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of सोनी; later चिंचणी."
+   ]
+  },
+  {
+   "id": "g117-narayan1",
+   "parent": "root",
+   "name_mr": "नारायण",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "903",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी"
+    }
+   ]
+  },
+  {
+   "id": "g117-hari2",
+   "parent": "g117-narayan1",
+   "name_mr": "हरी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1918",
+   "occupation": "Farming",
+   "address": "चिंचणी",
+   "page": "903",
+   "spouses": [
+    {
+     "name_mr": "रखमा",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father आठवले, मिरज"
+    }
+   ]
+  },
+  {
+   "id": "g117-keshav3",
+   "parent": "g117-hari2",
+   "name_mr": "केशव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1954",
+   "education": "Final",
+   "occupation": "Farming",
+   "address": "चिंचणी",
+   "page": "903",
+   "spouses": [
+    {
+     "name_mr": "आऊ",
+     "parent_or_maiden": "father अंताजी बापटे, आष्टे"
+    }
+   ]
+  },
+  {
+   "id": "g117-raghunath3",
+   "parent": "g117-hari2",
+   "name_mr": "रघुनाथ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1930",
+   "education": "7th standard",
+   "occupation": "Farming",
+   "address": "चिंचणी",
+   "page": "904",
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father रघुनाथ काशीनाथ म्हैसकर, सांगली"
+    }
+   ]
+  },
+  {
+   "id": "g117-namdev4",
+   "parent": "g117-keshav3",
+   "name_mr": "नामदेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "60",
+   "education": "Matric; mechanic course",
+   "occupation": "Instructor, Walchand College of Engineering, सांगली",
+   "address": "1089 खाडिलकर वाडा, रेवणी रोड, पेठभाग, सांगली",
+   "page": "903-904",
+   "notes": [
+    "Kuldev श्री विठ्ठल of पंढरपूर. They perform बोडण after a कार्य and keep the Ashvin Navaratra; a newly married couple goes for the दर्शन of श्री पांडुरंग."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "पद्मावती",
+     "parent_or_maiden": "father वामन धोंडो परांजपे, कल्याण",
+     "living": true,
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g117-gangadhar4",
+   "parent": "g117-keshav3",
+   "name_mr": "गंगाधर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "45",
+   "education": "Inter Science, S.T.C.",
+   "address": "लिमयेवाडा, माधव प्रिंटिंग प्रेससमोर, तासगाव",
+   "page": "904",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g117-pandurang4",
+   "parent": "g117-raghunath3",
+   "name_mr": "पांडुरंग",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1963",
+   "page": "904",
+   "spouses": [
+    {
+     "name_mr": "इंदिरा",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g117-narayan4",
+   "parent": "g117-raghunath3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-10-1925",
+   "education": "Matric",
+   "occupation": "Farming",
+   "address": "चिंचणी, ता. तासगाव",
+   "page": "904",
+   "spouses": [
+    {
+     "name_mr": "नलिनी",
+     "alias_mr": "गंगू",
+     "parent_or_maiden": "father गोविंद वासुदेव मेहेंदळे, तुंग",
+     "living": true,
+     "age": "39",
+     "education": "7th standard"
+    }
+   ]
+  },
+  {
+   "id": "g117-ganesh4",
+   "parent": "g117-raghunath3",
+   "name_mr": "गणेश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "17-2-1928",
+   "education": "D.C.E.",
+   "occupation": "Works inspector, Chief Engineer's department, Bombay Port Trust",
+   "address": "13/224 B.P.T. वडाळा कॉलनी, रेनॉल्ड्स रोड, मुंबई 32",
+   "page": "904",
+   "spouses": [
+    {
+     "name_mr": "निर्मला",
+     "alias_mr": "कमल",
+     "parent_or_maiden": "father यशवंत हरी गोडबोले, केळये",
+     "living": true,
+     "age": "43",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g117-arun5",
+   "parent": "g117-namdev4",
+   "name_mr": "अरुण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "23-8-1947",
+   "education": "B.E. (Electrical)",
+   "occupation": "Electricity Board, सांगली",
+   "page": "904"
+  },
+  {
+   "id": "g117-ashok5",
+   "parent": "g117-pandurang4",
+   "name_mr": "अशोक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "वडाळा",
+   "page": "904"
+  },
+  {
+   "id": "g117-sanjay5",
+   "parent": "g117-ganesh4",
+   "name_mr": "संजय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "11-12-1963",
+   "education": "Student",
+   "page": "904"
+  },
+  {
+   "id": "g117-hari2-d1",
+   "parent": "g117-hari2",
+   "name_mr": "कृष्णा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "903",
+   "source": "text"
+  },
+  {
+   "id": "g117-keshav3-d1",
+   "parent": "g117-keshav3",
+   "name_mr": "जनाबाई",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "education": "4th standard",
+   "husband": "अवधूत पेठे, बिसापूर",
+   "page": "903",
+   "notes": [
+    "Died 1950."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g117-namdev4-d1",
+   "parent": "g117-namdev4",
+   "name_mr": "उषा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रोहिणी",
+   "living": true,
+   "born": "15-12-1944",
+   "education": "S.S.C.",
+   "husband": "शशिकांत विनायक केळकर, सांगली",
+   "page": "904",
+   "source": "text"
+  },
+  {
+   "id": "g117-raghunath3-d1",
+   "parent": "g117-raghunath3",
+   "name_mr": "गोदावरी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "56",
+   "page": "904",
+   "source": "text"
+  },
+  {
+   "id": "g117-pandurang4-d1",
+   "parent": "g117-pandurang4",
+   "name_mr": "माधवी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "husband": "महादेव भिडे, मुंबई",
+   "page": "904",
+   "source": "text"
+  },
+  {
+   "id": "g117-ganesh4-d1",
+   "parent": "g117-ganesh4",
+   "name_mr": "सरोज",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "31-8-1959",
+   "education": "Student",
+   "page": "904",
+   "source": "text"
+  }
+ ]
+}

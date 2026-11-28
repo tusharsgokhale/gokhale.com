@@ -1,0 +1,206 @@
+{
+ "meta": {
+  "number": "116",
+  "number_mr": "११६",
+  "village_mr": "गिमवणे",
+  "village_en": "Gimavane",
+  "title_mr": "गिमवणे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "गिमवणे; मालवण; सावंतवाडी",
+  "source": "Gokhale Kulavruttant (1978), pages 902–903",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "गिमवणे",
+   "मालवण",
+   "सावंतवाडी",
+   "वायंगणी",
+   "केसपुरी",
+   "देवरुख",
+   "कोल्हापूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of गिमवणे, later at मालवण and सावंतवाडी. Kuldev श्री वेळणेश्वर. They go to ओहर, make an उकडीचा मुखवटा of महालक्ष्मी, worship with घागरी फुंकणे, keep the Ashvin Navaratra and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "परशराम"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "गिमवणे गोखले घराणे (११६)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of गिमवणे."
+   ]
+  },
+  {
+   "id": "g116-parshuram1",
+   "parent": "root",
+   "name_mr": "परशराम",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "903",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g116-moreshwar2",
+   "parent": "g116-parshuram1",
+   "name_mr": "मोरेश्वर",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "903",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g116-kashinath3",
+   "parent": "g116-moreshwar2",
+   "name_mr": "काशीनाथ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "2-1943",
+   "age": "84",
+   "education": "7th standard",
+   "occupation": "Land surveying",
+   "page": "903",
+   "notes": [
+    "Died February 1943."
+   ],
+   "spouses": [
+    {
+     "name_mr": "भागीरथी",
+     "alias_mr": "गोदावरी",
+     "parent_or_maiden": "maiden name थांगुर्डे (reading unsure)"
+    }
+   ]
+  },
+  {
+   "id": "g116-shankar4",
+   "parent": "g116-kashinath3",
+   "name_mr": "शंकर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-4-1919",
+   "occupation": "Clerk, civil court",
+   "address": "मोरे यांचे घर, 1770 मालवण",
+   "page": "903",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर. They go to ओहर, make an उकडीचा मुखवटा of महालक्ष्मी, worship with घागरी फुंकणे, keep the Ashvin Navaratra and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "प्रभावती",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father विठ्ठल गोविंद सहस्रबुद्धे, वायंगणी",
+     "living": true,
+     "age": "52",
+     "education": "4th standard"
+    }
+   ]
+  },
+  {
+   "id": "g116-shrikant5",
+   "parent": "g116-shankar4",
+   "name_mr": "श्रीकांत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "7-12-1943",
+   "education": "D.C.E.",
+   "occupation": "Extension Officer, Construction Department, Zilla Parishad",
+   "address": "मराठे वाडा, आत्मेश्वराचे देवळाजवळ, सावंतवाडी",
+   "page": "903",
+   "spouses": [
+    {
+     "name_mr": "वासंती",
+     "alias_mr": "प्रभावती",
+     "parent_or_maiden": "father रामचंद्र पांडुरंग सोवनी, कोल्हापूर",
+     "living": true,
+     "education": "Matric",
+     "note": "Born 11-12-1948"
+    }
+   ]
+  },
+  {
+   "id": "g116-shankar4-d1",
+   "parent": "g116-shankar4",
+   "name_mr": "शशिकला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "प्रज्ञा",
+   "living": true,
+   "born": "30-6-1947",
+   "education": "B.A.",
+   "husband": "दिवाकर जनार्दन साठे, केसपुरी",
+   "page": "903",
+   "source": "text"
+  },
+  {
+   "id": "g116-shankar4-d2",
+   "parent": "g116-shankar4",
+   "name_mr": "उषा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "स्मिता",
+   "living": true,
+   "born": "20-1-1950",
+   "education": "S.S.C.",
+   "husband": "श्रीकांत अनंत जोशी, देवरुख",
+   "page": "903",
+   "source": "text"
+  },
+  {
+   "id": "g116-shankar4-d3",
+   "parent": "g116-shankar4",
+   "name_mr": "श्यामलता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "4-4-1952",
+   "education": "B.Sc.",
+   "page": "903",
+   "source": "text"
+  },
+  {
+   "id": "g116-shrikant5-d1",
+   "parent": "g116-shrikant5",
+   "name_mr": "वैशाली",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "24-5-1970",
+   "page": "903",
+   "source": "text"
+  }
+ ]
+}

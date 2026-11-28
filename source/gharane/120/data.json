@@ -1,0 +1,387 @@
+{
+ "meta": {
+  "number": "120",
+  "number_mr": "१२०",
+  "village_mr": "वाई",
+  "village_en": "Wai",
+  "title_mr": "वाई",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वाई; पुणे; सोलापूर",
+  "source": "Gokhale Kulavruttant (1978), pages 908–909",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "वाई",
+   "पुणे",
+   "सोलापूर",
+   "सातारा",
+   "अहमदनगर",
+   "मुरुड",
+   "हैद्राबाद",
+   "चिंचवड"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family from वाई, later in पुणे and सोलापूर. Kuldevi श्री अंबाबाई of कोल्हापूर. They keep the Ashvin Navaratra with a माळ दिवा, perform बोडण after a कार्य, and have महालक्ष्मी पूजा."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गोविंद"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "वाई गोखले घराणे (१२०)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of वाई."
+   ]
+  },
+  {
+   "id": "g120-govind1",
+   "parent": "root",
+   "name_mr": "गोविंद",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "909",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गंगा"
+    }
+   ]
+  },
+  {
+   "id": "g120-hari2",
+   "parent": "g120-govind1",
+   "name_mr": "हरी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "age": "65",
+   "notes": [
+    "Died aged 65."
+   ],
+   "education": "Final; English 4th standard",
+   "occupation": "Clerk, मामलेदार कचेरी",
+   "address": "पुणे",
+   "page": "909",
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "parent_or_maiden": "father मराठे, पुणे"
+    }
+   ]
+  },
+  {
+   "id": "g120-bhaskar3",
+   "parent": "g120-hari2",
+   "name_mr": "भास्कर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1897",
+   "education": "Vernacular Final",
+   "occupation": "Inspector of municipal schools; retired 1952",
+   "address": "141 शुक्रवार, घारपुरे वाडा, पुणे 2",
+   "page": "909",
+   "notes": [
+    "Kuldevi श्री अंबाबाई of कोल्हापूर. They keep the Ashvin Navaratra with a माळ दिवा, perform बोडण after a कार्य, and have महालक्ष्मी पूजा."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "अंबू",
+     "parent_or_maiden": "father महादेव विष्णु पटवर्धन, सातारा",
+     "living": true,
+     "age": "69"
+    }
+   ]
+  },
+  {
+   "id": "g120-vinayak4",
+   "parent": "g120-bhaskar3",
+   "name_mr": "विनायक",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "36",
+   "education": "9th standard",
+   "occupation": "Brokerage (दलाली)",
+   "address": "141 शुक्रवार, पुणे",
+   "page": "909"
+  },
+  {
+   "id": "g120-mukund4",
+   "parent": "g120-bhaskar3",
+   "name_mr": "मुकुंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-8-1941",
+   "education": "S.S.C.",
+   "occupation": "Service, Pune Municipal Corporation (देवी विभाग)",
+   "address": "141 शुक्रवार, शिंदे आळी, घारपुरे वाडा, पुणे 2",
+   "page": "909",
+   "spouses": [
+    {
+     "name_mr": "जयमाला",
+     "alias_mr": "विमल",
+     "parent_or_maiden": "father गोपाळ विनायक केतकर, मुरुड",
+     "living": true,
+     "age": "29",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g120-prabhakar3",
+   "parent": "g120-hari2",
+   "name_mr": "प्रभाकर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "76",
+   "education": "Inter",
+   "occupation": "Retired timekeeper, Narsinggirji Mill",
+   "address": "नरसिंगगिरजी मिल चाळ, खोली नं. 271, सोलापूर",
+   "page": "909",
+   "spouses": [
+    {
+     "name_mr": "मालती",
+     "alias_mr": "शांता",
+     "parent_or_maiden": "father शंकर बाबासाहेब मांगलीकर",
+     "living": true,
+     "age": "66",
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g120-vasant4",
+   "parent": "g120-prabhakar3",
+   "name_mr": "वसंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "50",
+   "education": "B.A.",
+   "occupation": "Clerk, Narsinggirji Mill",
+   "address": "नरसिंगगिरजी मिल चाळ, खोली नं. 271, सोलापूर",
+   "page": "909",
+   "spouses": [
+    {
+     "name_mr": "इंदिरा",
+     "note": "Mother of श्रीधर.",
+     "died": "16-11-1965"
+    },
+    {
+     "name_mr": "वंदना",
+     "alias_mr": "प्रभावती",
+     "parent_or_maiden": "father पांडुरंग कमठाणकर, हैद्राबाद",
+     "living": true,
+     "age": "34",
+     "education": "9th standard"
+    }
+   ]
+  },
+  {
+   "id": "g120-shridhar5",
+   "parent": "g120-vasant4",
+   "name_mr": "श्रीधर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-3-1963",
+   "education": "Student",
+   "address": "सोलापूर",
+   "page": "909"
+  },
+  {
+   "id": "g120-madhav4",
+   "parent": "g120-prabhakar3",
+   "name_mr": "माधव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "47",
+   "education": "Matric",
+   "address": "दत्ताचे देवळाजवळ, मुरारजी पेठ, सोलापूर",
+   "page": "909",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g120-dilip5",
+   "parent": "g120-madhav4",
+   "name_mr": "दिलीप",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "सोलापूर",
+   "page": "909"
+  },
+  {
+   "id": "g120-dattatray4",
+   "parent": "g120-prabhakar3",
+   "name_mr": "दत्तात्रेय",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "4-5-1964",
+   "age": "35",
+   "education": "Up to B.A.",
+   "occupation": "Clerk, Narsinggirji Mill, सोलापूर",
+   "address": "सोलापूर",
+   "page": "909",
+   "notes": [
+    "The family's address: 942/2 चतुःशृंगी रस्ता, 'प्रिया' बंगला, पुणे 16."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लता",
+     "alias_mr": "वेणू",
+     "parent_or_maiden": "father केशव दाजी कर्वे, चिंचवड",
+     "living": true,
+     "age": "39",
+     "education": "Matric; Senior Trained (शिवणकला)"
+    }
+   ]
+  },
+  {
+   "id": "g120-shripad5",
+   "parent": "g120-dattatray4",
+   "name_mr": "श्रीपाद",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "27-8-1964",
+   "education": "Student",
+   "address": "पुणे",
+   "page": "909"
+  },
+  {
+   "id": "g120-dinkar3",
+   "parent": "g120-hari2",
+   "name_mr": "दिनकर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "909",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g120-bhaskar3-d1",
+   "parent": "g120-bhaskar3",
+   "name_mr": "सिंधू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सिंधू",
+   "living": true,
+   "age": "54",
+   "education": "Final",
+   "husband": "दयानंद पटवर्धन",
+   "page": "909",
+   "source": "text"
+  },
+  {
+   "id": "g120-bhaskar3-d2",
+   "parent": "g120-bhaskar3",
+   "name_mr": "विमल",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुशीला",
+   "living": true,
+   "age": "38",
+   "education": "Marathi",
+   "husband": "गोविंद अनंत जोगळेकर, अहमदनगर",
+   "page": "909",
+   "source": "text"
+  },
+  {
+   "id": "g120-bhaskar3-d3",
+   "parent": "g120-bhaskar3",
+   "name_mr": "सुलोचना",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुलोचना",
+   "living": true,
+   "age": "34",
+   "education": "Marathi",
+   "husband": "विठ्ठल साठे, पुणे",
+   "page": "909",
+   "source": "text"
+  },
+  {
+   "id": "g120-bhaskar3-d4",
+   "parent": "g120-bhaskar3",
+   "name_mr": "मीरा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मीरा",
+   "living": true,
+   "age": "32",
+   "education": "Marathi",
+   "husband": "मनोहर हरदास",
+   "page": "909",
+   "source": "text"
+  },
+  {
+   "id": "g120-dattatray4-d1",
+   "parent": "g120-dattatray4",
+   "name_mr": "कुमुदिनी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "11-10-1960",
+   "education": "Student",
+   "page": "909",
+   "source": "text"
+  },
+  {
+   "id": "g120-dattatray4-d2",
+   "parent": "g120-dattatray4",
+   "name_mr": "आशा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "10-2-1962",
+   "education": "Student",
+   "page": "909",
+   "source": "text"
+  }
+ ]
+}

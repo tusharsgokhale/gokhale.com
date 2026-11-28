@@ -1,0 +1,231 @@
+{
+ "meta": {
+  "number": "114",
+  "number_mr": "११४",
+  "village_mr": "धाऊलवल्ली",
+  "village_en": "Dhaulvalli",
+  "title_mr": "धाऊलवल्ली",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "धाऊलवल्ली; पेण; खोपोली",
+  "source": "Gokhale Kulavruttant (1978), pages 899–900",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर",
+   "श्री अंजनेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी",
+   "श्री जोगेश्वरी"
+  ],
+  "places": [
+   "धाऊलवल्ली",
+   "पेण",
+   "खोपोली",
+   "पनवेल",
+   "वावोशी",
+   "महड"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "हरी गणेश came from धाऊलवल्ली to पेण and later खोपोली.",
+   "The family has a special गणपती worship: the man of the house, after his daily bath, makes a पार्थिव (clay) गणपती with his own hands, worships it and immerses it. There is a five-day गणपती worship every भाद्रपद, and महालक्ष्मी worship. On ज्येष्ठ वद्य प्रतिपदा they offer coconuts to the kuldevata, श्री वेळणेश्वर, श्री महालक्ष्मी, श्री जोगेश्वरी, श्री अंजनेश्वर, the रखवालदार (वास्तुपुरुष), नागोबा and बहिरी."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गणेश"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "धाऊलवल्ली गोखले घराणे (११४)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "From धाऊलवल्ली to पेण and खोपोली."
+   ]
+  },
+  {
+   "id": "g114-ganesh1",
+   "parent": "root",
+   "name_mr": "गणेश",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "900",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g114-hari2",
+   "parent": "g114-ganesh1",
+   "name_mr": "हरी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1944",
+   "education": "4th standard",
+   "address": "पेण; खोपोली",
+   "page": "900",
+   "notes": [
+    "Came from धाऊलवल्ली to पेण, where he started a brick works; when that business failed he took up service."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father महादेव आपटे"
+    }
+   ]
+  },
+  {
+   "id": "g114-krishnaji3",
+   "parent": "g114-hari2",
+   "name_mr": "कृष्णाजी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "63",
+   "education": "6th standard",
+   "occupation": "Fitter, Zenith Steel Pipes Ltd., खोपोली",
+   "address": "फाटक यांचे घर, रेल्वे स्टेशन रोड नजीक, खोपोली",
+   "page": "900",
+   "notes": [
+    "The family has a special गणपती worship: the man of the house, after his daily bath, makes a पार्थिव (clay) गणपती with his own hands, worships it and immerses it. Every year there is a five-day गणपती worship in भाद्रपद, and महालक्ष्मी worship.",
+    "On ज्येष्ठ वद्य प्रतिपदा they offer coconuts to: (1) the kuldevata, (2) श्री वेळणेश्वर, (3) श्री महालक्ष्मी, (4) श्री जोगेश्वरी, (5) श्री अंजनेश्वर, (6) the रखवालदार, the वास्तुपुरुष of the house, outside the house at dusk, (7) नागोबा-नागराज, through the गुरव at खोपोली, and (8) two coconuts for बहिरी, through the गुरव at खोपोली."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुमती",
+     "alias_mr": "तारा",
+     "parent_or_maiden": "father नारायण मोरेश्वर लिमये, श्रीक्षेत्र महड",
+     "living": true,
+     "age": "46",
+     "education": "6th standard"
+    }
+   ]
+  },
+  {
+   "id": "g114-vishnu3",
+   "parent": "g114-hari2",
+   "name_mr": "विष्णु",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "900",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g114-sadashiv3",
+   "parent": "g114-hari2",
+   "name_mr": "सदाशिव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "900",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g114-trimbak3",
+   "parent": "g114-hari2",
+   "name_mr": "त्र्यंबक",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "900",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g114-suresh4",
+   "parent": "g114-krishnaji3",
+   "name_mr": "सुरेश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-2-1946",
+   "education": "Up to S.S.C.",
+   "occupation": "Service",
+   "page": "900"
+  },
+  {
+   "id": "g114-ramesh4",
+   "parent": "g114-krishnaji3",
+   "name_mr": "रमेश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "12-6-1948",
+   "education": "9th standard",
+   "occupation": "Service",
+   "page": "900"
+  },
+  {
+   "id": "g114-gajanan4",
+   "parent": "g114-krishnaji3",
+   "name_mr": "गजानन",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "16-8-1951",
+   "education": "Up to S.S.C.",
+   "occupation": "Service",
+   "page": "900"
+  },
+  {
+   "id": "g114-hari2-d1",
+   "parent": "g114-hari2",
+   "name_mr": "कृष्णा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सरस्वती",
+   "living": true,
+   "husband": "श्रीधर त्र्यंबक नातू, पनवेल",
+   "page": "900",
+   "source": "text"
+  },
+  {
+   "id": "g114-hari2-d2",
+   "parent": "g114-hari2",
+   "name_mr": "सई",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "मुकुंदराव विद्वांस, वावोशी",
+   "page": "900",
+   "source": "text"
+  },
+  {
+   "id": "g114-krishnaji3-d1",
+   "parent": "g114-krishnaji3",
+   "name_mr": "वर्षा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "12-1-1958",
+   "education": "Student",
+   "page": "900",
+   "source": "text"
+  }
+ ]
+}
