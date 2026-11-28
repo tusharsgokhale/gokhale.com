@@ -222,8 +222,9 @@ def main():
             for k, kind in (("tree_place", "chart"), ("address", "address"), ("residence", "chart")):
                 if not pid and p.get(k):
                     pid = R.text(p[k], fam, kind)
-            if not pid and p["gender"] == "F" and p.get("husband") and "," in p["husband"]:
-                pid = R.text(re.sub(r"\(.*?\)", "", p["husband"]).split(",", 1)[1], fam, "address")
+            hb = re.sub(r"\(.*?\)", "", p.get("husband") or "")
+            if not pid and p["gender"] == "F" and "," in hb:
+                pid = R.text(hb.split(",", 1)[1], fam, "address")
             if not pid:
                 pid = note_place(p, R, fam)
                 how = "note"
