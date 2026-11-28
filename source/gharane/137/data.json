@@ -1,0 +1,382 @@
+{
+ "meta": {
+  "number": "137",
+  "number_mr": "१३७",
+  "village_mr": "सूळबेट्ट",
+  "village_en": "Sulbett",
+  "title_mr": "सूळबेट्ट",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वेळणेश्वर; महाडदळ; सूळबेट्ट; मुंडाजी; मल्लिकट्टे (दक्षिण कॅनरा); गोंदिया",
+  "source": "Gokhale Kulavruttant (1978), page 929",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "वेळणेश्वर",
+   "महाडदळ",
+   "सूळबेट्ट",
+   "मुंडाजी",
+   "मल्लिकट्टे",
+   "कोत्तोत्वा",
+   "दक्षिण कॅनरा",
+   "गोंदिया",
+   "जामूल",
+   "दुर्ग",
+   "भिलाई",
+   "नागपूर",
+   "बिलासपूर",
+   "पौनी",
+   "भंडारा",
+   "अगळी"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The family came originally from वेळणेश्वर in the Konkan, and later settled at महाडदळ, सूळबेट्ट, मुंडाजी and मल्लिकट्टे (South Kanara), where they grew and traded areca nut. One branch moved to गोंदिया and central India."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "महादेव"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "सूळबेट्ट गोखले घराणे (१३७)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of सूळबेट्ट."
+   ]
+  },
+  {
+   "id": "g137-mahadev1",
+   "parent": "root",
+   "name_mr": "महादेव",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "929",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "पार्वती"
+    }
+   ]
+  },
+  {
+   "id": "g137-subrao2",
+   "parent": "g137-mahadev1",
+   "name_mr": "सुबराय",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "929",
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा"
+    }
+   ]
+  },
+  {
+   "id": "g137-mahadev3",
+   "parent": "g137-subrao2",
+   "name_mr": "महादेव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "age": "65",
+   "notes": [
+    "Died aged 65."
+   ],
+   "education": "Religious (धार्मिक)",
+   "occupation": "Areca nut (सुपारी) business",
+   "page": "929",
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "alias_mr": "आम्मू",
+     "parent_or_maiden": "father गणेश, मुंडाजी"
+    }
+   ]
+  },
+  {
+   "id": "g137-subrao4",
+   "parent": "g137-mahadev3",
+   "name_mr": "सुबराय",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "मल्लिकट्टे",
+   "page": "929"
+  },
+  {
+   "id": "g137-mahadev5",
+   "parent": "g137-subrao4",
+   "name_mr": "महादेव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "मल्लिकट्टे",
+   "page": "929"
+  },
+  {
+   "id": "g137-madhav4",
+   "parent": "g137-mahadev3",
+   "name_mr": "माधव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "77",
+   "education": "Vedic",
+   "address": "गोंदिया",
+   "page": "929",
+   "spouses": [
+    {
+     "name_mr": "रमा",
+     "alias_mr": "द्वारका",
+     "parent_or_maiden": "father विष्णु काशीनाथ रानडे, पौनी, जि. भंडारा",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g137-vinayak5",
+   "parent": "g137-madhav4",
+   "name_mr": "विनायक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "4-11-1935",
+   "education": "B.A.",
+   "occupation": "Cashier, The Associated Cement Company Ltd., जामूल",
+   "address": "The Associated Cement Company Ltd., जामूल, जि. दुर्ग",
+   "page": "929",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "लतिका",
+     "parent_or_maiden": "father शिवराम वामन धारे, धंतोली, नागपूर",
+     "living": true,
+     "age": "31",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g137-harish6",
+   "parent": "g137-vinayak5",
+   "name_mr": "हरीश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "2-12-1966",
+   "education": "Student",
+   "page": "929"
+  },
+  {
+   "id": "g137-moreshwar5",
+   "parent": "g137-madhav4",
+   "name_mr": "मोरेश्वर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "37",
+   "education": "8th standard",
+   "address": "कोत्तोत्वा, पोस्ट मुंडाजी, जि. दक्षिण कॅनरा, कर्नाटक",
+   "page": "929",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g137-chintamani5",
+   "parent": "g137-madhav4",
+   "name_mr": "चिंतामणी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "31",
+   "education": "Matric",
+   "address": "Lubrication Section, A.C.M.E.(T), Bhilai Steel Plant, म. प्र.",
+   "page": "929"
+  },
+  {
+   "id": "g137-bhaskar4",
+   "parent": "g137-mahadev3",
+   "name_mr": "भास्कर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "929",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी"
+    }
+   ]
+  },
+  {
+   "id": "g137-ramkrishna5",
+   "parent": "g137-bhaskar4",
+   "name_mr": "रामकृष्ण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "मल्लिकट्टे",
+   "page": "929"
+  },
+  {
+   "id": "g137-anant4",
+   "parent": "g137-mahadev3",
+   "name_mr": "अनंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "929",
+   "spouses": [
+    {
+     "name_mr": "सीता"
+    }
+   ]
+  },
+  {
+   "id": "g137-balkrishna4",
+   "parent": "g137-mahadev3",
+   "name_mr": "बाळकृष्ण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "65",
+   "education": "Vedic studies (वेदाध्ययन)",
+   "occupation": "Areca nut (सुपारी) growing and trade",
+   "address": "मल्लिकट्टे, पो. मुंडाजी, जि. द. कॅनरा",
+   "page": "929",
+   "notes": [
+    "Unmarried."
+   ]
+  },
+  {
+   "id": "g137-govind4",
+   "parent": "g137-mahadev3",
+   "name_mr": "गोविंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "929",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g137-narayan4",
+   "parent": "g137-mahadev3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "929",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g137-ramchandra4",
+   "parent": "g137-mahadev3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "मल्लिकट्टे",
+   "page": "929"
+  },
+  {
+   "id": "g137-subrao2-d1",
+   "parent": "g137-subrao2",
+   "name_mr": "भागीरथी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "महादेव दाते, अगळी",
+   "page": "929",
+   "source": "text"
+  },
+  {
+   "id": "g137-madhav4-d1",
+   "parent": "g137-madhav4",
+   "name_mr": "तारामती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "वैजयंती",
+   "living": true,
+   "age": "38",
+   "education": "Matric",
+   "husband": "कृष्णराव वासुदेव बापट, महाल, नागपूर",
+   "page": "929",
+   "source": "text"
+  },
+  {
+   "id": "g137-madhav4-d2",
+   "parent": "g137-madhav4",
+   "name_mr": "लीलावती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शारदा",
+   "living": true,
+   "age": "34",
+   "education": "9th standard",
+   "husband": "भालचंद्र नरहर गोरे, टिकरापारा, बिलासपूर (म. प्र.)",
+   "page": "929",
+   "source": "text"
+  },
+  {
+   "id": "g137-vinayak5-d1",
+   "parent": "g137-vinayak5",
+   "name_mr": "श्रुती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "11-2-1970",
+   "page": "929",
+   "notes": [
+    "Twin of स्मृती."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g137-vinayak5-d2",
+   "parent": "g137-vinayak5",
+   "name_mr": "स्मृती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "11-2-1970",
+   "page": "929",
+   "notes": [
+    "Twin of श्रुती."
+   ],
+   "source": "text"
+  }
+ ]
+}

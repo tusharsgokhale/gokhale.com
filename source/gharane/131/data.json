@@ -1,0 +1,221 @@
+{
+ "meta": {
+  "number": "131",
+  "number_mr": "१३१",
+  "village_mr": "मिरज, अलिबाग",
+  "village_en": "Miraj, Alibag",
+  "title_mr": "मिरज, अलिबाग",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "मिरज; अलिबाग; नाशिक; हैद्राबाद",
+  "source": "Gokhale Kulavruttant (1978), pages 916–917",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "मिरज",
+   "अलिबाग",
+   "बुधगाव",
+   "नाशिक",
+   "नाशिक रोड",
+   "हैद्राबाद",
+   "पुणे",
+   "कल्याण"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family associated with मिरज and अलिबाग; one member served the बुधगाव संस्थान. The book records no kuldev or family customs."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "रामचंद्र"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "मिरज, अलिबाग गोखले घराणे (१३१)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of मिरज, अलिबाग."
+   ]
+  },
+  {
+   "id": "g131-ramchandra1",
+   "parent": "root",
+   "name_mr": "रामचंद्र",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "917",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g131-moreshwar2",
+   "parent": "g131-ramchandra1",
+   "name_mr": "मोरेश्वर",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "917",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g131-krishnaji3",
+   "parent": "g131-moreshwar2",
+   "name_mr": "कृष्णाजी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "917",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g131-laxman4",
+   "parent": "g131-krishnaji3",
+   "name_mr": "लक्ष्मण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "11-1962",
+   "age": "82",
+   "occupation": "Service in बुधगाव संस्थान",
+   "page": "917",
+   "spouses": [
+    {
+     "name_mr": "(name not given)",
+     "parent_or_maiden": "from the जोगळेकर family"
+    }
+   ]
+  },
+  {
+   "id": "g131-ranganath5",
+   "parent": "g131-laxman4",
+   "name_mr": "रंगनाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-9-1917",
+   "education": "Inter Arts",
+   "occupation": "Retired; was stores officer, Central India Security Press, नाशिक रोड",
+   "address": "बापट बंगला, कॉन्व्हेंट स्कूलजवळ, जेल रोड, नाशिक रोड",
+   "page": "917",
+   "spouses": [
+    {
+     "name_mr": "सुधा",
+     "alias_mr": "सिंधू",
+     "parent_or_maiden": "father अनंत गणेश बर्वे, पुणे 2",
+     "living": true,
+     "age": "49",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g131-jagannath5",
+   "parent": "g131-laxman4",
+   "name_mr": "जगन्नाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "education": "Matric",
+   "address": "नल्लाकुंटा, हैद्राबाद",
+   "page": "917",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g131-vishwanath5",
+   "parent": "g131-laxman4",
+   "name_mr": "विश्वनाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1967",
+   "page": "917"
+  },
+  {
+   "id": "g131-raghunath5",
+   "parent": "g131-laxman4",
+   "name_mr": "रघुनाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1972",
+   "page": "917"
+  },
+  {
+   "id": "g131-tryambak4",
+   "parent": "g131-krishnaji3",
+   "name_mr": "त्र्यंबक",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "917",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g131-laxman4-d1",
+   "parent": "g131-laxman4",
+   "name_mr": "नलिनी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "नलिनी",
+   "living": true,
+   "age": "52",
+   "education": "Matric",
+   "husband": "गोपाळ केशव साठ्ये, पुणे",
+   "page": "917",
+   "source": "text"
+  },
+  {
+   "id": "g131-ranganath5-d1",
+   "parent": "g131-ranganath5",
+   "name_mr": "सरला",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुधा",
+   "living": true,
+   "born": "10-4-1947",
+   "education": "B.A., B.Ed.",
+   "husband": "शरद शंकर भिडे, कल्याण",
+   "page": "917",
+   "source": "text"
+  },
+  {
+   "id": "g131-ranganath5-d2",
+   "parent": "g131-ranganath5",
+   "name_mr": "नीलिमा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुचेता",
+   "living": true,
+   "born": "11-1-1953",
+   "education": "B.Com.",
+   "husband": "श्रीकांत कृ. करंजकर, नाशिक रोड",
+   "page": "917",
+   "source": "text"
+  }
+ ]
+}

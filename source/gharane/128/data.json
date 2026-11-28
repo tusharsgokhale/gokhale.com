@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "number": "128",
+  "number_mr": "१२८",
+  "village_mr": "आयनी, मेढे",
+  "village_en": "Ayani, Medhe",
+  "title_mr": "आयनी, मेढे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "आयनी; मेढे; अमरावती; पुणे",
+  "source": "Gokhale Kulavruttant (1978), page 915",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "आयनी",
+   "मेढे",
+   "अमरावती",
+   "पुणे",
+   "खामगाव",
+   "पुसद",
+   "अकोला",
+   "कारंजा लाड",
+   "यवतमाळ"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family from आयनी and मेढे, later in अमरावती and पुणे. Kuldevi श्री अंबाबाई of कोल्हापूर. They have महालक्ष्मी पूजा, do a घागरी फुंकणे, keep the Ashvin Navaratra with a नंदादीप and माळ, perform बोडण after a कार्य, and hold a गोंधळ."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गणेश"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "आयनी, मेढे गोखले घराणे (१२८)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of आयनी, मेढे."
+   ]
+  },
+  {
+   "id": "g128-ganesh1",
+   "parent": "root",
+   "name_mr": "गणेश",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "915",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g128-ramchandra2",
+   "parent": "g128-ganesh1",
+   "name_mr": "रामचंद्र",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "915",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g128-bhaskar3",
+   "parent": "g128-ramchandra2",
+   "name_mr": "भास्कर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "915",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g128-krishnaji4",
+   "parent": "g128-bhaskar3",
+   "name_mr": "कृष्णाजी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "915",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g128-keshav4",
+   "parent": "g128-bhaskar3",
+   "name_mr": "केशव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1949",
+   "age": "59",
+   "education": "Mechanical engineer",
+   "occupation": "Contractor",
+   "address": "अमरावती",
+   "page": "915",
+   "notes": [
+    "Kuldevi श्री अंबाबाई of कोल्हापूर. They have महालक्ष्मी पूजा, do a घागरी फुंकणे, keep the Ashvin Navaratra with a नंदादीप and माळ, perform बोडण after a कार्य, and hold a गोंधळ."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गोदू",
+     "alias_mr": "गोदू",
+     "parent_or_maiden": "father दिगंबर आठवले, खामगाव"
+    }
+   ]
+  },
+  {
+   "id": "g128-dattatray5",
+   "parent": "g128-keshav4",
+   "name_mr": "दत्तात्रेय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-12-1929",
+   "education": "Matric",
+   "occupation": "Senior clerk, Revenue, अमरावती",
+   "address": "समर्थ चौक, बुधवार, अमरावती",
+   "page": "915",
+   "spouses": [
+    {
+     "name_mr": "वसुंधरा",
+     "alias_mr": "शांता",
+     "parent_or_maiden": "father मोरेश्वर जयकृष्ण महाबळ, यवतमाळ",
+     "living": true,
+     "age": "37",
+     "education": "Non-matric"
+    }
+   ]
+  },
+  {
+   "id": "g128-narayan5",
+   "parent": "g128-keshav4",
+   "name_mr": "नारायण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1932",
+   "education": "8th standard",
+   "address": "अमरावती",
+   "page": "915",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g128-shriram5",
+   "parent": "g128-keshav4",
+   "name_mr": "श्रीराम",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1932",
+   "education": "B.Com.; साहित्य विशारद (Delhi)",
+   "occupation": "Auditor, Central Excise Department",
+   "address": "भाग्यतारा सोसायटी, ब्लॉक नं. 6, एरंडवणे, पुणे 4",
+   "page": "915",
+   "spouses": [
+    {
+     "name_mr": "साधना",
+     "alias_mr": "सुमन",
+     "parent_or_maiden": "father गणेश गोपाळ जावडेकर, पुणे",
+     "living": true,
+     "age": "28",
+     "education": "10th standard"
+    }
+   ]
+  },
+  {
+   "id": "g128-devendra6",
+   "parent": "g128-shriram5",
+   "name_mr": "देवेंद्र",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-9-1970",
+   "address": "पुणे",
+   "page": "915"
+  },
+  {
+   "id": "g128-keshav4-d1",
+   "parent": "g128-keshav4",
+   "name_mr": "अंबू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शांता",
+   "living": true,
+   "born": "1926",
+   "education": "Matric",
+   "husband": "वसंत व्यंकटेश राजे, पुसद",
+   "page": "915",
+   "source": "text"
+  },
+  {
+   "id": "g128-keshav4-d2",
+   "parent": "g128-keshav4",
+   "name_mr": "शशीकला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अंजली",
+   "living": true,
+   "born": "1940",
+   "education": "9th standard",
+   "husband": "अनंत वामन भागवत, अकोला",
+   "page": "915",
+   "source": "text"
+  },
+  {
+   "id": "g128-keshav4-d3",
+   "parent": "g128-keshav4",
+   "name_mr": "तिलोत्तमा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुहासिनी",
+   "living": true,
+   "born": "1945",
+   "education": "Matric",
+   "husband": "सुधाकर केशव कौंडण्य, कारंजा लाड",
+   "page": "915",
+   "source": "text"
+  },
+  {
+   "id": "g128-dattatray5-d1",
+   "parent": "g128-dattatray5",
+   "name_mr": "अंजली",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "10-4-1959",
+   "education": "Student",
+   "page": "915",
+   "source": "text"
+  },
+  {
+   "id": "g128-dattatray5-d2",
+   "parent": "g128-dattatray5",
+   "name_mr": "उज्ज्वला",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "5-3-1961",
+   "education": "Student",
+   "page": "915",
+   "source": "text"
+  },
+  {
+   "id": "g128-shriram5-d1",
+   "parent": "g128-shriram5",
+   "name_mr": "देवयानी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "22-2-1966",
+   "page": "915",
+   "source": "text"
+  }
+ ]
+}

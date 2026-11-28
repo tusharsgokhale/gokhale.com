@@ -1,0 +1,344 @@
+{
+ "meta": {
+  "number": "140",
+  "number_mr": "१४०",
+  "village_mr": "शिबाजे",
+  "village_en": "Shibaje",
+  "title_mr": "शिबाजे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "शिबाजे; शिशिला (दक्षिण कॅनरा)",
+  "source": "Gokhale Kulavruttant (1978), pages 931–932",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री योगेश्वरी"
+  ],
+  "places": [
+   "शिबाजे",
+   "शिशिला",
+   "मुंडाजे",
+   "मंगलोर",
+   "दक्षिण कॅनरा",
+   "कडब",
+   "बोर्डी"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The family probably moved from the Konkan to the Mangalore region about three hundred years ago, and lives at शिबाजे and शिशिला in South Kanara. Kuldev श्री वेळणेश्वर; Kuldevi श्री योगेश्वरी. They do a घागरी फुंकणे and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "व्यंकटेश"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "शिबाजे गोखले घराणे (१४०)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of शिबाजे."
+   ]
+  },
+  {
+   "id": "g140-vyankatesh1",
+   "parent": "root",
+   "name_mr": "व्यंकटेश",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "932",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g140-padmanabh2",
+   "parent": "g140-vyankatesh1",
+   "name_mr": "पद्मनाभ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1861",
+   "died": "1928",
+   "occupation": "Farming",
+   "address": "शिबाजे",
+   "page": "932",
+   "spouses": [
+    {
+     "name_mr": "योगेश्वरी",
+     "alias_mr": "गंगा",
+     "parent_or_maiden": "father भिडे, मुंडाजे"
+    }
+   ]
+  },
+  {
+   "id": "g140-ganpati3",
+   "parent": "g140-padmanabh2",
+   "name_mr": "गणपती",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "80",
+   "education": "Vedic",
+   "occupation": "Farming",
+   "address": "शिशिला",
+   "page": "932",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर; Kuldevi श्री योगेश्वरी. They do a घागरी फुंकणे and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "रुक्मिणी",
+     "alias_mr": "कमला",
+     "parent_or_maiden": "father नारायण कृष्ण भिडे, शिबाजे"
+    }
+   ]
+  },
+  {
+   "id": "g140-damodar4",
+   "parent": "g140-ganpati3",
+   "name_mr": "दामोदर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-6-1922",
+   "education": "8th standard",
+   "occupation": "Farming",
+   "address": "मु. पो. शिबाजे, दक्षिण कॅनरा, कर्नाटक",
+   "page": "932",
+   "spouses": [
+    {
+     "name_mr": "गौरी",
+     "alias_mr": "कामाक्षी",
+     "parent_or_maiden": "father व्यंकटेश पटवर्धन, मुंडाजे",
+     "living": true,
+     "age": "45",
+     "education": "5th standard"
+    }
+   ]
+  },
+  {
+   "id": "g140-umesh5",
+   "parent": "g140-damodar4",
+   "name_mr": "उमेश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "13-7-1949",
+   "page": "932"
+  },
+  {
+   "id": "g140-dinesh5",
+   "parent": "g140-damodar4",
+   "name_mr": "दिनेश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-11-1961",
+   "page": "932"
+  },
+  {
+   "id": "g140-sadashiv4",
+   "parent": "g140-ganpati3",
+   "name_mr": "सदाशिव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "9-5-1929",
+   "education": "8th standard",
+   "address": "शिशिला",
+   "page": "932"
+  },
+  {
+   "id": "g140-subrao3",
+   "parent": "g140-padmanabh2",
+   "name_mr": "सुबराय",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "932",
+   "notes": [
+    "No information was received."
+   ]
+  },
+  {
+   "id": "g140-keshav3",
+   "parent": "g140-padmanabh2",
+   "name_mr": "केशव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "932",
+   "notes": [
+    "No information was received."
+   ]
+  },
+  {
+   "id": "g140-gangadhar3",
+   "parent": "g140-padmanabh2",
+   "name_mr": "गंगाधर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "932",
+   "notes": [
+    "No information was received."
+   ]
+  },
+  {
+   "id": "g140-madhusudan3",
+   "parent": "g140-padmanabh2",
+   "name_mr": "मधुसूदन",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "932",
+   "notes": [
+    "No information was received."
+   ]
+  },
+  {
+   "id": "g140-padmanabh2-d1",
+   "parent": "g140-padmanabh2",
+   "name_mr": "आम्मू",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रुक्मिणी",
+   "living": true,
+   "husband": "गोविंद आठवले, कडब",
+   "page": "932",
+   "source": "text"
+  },
+  {
+   "id": "g140-ganpati3-d1",
+   "parent": "g140-ganpati3",
+   "name_mr": "भागीरथी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुशीला",
+   "living": true,
+   "age": "56",
+   "education": "5th standard",
+   "husband": "पी. एस्. साने, बोर्डी",
+   "page": "932",
+   "source": "text"
+  },
+  {
+   "id": "g140-ganpati3-d2",
+   "parent": "g140-ganpati3",
+   "name_mr": "चन्द्रा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "born": "22-2-1932",
+   "education": "5th standard",
+   "husband": "सदाशिव बेंडे",
+   "page": "932",
+   "source": "text"
+  },
+  {
+   "id": "g140-ganpati3-d3",
+   "parent": "g140-ganpati3",
+   "name_mr": "शांता",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "age": "37",
+   "education": "5th standard",
+   "husband": "त्रिविक्रम मराठे",
+   "page": "932",
+   "source": "text"
+  },
+  {
+   "id": "g140-damodar4-d1",
+   "parent": "g140-damodar4",
+   "name_mr": "सविता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "23-2-1955",
+   "education": "Student",
+   "page": "932",
+   "source": "text"
+  },
+  {
+   "id": "g140-damodar4-d2",
+   "parent": "g140-damodar4",
+   "name_mr": "सिंधू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "6-7-1957",
+   "education": "Student",
+   "page": "932",
+   "source": "text"
+  },
+  {
+   "id": "g140-damodar4-d3",
+   "parent": "g140-damodar4",
+   "name_mr": "सुज्योती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "28-2-1959",
+   "education": "Student",
+   "page": "932",
+   "source": "text"
+  },
+  {
+   "id": "g140-damodar4-d4",
+   "parent": "g140-damodar4",
+   "name_mr": "सरोजा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "2-12-1960",
+   "education": "Student",
+   "page": "932",
+   "source": "text"
+  },
+  {
+   "id": "g140-damodar4-d5",
+   "parent": "g140-damodar4",
+   "name_mr": "सपना",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "18-1-1965",
+   "education": "Student",
+   "page": "932",
+   "source": "text"
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "meta": {
+  "number": "130",
+  "number_mr": "१३०",
+  "village_mr": "शेंढे",
+  "village_en": "Shendhe",
+  "title_mr": "शेंढे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "शेंढे; कोल्हापूर; पुणे; सांगली",
+  "source": "Gokhale Kulavruttant (1978), pages 916–917",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "शेंढे",
+   "कोल्हापूर",
+   "पुणे",
+   "खडकी",
+   "सांगली",
+   "बेळगाव"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of शेंढे, later in कोल्हापूर, पुणे and सांगली. Kuldev श्री वेळणेश्वर; Kuldevi श्री अंबाबाई of कोल्हापूर. They make a महालक्ष्मी मुखवटा, keep only a दिवा माळ in the Ashvin Navaratra, and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "विठ्ठल"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "शेंढे गोखले घराणे (१३०)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of शेंढे."
+   ]
+  },
+  {
+   "id": "g130-vitthal1",
+   "parent": "root",
+   "name_mr": "विठ्ठल",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "917",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g130-ramchandra2",
+   "parent": "g130-vitthal1",
+   "name_mr": "रामचंद्र",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "917",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g130-mahadev3",
+   "parent": "g130-ramchandra2",
+   "name_mr": "महादेव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "19-9-1950",
+   "occupation": "Service in a सराफ shop, and a ghee (तूप) business",
+   "address": "कोल्हापूर",
+   "page": "917",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर; Kuldevi श्री अंबाबाई of कोल्हापूर. They make a महालक्ष्मी मुखवटा, keep only a दिवा माळ in the Ashvin Navaratra, and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "note": "Second wife (द्वितीय पत्नी)."
+    }
+   ]
+  },
+  {
+   "id": "g130-narayan4",
+   "parent": "g130-mahadev3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1909",
+   "education": "Matric",
+   "address": "314 डी वॉर्ड, कोल्हापूर",
+   "page": "917",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g130-janardan4",
+   "parent": "g130-mahadev3",
+   "name_mr": "जनार्दन",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1917",
+   "education": "Matric",
+   "address": "314 डी वॉर्ड, कोगेकर वाडा, रंकाळवेस, कोल्हापूर",
+   "page": "917",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g130-govind4",
+   "parent": "g130-mahadev3",
+   "name_mr": "गोविंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "31-5-1921",
+   "education": "Matric",
+   "occupation": "Government service, C.A.F.V.D., खडकी",
+   "address": "471/370 लक्ष्मीनगर, पुणे 9",
+   "page": "917",
+   "notes": [
+    "Fond of writing; won a नाट्याभिनय prize in 1974, and writes short stories and profiles."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लीलावती",
+     "alias_mr": "लीलावती",
+     "parent_or_maiden": "father विष्णु पांडुरंग महाजन",
+     "living": true,
+     "age": "42",
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g130-arun5",
+   "parent": "g130-govind4",
+   "name_mr": "अरुण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "12-3-1951",
+   "education": "G.C.D., B.Com.",
+   "address": "471/370 लक्ष्मीनगर, पुणे 9",
+   "page": "917"
+  },
+  {
+   "id": "g130-pandurang4",
+   "parent": "g130-mahadev3",
+   "name_mr": "पांडुरंग",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1927",
+   "education": "Inter",
+   "address": "453 करंदीकर वाडा, गावभाग, सांगली",
+   "page": "917",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g130-parashram3",
+   "parent": "g130-ramchandra2",
+   "name_mr": "परशराम",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "917",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g130-vaman3",
+   "parent": "g130-ramchandra2",
+   "name_mr": "वामन",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "917",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g130-mahadev3-d1",
+   "parent": "g130-mahadev3",
+   "name_mr": "वेणू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "917",
+   "source": "text"
+  },
+  {
+   "id": "g130-mahadev3-d2",
+   "parent": "g130-mahadev3",
+   "name_mr": "कृष्णा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मनोरमा",
+   "living": true,
+   "education": "4th standard",
+   "husband": "श्रीराम गोडबोले, बेळगाव",
+   "page": "917",
+   "source": "text"
+  },
+  {
+   "id": "g130-govind4-d1",
+   "parent": "g130-govind4",
+   "name_mr": "विजया",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "31-8-1956",
+   "education": "4th standard",
+   "page": "917",
+   "source": "text"
+  },
+  {
+   "id": "g130-govind4-d2",
+   "parent": "g130-govind4",
+   "name_mr": "अलका",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "19-9-1958",
+   "education": "S.S.C.",
+   "page": "917",
+   "source": "text"
+  }
+ ]
+}

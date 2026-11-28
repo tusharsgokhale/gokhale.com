@@ -1,0 +1,697 @@
+{
+ "meta": {
+  "number": "134",
+  "number_mr": "१३४",
+  "village_mr": "परशुराम",
+  "village_en": "Parshuram",
+  "title_mr": "परशुराम",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वेळणेश्वर; परशुराम; कल्याण; बीसनगर; बडोदे; पाटण",
+  "source": "Gokhale Kulavruttant (1978), pages 920–921",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "वेळणेश्वर",
+   "परशुराम",
+   "कल्याण",
+   "अंबरनाथ",
+   "बीसनगर",
+   "बडोदे",
+   "पाटण",
+   "मुंबई",
+   "गोरेगाव",
+   "कांडला",
+   "कच्छ",
+   "हिंमतनगर",
+   "साबरकाठा",
+   "अहमदाबाद",
+   "मेहसाणा",
+   "विजापूर",
+   "ध्रांगध्रा",
+   "आडे पाडले"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The family came originally from वेळणेश्वर in the Konkan, then moved to परशुराम, कल्याण, and in Gujarat to बीसनगर, बडोदे and पाटण. At कल्याण, near अंबरनाथ, the family once had a दत्त मंदिर and वतन land. Dr. गजानन शामराव sent this vanshavali. Kuldevi श्री अंबाबाई of कोल्हापूर. They keep ललितापंचमी and अनंत चतुर्दशी, go for an ओहर, keep the Ashvin Navaratra and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गोविंद"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "परशुराम गोखले घराणे (१३४)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of परशुराम."
+   ]
+  },
+  {
+   "id": "g134-govind1",
+   "parent": "root",
+   "name_mr": "गोविंद",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "920",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g134-krishna2",
+   "parent": "g134-govind1",
+   "name_mr": "कृष्ण",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "920",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g134-hari3",
+   "parent": "g134-krishna2",
+   "name_mr": "हरी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "920",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g134-bhikaji4",
+   "parent": "g134-hari3",
+   "name_mr": "भिकाजी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "age": "45",
+   "notes": [
+    "Died aged 45."
+   ],
+   "occupation": "Service",
+   "page": "920"
+  },
+  {
+   "id": "g134-mahadev5",
+   "parent": "g134-bhikaji4",
+   "name_mr": "महादेव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1865",
+   "died": "1917",
+   "occupation": "Government service; circle inspector",
+   "address": "बीसनगर",
+   "page": "920",
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father दाते, बडोदे"
+    }
+   ]
+  },
+  {
+   "id": "g134-yashwant6",
+   "parent": "g134-mahadev5",
+   "name_mr": "यशवंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1892",
+   "died": "1962",
+   "education": "Diploma in civil engineering",
+   "occupation": "Inspector, Western Railway engineering department",
+   "address": "बडोदे",
+   "page": "920",
+   "notes": [
+    "Kuldevi श्री अंबाबाई of कोल्हापूर. They keep ललितापंचमी and अनंत चतुर्दशी, go for an ओहर, keep the Ashvin Navaratra and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "शांता",
+     "parent_or_maiden": "father बापूराव गोडबोले, ध्रांगध्रा"
+    }
+   ]
+  },
+  {
+   "id": "g134-mukund7",
+   "parent": "g134-yashwant6",
+   "name_mr": "मुकुंद",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "18-9-1929",
+   "education": "B.Com. (Bombay)",
+   "occupation": "Accountant, Bombay University",
+   "address": "रूम नं. 4, आपटे बिल्डिंग, ब्लॉक नं. 3, बी. गोरेगाव (पूर्व), मुंबई 63",
+   "page": "920",
+   "spouses": [
+    {
+     "name_mr": "रजनी",
+     "alias_mr": "शशिकला",
+     "parent_or_maiden": "father दत्तात्रेय सदाशिव खांडेकर",
+     "living": true,
+     "age": "37",
+     "education": "B.A. (S.N.D.T.)"
+    }
+   ]
+  },
+  {
+   "id": "g134-sharad7",
+   "parent": "g134-yashwant6",
+   "name_mr": "शरद",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "29-10-1939",
+   "education": "D.M.E., D.E.E.",
+   "occupation": "Assistant lecturer in mechanical engineering, Polytechnic, M.S. University, बडोदे",
+   "address": "ब्रम्हपुरी, दांडिया बाजार, बडोदे",
+   "page": "920",
+   "spouses": [
+    {
+     "name_mr": "शीला",
+     "alias_mr": "कमल",
+     "parent_or_maiden": "father भास्कर शंकर मुजुमदार",
+     "living": true,
+     "age": "30",
+     "education": "B.A."
+    }
+   ]
+  },
+  {
+   "id": "g134-sandip8",
+   "parent": "g134-sharad7",
+   "name_mr": "संदीप",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "21-12-1967",
+   "education": "Student",
+   "page": "921"
+  },
+  {
+   "id": "g134-vaman6",
+   "parent": "g134-mahadev5",
+   "name_mr": "वामन",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-9-1902",
+   "education": "B.A., S.T.C.",
+   "occupation": "Retired headmaster",
+   "address": "हाथी पोळ नाका, बडोदे",
+   "page": "921",
+   "spouses": [
+    {
+     "name_mr": "सरला",
+     "alias_mr": "शांता",
+     "parent_or_maiden": "father गजानन काशीनाथ भावे",
+     "living": true,
+     "age": "57",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g134-ramesh7",
+   "parent": "g134-vaman6",
+   "name_mr": "रमेश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "33",
+   "education": "B.Com.",
+   "occupation": "Clerk",
+   "address": "हाथीपोळ नाका, बडोदे",
+   "page": "921"
+  },
+  {
+   "id": "g134-satish7",
+   "parent": "g134-vaman6",
+   "name_mr": "सतीश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "28",
+   "education": "D.E.E.",
+   "page": "921"
+  },
+  {
+   "id": "g134-sakharam4",
+   "parent": "g134-hari3",
+   "name_mr": "सखाराम",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1845",
+   "died": "1921",
+   "occupation": "Excise inspector",
+   "address": "पाटण",
+   "page": "921",
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "parent_or_maiden": "father घाणेकर"
+    }
+   ]
+  },
+  {
+   "id": "g134-anant5",
+   "parent": "g134-sakharam4",
+   "name_mr": "अनंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "921",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g134-govind6",
+   "parent": "g134-anant5",
+   "name_mr": "गोविंद",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "63",
+   "address": "कांडला, कच्छ",
+   "page": "921"
+  },
+  {
+   "id": "g134-himanshu7",
+   "parent": "g134-govind6",
+   "name_mr": "हिमांशु",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "28",
+   "page": "921"
+  },
+  {
+   "id": "g134-shamrao5",
+   "parent": "g134-sakharam4",
+   "name_mr": "शामराव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "921",
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा",
+     "alias_mr": "दुर्गा",
+     "parent_or_maiden": "father गंगाधर मराठे, बडोदे"
+    }
+   ]
+  },
+  {
+   "id": "g134-gajanan6",
+   "parent": "g134-shamrao5",
+   "name_mr": "गजानन",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "13-9-1904 (गणेशचतुर्थी)",
+   "education": "L.M.",
+   "occupation": "Medical officer in मुंबई, बडोदे and Gujarat State; retired",
+   "address": "गोखलेनिवास, रतन पोळ, पाटण, गुजरात",
+   "page": "921",
+   "notes": [
+    "He sent this family's vanshavali for the book.",
+    "Wrote books in Gujarati, among them आर्यांग्ल जंतुशास्त्र, आर्यांग्ल विषतंत्र and आर्यांग्ल नेत्ररोग, which won government prizes."
+   ],
+   "uncertain": [
+    "The years of his service are printed \"1927 ते 19 52\" and his retirement as \"19?2\"; the digits are unclear."
+   ],
+   "spouses": [
+    {
+     "name_mr": "शारदा",
+     "alias_mr": "यमुना",
+     "parent_or_maiden": "father विष्णु बळवंत फणसे (पटवर्धन), विजापूर (उत्तर गुजरात)",
+     "education": "Matric",
+     "note": "Died aged 62.",
+     "died": "15-11-1973"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/gajanan6.jpg",
+     "caption": "गजानन शामराव"
+    }
+   ]
+  },
+  {
+   "id": "g134-jayant7",
+   "parent": "g134-gajanan6",
+   "name_mr": "जयंत",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-2-1938",
+   "education": "G.F.A.M.",
+   "occupation": "Medical officer, Gujarat State",
+   "address": "हिंमतनगर, साबरकाठा",
+   "page": "921",
+   "spouses": [
+    {
+     "name_mr": "उषा",
+     "parent_or_maiden": "father बोडस",
+     "living": true,
+     "age": "33"
+    }
+   ]
+  },
+  {
+   "id": "g134-ajay8",
+   "parent": "g134-jayant7",
+   "name_mr": "अजय",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "हेमंत",
+   "age": "11",
+   "education": "Student",
+   "page": "921"
+  },
+  {
+   "id": "g134-sanjay8",
+   "parent": "g134-jayant7",
+   "name_mr": "संजय",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "7",
+   "education": "Student",
+   "page": "921"
+  },
+  {
+   "id": "g134-krishnarao5",
+   "parent": "g134-sakharam4",
+   "name_mr": "कृष्णराव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "921",
+   "spouses": [
+    {
+     "name_mr": "(name not given)",
+     "parent_or_maiden": "from the अभ्यंकर family, कल्याण"
+    }
+   ]
+  },
+  {
+   "id": "g134-mahadev5-d1",
+   "parent": "g134-mahadev5",
+   "name_mr": "सरस्वती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "साठे",
+   "page": "920",
+   "source": "text"
+  },
+  {
+   "id": "g134-mahadev5-d2",
+   "parent": "g134-mahadev5",
+   "name_mr": "नर्मदा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "म्हसकर",
+   "page": "920",
+   "source": "text"
+  },
+  {
+   "id": "g134-mahadev5-d3",
+   "parent": "g134-mahadev5",
+   "name_mr": "यशोदा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "दांडेकर",
+   "page": "920",
+   "source": "text"
+  },
+  {
+   "id": "g134-mahadev5-d4",
+   "parent": "g134-mahadev5",
+   "name_mr": "अंबू",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "देवधर",
+   "page": "920",
+   "source": "text"
+  },
+  {
+   "id": "g134-mahadev5-d5",
+   "parent": "g134-mahadev5",
+   "name_mr": "सत्यभामा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "पेंडसे",
+   "page": "920",
+   "source": "text"
+  },
+  {
+   "id": "g134-mahadev5-d6",
+   "parent": "g134-mahadev5",
+   "name_mr": "सुंदर",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "सोहनी",
+   "page": "920",
+   "source": "text"
+  },
+  {
+   "id": "g134-yashwant6-d1",
+   "parent": "g134-yashwant6",
+   "name_mr": "मंदा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मंदा",
+   "living": true,
+   "age": "41",
+   "education": "Matric",
+   "husband": "प्रभाकर दत्तात्रेय रहाळकर, बडोदे",
+   "page": "920",
+   "source": "text"
+  },
+  {
+   "id": "g134-mukund7-d1",
+   "parent": "g134-mukund7",
+   "name_mr": "शेफाली",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "10-12-1968",
+   "education": "Student",
+   "page": "920",
+   "source": "text"
+  },
+  {
+   "id": "g134-vaman6-d1",
+   "parent": "g134-vaman6",
+   "name_mr": "मंदाकिनी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुवर्णा",
+   "living": true,
+   "age": "35",
+   "education": "Matric",
+   "husband": "गोपाळ लिमये, आडे पाडले",
+   "page": "921",
+   "source": "text"
+  },
+  {
+   "id": "g134-sakharam4-d1",
+   "parent": "g134-sakharam4",
+   "name_mr": "बनू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "गंगा",
+   "living": false,
+   "husband": "माधव बापट, बडोदे",
+   "page": "921",
+   "source": "text"
+  },
+  {
+   "id": "g134-sakharam4-d2",
+   "parent": "g134-sakharam4",
+   "name_mr": "द्वारका",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "द्वारका",
+   "living": false,
+   "husband": "गोपाळराव आगाशे",
+   "page": "921",
+   "source": "text"
+  },
+  {
+   "id": "g134-shamrao5-d1",
+   "parent": "g134-shamrao5",
+   "name_mr": "कमला",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मथुरा",
+   "living": true,
+   "born": "1907",
+   "education": "5th standard",
+   "husband": "श्रीधर दीक्षित, अहमदाबाद",
+   "page": "921",
+   "source": "text"
+  },
+  {
+   "id": "g134-shamrao5-d2",
+   "parent": "g134-shamrao5",
+   "name_mr": "इंदिरा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सावित्री",
+   "living": true,
+   "born": "1910",
+   "education": "5th standard",
+   "husband": "दत्तात्रेय विनोद, बडोदे",
+   "page": "921",
+   "source": "text"
+  },
+  {
+   "id": "g134-shamrao5-d3",
+   "parent": "g134-shamrao5",
+   "name_mr": "शांता",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अन्नपूर्णा",
+   "living": true,
+   "born": "1913",
+   "education": "English 3rd standard",
+   "husband": "शंकर बापट, बडोदे",
+   "page": "921",
+   "source": "text"
+  },
+  {
+   "id": "g134-shamrao5-d4",
+   "parent": "g134-shamrao5",
+   "name_mr": "मालती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कमला",
+   "living": false,
+   "born": "1918",
+   "education": "Gujarati non-matric",
+   "husband": "त्र्यंबक भागवत, बडोदे",
+   "page": "921",
+   "notes": [
+    "Died 1941."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g134-gajanan6-d1",
+   "parent": "g134-gajanan6",
+   "name_mr": "नलिनी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "साधना",
+   "living": true,
+   "born": "1931",
+   "education": "B.Sc., B.T., कोविद",
+   "husband": "विद्याधर सदाशिव फडके, मेहसाणा",
+   "page": "921",
+   "source": "text"
+  },
+  {
+   "id": "g134-gajanan6-d2",
+   "parent": "g134-gajanan6",
+   "name_mr": "कुमुदिनी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कुमुदिनी",
+   "living": true,
+   "born": "1933",
+   "education": "B.A. (Hons.), कोविद",
+   "husband": "रंगनाथ शं. निंबाळकर, बडोदे",
+   "page": "921",
+   "source": "text"
+  },
+  {
+   "id": "g134-gajanan6-d3",
+   "parent": "g134-gajanan6",
+   "name_mr": "दीपिका",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "वर्षा",
+   "living": true,
+   "born": "19?2",
+   "education": "B.Sc. (Hons.), कोविद",
+   "husband": "शरद जोगळेकर, बडोदे",
+   "page": "921",
+   "source": "text"
+  },
+  {
+   "id": "g134-krishnarao5-d1",
+   "parent": "g134-krishnarao5",
+   "name_mr": "सीता",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "husband": "गोडबोले",
+   "page": "921",
+   "source": "text"
+  }
+ ]
+}
