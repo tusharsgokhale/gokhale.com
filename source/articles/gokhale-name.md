@@ -72,7 +72,7 @@ Some Gokhales do not carry the name at all. The history of घराणे १ l
 
 The Gokhale story sits inside the larger story of the Chitpavans, which is itself uncertain. The best-known tradition, in the Sahyadri-khanda of the Skanda Purana, says the sage Parashurama purified sixty men on a funeral pyre (चिता) on the Konkan coast and made them Brahmins. The book links this to the sixty original surnames and to Chiplun, near the Parashurama temple. Since the 19th century many writers have argued that the Chitpavans came from outside India, by sea. These ideas are still debated and nothing has been settled, so this article takes no side.
 
-What is better documented is the rise. After बाळाजी विश्वनाथ became Peshwa in 1713, many Chitpavan families moved up the ghats to Pune and into Maratha service. Gokhales went with them. The book's chapter on [Gokhales in history](#intro-historical) follows धोंडोपंत गोखले, नरवीर बापू गोखले (who fell at Ashti in 1818, in the last battle of the Peshwas), and many Gokhale women and officers. Later came नामदार गोपाळ कृष्ण गोखले, whom Gandhi called his political guru.
+What is better documented is the rise. After बाळाजी विश्वनाथ became Peshwa in 1713, many Chitpavan families moved up the ghats to Pune and into Maratha service. Gokhales went with them. The book's chapter on [ऐतिहासिक काळातील गोखले](#intro-historical) follows धोंडोपंत गोखले, नरवीर बापू गोखले (who fell at Ashti in 1818, in the last battle of the Peshwas), and many Gokhale women and officers. Later came नामदार गोपाळ कृष्ण गोखले, whom Gandhi called his political guru.
 
 ## How the Gokhales spread: what the digital edition shows
 
