@@ -740,7 +740,7 @@
   {
    "id": "g38-sohan7",
    "parent": "g38-nilkanth6",
-   "name_mr": "सोहन",
+   "name_mr": "मोहन",
    "gen": 7,
    "vanshaval": "2",
    "gender": "M",
@@ -750,6 +750,9 @@
    "page": "510",
    "uncertain": [
     "The text heading reads मोहन नीळकंठ; the chart reads ★सोहन."
+   ],
+   "notes": [
+    "The print on p. 510 can be read as सोहन; the book's name index lists him as मोहन नीळकंठ."
    ]
   },
   {

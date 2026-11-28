@@ -1490,6 +1490,51 @@
   "words_mr": 3502
  },
  {
+  "slug": "notable-daughters",
+  "title_mr": "गोखले घराण्यातील काही उल्लेखनीय कन्या",
+  "title_en": "Notable daughters of the Gokhale family",
+  "summary": "The book's closing list of Gokhale daughters who married into other well-known families, from Peshwa queens such as गोपिकाबाई and यशोदाबाई to लक्ष्मीबाई टिळक and the mother of मधू लिमये, and two notable women who married into the family.",
+  "summary_mr": "इतर नामवंत घराण्यांत गेलेल्या गोखले कन्यांची ग्रंथाच्या शेवटी दिलेली यादी: गोपिकाबाई आणि यशोदाबाई पेशवे यांच्यापासून लक्ष्मीबाई टिळक आणि मधू लिमये यांच्या मातोश्रींपर्यंत, आणि गोखले घराण्यात आलेल्या दोन उल्लेखनीय स्त्रिया.",
+  "source": "Gokhale Kulavruttanta (1978), pp. 1285–1286",
+  "source_mr": "गोखले कुलवृत्तान्त (१९७८), पृष्ठे १२८५–१२८६",
+  "group": "intro",
+  "orig": "mr",
+  "origin": "book",
+  "pages": "pp. 1285–1286",
+  "author_en": "The Kulavruttanta editors",
+  "author_mr": "कुलवृत्तान्ताचे संपादक",
+  "toc": [
+   {
+    "id": "गोखले-घराण्यात-आलेल्या-कन्या",
+    "title": "गोखले घराण्यात आलेल्या कन्या"
+   }
+  ],
+  "words": 556,
+  "langs": {
+   "en": "full",
+   "mr": "orig"
+  },
+  "summary_en": "The book's closing list of Gokhale daughters who married into other well-known families, from Peshwa queens such as Gopikabai and Yashodabai to Lakshmibai Tilak and the mother of Madhu Limaye, and two notable women who married into the family.",
+  "toc_en": [
+   {
+    "id": "gokhale-daughters-who-married-into-other-families",
+    "title": "Gokhale daughters who married into other families"
+   },
+   {
+    "id": "daughters-of-other-families-who-married-into-the-gokhale-fam",
+    "title": "Daughters of other families who married into the Gokhale family"
+   }
+  ],
+  "words_en": 557,
+  "toc_mr": [
+   {
+    "id": "गोखले-घराण्यात-आलेल्या-कन्या",
+    "title": "गोखले घराण्यात आलेल्या कन्या"
+   }
+  ],
+  "words_mr": 556
+ },
+ {
   "slug": "how-to-read",
   "title_mr": "वंशावळी कशी वाचावी",
   "title_en": "How to read the vanshavalis",

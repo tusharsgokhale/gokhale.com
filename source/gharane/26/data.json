@@ -616,7 +616,7 @@
   },
   {
    "id": "g26-shyamkant10",
-   "parent": "g26-shrikant9",
+   "parent": "g26-gajanan9",
    "name_mr": "श्यामकांत",
    "gen": 10,
    "vanshaval": "1",
@@ -624,18 +624,24 @@
    "living": true,
    "born": "12-5-1966",
    "occupation": "Student",
-   "page": "372"
+   "page": "372",
+   "notes": [
+    "The text on p. 372 and the book's name index give his father as गजानन विठ्ठल (earlier placed under श्रीकांत)."
+   ]
   },
   {
    "id": "g26-makarand10",
-   "parent": "g26-shrikant9",
+   "parent": "g26-gajanan9",
    "name_mr": "मकरंद",
    "gen": 10,
    "vanshaval": "1",
    "gender": "M",
    "living": true,
    "born": "7-8-1970",
-   "page": "372"
+   "page": "372",
+   "notes": [
+    "The text on p. 372 and the book's name index give his father as गजानन विठ्ठल (earlier placed under श्रीकांत)."
+   ]
   },
   {
    "id": "g26-pandurang7",
@@ -3255,7 +3261,8 @@
    "residence": "गोळप",
    "page": "384",
    "notes": [
-    "Continued his father's अन्नछत्र and Ekadashi feeding. Once a meeting on prohibition was held at गोळप in the temple of the village god श्रीसत्येश्वर; five or six hundred people of all castes came from far away. After it ended late at night, विसाजीपंत दादा made arrangements to feed all of them."
+    "Continued his father's अन्नछत्र and Ekadashi feeding. Once a meeting on prohibition was held at गोळप in the temple of the village god श्रीसत्येश्वर; five or six hundred people of all castes came from far away. After it ended late at night, विसाजीपंत दादा made arrangements to feed all of them.",
+    "Known as विसाजीपंत दादा (p. 369); the name index lists his sons as केशव विसाजी and दत्तात्रय विसाजी."
    ]
   },
   {

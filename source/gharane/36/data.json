@@ -523,7 +523,7 @@
   {
    "id": "g36-mohan7",
    "parent": "g36-gajanan6",
-   "name_mr": "सोहन",
+   "name_mr": "मोहन",
    "gen": 7,
    "vanshaval": "1",
    "gender": "M",
@@ -533,6 +533,9 @@
    "page": "499",
    "uncertain": [
     "The chart prints मोहन; the text reads सोहन गजानन. Text followed."
+   ],
+   "notes": [
+    "The print on p. 499 can be read as सोहन; the book's name index lists him as मोहन गजानन."
    ]
   },
   {

@@ -1321,10 +1321,13 @@
   {
    "id": "g149-digambar7c",
    "parent": "g149-ramchandra6c",
-   "name_mr": "दिगंबर",
+   "name_mr": "चिदंबर",
    "gen": 7,
    "vanshaval": "3",
-   "gender": "M"
+   "gender": "M",
+   "notes": [
+    "Earlier read here as दिगंबर; the vanshaval chart on p. 951 and the book's name index (अनंत चिदंबर, दत्तात्रेय चिदंबर, गणेश चिदंबर) read चिदंबर."
+   ]
   },
   {
    "id": "g149-ganesh8c",
