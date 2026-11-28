@@ -57,7 +57,7 @@ juvathi	Juvathi	जुवाठी	konkan	16.690	73.550	l
 goval	Goval	गोवळ	konkan	16.620	73.550	l
 devache-gothane	Devache Gothane	देवाचे गोठणे	konkan	16.630	73.470	l
 wada-marvel	Wada-Marvel	वाडा-मारवेल	konkan	16.690	73.420	l	वाडा@78
-oni	Oni	ओणी	konkan	16.724	73.576	m
+oni	Oni	ओणी	konkan	16.724	73.576	m	शेंढे
 korle	Korle	कोर्ले	konkan	16.700	73.600	l
 mithgavane	Mithgavane	मिठगवाणे	konkan	16.700	73.400	l
 talekhajan	Talekhajan	तळेखाजण	konkan	16.650	73.500	l
@@ -66,14 +66,14 @@ atdhar	Atdhar	अटधार	india	25.600	79.900	l
 devgad	Devgad	देवगड	konkan	16.383	73.380	h	ता. देवगड|मु. पो. देवगड
 vijaydurg	Vijaydurg	विजयदुर्ग	konkan	16.555	73.335	h
 gire	Gire	गिरे	konkan	16.530	73.355	l	गिर्ये
-khol	Khol	खोल	konkan	16.540	73.380	l
+khol	Khol	खोल	konkan	16.540	73.380	l	वाडा खोल
 umbargothan	Umbargothan	उंबरगोठण	konkan	16.545	73.400	l
 mutat	Mutat	मुटाट	konkan	16.494	73.478	m	मुटाट (वाडाभेंडी)
 manche	Manche	मणचे	konkan	16.504	73.496	m
 pombhurle	Pombhurle	पोंभुर्ले	konkan	16.504	73.539	m	पोंबुर्ले
 baparde	Baparde	बापर्डे	konkan	16.430	73.450	l	post बापर्डे
 dahibav	Dahibav	दहिबाव	konkan	16.310	73.450	m
-padel	Padel	पडेल	konkan	16.471	73.390	m
+padel	Padel	पडेल	konkan	16.471	73.390	m	वाडा पडेल
 kharepatan	Kharepatan	खारेपाटण	konkan	16.556	73.620	m
 nadhavade	Nadhavade	नाधवडे	konkan	16.489	73.659	m
 achare	Achare	आचरे	konkan	16.217	73.469	m
@@ -180,7 +180,7 @@ pachwad	Pachwad	पाचवड	west	17.890	73.950	m
 limb	Limb	लिंब	west	17.770	73.980	m	लिंबगोवे
 mahagaon	Mahagaon (Satara)	महागाव	west	17.730	74.000	l
 jakatwadi	Jakatwadi	जकातवाडी	west	17.650	74.000	m	जकातवाडी (near सातारा)
-medhe	Medha	मेढे	west	17.790	73.830	m
+medhe	Medha	मेढे	west	17.790	73.830	m	आयनी
 vaduth	Vaduth	वडूथ	west	17.753	74.057	m
 rahimatpur	Rahimatpur	रहिमतपूर	west	17.590	74.200	h	रहीमतपूर
 koregaon	Koregaon	कोरेगाव	west	17.700	74.160	h
@@ -381,3 +381,25 @@ australia	Australia	ऑस्ट्रेलिया	abroad	-33.870	151.210	m	A
 karachi	Karachi	कराची	abroad	24.860	67.010	h
 colombo	Colombo	Colombo (Ceylon)	abroad	6.930	79.850	h
 dar-es-salaam	Dar es Salaam	Dar es Salaam	abroad	-6.790	39.210	h
+# --- added for घराणी 89-146 ---
+mhasla	Mhasla	म्हसळे	konkan	18.130	73.110	h
+goregaon-raigad	Goregaon (Mangaon)	गोरेगाव (माणगाव)	konkan	18.150	73.290	m	गोरेगाव@90|गोरेगाव@92|गोरेगाव@93|गोरेगाव@98
+mhashele	Mhashele	म्हशेळे	konkan	18.170	73.300	l
+kaladgi	Kaladgi	कलदगी	karnataka	16.200	75.500	m
+kelve	Kelve-Mahim	केळवे माहीम	mumbai	19.620	72.730	m	केळवे|माहीम@102
+shivpuri	Shivpuri	शिवपुरी	mp	25.430	77.660	h
+nainpur	Nainpur	नैनपूर	mp	22.430	80.110	h
+bhander	Bhander	भाण्डेर	mp	25.730	78.750	h
+omali	Omali	ओमळी	konkan	17.530	73.520	l
+gimavane	Gimavane (Malvan)	गिमवणे	konkan	16.060	73.550	l
+soni	Soni	सोनी	west	16.880	74.780	m
+pirandavan	Pirandavane	पिरंदावण	konkan	16.900	73.400	l	पिरंदवणे
+ravtale	Ravtale	रावतळे	konkan	17.972	73.361	m
+parshuram	Parshuram	परशुराम	konkan	17.500	73.520	h
+jalalpur	Jalalpur	जलालपूर	gujarat	20.950	72.900	l
+chandwad	Chandwad	चांदवड	mh	20.330	74.250	h
+sasavane	Sasavane	सासवने	konkan	18.700	72.880	m
+karkal	Karkala	कारकल	karnataka	13.210	74.990	h
+mundaje	Mundaje	मुंडाजे	karnataka	13.020	75.370	m	मुंडाजी
+shibaje	Shibaje	शिबाजे	karnataka	12.930	75.480	l
+mangalore	Mangalore	मंगलोर	karnataka	12.914	74.856	h
