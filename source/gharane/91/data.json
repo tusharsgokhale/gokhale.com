@@ -1,0 +1,488 @@
+{
+ "meta": {
+  "number": "91",
+  "number_mr": "९१",
+  "village_mr": "महाड",
+  "village_en": "Mahad",
+  "title_mr": "महाड",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "महाड; मुंबई; ठाणे; रोहा",
+  "source": "Gokhale Kulavruttant (1978), pages 877–879",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "महाड",
+   "मुंबई",
+   "माटुंगा",
+   "माहीम",
+   "ठाणे",
+   "रोहा",
+   "खोपोली",
+   "वडूज",
+   "पुणे",
+   "धारवाड",
+   "कोल्हापूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The book gives two separate vanshavalis for महाड, with different founders: गोपाळ (1) and नरहर (2).",
+   "Line 1 keeps श्री अंबाबाई of कोल्हापूर as kulswamini, with the Ashvin Navaratra, बोडण and गोंधळ. Line 2 keeps श्री अंबाबाई of कोल्हापूर as kuldevata and observes अनंत चतुर्दशी, with बोडण and गोंधळ."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "महाड (१)",
+    "label_en": "गोपाळ"
+   },
+   {
+    "id": "2",
+    "label_mr": "महाड (२)",
+    "label_en": "नरहर"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "महाड गोखले घराणे (९१)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Two lines from महाड."
+   ]
+  },
+  {
+   "id": "g91-gopal1",
+   "parent": "root",
+   "name_mr": "गोपाळ",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "878",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g91-govind2",
+   "parent": "g91-gopal1",
+   "name_mr": "गोविंद",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "878",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g91-damodar3",
+   "parent": "g91-govind2",
+   "name_mr": "दामोदर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1866",
+   "education": "Matric",
+   "occupation": "P.W.I., M.S.M. Railway",
+   "page": "878",
+   "notes": [
+    "Died at age 85."
+   ],
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "parent_or_maiden": "father पिंपळखरे"
+    }
+   ]
+  },
+  {
+   "id": "g91-bhaskar4",
+   "parent": "g91-damodar3",
+   "name_mr": "भास्कर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-4-1918",
+   "education": "B.Com.",
+   "occupation": "Divisional Manager, Godfrey Phillips India Ltd., मुंबई; Secretary, International Tobacco Co. Ltd.",
+   "address": "Block no. 1, गिरीश, 224 A लेडी हार्डिंज क्रॉस रोड, माटुंगा, मुंबई 16",
+   "page": "878",
+   "notes": [
+    "Has made a close study of astrology. Fond of public work: for 20–22 years in all he has served without pay as secretary of the Dadar Vanita Samaj (6–7 branches), of the नायगाव and दादर central branches of the Mumbai Marathi Granthasangrahalaya, and of the Dadar West Navaratrotsav committee. He has judged many competitions in speaking, essay writing and sport.",
+    "Kulswamini श्री अंबाबाई of कोल्हापूर. They keep the Ashvin Navaratra, perform बोडण and hold a गोंधळ."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लता",
+     "alias_mr": "मालती",
+     "parent_or_maiden": "father डॉ. नीळकंठ पुरुषोत्तम आधारकर",
+     "living": true,
+     "age": "50",
+     "education": "B.A. (Economics), earned after marriage"
+    }
+   ]
+  },
+  {
+   "id": "g91-dattatray4",
+   "parent": "g91-damodar3",
+   "name_mr": "दत्तात्रेय",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "2-1967",
+   "page": "878",
+   "notes": [
+    "Died February 1967, unmarried."
+   ]
+  },
+  {
+   "id": "g91-anand5",
+   "parent": "g91-bhaskar4",
+   "name_mr": "आनंद",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "27-2-1943",
+   "education": "B.E. (first class)",
+   "occupation": "Officer, Overseas Export Department, Crompton Greaves, वरळी",
+   "address": "गिरीश, block no. 1, काशीविश्वेश्वर हौसिंग लि., कटारिया मार्ग, माहीम, मुंबई 16",
+   "page": "878",
+   "notes": [
+    "Inter-collegiate swimming champion in 1959 while at St. Xavier's College."
+   ],
+   "spouses": [
+    {
+     "name_mr": "अनुराधा",
+     "alias_mr": "निर्मला",
+     "parent_or_maiden": "father बाळकृष्ण शंकर आपटे, पुणे",
+     "living": true,
+     "education": "B.A. (Hons.)",
+     "note": "Born 2-4-1947"
+    }
+   ]
+  },
+  {
+   "id": "g91-jayant5",
+   "parent": "g91-bhaskar4",
+   "name_mr": "जयंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-12-1949",
+   "education": "B.Com.",
+   "occupation": "Transport business, Maharashtra–Bangalore; office at कोल्हापूर",
+   "address": "गिरीश, block no. 1, काशीविश्वेश्वर हौसिंग सोसायटी, कटारिया मार्ग, माहीम, मुंबई 16",
+   "page": "878",
+   "spouses": [
+    {
+     "name_mr": "अरुंधती",
+     "alias_mr": "सुरेखा",
+     "parent_or_maiden": "father मोरेश्वर गंगाधर केळकर, धारवाड",
+     "living": true,
+     "education": "B.Com.; clerk, Union Bank, Fort, मुंबई",
+     "note": "Born 15-3-1952"
+    }
+   ]
+  },
+  {
+   "id": "g91-abhijit6",
+   "parent": "g91-anand5",
+   "name_mr": "अभिजित",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-1-1970",
+   "page": "878"
+  },
+  {
+   "id": "g91-narhar1",
+   "parent": "root",
+   "name_mr": "नरहर",
+   "gen": 1,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "879",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g91-balkrishna2",
+   "parent": "g91-narhar1",
+   "name_mr": "बाळकृष्ण",
+   "gen": 2,
+   "vanshaval": "2",
+   "gender": "M",
+   "occupation": "Farming",
+   "address": "महाड",
+   "page": "879",
+   "notes": [
+    "Died at age 70."
+   ]
+  },
+  {
+   "id": "g91-mahadev3",
+   "parent": "g91-balkrishna2",
+   "name_mr": "महादेव",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "1972",
+   "age": "72",
+   "education": "4th standard",
+   "address": "महाड",
+   "page": "879",
+   "spouses": [
+    {
+     "name_mr": "इंदिरा",
+     "alias_mr": "वेणू",
+     "parent_or_maiden": "father रामचंद्र नारायण मेहेंदळे, खोपोली",
+     "living": true,
+     "age": "60"
+    }
+   ]
+  },
+  {
+   "id": "g91-achyut4",
+   "parent": "g91-mahadev3",
+   "name_mr": "अच्युत",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "3-5-1940",
+   "education": "S.S.C.; overseer",
+   "occupation": "Overseer, mental hospital (मनोरुग्णालय), ठाणे",
+   "address": "साठे वाडा, room 4, राम मारुती क्रॉस रोड नं. 4, पश्चिम घंटाळी, ठाणे",
+   "page": "879",
+   "notes": [
+    "Kuldevata श्री अंबाबाई of कोल्हापूर. They observe अनंत चतुर्दशी, perform बोडण and hold a गोंधळ."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुचेता",
+     "alias_mr": "सुलभा",
+     "parent_or_maiden": "father वसंत लक्ष्मण कुळकर्णी, मुंबई",
+     "living": true,
+     "education": "B.A.; Maharashtra State Electricity Board",
+     "note": "Born 3-11-1945"
+    }
+   ]
+  },
+  {
+   "id": "g91-balkrishna4",
+   "parent": "g91-mahadev3",
+   "name_mr": "बाळकृष्ण",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "10-10-1942",
+   "education": "Matric",
+   "occupation": "Clerk, Revenue Department, रोहा",
+   "address": "बापटवाडा, मु. पो. रोहा",
+   "page": "879",
+   "spouses": [
+    {
+     "name_mr": "सुनीता",
+     "alias_mr": "सुनीता",
+     "parent_or_maiden": "father फाटक, रोहा",
+     "living": true,
+     "age": "30",
+     "education": "Matric, S.T.C.; teacher, primary school, रोहा"
+    }
+   ]
+  },
+  {
+   "id": "g91-vasant4",
+   "parent": "g91-mahadev3",
+   "name_mr": "वसंत",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "26-3-1946",
+   "education": "M.Com., B.G.L.",
+   "occupation": "Senior Audit Assistant, Chief Auditor's office, Bombay Municipal Corporation",
+   "address": "विश्वगिरी, विष्णुनगर, नौपाडा, ठाणे",
+   "page": "879",
+   "notes": [
+    "Fond of cricket."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुलक्षणा",
+     "alias_mr": "आशा",
+     "parent_or_maiden": "father विनायक प्रभाकर पटवर्धन",
+     "living": true,
+     "age": "28",
+     "education": "B.Com.; Chief Audit Department, Bombay Municipal Corporation"
+    }
+   ]
+  },
+  {
+   "id": "g91-dattatray4m",
+   "parent": "g91-mahadev3",
+   "name_mr": "दत्तात्रेय",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "30-4-1951",
+   "education": "B.Com.",
+   "page": "879"
+  },
+  {
+   "id": "g91-damodar3-d1",
+   "parent": "g91-damodar3",
+   "name_mr": "अक्का",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "पार्वती",
+   "living": false,
+   "born": "1901",
+   "education": "7th standard",
+   "husband": "काशीनाथ विनायक जोशी",
+   "page": "878",
+   "notes": [
+    "The book prints \"पिता\" (father) before काशीनाथ विनायक जोशी; probably a misprint for पती (husband)."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g91-damodar3-d2",
+   "parent": "g91-damodar3",
+   "name_mr": "ताई",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "यमुना",
+   "living": false,
+   "born": "1903",
+   "education": "7th standard",
+   "husband": "शंकरराव दिवेकर, वडूज",
+   "page": "878",
+   "source": "text"
+  },
+  {
+   "id": "g91-damodar3-d3",
+   "parent": "g91-damodar3",
+   "name_mr": "माई",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "born": "1906",
+   "education": "7th standard",
+   "husband": "नारायणराव फडके",
+   "page": "878",
+   "source": "text"
+  },
+  {
+   "id": "g91-damodar3-d4",
+   "parent": "g91-damodar3",
+   "name_mr": "मथू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "राधा",
+   "living": false,
+   "born": "1908",
+   "education": "7th standard",
+   "husband": "रामचंद्र विश्वनाथ घैसास, पुणे",
+   "page": "878",
+   "source": "text"
+  },
+  {
+   "id": "g91-damodar3-d5",
+   "parent": "g91-damodar3",
+   "name_mr": "शांता",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अन्नपूर्णा",
+   "living": true,
+   "born": "1912",
+   "education": "English 5th standard",
+   "husband": "शांताराम हरी आपटे",
+   "page": "878",
+   "source": "text"
+  },
+  {
+   "id": "g91-damodar3-d6",
+   "parent": "g91-damodar3",
+   "name_mr": "चंपू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मालती",
+   "living": true,
+   "born": "1914",
+   "education": "English 5th standard",
+   "husband": "रघुनाथ विष्णु आचवल",
+   "page": "878",
+   "source": "text"
+  },
+  {
+   "id": "g91-achyut4-d1",
+   "parent": "g91-achyut4",
+   "name_mr": "सोनाली",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "born": "11-1-1974",
+   "page": "879",
+   "source": "text"
+  },
+  {
+   "id": "g91-balkrishna4-d1",
+   "parent": "g91-balkrishna4",
+   "name_mr": "दीपा",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "age": "5",
+   "page": "879",
+   "source": "text"
+  },
+  {
+   "id": "g91-balkrishna4-d2",
+   "parent": "g91-balkrishna4",
+   "name_mr": "ज्योती",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "age": "2",
+   "page": "879",
+   "source": "text"
+  },
+  {
+   "id": "g91-vasant4-d1",
+   "parent": "g91-vasant4",
+   "name_mr": "सुप्रिया",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "born": "2-7-1972",
+   "page": "879",
+   "source": "text"
+  }
+ ]
+}

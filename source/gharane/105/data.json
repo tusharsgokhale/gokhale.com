@@ -1,0 +1,274 @@
+{
+ "meta": {
+  "number": "105",
+  "number_mr": "१०५",
+  "village_mr": "सातारा",
+  "village_en": "Satara",
+  "title_mr": "सातारा",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "सातारा; वाई; पुणे; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), page 892",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "सातारा",
+   "वाई",
+   "पुणे",
+   "मुंबई",
+   "अंधेरी",
+   "आगर वायंगणी",
+   "दापोली",
+   "दादर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of सातारा, later वाई, पुणे and मुंबई."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "विष्णु"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "सातारा गोखले घराणे (१०५)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of सातारा."
+   ]
+  },
+  {
+   "id": "g105-vishnu1",
+   "parent": "root",
+   "name_mr": "विष्णु",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Government service",
+   "address": "सातारा",
+   "page": "892",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes. Died at age 59."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "मंदाकिनी",
+     "parent_or_maiden": "father दाते"
+    }
+   ]
+  },
+  {
+   "id": "g105-vinayak2",
+   "parent": "g105-vishnu1",
+   "name_mr": "विनायक",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "72",
+   "education": "7th standard",
+   "occupation": "Retired",
+   "address": "वाई",
+   "page": "892",
+   "spouses": [
+    {
+     "name_mr": "सावित्री",
+     "alias_mr": "बनू",
+     "parent_or_maiden": "father श्री सीताराम, आगर वायंगणी",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g105-narayan2",
+   "parent": "g105-vishnu1",
+   "name_mr": "नारायण",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "892",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g105-laxman3",
+   "parent": "g105-vinayak2",
+   "name_mr": "लक्ष्मण",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-3-1934",
+   "education": "B.A.",
+   "occupation": "Government service",
+   "address": "14/329 विजयनगर, सहार रोड, अंधेरी, मुंबई 69",
+   "page": "892",
+   "spouses": [
+    {
+     "name_mr": "सरोज",
+     "alias_mr": "बेबी",
+     "parent_or_maiden": "father वझे, दादर",
+     "living": true,
+     "age": "34",
+     "education": "B.A."
+    }
+   ]
+  },
+  {
+   "id": "g105-prabhakar3",
+   "parent": "g105-vinayak2",
+   "name_mr": "प्रभाकर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-1-1936",
+   "education": "Matric",
+   "occupation": "Clerk, office of the Chief Conservator of Forests, Maharashtra",
+   "address": "766 (old) सदाशिव, पुणे 30",
+   "page": "892",
+   "spouses": [
+    {
+     "name_mr": "सुनंदा",
+     "alias_mr": "प्रभावती",
+     "parent_or_maiden": "father अनंत जगन्नाथ आखवे, दापोली",
+     "living": true,
+     "age": "34",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g105-manohar3",
+   "parent": "g105-vinayak2",
+   "name_mr": "मनोहर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "28",
+   "education": "B.Sc.",
+   "address": "मुंबई",
+   "page": "892"
+  },
+  {
+   "id": "g105-madhukar3",
+   "parent": "g105-vinayak2",
+   "name_mr": "मधुकर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "25",
+   "education": "Matric",
+   "page": "892"
+  },
+  {
+   "id": "g105-sudhakar3",
+   "parent": "g105-vinayak2",
+   "name_mr": "सुधाकर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "23",
+   "education": "Matric",
+   "address": "मधली आळी, वाई",
+   "page": "892"
+  },
+  {
+   "id": "g105-mahesh4",
+   "parent": "g105-laxman3",
+   "name_mr": "महेश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "10",
+   "education": "Student",
+   "page": "892"
+  },
+  {
+   "id": "g105-vinayak2-d1",
+   "parent": "g105-vinayak2",
+   "name_mr": "पुष्पा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुनीता",
+   "living": true,
+   "age": "34",
+   "education": "Matric",
+   "husband": "श्री भास्कर, पुणे",
+   "page": "892",
+   "source": "text"
+  },
+  {
+   "id": "g105-vinayak2-d2",
+   "parent": "g105-vinayak2",
+   "name_mr": "उषा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुनीता",
+   "living": true,
+   "age": "32",
+   "education": "Matric",
+   "husband": "मनोहर हरीहरेश्वर",
+   "page": "892",
+   "source": "text"
+  },
+  {
+   "id": "g105-vinayak2-d3",
+   "parent": "g105-vinayak2",
+   "name_mr": "बेबी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुजाता",
+   "living": true,
+   "age": "30",
+   "education": "Matric",
+   "husband": "विनायक",
+   "page": "892",
+   "source": "text"
+  },
+  {
+   "id": "g105-vinayak2-d4",
+   "parent": "g105-vinayak2",
+   "name_mr": "किशोरी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "20",
+   "education": "10th standard",
+   "page": "892",
+   "source": "text"
+  },
+  {
+   "id": "g105-laxman3-d1",
+   "parent": "g105-laxman3",
+   "name_mr": "मंजूषा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "6",
+   "page": "892",
+   "source": "text"
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "meta": {
+  "number": "129",
+  "number_mr": "१२९",
+  "village_mr": "रावतळे",
+  "village_en": "Ravtale",
+  "title_mr": "रावतळे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "रावतळे; पुणे; सांगली",
+  "source": "Gokhale Kulavruttant (1978), pages 915–916",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री विंध्यवासिनी (रावतळे)"
+  ],
+  "places": [
+   "रावतळे",
+   "पुणे",
+   "सांगली",
+   "धारवली",
+   "वाई",
+   "जबलपूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of रावतळे, later in पुणे and सांगली. Kuldev श्री वेळणेश्वर; Kuldevi श्री विंध्यवासिनी of रावतळे. They perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "श्रीधर"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "रावतळे गोखले घराणे (१२९)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of रावतळे."
+   ]
+  },
+  {
+   "id": "g129-shridhar1",
+   "parent": "root",
+   "name_mr": "श्रीधर",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "भिक्षुकी (priest)",
+   "address": "रावतळे",
+   "page": "916",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g129-narsinh2",
+   "parent": "g129-shridhar1",
+   "name_mr": "नरसिंह",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "age": "57",
+   "notes": [
+    "Died aged 57."
+   ],
+   "occupation": "Trade",
+   "address": "पुणे",
+   "page": "916",
+   "spouses": [
+    {
+     "name_mr": "रमा",
+     "alias_mr": "लक्ष्मी",
+     "parent_or_maiden": "father चिंतामण बल्लाळ खरे, धारवली",
+     "note": "Died aged 60."
+    }
+   ]
+  },
+  {
+   "id": "g129-anant2",
+   "parent": "g129-shridhar1",
+   "name_mr": "अनंत",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "916",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g129-govind2",
+   "parent": "g129-shridhar1",
+   "name_mr": "गोविंद",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "916",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g129-pandurang2",
+   "parent": "g129-shridhar1",
+   "name_mr": "पांडुरंग",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "916",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g129-sitaram3",
+   "parent": "g129-narsinh2",
+   "name_mr": "सीताराम",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "75",
+   "occupation": "Retired (सुखवस्तू)",
+   "address": "1009/2 भिडे वाडा, संत कोटणीस पथ, गावभाग, सांगली",
+   "page": "916",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर; Kuldevi श्री विंध्यवासिनी of रावतळे. They perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "सुंदर",
+     "parent_or_maiden": "father जनार्दन श्रीधर फाटक",
+     "education": "4th standard",
+     "note": "Died aged 48."
+    }
+   ]
+  },
+  {
+   "id": "g129-manohar4",
+   "parent": "g129-sitaram3",
+   "name_mr": "मनोहर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "5-3-1937",
+   "education": "S.S.C.",
+   "occupation": "Service",
+   "address": "278 ज्योती सोसायटी, अरण्येश्वर, पुणे",
+   "page": "916",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g129-pandurang4",
+   "parent": "g129-sitaram3",
+   "name_mr": "पांडुरंग",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "9-2-1939",
+   "education": "S.S.C.",
+   "occupation": "Service",
+   "address": "1009/2 संत कोटणीस पथ, गावभाग, सांगली",
+   "page": "916",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g129-shridhar1-d1",
+   "parent": "g129-shridhar1",
+   "name_mr": "द्वारका",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "916",
+   "source": "text"
+  },
+  {
+   "id": "g129-narsinh2-d1",
+   "parent": "g129-narsinh2",
+   "name_mr": "कमल",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": true,
+   "age": "55",
+   "education": "7th standard",
+   "husband": "विश्वनाथ नरहर पटवर्धन, वाई",
+   "page": "916",
+   "source": "text"
+  },
+  {
+   "id": "g129-sitaram3-d1",
+   "parent": "g129-sitaram3",
+   "name_mr": "सिंधू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मंदा",
+   "living": true,
+   "age": "41",
+   "education": "6th standard",
+   "husband": "माधव बाळकृष्ण फाटक, जबलपूर",
+   "page": "916",
+   "source": "text"
+  }
+ ]
+}

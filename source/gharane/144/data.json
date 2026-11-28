@@ -1,0 +1,304 @@
+{
+ "meta": {
+  "number": "144",
+  "number_mr": "१४४",
+  "village_mr": "धाऊलवल्ली",
+  "village_en": "Dhaulavalli",
+  "title_mr": "धाऊलवल्ली",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "धाऊलवल्ली; चौल; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 935–936",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "धाऊलवल्ली",
+   "चौल",
+   "मुंबई",
+   "भांडुप",
+   "गोरेगाव",
+   "परळ",
+   "पेण",
+   "पनवेल",
+   "जानसी",
+   "खोपोली",
+   "कोल्हापूर",
+   "ठाणे",
+   "भुसावळ"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This family is not mentioned in the book published by श्री आपटे, and it cannot be joined to the धाऊलवल्ली vanshavali he published. This vanshavali was printed in Gokhale Mandal Samachar, page 58. Compare घराणे 114, धाऊलवल्ली."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "नारायण"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "धाऊलवल्ली गोखले घराणे (१४४)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of धाऊलवल्ली."
+   ]
+  },
+  {
+   "id": "g144-narayan1",
+   "parent": "root",
+   "name_mr": "नारायण",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "935",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g144-hari2",
+   "parent": "g144-narayan1",
+   "name_mr": "हरी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "935",
+   "notes": [
+    "One daughter was married into the धारप family of पेण and another into the दातार family of पनवेल; their names are not given."
+   ],
+   "spouses": [
+    {
+     "name_mr": "राधा"
+    }
+   ]
+  },
+  {
+   "id": "g144-krishnaji3",
+   "parent": "g144-hari2",
+   "name_mr": "कृष्णाजी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1912",
+   "education": "Trained Marathi teacher",
+   "occupation": "Government service; teacher",
+   "address": "चौल",
+   "page": "935",
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा",
+     "note": "Mother of नारायण and रामचंद्र."
+    },
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "मंगला",
+     "parent_or_maiden": "father विनायक गोगटे, जानसी"
+    }
+   ]
+  },
+  {
+   "id": "g144-narayan4",
+   "parent": "g144-krishnaji3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "935",
+   "notes": [
+    "Shown on the chart; the text has no entry."
+   ]
+  },
+  {
+   "id": "g144-ramchandra4",
+   "parent": "g144-krishnaji3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-12-1895",
+   "education": "L.C.P.S., मुंबई",
+   "occupation": "Government service, Bombay Medical Services",
+   "address": "रामचंद्र निवास, भांडुप (पूर्व), मुंबई 78",
+   "page": "936",
+   "spouses": [
+    {
+     "name_mr": "कमला",
+     "alias_mr": "गंगा",
+     "parent_or_maiden": "father पांडुरंग विनायक फाटक, खोपोली, कुलाबा",
+     "living": true,
+     "age": "70",
+     "education": "Gujarati; Marathi 6th standard"
+    }
+   ]
+  },
+  {
+   "id": "g144-ganesh5",
+   "parent": "g144-ramchandra4",
+   "name_mr": "गणेश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "13-5-1925",
+   "education": "Matric (1946)",
+   "occupation": "Godown keeper, Stores department, Haffkine Institute, परळ, मुंबई 12",
+   "address": "वनकांती बिल्डिंग, ब्लॉक नं. 10/2, जयप्रकाश रोड नं. 2, गोरेगाव (पूर्व), मुंबई 63",
+   "page": "936",
+   "spouses": [
+    {
+     "name_mr": "मंगला",
+     "alias_mr": "सुशीला",
+     "parent_or_maiden": "father शंकर गणेश मराठे, कोल्हापूर",
+     "living": true,
+     "age": "44",
+     "education": "P.T.C. (1950); S.S.C. (1965)"
+    }
+   ]
+  },
+  {
+   "id": "g144-dhananjay6",
+   "parent": "g144-ganesh5",
+   "name_mr": "धनंजय",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-10-1953",
+   "education": "S.S.C. (1971); A.M.I.E.E.",
+   "page": "936"
+  },
+  {
+   "id": "g144-purushottam6",
+   "parent": "g144-ganesh5",
+   "name_mr": "पुरुषोत्तम",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "21-8-1955",
+   "education": "S.S.C. (1972); science student",
+   "page": "936"
+  },
+  {
+   "id": "g144-yashwant5",
+   "parent": "g144-ramchandra4",
+   "name_mr": "यशवंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "23-2-1929",
+   "education": "B.A.",
+   "occupation": "Office assistant, The Indian Institute of Technology, मुंबई 76",
+   "address": "रामचंद्र निवास, भांडुप (पूर्व), मुंबई 78",
+   "page": "936",
+   "spouses": [
+    {
+     "name_mr": "निर्मला",
+     "alias_mr": "अंबू",
+     "parent_or_maiden": "father विष्णु त्र्यंबक मोडक, ठाणे",
+     "living": true,
+     "age": "41",
+     "education": "Final; English 5th standard; sewing diploma; Hindi प्रवीण"
+    }
+   ]
+  },
+  {
+   "id": "g144-madhav6",
+   "parent": "g144-yashwant5",
+   "name_mr": "माधव",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "18-5-1963",
+   "education": "Student",
+   "page": "936"
+  },
+  {
+   "id": "g144-vishwanath5",
+   "parent": "g144-ramchandra4",
+   "name_mr": "विश्वनाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "23-2-1936",
+   "page": "936",
+   "notes": [
+    "Unmarried."
+   ]
+  },
+  {
+   "id": "g144-raghunath5",
+   "parent": "g144-ramchandra4",
+   "name_mr": "रघुनाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-1-1935",
+   "education": "Matric; Inter Science",
+   "occupation": "Assistant security officer, Bhabha Atomic Research Centre",
+   "address": "रामचंद्र निवास, भांडुप, मुंबई 78",
+   "page": "936",
+   "spouses": [
+    {
+     "name_mr": "सुप्रिया",
+     "alias_mr": "प्रभा",
+     "parent_or_maiden": "father केशव दिवाकर गोडबोले, भुसावळ",
+     "living": true,
+     "note": "Born 10-8-1944."
+    }
+   ]
+  },
+  {
+   "id": "g144-ganesh5-d1",
+   "parent": "g144-ganesh5",
+   "name_mr": "दमयंती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "10-2-1959",
+   "education": "English 9th standard",
+   "page": "936",
+   "source": "text"
+  },
+  {
+   "id": "g144-yashwant5-d1",
+   "parent": "g144-yashwant5",
+   "name_mr": "भारती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "28-6-1957",
+   "education": "Student",
+   "page": "936",
+   "source": "text"
+  },
+  {
+   "id": "g144-yashwant5-d2",
+   "parent": "g144-yashwant5",
+   "name_mr": "रेवती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "5-12-1960",
+   "education": "Student",
+   "page": "936",
+   "source": "text"
+  }
+ ]
+}

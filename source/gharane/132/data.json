@@ -1,0 +1,259 @@
+{
+ "meta": {
+  "number": "132",
+  "number_mr": "१३२",
+  "village_mr": "विटे",
+  "village_en": "Vite",
+  "title_mr": "विटे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "विटे; नाशिक; श्रीपूर; सटाणा",
+  "source": "Gokhale Kulavruttant (1978), page 918",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "विटे",
+   "नाशिक",
+   "पंचवटी",
+   "श्रीपूर",
+   "सटाणा",
+   "ओझर",
+   "निफाड",
+   "पुणे"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of विटे, later at नाशिक and श्रीपूर. They have a gold टाक in their worship, perform बोडण, and keep the Ashvin Navaratra."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "रामचंद्र"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "विटे गोखले घराणे (१३२)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of विटे."
+   ]
+  },
+  {
+   "id": "g132-ramchandra1",
+   "parent": "root",
+   "name_mr": "रामचंद्र",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "918",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g132-dattatray2",
+   "parent": "g132-ramchandra1",
+   "name_mr": "दत्तात्रेय",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "21-12-1942",
+   "age": "52",
+   "education": "B.A., LL.B.",
+   "occupation": "Government service, Revenue department",
+   "page": "918",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father गोविंदराव साठे, पुणे"
+    }
+   ]
+  },
+  {
+   "id": "g132-sitaram3",
+   "parent": "g132-dattatray2",
+   "name_mr": "सीताराम",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1950",
+   "age": "42",
+   "education": "Matric",
+   "page": "918",
+   "spouses": [
+    {
+     "name_mr": "सुशीला"
+    }
+   ]
+  },
+  {
+   "id": "g132-madhusudan4",
+   "parent": "g132-sitaram3",
+   "name_mr": "मधुसूदन",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "age": "25",
+   "notes": [
+    "Died aged 25."
+   ],
+   "page": "918"
+  },
+  {
+   "id": "g132-shripad3",
+   "parent": "g132-dattatray2",
+   "name_mr": "श्रीपाद",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "64",
+   "education": "Matric",
+   "occupation": "Deputy engineer (electrical), Brihan Maharashtra Sugar Syndicate, श्रीपूर",
+   "address": "श्रीपूर",
+   "page": "918",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g132-nilkanth3",
+   "parent": "g132-dattatray2",
+   "name_mr": "नीळकंठ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "17-1-1922",
+   "education": "Matric",
+   "occupation": "Government service; special recovery officer, L.D.B., सटाणा",
+   "address": "घर क्र. 4261, वसंतराव जानोरीकर यांचा वाडा, पंचवटी, नाशिक",
+   "page": "918",
+   "notes": [
+    "They have a gold टाक in their worship, perform बोडण, and keep the Ashvin Navaratra."
+   ],
+   "spouses": [
+    {
+     "name_mr": "कालिंदी",
+     "alias_mr": "प्रभा",
+     "parent_or_maiden": "father चिंतामण नारायण मनोहर, पुणे",
+     "living": true,
+     "age": "43",
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g132-arun4",
+   "parent": "g132-nilkanth3",
+   "name_mr": "अरुण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1948",
+   "education": "S.S.C.; two-year course",
+   "occupation": "Service, Central Government MiG project, ओझर",
+   "address": "घर नं. 4261, जानोरीकर यांचा वाडा, नाशिक",
+   "page": "918",
+   "spouses": [
+    {
+     "name_mr": "सुषमा",
+     "alias_mr": "नलिनी",
+     "parent_or_maiden": "father काशीनाथ रामचंद्र कुलकर्णी, निफाड",
+     "living": true,
+     "age": "19",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g132-sudhir4",
+   "parent": "g132-nilkanth3",
+   "name_mr": "सुधीर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1950",
+   "education": "Matric",
+   "page": "918"
+  },
+  {
+   "id": "g132-dilip4",
+   "parent": "g132-nilkanth3",
+   "name_mr": "दिलीप",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "3-9-1954",
+   "education": "B.Sc.",
+   "page": "918"
+  },
+  {
+   "id": "g132-anant2",
+   "parent": "g132-ramchandra1",
+   "name_mr": "अनंत",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "918",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g132-sitaram3-d1",
+   "parent": "g132-sitaram3",
+   "name_mr": "स्नेहलता",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "918",
+   "notes": [
+    "Married."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g132-sitaram3-d2",
+   "parent": "g132-sitaram3",
+   "name_mr": "शशिकला",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "918",
+   "notes": [
+    "Married."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g132-sitaram3-d3",
+   "parent": "g132-sitaram3",
+   "name_mr": "प्रभावती",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "918",
+   "notes": [
+    "Married."
+   ],
+   "source": "text"
+  }
+ ]
+}

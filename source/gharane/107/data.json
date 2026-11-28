@@ -1,0 +1,473 @@
+{
+ "meta": {
+  "number": "107",
+  "number_mr": "१०७",
+  "village_mr": "मंगळवेढे",
+  "village_en": "Mangalvedhe",
+  "title_mr": "मंगळवेढे",
+  "surname_mr": "गोखले (सबनीस)",
+  "surname_en": "Gokhale (Sabnis)",
+  "region": "मंगळवेढे; सोलापूर; सांगली; कोल्हापूर",
+  "source": "Gokhale Kulavruttant (1978), pages 893–894",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)",
+   "श्री महालक्ष्मी (कोल्हापूर)"
+  ],
+  "places": [
+   "मंगळवेढे",
+   "सोलापूर",
+   "सांगली",
+   "कोल्हापूर",
+   "पंढरपूर",
+   "तडवळ",
+   "सातारा",
+   "जमखंडी"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This family belongs to मंगळवेढे, and it carries the name सबनीस. The vanshavali was sent by श्रीमती जानकीबाई रघुनाथ सबनीस गोखले. The names श्री हरी विनायक gives in his table differ: according to him, the father of गोविंद and रामचंद्र was named नारायण.",
+   "The two households differ a little in custom. रघुनाथ कृष्णाजी's family has kuldevi श्री अंबाबाई of कोल्हापूर; हरी विनायक's has श्री महालक्ष्मी of कोल्हापूर. Both go to ओहर, worship महालक्ष्मी with घागरी फुंकणे, keep the Ashvin Navaratra, and perform बोडण and गोंधळ."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "मोरेश्वर"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "मंगळवेढे गोखले घराणे (१०७)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of मंगळवेढे, called सबनीस."
+   ]
+  },
+  {
+   "id": "g107-moreshwar1",
+   "parent": "root",
+   "name_mr": "मोरेश्वर",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "893",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g107-balaji2",
+   "parent": "g107-moreshwar1",
+   "name_mr": "बाळाजी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "894",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g107-govind3",
+   "parent": "g107-balaji2",
+   "name_mr": "गोविंद",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "894",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g107-ramchandra3",
+   "parent": "g107-balaji2",
+   "name_mr": "रामचंद्र",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming",
+   "address": "मंगळवेढे",
+   "page": "894",
+   "notes": [
+    "श्री हरी विनायक gives the name of रामचंद्र's father as नारायण and of his mother as लक्ष्मी."
+   ],
+   "spouses": [
+    {
+     "name_mr": "जानकी"
+    }
+   ]
+  },
+  {
+   "id": "g107-krishnaji4",
+   "parent": "g107-govind3",
+   "name_mr": "कृष्णाजी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1909",
+   "occupation": "Farming",
+   "address": "मंगळवेढे",
+   "page": "894",
+   "spouses": [
+    {
+     "name_mr": "उमा",
+     "alias_mr": "भीमा",
+     "parent_or_maiden": "father नातू, मंगळवेढे"
+    }
+   ]
+  },
+  {
+   "id": "g107-janardan4",
+   "parent": "g107-govind3",
+   "name_mr": "जनार्दन",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "894",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g107-ganesh4",
+   "parent": "g107-ramchandra3",
+   "name_mr": "गणेश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "894",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g107-vinayak4",
+   "parent": "g107-ramchandra3",
+   "name_mr": "विनायक",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1920",
+   "education": "7th standard",
+   "occupation": "Service",
+   "address": "मंगळवेढे",
+   "page": "894",
+   "spouses": [
+    {
+     "name_mr": "आनंदी",
+     "parent_or_maiden": "father गणेश महादेव गोगटे, पंढरपूर"
+    }
+   ]
+  },
+  {
+   "id": "g107-vasudev4",
+   "parent": "g107-ramchandra3",
+   "name_mr": "वासुदेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "894",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी"
+    }
+   ]
+  },
+  {
+   "id": "g107-govind4",
+   "parent": "g107-ramchandra3",
+   "name_mr": "गोविंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "894",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g107-raghunath5",
+   "parent": "g107-krishnaji4",
+   "name_mr": "रघुनाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "education": "Matric",
+   "occupation": "Police sub-inspector, सांगली संस्थान",
+   "address": "घर नं. 1588, किल्ला भाग, मंगळवेढे",
+   "page": "894",
+   "notes": [
+    "Died at age 65.",
+    "Kuldevi श्री अंबाबाई of कोल्हापूर. They go to ओहर, make an उकडीचा मुखवटा of महालक्ष्मी, worship with घागरी फुंकणे, keep the Ashvin Navaratra, and keep the custom of बोडण and गोंधळ."
+   ],
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "alias_mr": "चंद्रभागा",
+     "living": true,
+     "age": "59",
+     "education": "Jr. P.T.C.; headmistress, girls' school, मंगळवेढे",
+     "note": "She sent this vanshavali for the book."
+    }
+   ]
+  },
+  {
+   "id": "g107-narayan5",
+   "parent": "g107-krishnaji4",
+   "name_mr": "नारायण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1966",
+   "age": "60",
+   "education": "Vernacular Final",
+   "page": "894",
+   "notes": [
+    "Unmarried."
+   ]
+  },
+  {
+   "id": "g107-hari5",
+   "parent": "g107-vinayak4",
+   "name_mr": "हरी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "16-5-1919",
+   "education": "Marathi 7th standard",
+   "address": "568 द. कसबा, सोलापूर नं. 1",
+   "page": "894",
+   "notes": [
+    "Kuldevi श्री महालक्ष्मी of कोल्हापूर. They observe अनंत चतुर्दशी, go to ओहर, go to others' houses for महालक्ष्मी and घागरी फुंकणे, keep the Ashvin Navaratra with बोडण on अष्टमी, and hold a गोंधळ for a कार्य."
+   ],
+   "spouses": [
+    {
+     "name_mr": "इंदिरा",
+     "alias_mr": "कालिंदी",
+     "parent_or_maiden": "father शंकर गोविंद वैद्य, सातारा",
+     "living": true,
+     "age": "47",
+     "education": "Vernacular Final"
+    }
+   ]
+  },
+  {
+   "id": "g107-vitthal5",
+   "parent": "g107-vinayak4",
+   "name_mr": "विठ्ठल",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1952",
+   "page": "894"
+  },
+  {
+   "id": "g107-dattatray5",
+   "parent": "g107-vasudev4",
+   "name_mr": "दत्तात्रेय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "occupation": "Compounder, Civil Hospital, सांगली",
+   "page": "894"
+  },
+  {
+   "id": "g107-rajabhau5",
+   "parent": "g107-vasudev4",
+   "name_mr": "राजाभाऊ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "occupation": "Accountant, Military Office, कोल्हापूर",
+   "page": "894"
+  },
+  {
+   "id": "g107-govind6",
+   "parent": "g107-raghunath5",
+   "name_mr": "गोविंद",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "22-9-1950",
+   "education": "B.A.",
+   "page": "894"
+  },
+  {
+   "id": "g107-anil6",
+   "parent": "g107-hari5",
+   "name_mr": "अनिल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "2-5-1948",
+   "education": "S.S.C.",
+   "page": "894"
+  },
+  {
+   "id": "g107-ashok6",
+   "parent": "g107-hari5",
+   "name_mr": "अशोक",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "16-8-1954",
+   "education": "S.S.C.",
+   "page": "894"
+  },
+  {
+   "id": "g107-krishnaji4-d1",
+   "parent": "g107-krishnaji4",
+   "name_mr": "बनू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "age": "74",
+   "page": "894",
+   "notes": [
+    "Died at age 74."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g107-krishnaji4-d2",
+   "parent": "g107-krishnaji4",
+   "name_mr": "मथुरा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "age": "70",
+   "page": "894",
+   "notes": [
+    "Died at age 70."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g107-raghunath5-d1",
+   "parent": "g107-raghunath5",
+   "name_mr": "शशिकला",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शशिकला",
+   "living": true,
+   "born": "22-4-1941",
+   "education": "S.S.C., C.P.T.C.; teacher at मंगळवेढे",
+   "husband": "गोपाळ दामोदर देशपांडे, तडवळ",
+   "page": "894",
+   "source": "text"
+  },
+  {
+   "id": "g107-raghunath5-d2",
+   "parent": "g107-raghunath5",
+   "name_mr": "रजनी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अनुराधा",
+   "living": true,
+   "born": "17-10-1944",
+   "education": "S.S.C., C.P.T.C.; teacher at पंढरपूर",
+   "husband": "कृष्णाजी दत्तात्रेय रानडे, पंढरपूर",
+   "page": "894",
+   "source": "text"
+  },
+  {
+   "id": "g107-raghunath5-d3",
+   "parent": "g107-raghunath5",
+   "name_mr": "विजया",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "16-1-1955",
+   "education": "S.S.C.",
+   "page": "894",
+   "source": "text"
+  },
+  {
+   "id": "g107-ramchandra3-d1",
+   "parent": "g107-ramchandra3",
+   "name_mr": "तारामती",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "काशीनाथ परांजपे, सोलापूर",
+   "page": "894",
+   "source": "text"
+  },
+  {
+   "id": "g107-ramchandra3-d2",
+   "parent": "g107-ramchandra3",
+   "name_mr": "कृष्णा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "रानडे, सोलापूर",
+   "page": "894",
+   "source": "text"
+  },
+  {
+   "id": "g107-vinayak4-d1",
+   "parent": "g107-vinayak4",
+   "name_mr": "शांता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शारदा",
+   "living": true,
+   "age": "60",
+   "education": "4th standard",
+   "husband": "गणेश महादेव मोडक",
+   "page": "894",
+   "source": "text"
+  },
+  {
+   "id": "g107-hari5-d1",
+   "parent": "g107-hari5",
+   "name_mr": "अलका",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अनुराधा",
+   "living": true,
+   "born": "16-4-1950",
+   "education": "F.Y.B.A.",
+   "husband": "सुधाकर व्यंकटेश बर्वे, जमखंडी",
+   "page": "894",
+   "source": "text"
+  },
+  {
+   "id": "g107-hari5-d2",
+   "parent": "g107-hari5",
+   "name_mr": "रजनी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "28-2-1959",
+   "education": "Marathi 7th standard",
+   "page": "894",
+   "source": "text"
+  }
+ ]
+}

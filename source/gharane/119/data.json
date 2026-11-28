@@ -1,0 +1,288 @@
+{
+ "meta": {
+  "number": "119",
+  "number_mr": "११९",
+  "village_mr": "होळी दळे",
+  "village_en": "Holi Dale",
+  "title_mr": "होळी दळे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "होळी दळे; आगाशी; मुंबई; पुणे",
+  "source": "Gokhale Kulavruttant (1978), pages 907–908",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर, line 1"
+  ],
+  "kuldevi": [
+   "श्री भराडीदेवी, line 1"
+  ],
+  "places": [
+   "होळी",
+   "दळे",
+   "आगाशी",
+   "मुंबई",
+   "वरळी",
+   "पुणे",
+   "तळेगाव दाभाडे",
+   "देवरुख",
+   "आंबव"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "Two lines from होळी दळे. One settled at आगाशी (Kuldev श्री वेळणेश्वर, Kuldevi श्री भराडीदेवी, with a दिवा माळ in the Navaratra); the other is in पुणे."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "होळी दळे (१)",
+    "label_en": "आबाभट"
+   },
+   {
+    "id": "2",
+    "label_mr": "होळी दळे (२)",
+    "label_en": "विष्णु"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "होळी दळे गोखले घराणे (११९)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of होळी दळे; two separate lines."
+   ]
+  },
+  {
+   "id": "g119-ababhat1",
+   "parent": "root",
+   "name_mr": "आबाभट",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "908",
+   "notes": [
+    "Founder (मूळ पुरुष) of this line as far as the information goes."
+   ]
+  },
+  {
+   "id": "g119-govind2",
+   "parent": "g119-ababhat1",
+   "name_mr": "गोविंद",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "908",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g119-anant3",
+   "parent": "g119-govind2",
+   "name_mr": "अनंत",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "908",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g119-dhondo4",
+   "parent": "g119-anant3",
+   "name_mr": "धोंडो",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "10-3-1897",
+   "died": "19-8-1963",
+   "education": "Non-matric",
+   "occupation": "Trade",
+   "address": "आगाशी",
+   "page": "908",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "अंबू",
+     "parent_or_maiden": "father रघुनाथ अनंत फडके, आगाशी",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g119-ramchandra5",
+   "parent": "g119-dhondo4",
+   "name_mr": "रामचंद्र",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-4-1922",
+   "education": "Marathi 4th standard",
+   "occupation": "Runs a music class",
+   "address": "गोखले कॉलनी, देव आळी, भाटीबंदर रोड, आगाशी",
+   "page": "908",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर and Kuldevi श्री भराडीदेवी; they keep a दिवा माळ in the Navaratra."
+   ],
+   "spouses": [
+    {
+     "name_mr": "मंदाकिनी",
+     "alias_mr": "चंपू",
+     "parent_or_maiden": "father शंकर सीताराम साने, देवरुख",
+     "living": true,
+     "age": "49",
+     "education": "4th standard"
+    }
+   ]
+  },
+  {
+   "id": "g119-anant6",
+   "parent": "g119-ramchandra5",
+   "name_mr": "अनंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-12-1947",
+   "education": "S.S.C.",
+   "occupation": "Service, Police Commissioner's head office, opposite Crawford Market, मुंबई",
+   "address": "गोखले कॉलनी, आगाशी",
+   "page": "908",
+   "spouses": [
+    {
+     "name_mr": "योगिता",
+     "alias_mr": "विद्या",
+     "parent_or_maiden": "father काशीनाथ पुरुषोत्तम पोंक्षे, आंबव",
+     "living": true,
+     "age": "23",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g119-vishwas6",
+   "parent": "g119-ramchandra5",
+   "name_mr": "विश्वास",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-11-1951",
+   "education": "S.S.C.",
+   "occupation": "Service, T.V. Centre, वरळी, मुंबई",
+   "address": "मुंबई",
+   "page": "908"
+  },
+  {
+   "id": "g119-vishnu1",
+   "parent": "root",
+   "name_mr": "विष्णु",
+   "gen": 1,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "908",
+   "notes": [
+    "Founder (मूळ पुरुष) of this line as far as the information goes."
+   ]
+  },
+  {
+   "id": "g119-balwant2",
+   "parent": "g119-vishnu1",
+   "name_mr": "बळवंत",
+   "gen": 2,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "908"
+  },
+  {
+   "id": "g119-vaman3",
+   "parent": "g119-balwant2",
+   "name_mr": "वामन",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "1922",
+   "occupation": "Service in the Japan Cotton Trading Company",
+   "page": "908",
+   "spouses": [
+    {
+     "name_mr": "रमा",
+     "alias_mr": "चंद्रा",
+     "parent_or_maiden": "father केशव भास्कर नातू"
+    }
+   ]
+  },
+  {
+   "id": "g119-madhukar4",
+   "parent": "g119-vaman3",
+   "name_mr": "मधुकर",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "19-2-1920",
+   "education": "G.B.V.C., N.D.P.V.M.",
+   "occupation": "Government service; production officer (vaccines and sera), Institute of Veterinary Biological Products, पुणे 7",
+   "address": "Staff quarters, Institute of Veterinary Biological Products, पुणे 7",
+   "page": "908",
+   "spouses": [
+    {
+     "name_mr": "मालती",
+     "alias_mr": "विमल",
+     "parent_or_maiden": "father प्रा. गोपाळ वामन भागवत",
+     "living": true,
+     "age": "48",
+     "education": "B.A. (Hons.)"
+    }
+   ]
+  },
+  {
+   "id": "g119-dhondo4-d1",
+   "parent": "g119-dhondo4",
+   "name_mr": "कलावती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शारदा",
+   "living": true,
+   "age": "49",
+   "education": "S.S.C.",
+   "husband": "चिंतामण बिंदुमाधव साठे, तळेगाव दाभाडे",
+   "page": "908",
+   "source": "text"
+  },
+  {
+   "id": "g119-ramchandra5-d1",
+   "parent": "g119-ramchandra5",
+   "name_mr": "कमल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "26-9-1953",
+   "education": "S.S.C.",
+   "page": "908",
+   "source": "text"
+  },
+  {
+   "id": "g119-balwant2-d1",
+   "parent": "g119-balwant2",
+   "name_mr": "घाटाई",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "रमा",
+   "living": false,
+   "husband": "लक्ष्मण मैराळ थोरात",
+   "page": "908",
+   "source": "text"
+  }
+ ]
+}

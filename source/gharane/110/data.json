@@ -1,0 +1,336 @@
+{
+ "meta": {
+  "number": "110",
+  "number_mr": "११०",
+  "village_mr": "होळी",
+  "village_en": "Holi",
+  "title_mr": "होळी",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "होळी; पेण; मुंबई; पुणे",
+  "source": "Gokhale Kulavruttant (1978), page 897",
+  "branches": [],
+  "kuldev": [
+   "श्री महाविष्णु पंचायतन",
+   "श्री अंजनेश्वर महारुद्र"
+  ],
+  "kuldevi": [
+   "श्री भरतदुर्गादेवी",
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "होळी",
+   "पेण",
+   "मुंबई",
+   "पुणे",
+   "बेलापूर",
+   "श्रीवर्धन",
+   "वरसई",
+   "आडिवरे",
+   "बेरळ"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of होळी, later at पेण, मुंबई and पुणे. Kuldev the पंचायतन headed by श्री महाविष्णु, and श्री अंजनेश्वर महारुद्र; kuldevi श्री भरतदुर्गादेवी and श्री महालक्ष्मी. They go to ओहर, worship महालक्ष्मी, keep the Ashvin Navaratra and perform बोडण on occasion."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गोविंद"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "होळी गोखले घराणे (११०)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of होळी; later पेण."
+   ]
+  },
+  {
+   "id": "g110-govind1",
+   "parent": "root",
+   "name_mr": "गोविंद",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "897",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g110-gopal2",
+   "parent": "g110-govind1",
+   "name_mr": "गोपाळ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "पेण",
+   "page": "897",
+   "notes": [
+    "Died at age 62."
+   ]
+  },
+  {
+   "id": "g110-vinayak3",
+   "parent": "g110-gopal2",
+   "name_mr": "विनायक",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "education": "6th standard",
+   "address": "पेण",
+   "page": "897",
+   "notes": [
+    "Died at age 62."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सावित्री",
+     "parent_or_maiden": "father धारप, पेण"
+    }
+   ]
+  },
+  {
+   "id": "g110-ganesh4",
+   "parent": "g110-vinayak3",
+   "name_mr": "गणेश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1952",
+   "page": "897",
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g110-laxman4",
+   "parent": "g110-vinayak3",
+   "name_mr": "लक्ष्मण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "52",
+   "education": "Matric",
+   "occupation": "Service",
+   "address": "14 C झावबाची वाडी, ठाकुरद्वार, मुंबई",
+   "page": "897",
+   "spouses": [
+    {
+     "name_mr": "स्नेहलता",
+     "alias_mr": "इंदुमती",
+     "parent_or_maiden": "father दामोदर रा. परांजपे, आडिवरे",
+     "living": true,
+     "age": "46",
+     "education": "8th standard"
+    }
+   ]
+  },
+  {
+   "id": "g110-mahadev4",
+   "parent": "g110-vinayak3",
+   "name_mr": "महादेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-12-1925",
+   "education": "Non-matric",
+   "occupation": "Clerk, L.I.C.",
+   "address": "429 शनिवार पेठ, ढिपसे वाडा, पुणे 30",
+   "page": "897",
+   "notes": [
+    "Kuldev the पंचायतन headed by श्री महाविष्णु, and श्री अंजनेश्वर महारुद्र; kuldevi श्री भरतदुर्गादेवी and श्री महालक्ष्मी. They go to ओहर, worship महालक्ष्मी, keep the Ashvin Navaratra and perform बोडण on occasion."
+   ],
+   "spouses": [
+    {
+     "name_mr": "आशा",
+     "alias_mr": "इंदू",
+     "parent_or_maiden": "father दिनकर श्रीराम पेंडसे, बेरळ",
+     "living": true,
+     "age": "44",
+     "education": "6th standard"
+    }
+   ]
+  },
+  {
+   "id": "g110-govind4",
+   "parent": "g110-vinayak3",
+   "name_mr": "गोविंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "पेण",
+   "page": "897",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g110-vijay5",
+   "parent": "g110-laxman4",
+   "name_mr": "विजय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "21",
+   "education": "8th standard",
+   "page": "897"
+  },
+  {
+   "id": "g110-shrikrishna5",
+   "parent": "g110-laxman4",
+   "name_mr": "श्रीकृष्ण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "19",
+   "education": "8th standard",
+   "page": "897"
+  },
+  {
+   "id": "g110-vinayak5",
+   "parent": "g110-mahadev4",
+   "name_mr": "विनायक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "education": "Student",
+   "page": "897"
+  },
+  {
+   "id": "g110-vinayak3-d1",
+   "parent": "g110-vinayak3",
+   "name_mr": "पार्वती",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "पार्वती",
+   "living": false,
+   "husband": "शंकर एस. मेहेंदळे, बेलापूर वैद्य",
+   "page": "897",
+   "source": "text"
+  },
+  {
+   "id": "g110-vinayak3-d2",
+   "parent": "g110-vinayak3",
+   "name_mr": "आऊ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सावित्री",
+   "living": false,
+   "education": "3rd standard",
+   "husband": "शंकर वैद्य, मुंबई",
+   "page": "897",
+   "source": "text"
+  },
+  {
+   "id": "g110-vinayak3-d3",
+   "parent": "g110-vinayak3",
+   "name_mr": "सीता",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सीता",
+   "living": false,
+   "husband": "हरी नारायण धारप, पेण",
+   "page": "897",
+   "source": "text"
+  },
+  {
+   "id": "g110-vinayak3-d4",
+   "parent": "g110-vinayak3",
+   "name_mr": "गंगू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": false,
+   "husband": "अनंत कमलाकर जोशी, श्रीवर्धन",
+   "page": "897",
+   "source": "text"
+  },
+  {
+   "id": "g110-vinayak3-d5",
+   "parent": "g110-vinayak3",
+   "name_mr": "रंगू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुशीला",
+   "living": true,
+   "husband": "कृष्णाजी हरी नातू, वरसई",
+   "page": "897",
+   "source": "text"
+  },
+  {
+   "id": "g110-laxman4-d1",
+   "parent": "g110-laxman4",
+   "name_mr": "जयश्री",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "जयश्री",
+   "living": true,
+   "age": "26",
+   "education": "Matric",
+   "husband": "रमेश कृष्ण नातू, वरसई",
+   "page": "897",
+   "source": "text"
+  },
+  {
+   "id": "g110-laxman4-d2",
+   "parent": "g110-laxman4",
+   "name_mr": "राजश्री",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "19",
+   "education": "Student",
+   "page": "897",
+   "source": "text"
+  },
+  {
+   "id": "g110-mahadev4-d1",
+   "parent": "g110-mahadev4",
+   "name_mr": "सरोज",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "education": "Student",
+   "page": "897",
+   "source": "text"
+  },
+  {
+   "id": "g110-mahadev4-d2",
+   "parent": "g110-mahadev4",
+   "name_mr": "सीमा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "education": "Student",
+   "page": "897",
+   "source": "text"
+  }
+ ]
+}

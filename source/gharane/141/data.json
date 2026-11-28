@@ -1,0 +1,291 @@
+{
+ "meta": {
+  "number": "141",
+  "number_mr": "१४१",
+  "village_mr": "वाळके वयलू",
+  "village_en": "Valke Vayalu",
+  "title_mr": "वाळके वयलू",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वाळके वयलू; कक्केरी; मुंडाजे (दक्षिण कॅनरा)",
+  "source": "Gokhale Kulavruttant (1978), pages 932–933",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "योगेश्वरी"
+  ],
+  "places": [
+   "वाळके वयलू",
+   "कक्केरी",
+   "मुंडाजे",
+   "बेलतंगडी",
+   "दक्षिण कॅनरा",
+   "हडक्की",
+   "अलमपडक",
+   "दुल्लण बेत्ता",
+   "बेंगलूर",
+   "शिरसी",
+   "माळ"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of वाळके वयलू in South Kanara, growing areca nut, later at कक्केरी and मुंडाजे. Kuldev श्री वेळणेश्वर, with योगेश्वरी. They do a घागरी फुंकणे."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "महादेव"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "वाळके वयलू गोखले घराणे (१४१)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of वाळके वयलू."
+   ]
+  },
+  {
+   "id": "g141-mahadev1",
+   "parent": "root",
+   "name_mr": "महादेव",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "933",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा"
+    }
+   ]
+  },
+  {
+   "id": "g141-vishwanath2",
+   "parent": "g141-mahadev1",
+   "name_mr": "विश्वनाथ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1818",
+   "died": "1889",
+   "occupation": "Farming",
+   "address": "वाळके वयलू",
+   "page": "933",
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "alias_mr": "अम्मू",
+     "parent_or_maiden": "father म्हसकर, हडक्की"
+    }
+   ]
+  },
+  {
+   "id": "g141-narayan3",
+   "parent": "g141-vishwanath2",
+   "name_mr": "नारायण",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1855",
+   "died": "1907",
+   "education": "Vedic",
+   "occupation": "Areca nut garden and farming",
+   "page": "933",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "यमुना",
+     "parent_or_maiden": "father सुबराय पटवर्धन, अलमपडक"
+    }
+   ]
+  },
+  {
+   "id": "g141-mahadev4",
+   "parent": "g141-narayan3",
+   "name_mr": "महादेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "76",
+   "occupation": "Areca nut garden",
+   "address": "कक्केरी सालमन, पो. ता. बेलतंगडी, जि. द. कॅनरा",
+   "page": "933",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर, with योगेश्वरी. They do a घागरी फुंकणे."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गौरी",
+     "alias_mr": "भागीरथी",
+     "parent_or_maiden": "father कृष्णभट फडके, दुल्लण बेत्ता",
+     "living": true,
+     "age": "61"
+    }
+   ]
+  },
+  {
+   "id": "g141-anant4",
+   "parent": "g141-narayan3",
+   "name_mr": "अनंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "70",
+   "education": "Marathi and Kannada, enough for daily use",
+   "occupation": "Areca nut garden; लक्ष्मीनारायण पूजा",
+   "address": "लक्ष्मीनारायण मंदिर, पो. मुंडाजे, ता. बेलतंगडी",
+   "page": "933",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "शारदा",
+     "parent_or_maiden": "father रामकृष्णभट्ट पटवर्धन, मुंडाजे",
+     "living": true,
+     "age": "61",
+     "education": "Marathi and Kannada, enough for daily use"
+    }
+   ]
+  },
+  {
+   "id": "g141-narayan5",
+   "parent": "g141-anant4",
+   "name_mr": "नारायण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "29-8-1944",
+   "education": "5th standard and Vedic",
+   "address": "मुंडाजे",
+   "page": "933",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "विनोदा",
+     "parent_or_maiden": "father चंद्रशेखर गोरे, माळ",
+     "living": true,
+     "note": "Born 1948."
+    }
+   ]
+  },
+  {
+   "id": "g141-vishwanath4",
+   "parent": "g141-narayan3",
+   "name_mr": "विश्वनाथ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1945",
+   "page": "933"
+  },
+  {
+   "id": "g141-subrao3",
+   "parent": "g141-vishwanath2",
+   "name_mr": "सुबराय",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "933",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g141-vishwanath2-d1",
+   "parent": "g141-vishwanath2",
+   "name_mr": "कावेरी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "पटवर्धन",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g141-narayan3-d1",
+   "parent": "g141-narayan3",
+   "name_mr": "पार्वती",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "born": "1884",
+   "husband": "पद्मनाभ फडके, मुंडाजे",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g141-mahadev4-d1",
+   "parent": "g141-mahadev4",
+   "name_mr": "कावेरी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सीता",
+   "living": true,
+   "born": "1930",
+   "education": "7th standard",
+   "husband": "कृष्णभट फडके, मुंडाजे",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g141-mahadev4-d2",
+   "parent": "g141-mahadev4",
+   "name_mr": "सुशीला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "1952",
+   "education": "Student",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g141-anant4-d1",
+   "parent": "g141-anant4",
+   "name_mr": "राधा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "यमुना",
+   "living": true,
+   "age": "42",
+   "education": "5th standard",
+   "husband": "विघ्नेश मराठे, बेंगलूर",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g141-anant4-d2",
+   "parent": "g141-anant4",
+   "name_mr": "कमला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सीता",
+   "living": true,
+   "age": "37",
+   "education": "5th standard",
+   "husband": "रघुनाथ बापट, शिरसी",
+   "page": "933",
+   "source": "text"
+  }
+ ]
+}

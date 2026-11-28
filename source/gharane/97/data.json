@@ -1,0 +1,248 @@
+{
+ "meta": {
+  "number": "97",
+  "number_mr": "९७",
+  "village_mr": "पळस्पे",
+  "village_en": "Palaspe",
+  "title_mr": "पळस्पे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "पळस्पे; पनवेल",
+  "source": "Gokhale Kulavruttant (1978), pages 882–883",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "पळस्पे",
+   "पनवेल",
+   "पंचनदी",
+   "पाळे खुर्द",
+   "नेरे",
+   "मुंबई",
+   "मालाड",
+   "कल्याण",
+   "पुणे"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of पळस्पे, later at पनवेल. Kuldevata श्री अंबाबाई of कोल्हापूर. They keep the Ashvin Navaratra, perform बोडण and hold a गोंधळ."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "हरी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "पळस्पे गोखले घराणे (९७)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of पळस्पे; later पनवेल."
+   ]
+  },
+  {
+   "id": "g97-hari1",
+   "parent": "root",
+   "name_mr": "हरी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "883",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g97-govind2",
+   "parent": "g97-hari1",
+   "name_mr": "गोविंद",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "883",
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "parent_or_maiden": "maiden name मोडक, पंचनदी"
+    }
+   ]
+  },
+  {
+   "id": "g97-ramchandra3",
+   "parent": "g97-govind2",
+   "name_mr": "रामचंद्र",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "10-1948",
+   "education": "Matric",
+   "occupation": "Service",
+   "address": "पनवेल",
+   "page": "883",
+   "notes": [
+    "Died October 1948."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुमती",
+     "alias_mr": "रंगू",
+     "parent_or_maiden": "father विष्णु कृष्ण भिडे, पाळे खुर्द"
+    },
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "वेणू",
+     "parent_or_maiden": "father पांडुरंग शंकर वैशंपायन, नेरे",
+     "note": "Mother of the daughters पुष्पा and विजया"
+    }
+   ]
+  },
+  {
+   "id": "g97-madhav4",
+   "parent": "g97-ramchandra3",
+   "name_mr": "माधव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1950",
+   "page": "883"
+  },
+  {
+   "id": "g97-vinayak4",
+   "parent": "g97-ramchandra3",
+   "name_mr": "विनायक",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "22-7-1932",
+   "education": "S.S.C.",
+   "occupation": "Manager, Konkan Education Printing Press, पनवेल",
+   "address": "परदेशी आळी, साधू गोखले वाडा, पनवेल",
+   "page": "883",
+   "notes": [
+    "Kuldevata श्री अंबाबाई of कोल्हापूर. They keep the Ashvin Navaratra, perform बोडण and hold a गोंधळ."
+   ],
+   "spouses": [
+    {
+     "name_mr": "विद्या",
+     "alias_mr": "शशी",
+     "parent_or_maiden": "father रामकृष्ण पुरुषोत्तम दातार, पुणे",
+     "living": true,
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g97-chandrashekhar5",
+   "parent": "g97-vinayak4",
+   "name_mr": "चंद्रशेखर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-4-1967",
+   "page": "883"
+  },
+  {
+   "id": "g97-govind2-d1",
+   "parent": "g97-govind2",
+   "name_mr": "शरय",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "883",
+   "source": "text"
+  },
+  {
+   "id": "g97-ramchandra3-d1",
+   "parent": "g97-ramchandra3",
+   "name_mr": "गंगू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुशीला",
+   "living": true,
+   "education": "Final",
+   "husband": "नारायण काशीनाथ खरे, मुंबई",
+   "page": "883",
+   "source": "text"
+  },
+  {
+   "id": "g97-ramchandra3-d2",
+   "parent": "g97-ramchandra3",
+   "name_mr": "द्वारका",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विजया",
+   "living": true,
+   "education": "Final",
+   "husband": "हरी महादेव परांजपे, मालाड",
+   "page": "883",
+   "source": "text"
+  },
+  {
+   "id": "g97-ramchandra3-d3",
+   "parent": "g97-ramchandra3",
+   "name_mr": "पुष्पा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुनीता",
+   "living": true,
+   "education": "S.S.C.",
+   "husband": "प्रभाकर त्र्यंबक देशमुख, मुंबई",
+   "page": "883",
+   "source": "text"
+  },
+  {
+   "id": "g97-ramchandra3-d4",
+   "parent": "g97-ramchandra3",
+   "name_mr": "विजया",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शोभा",
+   "living": true,
+   "education": "9th standard",
+   "husband": "सुरेश कानिटकर, कल्याण",
+   "page": "883",
+   "source": "text"
+  },
+  {
+   "id": "g97-vinayak4-d1",
+   "parent": "g97-vinayak4",
+   "name_mr": "उज्ज्वला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "26-1-1965",
+   "page": "883",
+   "source": "text"
+  },
+  {
+   "id": "g97-vinayak4-d2",
+   "parent": "g97-vinayak4",
+   "name_mr": "शरयू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "13-6-1971",
+   "page": "883",
+   "source": "text"
+  }
+ ]
+}

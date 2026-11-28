@@ -1,0 +1,191 @@
+{
+ "meta": {
+  "number": "125",
+  "number_mr": "१२५",
+  "village_mr": "आंजर्ले",
+  "village_en": "Anjarle",
+  "title_mr": "आंजर्ले",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "आंजर्ले; पावरा; बडोदे",
+  "source": "Gokhale Kulavruttant (1978), page 913",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "आंजर्ले",
+   "पावरा",
+   "बडोदे",
+   "बाणकोट",
+   "वाई"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family from आंजर्ले, later at पावरा and बडोदे. The book records no kuldev or family customs."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "हरी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "आंजर्ले गोखले घराणे (१२५)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of आंजर्ले."
+   ]
+  },
+  {
+   "id": "g125-hari1",
+   "parent": "root",
+   "name_mr": "हरी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "913",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा"
+    }
+   ]
+  },
+  {
+   "id": "g125-sakharam2",
+   "parent": "g125-hari1",
+   "name_mr": "सखाराम",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1918",
+   "address": "पावरा",
+   "page": "913",
+   "spouses": [
+    {
+     "name_mr": "भागीरथी"
+    }
+   ]
+  },
+  {
+   "id": "g125-ganesh3",
+   "parent": "g125-sakharam2",
+   "name_mr": "गणेश",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "913",
+   "spouses": [
+    {
+     "name_mr": "गिरिजा",
+     "alias_mr": "गंगू",
+     "parent_or_maiden": "father केशवराव, बाणकोट"
+    }
+   ]
+  },
+  {
+   "id": "g125-ramchandra4",
+   "parent": "g125-ganesh3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1940",
+   "page": "913",
+   "spouses": [
+    {
+     "name_mr": "जानकी"
+    }
+   ]
+  },
+  {
+   "id": "g125-laxman4",
+   "parent": "g125-ganesh3",
+   "name_mr": "लक्ष्मण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-11-1905",
+   "education": "Non-matric",
+   "occupation": "Retired",
+   "address": "रावपुरा, शास्त्री यांची पोळ, बडोदे",
+   "page": "913",
+   "spouses": [
+    {
+     "name_mr": "ऊर्मिला",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father त्र्यंबक लक्ष्मण मोडक",
+     "living": true,
+     "age": "60",
+     "education": "Gujarati Final"
+    }
+   ]
+  },
+  {
+   "id": "g125-gopal5",
+   "parent": "g125-laxman4",
+   "name_mr": "गोपाळ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-1-1947",
+   "education": "Matric",
+   "address": "बडोदे",
+   "page": "913"
+  },
+  {
+   "id": "g125-dattatray4",
+   "parent": "g125-ganesh3",
+   "name_mr": "दत्तात्रेय",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "education": "English 4th standard",
+   "address": "रावपुरा, शास्त्री पोळ, बडोदे",
+   "page": "913"
+  },
+  {
+   "id": "g125-ganesh3-d1",
+   "parent": "g125-ganesh3",
+   "name_mr": "मथू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमती",
+   "living": true,
+   "age": "62",
+   "education": "Final",
+   "husband": "शंकरराव, बडोदे",
+   "page": "913",
+   "source": "text"
+  },
+  {
+   "id": "g125-laxman4-d1",
+   "parent": "g125-laxman4",
+   "name_mr": "वासंती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अमला",
+   "living": true,
+   "age": "34",
+   "education": "Matric",
+   "husband": "यशवंतराव, वाई",
+   "page": "913",
+   "source": "text"
+  }
+ ]
+}

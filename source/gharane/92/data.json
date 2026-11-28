@@ -1,0 +1,226 @@
+{
+ "meta": {
+  "number": "92",
+  "number_mr": "९२",
+  "village_mr": "म्हशेळे, गोरेगाव",
+  "village_en": "Mhashele, Goregaon",
+  "title_mr": "म्हशेळे, गोरेगाव",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "म्हशेळे; गोरेगाव; पुणे; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 879–880",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "म्हशेळे",
+   "गोरेगाव",
+   "पुणे",
+   "मुंबई",
+   "अंधेरी",
+   "महाड",
+   "मेढे",
+   "सातारा",
+   "नागाव"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of म्हशेळे and गोरेगाव (कुलाबा). They worship महालक्ष्मी, keep the Ashvin Navaratra and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "पांडुरंग"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "म्हशेळे, गोरेगाव गोखले घराणे (९२)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of म्हशेळे and गोरेगाव."
+   ]
+  },
+  {
+   "id": "g92-pandurang1",
+   "parent": "root",
+   "name_mr": "पांडुरंग",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "880",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g92-moreshwar2",
+   "parent": "g92-pandurang1",
+   "name_mr": "मोरेश्वर",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "880",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g92-pandurang3",
+   "parent": "g92-moreshwar2",
+   "name_mr": "पांडुरंग",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1917",
+   "age": "60",
+   "education": "Final",
+   "occupation": "भिक्षुकी (priestly work)",
+   "address": "गोरेगाव",
+   "page": "880",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "parent_or_maiden": "father करंदीकर, महाड"
+    }
+   ]
+  },
+  {
+   "id": "g92-ramchandra4",
+   "parent": "g92-pandurang3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "56",
+   "education": "9th standard",
+   "occupation": "भिक्षुकी; a cycle shop",
+   "address": "मु. पो. गोरेगाव, जि. कुलाबा",
+   "page": "880",
+   "notes": [
+    "They worship महालक्ष्मी, keep the Ashvin Navaratra and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुमती",
+     "alias_mr": "सिंधु",
+     "parent_or_maiden": "father सोहनी, मेढे",
+     "living": true,
+     "age": "50",
+     "education": "7th standard"
+    }
+   ]
+  },
+  {
+   "id": "g92-arvind5",
+   "parent": "g92-ramchandra4",
+   "name_mr": "अरविंद",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "3-7-1943",
+   "education": "Mechanical draughtsman",
+   "occupation": "Service, Kirloskar Oil Engines Ltd., खडकी",
+   "address": "2029 सदाशिव पेठ, टिळक रोड, पुणे 30",
+   "page": "880",
+   "spouses": [
+    {
+     "name_mr": "मीरा",
+     "alias_mr": "सुनंदा",
+     "parent_or_maiden": "father वसंत शंकर साठे, सातारा",
+     "living": true,
+     "age": "24",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g92-sudhir5",
+   "parent": "g92-ramchandra4",
+   "name_mr": "सुधीर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "31-3-1947",
+   "education": "B.Com.",
+   "occupation": "Cashier, State Bank of India, वाकोला, सांताक्रूझ (पूर्व)",
+   "address": "सत्कार, Co-op. Housing State Bank Employees Society, अंधेरी (पूर्व), मुंबई 69",
+   "page": "880",
+   "spouses": [
+    {
+     "name_mr": "मुग्धा",
+     "alias_mr": "अरुणा",
+     "parent_or_maiden": "father रामचंद्र कृष्णाजी घाणेकर, नागाव",
+     "living": true,
+     "age": "24",
+     "education": "B.A."
+    }
+   ]
+  },
+  {
+   "id": "g92-abhijit6",
+   "parent": "g92-arvind5",
+   "name_mr": "अभिजित",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-7-1973",
+   "page": "880"
+  },
+  {
+   "id": "g92-pandurang3-d1",
+   "parent": "g92-pandurang3",
+   "name_mr": "इंदू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कमला",
+   "living": true,
+   "age": "53",
+   "education": "7th standard",
+   "husband": "जनार्दन हरी पटवर्धन",
+   "page": "880",
+   "source": "text"
+  },
+  {
+   "id": "g92-ramchandra4-d1",
+   "parent": "g92-ramchandra4",
+   "name_mr": "अरुणा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "प्रतिभा",
+   "living": true,
+   "age": "30",
+   "education": "Matric",
+   "husband": "प्रभाकर पांडुरंग बापट, महाड",
+   "page": "880",
+   "source": "text"
+  },
+  {
+   "id": "g92-sudhir5-d1",
+   "parent": "g92-sudhir5",
+   "name_mr": "स्वप्ना",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "31-8-1972",
+   "page": "880",
+   "source": "text"
+  }
+ ]
+}

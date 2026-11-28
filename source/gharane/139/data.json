@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "number": "139",
+  "number_mr": "१३९",
+  "village_mr": "मुंडाजे",
+  "village_en": "Mundaje",
+  "title_mr": "मुंडाजे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "बाळिकेबैदु; मुंडाजे (दक्षिण कॅनरा)",
+  "source": "Gokhale Kulavruttant (1978), page 931",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री योगीश्वरी"
+  ],
+  "places": [
+   "मुंडाजे",
+   "बाळिकेबैदु",
+   "दक्षिण कॅनरा",
+   "भद्रावती",
+   "माळ"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of मुंडाजे in South Kanara, growing areca nut. Kuldev श्री वेळणेश्वर; Kuldevi श्री योगीश्वरी. They keep ललितापंचमी, do a घागरी फुंकणे and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "विश्वनाथ"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "मुंडाजे गोखले घराणे (१३९)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of मुंडाजे."
+   ]
+  },
+  {
+   "id": "g139-vishwanath1",
+   "parent": "root",
+   "name_mr": "विश्वनाथ",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "931",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "पार्वती"
+    }
+   ]
+  },
+  {
+   "id": "g139-subrao2",
+   "parent": "g139-vishwanath1",
+   "name_mr": "सुबराय",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1854",
+   "died": "1888",
+   "occupation": "Areca nut (सुपारी) garden and farming",
+   "address": "बाळिकेबैदु",
+   "page": "931",
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा",
+     "alias_mr": "वेणू",
+     "parent_or_maiden": "father मेहेंदळे"
+    }
+   ]
+  },
+  {
+   "id": "g139-anant3",
+   "parent": "g139-subrao2",
+   "name_mr": "अनंत",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1885",
+   "died": "1927",
+   "education": "Reading and writing, Marathi and Kannada",
+   "occupation": "Areca nut and farming",
+   "address": "मुंडाजे",
+   "page": "931",
+   "spouses": [
+    {
+     "name_mr": "रुक्मिणी",
+     "alias_mr": "तुंगभद्रा",
+     "parent_or_maiden": "father कृष्णभट्ट लोंढे, मुंडाजे"
+    }
+   ]
+  },
+  {
+   "id": "g139-subrao4",
+   "parent": "g139-anant3",
+   "name_mr": "सुबराय",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-3-1921",
+   "education": "5th standard",
+   "occupation": "Areca nut garden and farming",
+   "address": "मुंडपाडी हाऊस, मु. पो. मुंडाजे, जि. दक्षिण कॅनरा",
+   "page": "931",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर; Kuldevi श्री योगीश्वरी. They keep ललितापंचमी, do a घागरी फुंकणे and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "अरविंदा",
+     "alias_mr": "सावित्री",
+     "parent_or_maiden": "father व्यंकटेश भट्ट पटवर्धन, मुंडाजे",
+     "living": true,
+     "age": "51",
+     "education": "3rd standard"
+    }
+   ]
+  },
+  {
+   "id": "g139-anant5",
+   "parent": "g139-subrao4",
+   "name_mr": "अनंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "32",
+   "education": "B.Com.",
+   "occupation": "Service, Canara Banking Corporation, भद्रावती branch",
+   "page": "931"
+  },
+  {
+   "id": "g139-prabhakar5",
+   "parent": "g139-subrao4",
+   "name_mr": "प्रभाकर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "30",
+   "education": "8th standard; some Vedic study",
+   "occupation": "Areca nut garden and trade",
+   "address": "मुंडाजे",
+   "page": "931"
+  },
+  {
+   "id": "g139-narsinh5",
+   "parent": "g139-subrao4",
+   "name_mr": "नरसिंह",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "27",
+   "education": "Diploma in electrical engineering",
+   "page": "931"
+  },
+  {
+   "id": "g139-ambarish5",
+   "parent": "g139-subrao4",
+   "name_mr": "अंबरीष",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "24",
+   "education": "Student",
+   "page": "931"
+  },
+  {
+   "id": "g139-vasudev5",
+   "parent": "g139-subrao4",
+   "name_mr": "वासुदेव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "19",
+   "education": "Student",
+   "page": "931"
+  },
+  {
+   "id": "g139-subrao2-d1",
+   "parent": "g139-subrao2",
+   "name_mr": "तुंगभद्रा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "तुंगभद्रा",
+   "living": false,
+   "husband": "अनंत भिडे, मुंडाजे",
+   "page": "931",
+   "source": "text"
+  },
+  {
+   "id": "g139-subrao2-d2",
+   "parent": "g139-subrao2",
+   "name_mr": "सुभद्रा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सीता",
+   "living": false,
+   "husband": "राम फडके, मुंडाजे",
+   "page": "931",
+   "source": "text"
+  },
+  {
+   "id": "g139-subrao4-d1",
+   "parent": "g139-subrao4",
+   "name_mr": "विमला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कमलाक्षी",
+   "living": true,
+   "age": "34",
+   "education": "5th standard",
+   "husband": "नारायण चिपळूणकर, माळ",
+   "page": "931",
+   "source": "text"
+  }
+ ]
+}

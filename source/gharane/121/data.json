@@ -1,0 +1,352 @@
+{
+ "meta": {
+  "number": "121",
+  "number_mr": "१२१",
+  "village_mr": "पिरंदावण",
+  "village_en": "Pirandavan",
+  "title_mr": "पिरंदावण",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "पिरंदावण; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), page 910",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [],
+  "places": [
+   "पिरंदावण",
+   "मुंबई",
+   "पावस",
+   "पोंभुर्ले",
+   "रत्नागिरी",
+   "हेदवी",
+   "खेड"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family from पिरंदावण, now in मुंबई, where the brothers ran the cloth commission firm Bapuji Narayan & Co. Kuldev श्री वेळणेश्वर; they go for an ओहर, keep the Ashvin Navaratra and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "बल्लाळ"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "पिरंदावण गोखले घराणे (१२१)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of पिरंदावण."
+   ]
+  },
+  {
+   "id": "g121-ballal1",
+   "parent": "root",
+   "name_mr": "बल्लाळ",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "910",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी"
+    }
+   ]
+  },
+  {
+   "id": "g121-ramchandra2",
+   "parent": "g121-ballal1",
+   "name_mr": "रामचंद्र",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "910",
+   "spouses": [
+    {
+     "name_mr": "मथुरा"
+    }
+   ]
+  },
+  {
+   "id": "g121-dattatray3",
+   "parent": "g121-ramchandra2",
+   "name_mr": "दत्तात्रेय",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "24-11-1891",
+   "died": "31-10-1960",
+   "education": "9th standard",
+   "occupation": "Commission agent; partner in Bapuji Narayan & Co.",
+   "address": "मुंबई",
+   "page": "910",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "भीमा",
+     "parent_or_maiden": "father नारायण गोडबोले, पावस"
+    },
+    {
+     "name_mr": "यशोदा",
+     "alias_mr": "चंपा",
+     "parent_or_maiden": "father बापूजी नारायण करंदीकर, पोंभुर्ले",
+     "note": "Second wife."
+    }
+   ]
+  },
+  {
+   "id": "g121-yashwant4",
+   "parent": "g121-dattatray3",
+   "name_mr": "यशवंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "13-4-1921",
+   "education": "English 3rd standard",
+   "occupation": "Cloth commission agent",
+   "address": "उरणकरवाडी चाळ नं. 2, खोली नं. 21, दुसरा मजला, मुगभाट, मुंबई 4",
+   "page": "910",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर; they go for an ओहर, keep the Ashvin Navaratra and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "सुमन",
+     "parent_or_maiden": "father विश्वनाथ हरी पेठे, रत्नागिरी",
+     "living": true,
+     "education": "Final",
+     "note": "Born 21-2-1933."
+    }
+   ]
+  },
+  {
+   "id": "g121-shekhar5",
+   "parent": "g121-yashwant4",
+   "name_mr": "शेखर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-5-1955",
+   "education": "Student",
+   "page": "910"
+  },
+  {
+   "id": "g121-avadhut5",
+   "parent": "g121-yashwant4",
+   "name_mr": "अवधूत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-10-1960",
+   "education": "Student",
+   "page": "910"
+  },
+  {
+   "id": "g121-dattatray5",
+   "parent": "g121-yashwant4",
+   "name_mr": "दत्तात्रेय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "12-8-1965",
+   "education": "Student",
+   "page": "910"
+  },
+  {
+   "id": "g121-anant4",
+   "parent": "g121-dattatray3",
+   "name_mr": "अनंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "29-11-1928",
+   "education": "Up to matric",
+   "occupation": "Cloth commission agent at Mulji Jetha Market, मुंबई; partner in M/s Bapuji Narayan & Co., 25-27 अनंत वाडी, मुंबई 2",
+   "address": "188 एफ, भीमराववाडी, ठाकूरद्वार, मुंबई 2",
+   "page": "910",
+   "spouses": [
+    {
+     "name_mr": "सुधा",
+     "alias_mr": "मालती",
+     "parent_or_maiden": "father हरी विठ्ठल परांजपे, पोंभुर्ले",
+     "living": true,
+     "age": "39",
+     "education": "4th standard"
+    }
+   ]
+  },
+  {
+   "id": "g121-kumar5",
+   "parent": "g121-anant4",
+   "name_mr": "कुमार",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-12-1958",
+   "education": "Student",
+   "page": "910"
+  },
+  {
+   "id": "g121-ramchandra5",
+   "parent": "g121-anant4",
+   "name_mr": "रामचंद्र",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-2-1961",
+   "education": "Student",
+   "page": "910"
+  },
+  {
+   "id": "g121-balkrishna4",
+   "parent": "g121-dattatray3",
+   "name_mr": "बाळकृष्ण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "11-2-1933",
+   "education": "S.S.C.",
+   "occupation": "Cloth commission agent; partner in Bapuji Narayan & Co.",
+   "address": "खोली क्र. 2, तळमजला, नारळकर बिल्डिंग, खाडीलकर रोड, गिरगाव, मुंबई 4",
+   "page": "910",
+   "spouses": [
+    {
+     "name_mr": "सुनीता",
+     "alias_mr": "प्रमीला",
+     "parent_or_maiden": "father वासुदेव भिकाजी खरे, खेड",
+     "living": true,
+     "age": "37",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g121-jaywant5",
+   "parent": "g121-balkrishna4",
+   "name_mr": "जयवंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "16-10-1965",
+   "education": "Student",
+   "page": "910"
+  },
+  {
+   "id": "g121-girish5",
+   "parent": "g121-balkrishna4",
+   "name_mr": "गिरीश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "3-5-1967",
+   "education": "Student",
+   "page": "910"
+  },
+  {
+   "id": "g121-dattatray3-d1",
+   "parent": "g121-dattatray3",
+   "name_mr": "सुमन",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "पुष्पलता",
+   "living": true,
+   "born": "4-5-1926",
+   "education": "4th standard",
+   "husband": "श्रीराम दत्तात्रेय म्हसकर",
+   "page": "910",
+   "source": "text"
+  },
+  {
+   "id": "g121-dattatray3-d2",
+   "parent": "g121-dattatray3",
+   "name_mr": "कृष्णा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुनंदा",
+   "living": true,
+   "born": "18-12-1930",
+   "education": "4th standard",
+   "husband": "गजानन त्र्यंबक मराठे, मुंबई",
+   "page": "910",
+   "source": "text"
+  },
+  {
+   "id": "g121-yashwant4-d1",
+   "parent": "g121-yashwant4",
+   "name_mr": "कुमुदिनी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "30-3-1953",
+   "page": "910",
+   "source": "text"
+  },
+  {
+   "id": "g121-yashwant4-d2",
+   "parent": "g121-yashwant4",
+   "name_mr": "माधुरी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "26-5-1958",
+   "education": "Student",
+   "page": "910",
+   "source": "text"
+  },
+  {
+   "id": "g121-anant4-d1",
+   "parent": "g121-anant4",
+   "name_mr": "माणिक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मीनाक्षी",
+   "living": true,
+   "born": "11-9-1954",
+   "education": "Matric",
+   "husband": "नंदकुमार नारायण जोगळेकर, हेदवी",
+   "page": "910",
+   "source": "text"
+  },
+  {
+   "id": "g121-anant4-d2",
+   "parent": "g121-anant4",
+   "name_mr": "नलिनी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "1-12-1956",
+   "education": "Matric",
+   "page": "910",
+   "source": "text"
+  }
+ ]
+}

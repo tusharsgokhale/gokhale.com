@@ -1,0 +1,237 @@
+{
+ "meta": {
+  "number": "124",
+  "number_mr": "१२४",
+  "village_mr": "केळशी, आंजर्ले",
+  "village_en": "Kelshi, Anjarle",
+  "title_mr": "केळशी आंजर्ले",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "केळशी; आंजर्ले; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 912–913",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "केळशी",
+   "आंजर्ले",
+   "मुंबई",
+   "माटुंगा",
+   "आगाशी",
+   "सातारा",
+   "पुणे",
+   "खेड"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family from केळशी and आंजर्ले, now in मुंबई. The book records no kuldev or family customs."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "महादेव"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "केळशी आंजर्ले गोखले घराणे (१२४)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of केळशी, आंजर्ले."
+   ]
+  },
+  {
+   "id": "g124-mahadev1",
+   "parent": "root",
+   "name_mr": "महादेव",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "913",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g124-narayan2",
+   "parent": "g124-mahadev1",
+   "name_mr": "नारायण",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "913",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g124-ramchandra3",
+   "parent": "g124-narayan2",
+   "name_mr": "रामचंद्र",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1929",
+   "occupation": "Service",
+   "page": "913",
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "alias_mr": "दुर्गा",
+     "parent_or_maiden": "father कोपरकर"
+    }
+   ]
+  },
+  {
+   "id": "g124-kashinath4",
+   "parent": "g124-ramchandra3",
+   "name_mr": "काशीनाथ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "913",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g124-krishnaji4",
+   "parent": "g124-ramchandra3",
+   "name_mr": "कृष्णाजी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "913",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g124-vishnu4",
+   "parent": "g124-ramchandra3",
+   "name_mr": "विष्णु",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1959",
+   "age": "61",
+   "education": "English 4th standard",
+   "occupation": "Service",
+   "page": "913",
+   "spouses": [
+    {
+     "name_mr": "आनंदी",
+     "alias_mr": "यमू",
+     "parent_or_maiden": "father महादेव चिंतामण पेंडसे, आगाशी"
+    }
+   ]
+  },
+  {
+   "id": "g124-manohar5",
+   "parent": "g124-vishnu4",
+   "name_mr": "मनोहर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-1-1929",
+   "education": "Matric",
+   "occupation": "Service, litho press, N. M. Parekh & Co., 32 मोगल लेन, माहीम, मुंबई 16",
+   "address": "614 जव्हेर बाग, किडवाई रोड, माटुंगा, मुंबई 19",
+   "page": "913",
+   "spouses": [
+    {
+     "name_mr": "गीता",
+     "alias_mr": "प्रमीला",
+     "parent_or_maiden": "father दत्तात्रेय बळवंत लावकनकर, पुणे",
+     "living": true,
+     "age": "43",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g124-shriniwas5",
+   "parent": "g124-vishnu4",
+   "name_mr": "श्रीनिवास",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "43",
+   "education": "Matric",
+   "address": "614 जव्हेर बाग, किडवाई रोड, माटुंगा, मुंबई 19",
+   "page": "913",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g124-vishnu4-d1",
+   "parent": "g124-vishnu4",
+   "name_mr": "सुलोचना",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुलोचना",
+   "living": true,
+   "age": "44",
+   "education": "Final",
+   "husband": "महादेव रघुनाथ साठे, सातारा",
+   "page": "913",
+   "source": "text"
+  },
+  {
+   "id": "g124-vishnu4-d2",
+   "parent": "g124-vishnu4",
+   "name_mr": "दमयंती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शैलजा",
+   "living": true,
+   "age": "40",
+   "education": "Non-matric",
+   "husband": "अनंत मुरलीधर फाटक, पुणे",
+   "page": "913",
+   "source": "text"
+  },
+  {
+   "id": "g124-vishnu4-d3",
+   "parent": "g124-vishnu4",
+   "name_mr": "वैजयंती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "वैजयंती",
+   "living": true,
+   "age": "35",
+   "education": "B.A.",
+   "husband": "अशोक महादेव भडभडे, पुणे",
+   "page": "913",
+   "source": "text"
+  },
+  {
+   "id": "g124-vishnu4-d4",
+   "parent": "g124-vishnu4",
+   "name_mr": "यशवंती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अलका",
+   "living": true,
+   "age": "33",
+   "education": "Matric",
+   "husband": "प्रवीण मोरेश्वर काळे, खेड",
+   "page": "913",
+   "source": "text"
+  }
+ ]
+}

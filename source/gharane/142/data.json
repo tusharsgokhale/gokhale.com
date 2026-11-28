@@ -1,0 +1,427 @@
+{
+ "meta": {
+  "number": "142",
+  "number_mr": "१४२",
+  "village_mr": "चांदवड",
+  "village_en": "Chandwad",
+  "title_mr": "चांदवड",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "धाऊलवल्ली; चांदवड; नाशिक; पुणे",
+  "source": "Gokhale Kulavruttant (1978), pages 932–934",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "धाऊलवल्ली",
+   "चांदवड",
+   "नाशिक",
+   "पुणे",
+   "बडोदे",
+   "मुंबई",
+   "महाड",
+   "जळगाव"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The family came originally from धाऊलवल्ली and later settled at चांदवड. शंकर गोविंद, a sculptor in पुणे, worked with दादासाहेब फाळके from 1921 to 1925."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "हरी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "चांदवड गोखले घराणे (१४२)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of चांदवड."
+   ]
+  },
+  {
+   "id": "g142-hari1",
+   "parent": "root",
+   "name_mr": "हरी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "933",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g142-ballal2",
+   "parent": "g142-hari1",
+   "name_mr": "बल्लाळ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "933",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g142-vinayak3",
+   "parent": "g142-ballal2",
+   "name_mr": "विनायक",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "933",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g142-govind4",
+   "parent": "g142-vinayak3",
+   "name_mr": "गोविंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "age": "35",
+   "notes": [
+    "Died aged 35."
+   ],
+   "occupation": "Station master",
+   "address": "नाशिक",
+   "page": "933",
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "alias_mr": "यमुना",
+     "parent_or_maiden": "father रघुनाथ भालचंद्र पेंडसे, नाशिक"
+    }
+   ]
+  },
+  {
+   "id": "g142-shankar5",
+   "parent": "g142-govind4",
+   "name_mr": "शंकर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "12-1896",
+   "education": "English 4th standard",
+   "occupation": "Sculptor (मूर्तिकार); sign-board painting and Ganesh idols",
+   "address": "135 शुक्रवार, पंतसचिव पिछाडी, सातपुते वाडा, पुणे",
+   "page": "933",
+   "notes": [
+    "Studied painting and sculpture for three years (1917–1920) at Kala Bhavan, बडोदे. From 1921 to 1925 he worked for दादासाहेब फाळके, the pioneer of Indian film. He has lived in पुणे since August 1925."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father गणेश चिंतामण मराठे",
+     "living": true,
+     "age": "65"
+    }
+   ]
+  },
+  {
+   "id": "g142-dwarkanath6",
+   "parent": "g142-shankar5",
+   "name_mr": "द्वारकानाथ",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-12-1926",
+   "education": "Matric; advanced painting (four years)",
+   "occupation": "Senior draftsman, Photo Zinco office",
+   "page": "933"
+  },
+  {
+   "id": "g142-raghunath6",
+   "parent": "g142-shankar5",
+   "name_mr": "रघुनाथ",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "22-4-1935",
+   "education": "S.S.C.; G.D. Art (modelling), मुंबई, 1966",
+   "occupation": "Senior artist and modeller, Anatomy department, Armed Forces Medical College, from 17 November 1962",
+   "page": "933-934",
+   "notes": [
+    "Won the Maharashtra government's ₹150 State Award for sculpture in 1959."
+   ]
+  },
+  {
+   "id": "g142-bhalchandra6",
+   "parent": "g142-shankar5",
+   "name_mr": "भालचंद्र",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-4-1946",
+   "education": "S.S.C.; passed the Maharashtra government's 1½-year photography examination",
+   "occupation": "Private painting and photography business",
+   "page": "934"
+  },
+  {
+   "id": "g142-pandurang3",
+   "parent": "g142-ballal2",
+   "name_mr": "पांडुरंग",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "934",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g142-yashwant3",
+   "parent": "g142-ballal2",
+   "name_mr": "यशवंत",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "934",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती"
+    }
+   ]
+  },
+  {
+   "id": "g142-balwant4",
+   "parent": "g142-yashwant3",
+   "name_mr": "बळवंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "934",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g142-ramchandra5",
+   "parent": "g142-balwant4",
+   "name_mr": "रामचंद्र",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "महाड",
+   "page": "934"
+  },
+  {
+   "id": "g142-vishnu4",
+   "parent": "g142-yashwant3",
+   "name_mr": "विष्णु",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1938",
+   "age": "60",
+   "occupation": "Engineer",
+   "address": "चांदवड",
+   "page": "934",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "लक्ष्मी",
+     "parent_or_maiden": "father देवधर"
+    }
+   ]
+  },
+  {
+   "id": "g142-narayan5",
+   "parent": "g142-vishnu4",
+   "name_mr": "नारायण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "14-2-1912",
+   "died": "24-11-1970",
+   "education": "Matric",
+   "occupation": "Farming and agency",
+   "address": "चांदवड",
+   "page": "934",
+   "spouses": [
+    {
+     "name_mr": "लीला",
+     "alias_mr": "लीला",
+     "parent_or_maiden": "father हरी भिकाजी शारंगपाणी, नाशिक",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g142-shrikant6",
+   "parent": "g142-narayan5",
+   "name_mr": "श्रीकांत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "27-7-1947",
+   "education": "S.S.C.",
+   "occupation": "Sales representative of a well-known Mumbai fertilizer company; some agencies",
+   "address": "377 गोखले वाडा, चांदवड, जि. नाशिक",
+   "page": "934"
+  },
+  {
+   "id": "g142-kashinath3",
+   "parent": "g142-ballal2",
+   "name_mr": "काशीनाथ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "934",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g142-vaman2",
+   "parent": "g142-hari1",
+   "name_mr": "वामन",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "934",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g142-govind4-d1",
+   "parent": "g142-govind4",
+   "name_mr": "काशी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "husband": "विष्णु साने, जळगाव",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g142-govind4-d2",
+   "parent": "g142-govind4",
+   "name_mr": "गोदावरी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "husband": "विष्णु भागवत, पुणे",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g142-shankar5-d1",
+   "parent": "g142-shankar5",
+   "name_mr": "विमल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "7-4-1933",
+   "education": "Matric",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g142-shankar5-d2",
+   "parent": "g142-shankar5",
+   "name_mr": "कमल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "5-5-1939",
+   "education": "Matric",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g142-shankar5-d3",
+   "parent": "g142-shankar5",
+   "name_mr": "तारा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "5-2-1944",
+   "education": "Matric",
+   "page": "933",
+   "source": "text"
+  },
+  {
+   "id": "g142-vishnu4-d1",
+   "parent": "g142-vishnu4",
+   "name_mr": "ठकू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमती",
+   "living": false,
+   "husband": "प्रभाकर व्ही. रानडे, नाशिक",
+   "page": "934",
+   "source": "text"
+  },
+  {
+   "id": "g142-vishnu4-d2",
+   "parent": "g142-vishnu4",
+   "name_mr": "कमल",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "स्नेहलता",
+   "living": false,
+   "husband": "अनंत रामचंद्र आपटे, मुंबई",
+   "page": "934",
+   "source": "text"
+  },
+  {
+   "id": "g142-narayan5-d1",
+   "parent": "g142-narayan5",
+   "name_mr": "कुंदा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मंगला",
+   "living": true,
+   "born": "19-7-1938",
+   "education": "Matric",
+   "husband": "वामनराव वेदविख्यात, नाशिक",
+   "page": "934",
+   "source": "text"
+  },
+  {
+   "id": "g142-narayan5-d2",
+   "parent": "g142-narayan5",
+   "name_mr": "विजया",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विजया",
+   "living": true,
+   "born": "18-10-1942",
+   "education": "S.T.C.",
+   "husband": "विश्वनाथ रानडे, नाशिक",
+   "page": "934",
+   "source": "text"
+  }
+ ]
+}

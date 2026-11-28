@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "number": "126",
+  "number_mr": "१२६",
+  "village_mr": "कर्जत",
+  "village_en": "Karjat",
+  "title_mr": "कर्जत",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "कर्जत",
+  "source": "Gokhale Kulavruttant (1978), page 914",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "कर्जत",
+   "खेड",
+   "पुणे",
+   "मुंबई"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of कर्जत. The book records no kuldev or family customs."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "बळवंत"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "कर्जत गोखले घराणे (१२६)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of कर्जत."
+   ]
+  },
+  {
+   "id": "g126-balwant1",
+   "parent": "root",
+   "name_mr": "बळवंत",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "914",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g126-mahadev2",
+   "parent": "g126-balwant1",
+   "name_mr": "महादेव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1935",
+   "age": "40",
+   "occupation": "School master",
+   "page": "914"
+  },
+  {
+   "id": "g126-anant3",
+   "parent": "g126-mahadev2",
+   "name_mr": "अनंत",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "9-5-1922",
+   "education": "B.A.",
+   "occupation": "Retired manager, an insurance company",
+   "address": "धामणकर वाडा, विठ्ठलनगर, कर्जत",
+   "page": "914",
+   "spouses": [
+    {
+     "name_mr": "उषा",
+     "alias_mr": "शकुंतला",
+     "parent_or_maiden": "father माधवराव दीक्षित, खेड",
+     "living": true,
+     "age": "47",
+     "education": "8th standard"
+    }
+   ]
+  },
+  {
+   "id": "g126-vijaykumar4",
+   "parent": "g126-anant3",
+   "name_mr": "विजयकुमार",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "11-4-1950",
+   "education": "B.A.",
+   "occupation": "Service, Maharashtra State Co-operative Spinning Mills, मुंबई",
+   "address": "कर्जत",
+   "page": "914"
+  },
+  {
+   "id": "g126-ravindra4",
+   "parent": "g126-anant3",
+   "name_mr": "रवींद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-5-1956",
+   "education": "P.D. Science",
+   "address": "कर्जत",
+   "page": "914"
+  },
+  {
+   "id": "g126-anant3-d1",
+   "parent": "g126-anant3",
+   "name_mr": "विजया",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "प्रीती",
+   "living": true,
+   "born": "8-5-1945",
+   "education": "F.Y.B.Com.",
+   "husband": "प्रवीण हरी गोखले, उपळावी, पुणे",
+   "page": "914",
+   "source": "text"
+  }
+ ]
+}

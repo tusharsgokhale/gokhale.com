@@ -37,7 +37,7 @@
    "living": "marks names starred in the book, living when the data was collected (early 1970s)"
   },
   "intro": [
-   "The vanshavali chart for this family (book page 834) is missing from the scan. This tree was built from the text on pages 835–837, which gives each person's generation and father's name.",
+   "The vanshavali chart (book p. 834) and the text (pp. 835–837) agree. One person, हृषीकेश सदाशिव, appears on the chart only.",
    "Line 1 (नारायण महादेव's descendants) keeps the देवी of केळशी-आजर्ले as kuldevi. Line 2 (बळवंत महादेव's descendants) names रवळनाथ, सातेरी, नवलाई, पावणाई, सोमेश्वर and अंबाबाई of कोल्हापूर as kuldev and observes ललितापंचमी. Both lines go to ओहर, keep the Ashvin Navaratra, perform बोडण and hold a गोंधळ."
   ],
   "vanshavali": [
@@ -61,7 +61,7 @@
    "gen": 0,
    "gender": "X",
    "notes": [
-    "Family of आवळस. The vanshavali chart page (834) is missing from the scan; the tree follows the text."
+    "Family of आवळस. Chart on p. 834."
    ]
   },
   {
@@ -541,6 +541,19 @@
    "born": "6-11-1952",
    "education": "B.Com.",
    "page": "837"
+  },
+  {
+   "id": "g66-hrishikesh6",
+   "parent": "g66-sadashiv5",
+   "name_mr": "हृषीकेश",
+   "gen": 6,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "page": "834",
+   "notes": [
+    "Shown on the chart (p. 834) only; the text has no entry for him."
+   ]
   },
   {
    "id": "g66-gopal4-d1",

@@ -1,0 +1,407 @@
+{
+ "meta": {
+  "number": "122",
+  "number_mr": "१२२",
+  "village_mr": "वाई",
+  "village_en": "Wai",
+  "title_mr": "वाई",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वाई; गोवा; मुंबई; नागपूर; कोहली",
+  "source": "Gokhale Kulavruttant (1978), pages 911–912",
+  "branches": [],
+  "kuldev": [
+   "श्री केदारेश्वर (near पाचगणी)"
+  ],
+  "kuldevi": [],
+  "places": [
+   "वाई",
+   "पाचगणी",
+   "गोवा",
+   "वास्को द गामा",
+   "नागपूर",
+   "मुंबई",
+   "परेल",
+   "विलेपार्ले",
+   "कोहली",
+   "पनवेल",
+   "देवाचे गोठणे",
+   "दौंड",
+   "महाड",
+   "वेलापूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family from वाई, later in railway service across गोवा, मुंबई and नागपूर. Kuldev श्री केदारेश्वर near पाचगणी. They go for an ओहर, do a घागरी फुंकणे, keep the Ashvin Navaratra and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "नारायण"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "वाई गोखले घराणे (१२२)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of वाई."
+   ]
+  },
+  {
+   "id": "g122-narayan1",
+   "parent": "root",
+   "name_mr": "नारायण",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "911",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g122-sadashiv2",
+   "parent": "g122-narayan1",
+   "name_mr": "सदाशिव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1903",
+   "occupation": "भिक्षुकी (priest)",
+   "address": "वाई",
+   "page": "911",
+   "spouses": [
+    {
+     "name_mr": "यशोदा",
+     "parent_or_maiden": "from the लिमये family"
+    }
+   ]
+  },
+  {
+   "id": "g122-vinayak3",
+   "parent": "g122-sadashiv2",
+   "name_mr": "विनायक",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "15-12-1960",
+   "age": "71",
+   "education": "English 3rd standard",
+   "occupation": "Railway service",
+   "page": "911",
+   "notes": [
+    "The text lists his children (अपत्ये) as प्रभाकर (लक्ष्मण), मीनाक्षी, कृष्णा, वामन, श्याम and विश्वास. श्याम appears nowhere else in the book."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "नर्मदा",
+     "parent_or_maiden": "father लिमये"
+    },
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "कमला",
+     "parent_or_maiden": "from the पेंडसे family, पनवेल",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g122-narayan4",
+   "parent": "g122-vinayak3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-10-1916",
+   "education": "Matric (1934)",
+   "occupation": "Class II service in the railways",
+   "address": "A.O.S., South Central Railway quarters no. 20, वास्को द गामा, गोवा",
+   "page": "911",
+   "notes": [
+    "Kuldev श्री केदारेश्वर near पाचगणी. They go for an ओहर, do a घागरी फुंकणे, keep the Ashvin Navaratra and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "शोभना",
+     "alias_mr": "इंदू",
+     "parent_or_maiden": "father गोपाळ बळवंत कर्वे, दौंड",
+     "living": true,
+     "age": "52",
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g122-avinash5",
+   "parent": "g122-narayan4",
+   "name_mr": "अविनाश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "35",
+   "education": "B.A.",
+   "occupation": "Bank service",
+   "address": "बुटी संगम चाळ, सीता बर्डी, नागपूर",
+   "page": "911",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g122-yashwant5",
+   "parent": "g122-narayan4",
+   "name_mr": "यशवंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "25",
+   "education": "B.A.",
+   "page": "911"
+  },
+  {
+   "id": "g122-jayant5",
+   "parent": "g122-narayan4",
+   "name_mr": "जयंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "18",
+   "education": "Student",
+   "page": "911"
+  },
+  {
+   "id": "g122-ramchandra4",
+   "parent": "g122-vinayak3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-5-1926",
+   "education": "Matric",
+   "occupation": "Sub-station operator, Central Railway workshop, परेल, मुंबई 12",
+   "address": "252-58 सरकारी तबेला, समर्थ वॉच कंपनीचे वर, गिरगाव रोड, मुंबई 4",
+   "page": "911",
+   "spouses": [
+    {
+     "name_mr": "प्रतिभा",
+     "alias_mr": "ऊर्मिला",
+     "parent_or_maiden": "father अनंत सदाशिव फाटक, महाड",
+     "living": true,
+     "age": "42",
+     "education": "8th standard"
+    }
+   ]
+  },
+  {
+   "id": "g122-sudhir5",
+   "parent": "g122-ramchandra4",
+   "name_mr": "सुधीर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-3-1954",
+   "education": "S.S.C.",
+   "page": "911"
+  },
+  {
+   "id": "g122-laxman4",
+   "parent": "g122-vinayak3",
+   "name_mr": "लक्ष्मण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "प्रभाकर",
+   "born": "15-1-1934",
+   "education": "S.S.C. (1951)",
+   "occupation": "Service, All India Radio, Bombay station, Back Bay Reclamation, मुंबई 20",
+   "address": "34 कणिक वाडी, मालवीय रस्ता (शेवट), विलेपार्ले (पूर्व), मुंबई 57",
+   "page": "911",
+   "spouses": [
+    {
+     "name_mr": "उषा",
+     "alias_mr": "कुंदा",
+     "parent_or_maiden": "father विष्णु बापूराव जोशी, वेलापूर",
+     "living": true,
+     "age": "35",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g122-mahesh5",
+   "parent": "g122-laxman4",
+   "name_mr": "महेश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "30-11-1963",
+   "page": "911"
+  },
+  {
+   "id": "g122-krishna4",
+   "parent": "g122-vinayak3",
+   "name_mr": "कृष्ण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "36",
+   "education": "Matric",
+   "address": "कोहली",
+   "page": "912",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g122-vaman4",
+   "parent": "g122-vinayak3",
+   "name_mr": "वामन",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "26",
+   "education": "Matric",
+   "address": "कोहली",
+   "page": "912"
+  },
+  {
+   "id": "g122-vishwas4",
+   "parent": "g122-vinayak3",
+   "name_mr": "विश्वास",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "21",
+   "address": "वाई",
+   "page": "912"
+  },
+  {
+   "id": "g122-sadashiv2-d1",
+   "parent": "g122-sadashiv2",
+   "name_mr": "कृष्णा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कमला",
+   "living": true,
+   "husband": "मोरेश्वर बेडेकर",
+   "page": "911",
+   "source": "text"
+  },
+  {
+   "id": "g122-vinayak3-d1",
+   "parent": "g122-vinayak3",
+   "name_mr": "गोदावरी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुलभा",
+   "living": true,
+   "age": "52",
+   "education": "7th standard",
+   "husband": "रामचंद्र गणेश आपटे, देवाचे गोठणे",
+   "page": "911",
+   "source": "text"
+  },
+  {
+   "id": "g122-vinayak3-d2",
+   "parent": "g122-vinayak3",
+   "name_mr": "मीनाक्षी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": true,
+   "age": "37",
+   "education": "S.S.C.",
+   "husband": "गोविंद बोडस, पाचगणी",
+   "page": "911",
+   "source": "text"
+  },
+  {
+   "id": "g122-narayan4-d1",
+   "parent": "g122-narayan4",
+   "name_mr": "संध्या",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "20",
+   "education": "Matric",
+   "page": "911",
+   "source": "text"
+  },
+  {
+   "id": "g122-ramchandra4-d1",
+   "parent": "g122-ramchandra4",
+   "name_mr": "शैला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "26-2-1952",
+   "education": "Matric",
+   "page": "911",
+   "source": "text"
+  },
+  {
+   "id": "g122-ramchandra4-d2",
+   "parent": "g122-ramchandra4",
+   "name_mr": "विजया",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "22-1-1958",
+   "education": "Student",
+   "page": "911",
+   "source": "text"
+  },
+  {
+   "id": "g122-ramchandra4-d3",
+   "parent": "g122-ramchandra4",
+   "name_mr": "विद्या",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "21-6-1962",
+   "education": "Student",
+   "page": "911",
+   "source": "text"
+  },
+  {
+   "id": "g122-laxman4-d1",
+   "parent": "g122-laxman4",
+   "name_mr": "अंजली",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "24-6-1962",
+   "education": "Student",
+   "page": "911",
+   "source": "text"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "meta": {
+  "number": "106",
+  "number_mr": "१०६",
+  "village_mr": "नागाव",
+  "village_en": "Nagaon",
+  "title_mr": "नागाव",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "नागाव; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 892–893",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "नागाव",
+   "मुंबई",
+   "गिरगाव",
+   "चौल",
+   "नागपूर",
+   "कल्याण",
+   "पवई"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A small family of नागाव, later at मुंबई."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "महादेव"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "नागाव गोखले घराणे (१०६)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of नागाव."
+   ]
+  },
+  {
+   "id": "g106-mahadev1",
+   "parent": "root",
+   "name_mr": "महादेव",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "893",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g106-narayan2",
+   "parent": "g106-mahadev1",
+   "name_mr": "नारायण",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming",
+   "address": "नागाव",
+   "page": "893"
+  },
+  {
+   "id": "g106-ramchandra3",
+   "parent": "g106-narayan2",
+   "name_mr": "रामचंद्र",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "893",
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "alias_mr": "दुर्गा",
+     "parent_or_maiden": "father भास्कर"
+    }
+   ]
+  },
+  {
+   "id": "g106-ganesh3",
+   "parent": "g106-narayan2",
+   "name_mr": "गणेश",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "893",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g106-krishnaji4",
+   "parent": "g106-ramchandra3",
+   "name_mr": "कृष्णाजी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-7-1900",
+   "education": "Non-matric",
+   "occupation": "Motor driver",
+   "address": "19 मेहेंदळे बिल्डिंग, व्ही. पी. रोड, गिरगाव, मुंबई",
+   "page": "893",
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "भीमा",
+     "parent_or_maiden": "father कृष्णाजी नारायण दिवेकर, कल्याण",
+     "living": true,
+     "age": "54"
+    }
+   ]
+  },
+  {
+   "id": "g106-vishnu4",
+   "parent": "g106-ramchandra3",
+   "name_mr": "विष्णु",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1957",
+   "page": "893"
+  },
+  {
+   "id": "g106-subhash5",
+   "parent": "g106-krishnaji4",
+   "name_mr": "सुभाष",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "11-9-1946",
+   "education": "Non-matric",
+   "page": "893"
+  },
+  {
+   "id": "g106-hrishikesh5",
+   "parent": "g106-krishnaji4",
+   "name_mr": "हृषीकेश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "19-2-1948",
+   "education": "Non-matric",
+   "page": "893"
+  },
+  {
+   "id": "g106-ramchandra3-d1",
+   "parent": "g106-ramchandra3",
+   "name_mr": "द्वारकी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "पार्वती",
+   "living": true,
+   "age": "69",
+   "education": "4th standard",
+   "husband": "दामोदर रामकृष्ण परांजपे",
+   "page": "893",
+   "source": "text"
+  },
+  {
+   "id": "g106-ramchandra3-d2",
+   "parent": "g106-ramchandra3",
+   "name_mr": "शांता",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "भागीरथी",
+   "living": true,
+   "age": "65",
+   "education": "6th standard",
+   "husband": "पुरुषोत्तम दिनकर मोडक, चौल",
+   "page": "893",
+   "source": "text"
+  },
+  {
+   "id": "g106-ramchandra3-d3",
+   "parent": "g106-ramchandra3",
+   "name_mr": "मनू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "age": "62",
+   "education": "4th standard",
+   "husband": "चिंतामण जयराम वैद्य, नागपूर",
+   "page": "893",
+   "source": "text"
+  },
+  {
+   "id": "g106-krishnaji4-d1",
+   "parent": "g106-krishnaji4",
+   "name_mr": "वासंती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "संगीता",
+   "living": true,
+   "born": "24-10-1942",
+   "education": "Matric",
+   "husband": "नारायण महादेव केळकर, मुंबई",
+   "page": "893",
+   "source": "text"
+  },
+  {
+   "id": "g106-krishnaji4-d2",
+   "parent": "g106-krishnaji4",
+   "name_mr": "कुंदा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "स्वाती",
+   "living": true,
+   "born": "15-2-1946",
+   "education": "Matric",
+   "husband": "सुधाकर गजानन सहस्रबुद्धे, पवई, मुंबई",
+   "page": "893",
+   "source": "text"
+  }
+ ]
+}

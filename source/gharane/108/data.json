@@ -1,0 +1,217 @@
+{
+ "meta": {
+  "number": "108",
+  "number_mr": "१०८",
+  "village_mr": "ग्वाल्हेर",
+  "village_en": "Gwalior",
+  "title_mr": "ग्वाल्हेर",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "ओमळी; ग्वाल्हेर",
+  "source": "Gokhale Kulavruttant (1978), page 895",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "ओमळी",
+   "रत्नागिरी",
+   "ग्वाल्हेर",
+   "वाराणशी",
+   "उज्जैन",
+   "अंबरनाथ"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This family originally belonged to ओमळी in रत्नागिरी district and has lived in ग्वाल्हेर state since संवत 1900. Kuldevi श्री महालक्ष्मी. They observe ललितापंचमी, keep the Ashvin Navaratra and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "बाळशास्त्री"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "ग्वाल्हेर गोखले घराणे (१०८)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Originally of ओमळी (रत्नागिरी); in ग्वाल्हेर since संवत 1900."
+   ]
+  },
+  {
+   "id": "g108-balshastri1",
+   "parent": "root",
+   "name_mr": "बाळशास्त्री",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "895",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g108-ganesh2",
+   "parent": "g108-balshastri1",
+   "name_mr": "गणेश",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "3-12-1951",
+   "occupation": "Service with the ग्वाल्हेर government",
+   "address": "ग्वाल्हेर",
+   "page": "895",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती"
+    }
+   ]
+  },
+  {
+   "id": "g108-vinayak3",
+   "parent": "g108-ganesh2",
+   "name_mr": "विनायक",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "895",
+   "notes": [
+    "Died at age 30."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सीता",
+     "parent_or_maiden": "father रामचंद्र पटवर्धन, ग्वाल्हेर"
+    }
+   ]
+  },
+  {
+   "id": "g108-chintaman3",
+   "parent": "g108-ganesh2",
+   "name_mr": "चिंतामण",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-8-1901",
+   "education": "B.V.Sc. (G.B.V.C.)",
+   "occupation": "Retired District Veterinary Officer",
+   "address": "दातारका वाडा, विंचूरकर की गोट, लष्कर, ग्वाल्हेर",
+   "page": "895",
+   "notes": [
+    "Adopted into the Gokhale family. His earlier name was रघुनाथ विनायक दाते; he gives his birth mother's name as शारदा (सई), daughter of विष्णु विनायक दाते of उज्जैन."
+   ],
+   "spouses": [
+    {
+     "name_mr": "रमा",
+     "alias_mr": "वारू",
+     "parent_or_maiden": "father त्रिंबक कृष्ण फडके, ग्वाल्हेर",
+     "living": true,
+     "age": "68"
+    }
+   ]
+  },
+  {
+   "id": "g108-vasudev4",
+   "parent": "g108-vinayak3",
+   "name_mr": "वासुदेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "16-2-1923",
+   "education": "Matric",
+   "occupation": "J.P.M. teacher; assistant teacher, Education Department, Madhya Pradesh",
+   "address": "चावडीबाजार, विंचूरकर वाडा, ग्वाल्हेर",
+   "page": "895",
+   "notes": [
+    "Kuldevi श्री महालक्ष्मी. They observe ललितापंचमी, keep the Ashvin Navaratra and the custom of performing बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "पद्मा",
+     "alias_mr": "अनसूया",
+     "parent_or_maiden": "father नारायण शास्त्री पाठक, वाराणशी",
+     "living": true,
+     "age": "34",
+     "education": "5th standard"
+    }
+   ]
+  },
+  {
+   "id": "g108-shashikant5",
+   "parent": "g108-vasudev4",
+   "name_mr": "शशिकांत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "21-5-1951",
+   "education": "10th standard",
+   "page": "895"
+  },
+  {
+   "id": "g108-vasudev4-d1",
+   "parent": "g108-vasudev4",
+   "name_mr": "शकुंतला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "24-1-1954",
+   "education": "8th standard",
+   "page": "895",
+   "source": "text"
+  },
+  {
+   "id": "g108-vasudev4-d2",
+   "parent": "g108-vasudev4",
+   "name_mr": "शोभना",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "15-4-1956",
+   "education": "8th standard",
+   "page": "895",
+   "source": "text"
+  },
+  {
+   "id": "g108-vasudev4-d3",
+   "parent": "g108-vasudev4",
+   "name_mr": "आशा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "17-3-1960",
+   "education": "5th standard",
+   "page": "895",
+   "source": "text"
+  },
+  {
+   "id": "g108-chintaman3-d1",
+   "parent": "g108-chintaman3",
+   "name_mr": "ललिता",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मनोरमा",
+   "living": true,
+   "age": "46",
+   "education": "Middle",
+   "husband": "वसंत चिंतामण भावे, अंबरनाथ",
+   "page": "895",
+   "source": "text"
+  }
+ ]
+}
