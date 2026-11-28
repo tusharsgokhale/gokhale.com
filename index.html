@@ -21,14 +21,15 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-
 .mr{font-family:"Tiro Devanagari Marathi",Mukta,serif}
 .topnav{background:var(--band);color:#fff;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;align-items:baseline;padding:14px max(5vw,16px)}
 .topnav a{color:#d6e8fa;text-decoration:none;font-weight:600;margin-left:18px}.topnav .brand{margin:0;color:#fff;font:400 24px "Tiro Devanagari Marathi",serif}
-.hero{position:relative;overflow:visible;background:linear-gradient(135deg,#0f3d66,#1769aa);color:#fff;padding:clamp(56px,10vw,130px) max(5vw,16px) clamp(40px,6vw,72px);isolation:isolate;z-index:2}
-.heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b2540ee 0%,#0b2540b0 55%,#0b254040 100%)}
-.heroin{max-width:1240px;margin:0 auto}
+.hero{position:relative;overflow:visible;background:linear-gradient(135deg,#0f3d66,#1769aa);color:#fff;padding:clamp(36px,6vw,80px) max(5vw,16px) clamp(64px,8vw,96px)}
+.heroin{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.heroart{margin:0}.heroart img{width:100%;height:auto;display:block;border-radius:16px;border:4px solid #f4e3b8;box-shadow:0 18px 50px #0007}
+.heroart figcaption{margin-top:8px;font-size:14px;color:#cfe2f5;text-align:center;font-family:"Tiro Devanagari Marathi",serif}
+@media (max-width:820px){.heroin{grid-template-columns:1fr}.heroart{max-width:420px}}
 .kicker{margin:0 0 6px;color:var(--gold);font-weight:700;letter-spacing:.06em}
 .hero h1{font:400 clamp(44px,8vw,84px)/1.02 "Tiro Devanagari Marathi",serif;margin:0;text-shadow:0 2px 18px #0006}
 .lede{max-width:56ch;font-size:clamp(17px,2vw,20px);color:#e8f2fc;margin:14px 0 26px}
-.doors{max-width:1240px;margin:-34px auto 0;padding:0 max(5vw,16px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;position:relative}
+.doors{max-width:1240px;margin:-34px auto 0;padding:0 max(5vw,16px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;position:relative;z-index:1}
 .door{display:flex;flex-direction:column;gap:4px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 24px;color:inherit;text-decoration:none;box-shadow:0 10px 30px #0b254022}
 .door:hover{border-color:var(--green)}.door .dk{font:400 30px "Tiro Devanagari Marathi",serif;color:var(--green)}.door b{font-size:19px}.door span{color:var(--mute)}
 .door .go{margin-top:8px;color:var(--green);font-weight:700}
@@ -43,7 +44,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-
 .srch{position:relative;max-width:640px}
 input{width:100%;font:18px Mukta,sans-serif;padding:12px 16px;border-radius:10px;border:0;min-height:52px;background:var(--paper);color:var(--ink)}
 input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-#res{position:absolute;z-index:5;left:0;right:0;top:58px;background:var(--paper);color:var(--ink);border-radius:10px;box-shadow:0 14px 40px #0005;max-height:60vh;overflow:auto;display:none}
+#res{position:absolute;z-index:20;left:0;right:0;top:58px;background:var(--paper);color:var(--ink);border-radius:10px;box-shadow:0 14px 40px #0005;max-height:60vh;overflow:auto;display:none}
 #res a{display:block;padding:10px 16px;border-bottom:1px solid var(--soft);color:inherit;text-decoration:none}
 #res a:hover{background:var(--soft)}#res small{color:var(--mute)}
 main{padding:44px max(5vw,16px) 60px;max-width:1240px;margin:0 auto}
@@ -63,12 +64,13 @@ footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1
 <body>
 <nav class="topnav" aria-label="Site"><a class="brand" href="index.html">गोखले वंशावळी</a><span><a href="#families">घराणी · Family trees</a><a href="articles.html">लेख · Articles</a><a href="#join">Join us</a></span></nav>
 <header class="hero">
-  <img class="heroimg" src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdMda9RCB62xS6eD0DIRAdeCzgoWe2fQjaQQl9uIjgtSM0iD_VjIIbJ-Tzh5okOODupD-H5jTaHc_D0We5Bwg9rSJJCAzbhOaZyhb3AYfE5yhEuJofhAMpHQct0mLx-0-W37gk5XA6zhtWS5yJQ37TCuA_p0HrBn6BGfNFZobmWqXmMsUZJ4PaYEqbTvbvph6o1D6yru93dzfMx6tpqt7fWQxka8B8MvXuTHrQk=w1280" alt="" onerror="this.remove()">
-  <div class="heroin">
+  <div class="heroin"><div class="herotext">
   <p class="kicker">गोखले कुलवृत्तान्त · 1978</p>
   <h1>गोखले वंशावळी</h1>
   <p class="lede">A digital copy of the <i>Gokhale Kulavruttant</i>, compiled by our elders and printed in 1978. Every घराणे's family tree is here, searchable by name in Marathi or English, with the book's own history of the Gokhale kul.</p>
   <div class="srch"><input id="q" type="search" placeholder="नाव शोधा · Search a name, e.g. मोरेश्वर or Moreshwar" autocomplete="off" aria-label="Search all names"><div id="res"></div></div>
+  </div>
+  <figure class="heroart"><img src="assets/hero.jpg" alt="A yogi meditating under a banyan tree beside a Shivling, with trishuls and a damaru" width="760" height="752"><figcaption>ॐ नमः शिवाय · गोखले कुलाचे आद्य दैवत महादेव</figcaption></figure>
   </div>
 </header>
 <section class="doors" aria-label="Start here">
