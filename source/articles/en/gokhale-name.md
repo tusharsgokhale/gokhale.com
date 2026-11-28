@@ -2,6 +2,8 @@
 
 _Where the Gokhale name comes from, told in plain language. This is a new article written for the digital edition in 2026. It brings together what the 1978 book says in several different chapters, adds what the family trees and the map now show, and includes a little newer public information. Where something is tradition rather than evidence, it says so._
 
+> **Golden jubilee.** The second edition of the Gokhale Kulavruttanta came out on Akshaya Tritiya, Shaka 1900 (1978). On Akshaya Tritiya, Shaka 1950 (2028), it turns fifty. This digital edition is made for that golden jubilee: the names gathered fifty years ago can now be searched, and the generations born since 1978 can be added.
+
 
 ## In one paragraph
 

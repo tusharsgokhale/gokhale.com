@@ -58,7 +58,7 @@
     "title": "Sources"
    }
   ],
-  "words": 2154,
+  "words": 2209,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -110,7 +110,7 @@
     "title": "Sources"
    }
   ],
-  "words_en": 2117,
+  "words_en": 2172,
   "toc_mr": [
    {
     "id": "थोडक्यात",
@@ -157,7 +157,7 @@
     "title": "स्रोत"
    }
   ],
-  "words_mr": 1681
+  "words_mr": 1730
  },
  {
   "slug": "intro-front",
@@ -178,7 +178,7 @@
     "title": "गोखले कुलवृत्तान्त कार्यकारी मंडळ"
    }
   ],
-  "words": 8582,
+  "words": 8631,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -218,14 +218,14 @@
     "title": "List of donors to the publication of the Gokhale Kulavruttanta"
    }
   ],
-  "words_en": 9137,
+  "words_en": 9192,
   "toc_mr": [
    {
     "id": "गोखले-कुलवृत्तान्त-कार्यकारी-मंडळ",
     "title": "गोखले कुलवृत्तान्त कार्यकारी मंडळ"
    }
   ],
-  "words_mr": 8582
+  "words_mr": 8631
  },
  {
   "slug": "intro-trust",

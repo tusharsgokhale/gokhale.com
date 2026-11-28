@@ -2,6 +2,8 @@
 
 _Where the Gokhale name comes from, told in plain language. This is a new article written for the digital edition in 2026. It brings together what the 1978 book says in several different chapters, adds what the family trees and the map now show, and includes a little newer public information. Where something is tradition rather than evidence, it says so._
 
+> **Golden jubilee.** The second edition of the Gokhale Kulavruttanta came out on Akshaya Tritiya, Shaka 1900 (1978). On Akshaya Tritiya, Shaka 1950 (2028), it turns fifty. This digital edition is made for that golden jubilee: the names gathered fifty years ago can now be searched, and the generations born since 1978 can be added.
+
 > **थोडक्यात.** गोखले हे चित्पावन (कोकणस्थ) ब्राह्मणांच्या मूळ साठ आडनावांपैकी एक आहे. गोत्र काश्यप. कुलाचे आद्य दैवत श्री वेळणेश्वर (ता. गुहागर, जि. रत्नागिरी). आडनावाचा नेमका अर्थ कोणालाच ठाऊक नाही: गोकुळ (गाई-गुरे सांभाळणारे), वैदिक ऋषी गोखल्य, किंवा गोखला (कोनाडा) असे अनेक तर्क आहेत. गोखले नावाचा सर्वात जुना उल्लेख इ. स. १४८८ च्या एका पत्रात असल्याचे ग्रंथ सांगतो. सन १७०० मध्ये बहुतेक गोखले कोकणात होते; १९७८ पर्यंत बहुसंख्य पुणे, मुंबई आणि देशावर पोहोचले होते.
 
 ## In one paragraph
