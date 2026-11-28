@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render source/articles/*.md (listed in source/articles/index.json) to data/articles/.
 A small Markdown subset: [text](url) links, #/##/### headings, paragraphs, - and 1. lists, | tables |, > quotes,
----, ![alt](src), **bold**, *italic*, _italic_. Output: data/articles/index.json and <slug>.html fragments."""
+---, ![alt](src), **bold**, *italic*, _italic_. Output: data/articles/index.json and <slug>.html fragments, plus en/ and mr/ versions (see LANGS)."""
 import html, json, re, shutil
 from pathlib import Path
 
@@ -109,12 +109,38 @@ def render(md, slug):
     flush_para(buf)
     return "\n".join(out), toc
 
+# Language versions. Each article has a mixed text (<slug>.md, as first published) and may have
+# en/<slug>.md and mr/<slug>.md. "orig" in index.json says which language the mixed text is mostly in.
+# Missing versions: the original language falls back to the mixed text; English articles that only
+# keep names in Devanagari get an automatic English version with the names in English letters.
+LANGS = ("en", "mr")
+
+def auto_en(md, title=None):
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent))
+    from translit import tr
+    over = json.loads((SRC / "names-en.json").read_text()) if (SRC / "names-en.json").exists() else {}
+    def run(m):
+        t = m.group(0)
+        return over.get(t) or " ".join(over.get(w) or tr(w) for w in t.split(" "))
+    if title:
+        md = re.sub(r"^# .*$", lambda m: "# " + title, md, count=1, flags=re.M)
+    return re.sub(r"[\u0900-\u097F]+(?: [\u0900-\u097F]+)*", run, md)
+
+def copy_imgs(md):
+    for im in set(re.findall(r"!\[[^\]]*\]\(([^)h][^)]*)\)", md)):
+        d = DST / im
+        d.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(SRC / im, d)
+
 def main():
     if not (SRC / "index.json").exists():
         return 0
     if DST.exists():
         shutil.rmtree(DST)
     DST.mkdir(parents=True)
+    for l in LANGS:
+        (DST / l).mkdir()
     idx = json.loads((SRC / "index.json").read_text())
     if (SRC / "alt.json").exists():
         ALT.update(json.loads((SRC / "alt.json").read_text()))
@@ -124,13 +150,28 @@ def main():
         (DST / f"{a['slug']}.html").write_text(body)
         a["toc"] = toc
         a["words"] = len(re.findall(r"\S+", md))
-        imgs = set(re.findall(r"!\[[^\]]*\]\(([^)h][^)]*)\)", md))
-        for im in imgs:
-            d = DST / im
-            d.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy(SRC / im, d)
+        copy_imgs(md)
+        a["langs"] = {}
+        if a.get("summary") and "summary_en" not in a:
+            a["summary_en"] = auto_en(a["summary"])
+        for l in LANGS:
+            f = SRC / l / f"{a['slug']}.md"
+            if f.exists():
+                lmd, how = f.read_text(), "full"
+            elif l == "en" and a.get("orig") == "en":
+                lmd, how = auto_en(md, a.get("title_en")), "auto"
+            elif a.get("orig") == l:
+                lmd, how = md, "orig"
+            else:
+                continue
+            lbody, ltoc = render(lmd, a["slug"])
+            (DST / l / f"{a['slug']}.html").write_text(lbody.replace('src="data/articles/', 'src="data/articles/'))
+            copy_imgs(lmd)
+            a["langs"][l] = how
+            a[f"toc_{l}"] = ltoc
+            a[f"words_{l}"] = len(re.findall(r"\S+", lmd))
     (DST / "index.json").write_text(json.dumps(idx, ensure_ascii=False, indent=1))
-    print(f"articles: {len(idx)}")
+    print(f"articles: {len(idx)}; " + ", ".join(f"{l}: {sum(1 for a in idx if l in a['langs'])}" for l in LANGS))
     return len(idx)
 
 if __name__ == "__main__":

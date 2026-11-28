@@ -74,6 +74,20 @@ hr{border:0;border-top:1px solid var(--line);margin:32px 0}
 .home .card:hover{border-color:var(--green)}
 .home .card h3{margin:0;font:400 24px "Tiro Devanagari Marathi",serif;color:var(--green)}
 .home .card p{margin:4px 0 0;color:var(--mute);font-size:16px}
+.langsw{display:flex;gap:0;margin-bottom:12px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper)}
+.langsw button{flex:1;font:600 15px Mukta,"Tiro Devanagari Marathi",sans-serif;padding:9px 6px;min-height:44px;border:0;border-right:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer}
+.langsw button:last-child{border-right:0}.langsw button:hover{background:var(--soft);color:var(--ink)}
+.langsw button[aria-pressed="true"]{background:var(--green);color:#fff}
+.note{background:var(--soft);border-left:4px solid var(--gold);border-radius:0 8px 8px 0;padding:10px 16px;font-size:16px}
+aside .soon{font-style:italic}
+/* English mode: no Devanagari display face for Latin text */
+article.en h1,article.en h2,.home.en h1,.home.en h2,.home.en .card h3,aside a.en .t{font-family:Mukta,system-ui,sans-serif;font-weight:600}
+article.en h1{font-size:clamp(28px,4vw,40px)}article.en h2{font-size:24px}aside a.en .t{font-size:17px}
+.credit{margin:6px 0 6px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;font-size:15px}
+.badge{display:inline-block;font:600 13px Mukta,"Tiro Devanagari Marathi",sans-serif;letter-spacing:.02em;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
+.badge.nw{border-color:var(--gold);background:transparent}
+.credit .by{color:var(--ink)}
+.home .card .badge{margin-bottom:6px}
 .menu{display:none}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}.sidecol{position:static}aside{max-height:none;display:none}aside.open{display:block}
 .menu{display:inline-block;font:600 15px Mukta,sans-serif;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);margin-bottom:12px}}
@@ -83,7 +97,7 @@ hr{border:0;border-top:1px solid var(--line);margin:32px 0}
 <header><div class="in"><a class="brand" href="index.html">Gokhale Kulvruttant · गोखले कुलवृत्तान्त</a>
 <nav class="top" aria-label="Site"><a href="index.html">घराणी · Family trees</a><a href="gallery.html">छायाचित्रे · Photos</a><a href="map.html">नकाशा · Map</a><a href="articles.html" aria-current="page">लेख · Articles</a></nav></div></header>
 <div class="wrap">
-  <div class="sidecol"><button class="menu" id="menu" aria-expanded="false" aria-controls="side">☰ Articles and sections</button>
+  <div class="sidecol"><div class="langsw" id="langsw" role="group" aria-label="Reading language · वाचनाची भाषा"><button type="button" data-l="mixed">Mixed · मिश्र</button><button type="button" data-l="en">English</button><button type="button" data-l="mr" lang="mr">मराठी</button></div><button class="menu" id="menu" aria-expanded="false" aria-controls="side">☰ Articles and sections</button>
   <aside id="side" aria-label="Articles"><div id="list"></div></aside></div>
   <article id="art" aria-live="polite"><p>Loading…</p></article>
 </div>
@@ -91,30 +105,62 @@ hr{border:0;border-top:1px solid var(--line);margin:32px 0}
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MRN=n=>String(n).replace(/\d/g,d=>'०१२३४५६७८९'[d]);
-let IDX=[],cur=null;const cache={};
+let IDX=[],cur=null,curLang=null;const cache={};
+// Reading language: mixed (as first published), en or mr. Remembered per browser; only a convenience.
+let LANG='mixed';try{const v=localStorage.getItem('artLang');if(['mixed','en','mr'].includes(v))LANG=v}catch(e){}
+const T={
+  mixed:{all:['सर्व लेख','All articles'],prev:'← Previous',next:'Next →',min:'min read',secs:'sections',about:'about',tree:n=>`Open the family tree of घराणे ${MRN(n)} →`,
+    intro:`Articles from the <i>Gokhale Kulvruttant</i> (1978). The opening chapters on the Gokhale kul are in Marathi as printed; the guide and family histories are translated into English with names kept in Marathi. Each family's history is also linked from its tree. <a href="#gokhale-name">Where the Gokhale name comes from</a> is a new summary written for this edition.`},
+  en:{all:['All articles'],prev:'← Previous',next:'Next →',min:'min read',secs:'sections',about:'about',tree:n=>`Open the family tree of family ${n} →`,
+    intro:`Articles from the <i>Gokhale Kulvruttant</i> (1978), in English. The opening chapters were printed in Marathi; their English versions are new translations made for this edition, and names are written in English letters. <a href="#gokhale-name">Where the Gokhale name comes from</a> is a new summary written for this edition.`,
+    none:`This article has not been translated into English yet. Here it is as printed, in Marathi. The translation is on its way.`,
+    auto:`Names in this article are written in English letters automatically, so a few may be spelled oddly. Switch to Mixed to see them in Marathi.`},
+  mr:{all:['सर्व लेख'],prev:'← मागील',next:'पुढील →',min:'मिनिटे वाचन',secs:'विभाग',about:'सुमारे',tree:n=>`घराणे ${MRN(n)} ची वंशावळ पाहा →`,
+    intro:`<i>गोखले कुलवृत्तान्त</i> (१९७८) मधील लेख, मराठीत. सुरुवातीची प्रकरणे ग्रंथात छापल्याप्रमाणे आहेत; घराण्यांचे इतिहास आणि नवे लेख या आवृत्तीसाठी मराठीत अनुवादित केले आहेत.`,
+    none:`या लेखाचा मराठी अनुवाद अजून तयार नाही. तोपर्यंत हा लेख मूळ स्वरूपात दिला आहे. अनुवाद लवकरच येत आहे.`}
+};
 const GR={intro:['गोखले कुल','About the Gokhale kul'],guide:['वंशावळी वाचन','Reading the trees'],families:['घराण्यांचे इतिहास','Family histories']};
+const gname=g=>{const x=GR[g]||[g,g];return LANG==='en'?esc(x[1]):LANG==='mr'?esc(x[0]):`${esc(x[0])} · ${esc(x[1])}`};
+const title=a=>LANG==='en'?a.title_en:a.title_mr;
 const groups=()=>{const o=[];IDX.forEach(a=>{const g=a.group||'other';let e=o.find(x=>x.g===g);if(!e)o.push(e={g,items:[]});e.items.push(a)});return o};
+const has=a=>LANG==='mixed'||!!(a.langs&&a.langs[LANG]);
+// Where an article comes from: the 1978 book (with its author where the book names one) or new for this edition.
+const credit=(a,short)=>{if(!a.origin)return'';const book=a.origin==='book';
+  const badge=LANG==='mr'?(book?'१९७८ च्या ग्रंथातून':'या आवृत्तीसाठी नवा लेख'):LANG==='en'?(book?'From the 1978 book':'New for this edition'):(book?'१९७८ च्या ग्रंथातून · From the 1978 book':'नवा लेख · New for this edition');
+  const pg=book&&a.pages?(LANG==='mr'?' · '+esc(a.pages_mr||a.pages):' · '+esc(a.pages)):'';
+  const who=LANG==='mr'?a.author_mr:a.author_en;const by=who?(LANG==='mr'?(book?'लेखक: ':''):(book?'By ':''))+esc(who):'';
+  return short?`<span class="badge ${book?'bk':'nw'}">${badge}</span>`:`<p class="credit"><span class="badge ${book?'bk':'nw'}">${badge}${pg}</span>${by?`<span class="by">${by}</span>`:''}</p>`};
+const tocOf=a=>LANG!=='mixed'&&has(a)?a['toc_'+LANG]:a.toc;
 const list=document.getElementById('list'),art=document.getElementById('art'),side=document.getElementById('side'),menu=document.getElementById('menu');
+const sw=document.getElementById('langsw');
 menu.onclick=()=>{const o=side.classList.toggle('open');menu.setAttribute('aria-expanded',o)};
+function paintSw(){sw.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===LANG))}
+sw.onclick=e=>{const b=e.target.closest('button');if(!b||b.dataset.l===LANG)return;LANG=b.dataset.l;try{localStorage.setItem('artLang',LANG)}catch(e){}paintSw();document.documentElement.lang=LANG==='en'?'en':'mr';const c=cur;cur=null;c?show(c):home()};
 function nav(){
-  list.innerHTML=`<a href="#" class="${cur?'':'on'}"><span class="t">सर्व लेख</span><span class="e">All articles</span></a>`+groups().map(G=>`<h2>${esc((GR[G.g]||[G.g])[0])} · ${esc((GR[G.g]||['',''])[1])}</h2>`+G.items.map(a=>`<a href="#${esc(a.slug)}" class="${cur===a.slug?'on':''}"><span class="t">${esc(a.title_mr)}</span><span class="e">${esc(a.title_en)}</span></a>${cur===a.slug&&a.toc?.length?`<ol>${a.toc.map(t=>`<li><a href="#${esc(a.slug)}/${esc(t.id)}" data-sec="${esc(t.id)}">${esc(t.title)}</a></li>`).join('')}</ol>`:''}`).join('')).join('');
+  const L=T[LANG];
+  list.innerHTML=`<a href="#" class="${cur?'':'on'}"><span class="t">${esc(L.all[0])}</span>${L.all[1]?`<span class="e">${esc(L.all[1])}</span>`:''}</a>`+groups().map(G=>`<h2>${gname(G.g)}</h2>`+G.items.map(a=>{const tc=tocOf(a);return `<a href="#${esc(a.slug)}" class="${cur===a.slug?'on':''}${LANG==='en'?' en':''}"><span class="t">${esc(title(a))}</span>${LANG==='mixed'?`<span class="e">${esc(a.title_en)}</span>`:''}${has(a)?'':`<span class="e soon">${LANG==='en'?'Translation coming':'अनुवाद लवकरच'}</span>`}</a>${cur===a.slug&&tc?.length?`<ol>${tc.map(t=>`<li><a href="#${esc(a.slug)}/${esc(t.id)}" data-sec="${esc(t.id)}">${esc(t.title)}</a></li>`).join('')}</ol>`:''}`}).join('')).join('');
 }
 function home(){
-  cur=null;nav();document.title='लेख · Articles · Gokhale Kulvruttant';
-  art.className='home';
-  art.innerHTML=`<h1>लेख</h1><p class="meta">Articles from the <i>Gokhale Kulvruttant</i> (1978). The opening chapters on the Gokhale kul are in Marathi as printed; the guide and family histories are translated into English with names kept in Marathi. Each family's history is also linked from its tree. <a href="#gokhale-name">Where the Gokhale name comes from</a> is a new summary written for this edition.</p>`+
-    groups().map(G=>`<h2 class="mr">${esc((GR[G.g]||[G.g])[0])} <small style="font:600 15px Mukta,sans-serif;color:var(--mute)">${esc((GR[G.g]||['',''])[1])}</small></h2>`+G.items.map(a=>`<a class="card" href="#${esc(a.slug)}"><h3>${esc(a.title_mr)}</h3><p><b>${esc(a.title_en)}</b></p><p>${esc(a.summary||'')}</p><p>${a.toc?.length?a.toc.length+' sections · ':''}about ${Math.max(1,Math.round(a.words/230))} min read</p></a>`).join('')).join('');
+  cur=null;nav();const L=T[LANG];document.title=(LANG==='en'?'Articles':LANG==='mr'?'लेख':'लेख · Articles')+' · Gokhale Kulvruttant';
+  art.className='home'+(LANG==='en'?' en':'');
+  art.innerHTML=`<h1>${LANG==='en'?'Articles':'लेख'}</h1><p class="meta">${L.intro}</p>`+
+    groups().map(G=>`<h2 class="mr">${gname(G.g)}</h2>`+G.items.map(a=>{const w=(LANG!=='mixed'&&has(a)?a['words_'+LANG]:a.words)||a.words,tc=tocOf(a);
+      return `<a class="card" href="#${esc(a.slug)}">${credit(a,1)}<h3>${esc(title(a))}</h3>${LANG==='mixed'?`<p><b>${esc(a.title_en)}</b></p>`:''}<p>${esc(LANG==='mr'&&a.summary_mr?a.summary_mr:LANG==='en'&&a.summary_en?a.summary_en:a.summary||'')}</p><p>${tc?.length?(LANG==='mr'?MRN(tc.length):tc.length)+' '+L.secs+' · ':''}${L.about} ${LANG==='mr'?MRN(Math.max(1,Math.round(w/230))):Math.max(1,Math.round(w/230))} ${L.min}${has(a)?'':` · <i>${LANG==='en'?'translation coming':'अनुवाद लवकरच'}</i>`}</p></a>`}).join('')).join('');
 }
 async function show(slug,sec){
   const i=IDX.findIndex(a=>a.slug===slug);if(i<0){home();return}
   const a=IDX[i];
   if(cur!==slug){
-    cur=slug;art.className='';
-    if(!cache[slug])cache[slug]=await fetch(`data/articles/${slug}.html`).then(r=>{if(!r.ok)throw 0;return r.text()}).catch(()=>'<p>Could not load this article.</p>');
-    const pv=IDX[i-1],nx=IDX[i+1];
-    art.innerHTML=cache[slug].replace(/<\/h1>/,`</h1><p class="meta">${esc(a.title_en)} · ${esc(a.source||'')}${a.family?` · <a href="tree.html#${encodeURIComponent(a.family)}">Open the family tree of घराणे ${MRN(a.family)} →</a>`:''}</p>`)+
-      `<nav class="pn" aria-label="More articles">${pv?`<a href="#${esc(pv.slug)}"><small>← Previous</small><span class="mr">${esc(pv.title_mr)}</span></a>`:'<span></span>'}${nx?`<a class="nx" href="#${esc(nx.slug)}"><small>Next →</small><span class="mr">${esc(nx.title_mr)}</span></a>`:''}</nav>`;
-    document.title=`${a.title_mr} · ${a.title_en} · Gokhale Kulvruttant`;
+    cur=slug;art.className=LANG==='en'&&has(a)?'en':'';
+    const L=T[LANG],path=LANG!=='mixed'&&has(a)?`data/articles/${LANG}/${slug}.html`:`data/articles/${slug}.html`;
+    if(!cache[path])cache[path]=await fetch(path).then(r=>{if(!r.ok)throw 0;return r.text()}).catch(()=>'<p>Could not load this article.</p>');
+    if(cur!==slug)return;
+    const pv=IDX[i-1],nx=IDX[i+1],how=a.langs&&a.langs[LANG];
+    const note=LANG==='mixed'?'':!has(a)?`<p class="note">${L.none}</p>`:how==='auto'&&L.auto?`<p class="note">${L.auto}</p>`:'';
+    const sub=LANG==='mixed'?`${esc(a.title_en)} · ${esc(a.source||'')}`:LANG==='en'?esc(a.source||''):esc(a.source_mr||a.source||'');
+    art.innerHTML=cache[path].replace(/<\/h1>/,`</h1>${credit(a)}<p class="meta">${sub}${a.family?` · <a href="tree.html#${encodeURIComponent(a.family)}">${L.tree(a.family)}</a>`:''}</p>${note}`)+
+      `<nav class="pn" aria-label="More articles">${pv?`<a href="#${esc(pv.slug)}"><small>${L.prev}</small><span class="mr">${esc(title(pv))}</span></a>`:'<span></span>'}${nx?`<a class="nx" href="#${esc(nx.slug)}"><small>${L.next}</small><span class="mr">${esc(title(nx))}</span></a>`:''}</nav>`;
+    document.title=`${title(a)}${LANG==='mixed'?' · '+a.title_en:''} · Gokhale Kulvruttant`;
     nav();
   }
   side.classList.remove('open');menu.setAttribute('aria-expanded','false');
@@ -126,6 +172,7 @@ function mark(id){list.querySelectorAll('[data-sec]').forEach(x=>x.classList.tog
 let tick=0;addEventListener('scroll',()=>{if(!cur||tick)return;tick=requestAnimationFrame(()=>{tick=0;let on=null;art.querySelectorAll('h2[id]').forEach(h=>{if(h.getBoundingClientRect().top<120)on=h.id});mark(on)})},{passive:true});
 function route(){const h=decodeURIComponent(location.hash.slice(1));if(!h){home();scrollTo(0,0);return}const [s,sec]=h.split('/');show(s,sec)}
 addEventListener('hashchange',route);
+paintSw();if(LANG==='en')document.documentElement.lang='en';
 fetch('data/articles/index.json').then(r=>r.json()).then(d=>{IDX=d;route()}).catch(()=>{art.textContent='Could not load the list of articles.'});
 }
 </script>

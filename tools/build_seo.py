@@ -316,6 +316,9 @@ def article(a, frag, slugs):
     title = f'{a["title_mr"]} · {a["title_en"]}'
     desc = clip(a.get("summary") or f'{a["title_en"]}, from the 1978 Gokhale Kulvruttant.')
     meta = f'<p class="note" lang="en">{E(a["title_en"])} · {E(a.get("source", ""))}</p>'
+    if a.get("author_en"):
+        what = "From the 1978 book" + (f', {E(a["pages"])}' if a.get("pages") else "") if a.get("origin") == "book" else "New article, 2026"
+        meta += f'<p class="note" lang="en">{what} · {E(a["author_en"])}</p>'
     if a.get("family"):
         meta += f'<p><a class="btn" href="../../families/{E(a["family"])}/">Family {E(a["family"])} names and history →</a><a class="btn" href="../../tree.html#{E(a["family"])}">Open the family tree →</a></p>'
     body = re.sub(r"</h1>", "</h1>" + meta, body, count=1)
