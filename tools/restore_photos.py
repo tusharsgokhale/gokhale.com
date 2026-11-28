@@ -31,6 +31,8 @@ ROOT = Path(__file__).resolve().parent.parent
 MODELS = Path(os.environ.get("MODELS", Path.home() / "models"))
 LONG_SIDE = 1200
 _sessions = {}
+# pages of text, not photographs: shown only as the original scan
+SKIP = {"microwriting.jpg", "supp-gurucharitra-page.jpg"}
 
 
 def sess(name):
@@ -140,6 +142,7 @@ def detect_faces(bgr):
 def restore_faces(gray, weight=0.7, blend=0.85):
     bgr = cv2.cvtColor(gray, cv2.COLOR_GRAY2BGR)
     out = bgr.astype(np.float32)
+    fmask = np.zeros(gray.shape, np.float32)
     s = sess("codeformer")
     for box, kps in detect_faces(bgr):
         if box[2] < 24:
@@ -158,11 +161,18 @@ def restore_faces(gray, weight=0.7, blend=0.85):
         back = cv2.warpAffine(r, Mi, (w, h), flags=cv2.INTER_CUBIC).astype(np.float32)
         m = cv2.warpAffine(mask, Mi, (w, h))[:, :, None] * blend
         out = out * (1 - m) + back * m
-    return cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2GRAY)
+        skin = np.zeros((512, 512), np.float32)  # just the face itself, not hair or background
+        cv2.ellipse(skin, (256, 300), (130, 170), 0, 0, 360, 1, -1)
+        skin = cv2.GaussianBlur(skin, (0, 0), 12)
+        fmask = np.maximum(fmask, cv2.warpAffine(skin, Mi, (w, h)))
+    return cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2GRAY), fmask
 
 
 # ---------- 5. colorize ----------
-def colorize(gray, size=384, sat=0.75, max_chroma=24, warm=(1.5, 4.0)):
+SKIN_AB = np.array([12.0, 17.0], np.float32)  # a warm, medium skin tone in Lab a/b
+
+
+def colorize(gray, fmask=None, size=384, sat=0.75, max_chroma=24, warm=(1.5, 4.0)):
     """DeOldify 'stable' (the portrait model) predicts colour; we keep only its colour
     channels and put back our own brightness, so no detail is invented here."""
     s = sess("deoldify_stable")
@@ -176,6 +186,15 @@ def colorize(gray, size=384, sat=0.75, max_chroma=24, warm=(1.5, 4.0)):
     ab = np.stack([np.where(mag, a * 0.35, a), np.where(mag, b * 0.35, b)], -1) * sat
     c = np.linalg.norm(ab, axis=-1, keepdims=True)
     ab = cv2.GaussianBlur(ab * np.minimum(1, max_chroma / np.maximum(c, 1e-6)), (0, 0), 4)
+    # take out most of any overall colour cast (whole photo gone yellow or olive)
+    ab = ab - 0.7 * np.median(ab.reshape(-1, 2), axis=0)
+    # greens are rare in these studio portraits; olive/grey-green walls are the model guessing
+    ab[..., 0] = np.where(ab[..., 0] < 0, ab[..., 0] * 0.4, ab[..., 0])
+    if fmask is not None and fmask.any():  # faces: pull halfway toward a natural skin tone
+        L0 = cv2.cvtColor(cv2.cvtColor(gray, cv2.COLOR_GRAY2BGR).astype(np.float32) / 255, cv2.COLOR_BGR2LAB)[..., 0]
+        lit = np.clip((L0 - 25) / 20, 0, 1)  # skin, not dark hair, eyes or moustache
+        m = (fmask * lit * 0.5)[..., None]
+        ab = ab * (1 - m) + SKIN_AB * m
     ab = ab + np.array(warm, np.float32)  # a slight warm cast, like an old print
     bgr = cv2.cvtColor(gray, cv2.COLOR_GRAY2BGR).astype(np.float32) / 255
     L = cv2.cvtColor(bgr, cv2.COLOR_BGR2LAB)[:, :, :1]
@@ -187,7 +206,7 @@ def colorize(gray, size=384, sat=0.75, max_chroma=24, warm=(1.5, 4.0)):
 def add_detail(base, orig, amount, sigma=3.0):
     o = cv2.resize(orig, base.shape[::-1], interpolation=cv2.INTER_CUBIC).astype(np.float32)
     hp = cv2.GaussianBlur(o - cv2.GaussianBlur(o, (0, 0), sigma), (0, 0), 0.8)
-    return np.clip(base.astype(np.float32) + amount * hp, 0, 255).astype(np.uint8)
+    return np.clip(base.astype(np.float32) + np.asarray(amount, np.float32) * hp, 0, 255).astype(np.uint8)
 
 
 def sharpen(gray, amount, sigma):
@@ -218,12 +237,15 @@ def process(src, dst, faces=False):
     g = esrgan(g)
     # half Real-ESRGAN, half plain enlargement: keeps the detail without the "painted" look
     g = cv2.addWeighted(g, 0.5, cv2.resize(soft, g.shape[::-1]), 0.5, 0)
+    fmask = None
     if faces:
-        g = restore_faces(g)
+        g, fmask = restore_faces(g)
     # put the scan's own fine detail back on top: it keeps the photo as sharp as the
-    # original and reads as photographic grain instead of a smooth "painted" surface
-    g = tone(sharpen(add_detail(g, crop, 0.35), 0.6, 1.2))
-    col = colorize(g)
+    # original and reads as photographic grain instead of a smooth "painted" surface.
+    # Less of it on restored faces, where it would only bring back the printing dots.
+    amount = 0.35 if fmask is None else 0.35 * (1 - 0.6 * fmask)
+    g = tone(sharpen(add_detail(g, crop, amount), 0.6, 1.2))
+    col = colorize(g, fmask)
     dst.parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(dst), col, [cv2.IMWRITE_JPEG_QUALITY, 88, cv2.IMWRITE_JPEG_PROGRESSIVE, 1])
     return ang
@@ -238,6 +260,8 @@ def main():
     a = ap.parse_args()
     files = [Path(f) for f in a.files] or sorted(ROOT.glob("source/gharane/*/photos/*.jpg"))
     for f in files:
+        if f.name in SKIP:
+            continue
         dst = Path(a.out) / f"{f.parent.parent.name}-{f.name}" if a.out else f.parent / "enhanced" / f.name
         if dst.exists() and not a.force:
             continue
