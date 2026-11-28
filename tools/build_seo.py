@@ -87,6 +87,8 @@ def crumbs(*items):
 
 BOOK = {"@type": "Book", "name": "गोखले कुलवृत्तान्त (Gokhale Kulavruttanta)", "datePublished": "1978", "inLanguage": "mr"}
 PUBLISHER = {"@type": "Organization", "name": "Gokhale Kulavruttanta digital edition", "url": SITE}
+BASE_KEYWORDS = ["Gokhale genealogy", "Gokhale family tree", "गोखले वंशावळ", "गोखले कुलवृत्तान्त", "Gokhale Kulavruttanta",
+                 "Chitpavan genealogy", "Konkanastha Brahmin family history", "Marathi genealogy"]
 
 CSS = """:root{color-scheme:light dark;--bg:light-dark(#f6faff,#0c1622);--paper:light-dark(#fff,#132131);--ink:light-dark(#14213d,#e6eef8);--mute:light-dark(#5a6b80,#9fb2c8);--green:light-dark(#1769aa,#6cb8ff);--line:light-dark(#c9d8ea,#33506e);--gold:light-dark(#d08a00,#f5c451);--band:light-dark(#1769aa,#0f3d66);--soft:light-dark(#eaf3fc,#1a2c40)}
 *{box-sizing:border-box;min-width:0}
@@ -123,10 +125,11 @@ article{max-width:760px}article figure{margin:22px 0;max-width:360px}article img
 figcaption{font-size:15px;color:var(--mute)}blockquote{margin:16px 0;padding:10px 18px;border-left:4px solid var(--gold);background:var(--soft);border-radius:0 8px 8px 0}
 .tw{overflow-x:auto}table{border-collapse:collapse;font-size:16px;width:100%}th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
 .note{color:var(--mute);font-size:15px}
+ul.cols{columns:3 300px;column-gap:28px;padding-left:18px}ul.cols li{break-inside:avoid}
 footer{color:var(--mute);font-size:14px;max-width:1100px;margin:0 auto;padding:0 max(5vw,16px) 40px}"""
 
 
-def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, image=OG_IMAGE, extra=""):
+def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, image=OG_IMAGE, extra="", keywords=None):
     up = "../" * path.count("/")
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -135,6 +138,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
+<meta name="keywords" content="{E(", ".join(keywords or BASE_KEYWORDS))}">
 {head(title, desc, path, og_type=og_type, jsonld=jsonld, image=image)}{chr(10) + extra if extra else ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
@@ -142,7 +146,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 </head>
 <body>
 <header><div class="in"><a class="brand" href="{up}index.html">Gokhale Kulavruttanta · <span lang="mr">गोखले कुलवृत्तान्त</span></a>
-<nav aria-label="Site"><a href="{up}families/">घराणी · Families</a><a href="{up}map.html">नकाशा · Map</a><a href="{up}articles.html">लेख · Articles</a><a href="{up}gallery.html">छायाचित्रे · Photos</a></nav></div></header>
+<nav aria-label="Site"><a href="{up}families/">घराणी · Families</a><a href="{up}places/">ठिकाणे · Places</a><a href="{up}map.html">नकाशा · Map</a><a href="{up}articles.html">लेख · Articles</a><a href="{up}gallery.html">छायाचित्रे · Photos</a></nav></div></header>
 <main>
 {body}
 </main>
@@ -186,7 +190,7 @@ def years(p):
     return ""
 
 
-def family(g, d, up):
+def family(g, d, up, places=None):
     num, meta, people = g["number"], d["meta"], d["people"]
     by = {p["id"]: p for p in people}
     hide = hidden_ids(people)
@@ -229,12 +233,17 @@ def family(g, d, up):
 
     village_en = meta.get("village_en") or ""
     title_mr = meta.get("title_mr") or meta.get("village_mr", "")
-    title = f"गोखले घराणे {MRN(num)}, {title_mr} · Gokhale family {num}" + (f", {village_en}" if village_en else "") + " · family tree"
-    first = [p.get("name_en") for p in sorted(members, key=lambda p: p.get("gen", 99)) if p.get("name_en")][:4]
-    desc = clip(f"Family tree (वंशावळ) of the Gokhale family of {village_en or meta.get('village_mr', '')}"
+    title = f"Gokhale genealogy, {village_en or title_mr} (घराणे {num}) · गोखले वंशावळ, {title_mr}"
+    fp = (places or {}).get(num, [])
+    top = [P["en"] for P, _ in fp[:4]]
+    desc = clip(f"Gokhale genealogy (वंशावळ) of {village_en or meta.get('village_mr', '')}"
                 + (f" ({meta['region']})" if meta.get("region") else "")
-                + f", घराणे {num} of the 1978 Gokhale Kulavruttanta: {len(members)} people over {g['generations']} generations"
-                + (f", from {', '.join(first)}" if first else "") + ".")
+                + f", घराणे {num} of the 1978 Gokhale Kulavruttanta: family tree of {len(members)} people in {g['generations']} generations"
+                + (f", in {', '.join(top[:-1])} and {top[-1]}" if len(top) > 1 else f", in {top[0]}" if top else "") + ".", 200)
+    keywords = ["Gokhale genealogy", f"Gokhale genealogy {village_en}" if village_en else "", f"Gokhale family tree {village_en}" if village_en else "",
+                f"गोखले वंशावळ {meta.get('village_mr', '')}", f"Gokhale घराणे {num}", "Gokhale Kulavruttanta"] + \
+               [f"Gokhale {P['en']}" for P, _ in fp[:12]]
+    keywords = [k for k in dict.fromkeys(keywords) if k]
 
     facts = [("घराणे", f"{MRN(num)} ({num})"), ("Village · गाव", f"{mr(meta.get('village_mr', ''))}{' · ' + E(village_en) if village_en else ''}")]
     if meta.get("region"): facts.append(("Region", mr(meta["region"])))
@@ -247,6 +256,12 @@ def family(g, d, up):
             f'<h1><span lang="mr">गोखले घराणे क्र. {MRN(num)}, {E(title_mr)}</span><small>Gokhale family no. {E(num)}{", " + E(village_en) if village_en else ""}</small></h1>',
             f'<p><a class="btn" href="{tree_url}">Open the interactive family tree →</a></p>',
             '<dl class="facts">' + "".join(f"<dt>{mr(a) if DEVA.search(a) and '·' not in a else E(a)}</dt><dd>{b}</dd>" for a, b in facts) + "</dl>"]
+    if fp:
+        body.append("<h2>Places in this genealogy · ठिकाणे</h2>"
+                    f"<p>Where the Gokhales of {E(village_en or meta.get('village_mr', ''))} lived, from the addresses and notes in the book "
+                    "(the number of family members recorded at each place; ⌂ marks the home village):</p><p>"
+                    + ", ".join(f'<a href="{up}places/{E(P["id"])}/">{E(P["en"])} <span lang="mr">{E(P["mr"])}</span></a>'
+                                + (" ⌂" if n is None else f" ({n})") for P, n in fp) + "</p>")
     if meta.get("intro"):
         body.append("<h2>History · इतिहास</h2>" + "".join(f"<p>{E(x)}</p>" for x in meta["intro"]))
     if g.get("articles"):
@@ -271,8 +286,10 @@ def family(g, d, up):
     jsonld = [crumbs(("Home", ""), ("Families", "families/"), (f"घराणे {num}", f"families/{num}/")),
               {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc,
                "url": f"{SITE}families/{num}/", "inLanguage": ["en", "mr"], "isBasedOn": BOOK, "publisher": PUBLISHER,
-               "about": {"@type": "Place", "name": f"{meta.get('village_mr', '')} ({village_en})" if village_en else meta.get("village_mr", "")}}]
-    return title, desc, "\n".join(body), jsonld
+               "keywords": ", ".join(keywords),
+               "about": [{"@type": "Place", "name": f"{meta.get('village_mr', '')} ({village_en})" if village_en else meta.get("village_mr", "")}]
+                        + [place_ld(P) for P, _ in fp[:20]]}]
+    return title, desc, "\n".join(body), jsonld, keywords
 
 
 def families_index(index):
@@ -281,18 +298,156 @@ def families_index(index):
         f'<li><a href="{E(g["number"])}/"><span>घराणे {MRN(g["number"])} · {E(g["number"])}</span><b>{E(g.get("title_mr") or g["village_mr"])}</b>'
         f'<span>{E(g.get("village_en") or "")}{" · " + mr(g["region"]) if g.get("region") else ""}</span><span>{g["people"]} people · {g["generations"]} generations</span></a></li>'
         for g in index)
-    title = "गोखले घराणी · All Gokhale families (घराणी) and their family trees"
+    title = "Gokhale genealogy: all Gokhale families (घराणी) and their family trees · गोखले वंशावळ"
     desc = clip(f"All {len(index)} Gokhale families (घराणी) of the 1978 Gokhale Kulavruttanta, by village, with family trees of {total:,} people from the Konkan to Pune, Mumbai and beyond.")
     body = (f'<nav class="bc" aria-label="Breadcrumb"><a href="../index.html">Home</a> › घराणी</nav>'
             f'<h1><span lang="mr">गोखले घराणी</span><small>All {len(index)} Gokhale families and their family trees</small></h1>'
             f'<p>The <i>Gokhale Kulavruttanta</i> (1978) records the Gokhale kul family by family, each घराणे named after the village it came from. '
             f'Together they hold {total:,} people. Each page below has the family\'s history, कुलदेव and कुलदेवी, photographs and every name, '
-            f'and opens the interactive tree. You can also <a href="../index.html">search any name</a> from the home page.</p>'
+            f'and opens the interactive tree. You can also <a href="../index.html">search any name</a> from the home page, '
+            f'or find families by <a href="../places/">village and town</a>.</p>'
             f'<ul class="grid">{items}</ul>')
     jsonld = [crumbs(("Home", ""), ("Families", "families/")),
               {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": SITE + "families/", "isBasedOn": BOOK,
                "hasPart": [{"@type": "CollectionPage", "url": f"{SITE}families/{g['number']}/", "name": f"घराणे {g['number']}, {g.get('village_en') or g['village_mr']}"} for g in index]}]
     return title, desc, body, jsonld
+
+
+
+# ---------- places ----------
+
+REGION = {"konkan": "Konkan", "mumbai": "Mumbai and Thane", "west": "Western Maharashtra", "mh": "Rest of Maharashtra",
+          "karnataka": "Karnataka", "goa": "Goa", "mp": "Madhya Pradesh and Chhattisgarh", "gujarat": "Gujarat",
+          "india": "Elsewhere in India", "abroad": "Abroad"}
+
+
+def load_places(index):
+    """Places from data/map.json, with each one's district (from the section headings in source/map/places.tsv),
+    its home families, and the family members the book records there (from an address or a note, not estimated)."""
+    m = json.loads((DATA / "map.json").read_text(encoding="utf-8"))
+    district, sec = {}, None
+    for line in (ROOT / "source/map/places.tsv").read_text(encoding="utf-8").splitlines():
+        h = re.match(r"#\s*---\s*(.*?)\s*---", line)
+        if h:
+            sec = None if h.group(1).startswith("added") else ", ".join(reversed(h.group(1).split(": ")))
+        elif line.strip() and not line.startswith("#"):
+            district[line.split("\t")[0]] = sec
+    cols = m["place_columns"]
+    PL = []
+    for r in m["places"]:
+        P = dict(zip(cols, r))
+        P["area"] = district.get(P["id"]) or REGION.get(P["region"], "")
+        P["home"], P["fams"], P["people"] = [], {}, []
+        PL.append(P)
+    byid = {P["id"]: P for P in PL}
+    sys_path = str(Path(__file__).parent)
+    import sys
+    if sys_path not in sys.path:
+        sys.path.insert(0, sys_path)
+    import build_map
+    R = build_map.Resolver()
+    for line in (ROOT / "source/map/families.tsv").read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            fam, home = line.split("\t")[:2]
+            pid = home != "-" and R.one(home, fam)
+            if pid in byid:
+                byid[pid]["home"].append(fam)
+    pc = m["people_columns"]
+    for r in m["people"]:
+        q = dict(zip(pc, r))
+        if q["how"] not in (0, 1):
+            continue
+        for k in {q["child_place"], q["adult_place"]}:
+            if isinstance(k, int) and 0 <= k < len(PL):
+                P = PL[k]
+                P["fams"][q["family"]] = P["fams"].get(q["family"], 0) + 1
+                P["people"].append(q)
+    known = {g["number"] for g in index}
+    fam_places = {}
+    for P in PL:
+        P["home"] = [f for f in P["home"] if f in known]
+        P["fams"] = {f: n for f, n in P["fams"].items() if f in known}
+        for f in P["home"]:
+            fam_places.setdefault(f, []).append((P, None))
+        for f, n in P["fams"].items():
+            if f not in P["home"]:
+                fam_places.setdefault(f, []).append((P, n))
+    for f in fam_places:
+        fam_places[f].sort(key=lambda x: (x[1] is not None, -(x[1] or 0), x[0]["en"]))
+    return [P for P in PL if P["home"] or P["fams"]], fam_places
+
+
+def place_ld(P):
+    d = {"@type": "Place", "name": f'{P["en"]} ({P["mr"]})', "url": f'{SITE}places/{P["id"]}/'}
+    if P.get("conf") in ("h", "m"):
+        d["geo"] = {"@type": "GeoCoordinates", "latitude": P["lat"], "longitude": P["lon"]}
+    if P["area"]:
+        d["containedInPlace"] = {"@type": "Place", "name": f'{P["area"]}, India' if P["region"] != "abroad" else P["area"]}
+    return d
+
+
+def place_page(P, gi):
+    up = "../../"
+    n = len(P["people"])
+    fl = lambda f: f'<a href="{up}families/{E(f)}/">घराणे {MRN(f)}, <span lang="mr">{E(gi[f].get("title_mr") or gi[f]["village_mr"])}</span>{" · " + E(gi[f]["village_en"]) if gi[f].get("village_en") else ""}</a>'
+    where = P["area"] + (", India" if P["region"] not in ("abroad", "india") else "")
+    title = f'Gokhale genealogy in {P["en"]} · {P["mr"]} येथील गोखले' + (f' · {P["area"]}' if P["area"] else "")
+    bits = []
+    if P["home"]:
+        bits.append(f'the home village of {len(P["home"])} Gokhale {"family" if len(P["home"]) == 1 else "families"}'
+                    + (f' (घराणे {", ".join(P["home"])})' if len(P["home"]) <= 4 else ""))
+    if n:
+        bits.append(f'{n} family members from {len(P["fams"])} {"family" if len(P["fams"]) == 1 else "families"} are recorded there')
+    desc = clip(f'Gokhale genealogy in {P["en"]} ({P["mr"]}), {where}: ' + " and ".join(bits) + " in the 1978 Gokhale Kulavruttanta, with their family trees.", 200)
+    body = [f'<nav class="bc" aria-label="Breadcrumb"><a href="{up}index.html">Home</a> › <a href="{up}places/">ठिकाणे · Places</a> › {E(P["en"])}</nav>',
+            f'<h1>Gokhale genealogy in {E(P["en"])}<small><span lang="mr">{E(P["mr"])} येथील गोखले घराणी</span> · {E(where)}</small></h1>',
+            f'<p>In the <i>Gokhale Kulavruttanta</i> (1978), {E(P["en"])} (<span lang="mr">{E(P["mr"])}</span>) is ' + " and ".join(bits) + "."
+            + (" Its position on the map is a best guess and may be corrected." if P.get("conf") == "l" else "")
+            + f' <a href="{up}map.html">See it on the map →</a></p>']
+    if P["home"]:
+        body.append("<h2>Home village of · मूळ गाव</h2><ul>" + "".join(f"<li>{fl(f)}</li>" for f in P["home"]) + "</ul>")
+    others = sorted(P["fams"].items(), key=lambda x: (-x[1], x[0]))
+    if others:
+        body.append("<h2>Families with members here · येथे राहिलेली घराणी</h2><ul>"
+                    + "".join(f"<li>{fl(f)}: {k} {'person' if k == 1 else 'people'}</li>" for f, k in others) + "</ul>")
+    if P["people"] and NAMES == "all":
+        ppl = sorted(P["people"], key=lambda q: (int(q["family"]) if q["family"].isdigit() else 999, q["born"] or 0))
+        body.append("<h2>People recorded here · व्यक्ती</h2><p class=\"note\">Each name opens the person in their family tree.</p><ul class=\"cols\">"
+                    + "".join(f'<li><a href="{up}tree.html#{E(q["family"])}:{E(q["id"])}" lang="mr">{E(q["name_mr"])}</a> · {E(q["name_en"])} <span class="note">घराणे {E(q["family"])}</span></li>' for q in ppl)
+                    + "</ul>")
+    keywords = [f'Gokhale genealogy {P["en"]}', f'Gokhale {P["en"]}', f'Gokhale family {P["en"]}', f'{P["mr"]} गोखले', f'गोखले वंशावळ {P["mr"]}',
+                "Gokhale genealogy", "Gokhale family tree"] + ([f'Gokhale genealogy {P["area"]}'] if P["area"] else [])
+    jsonld = [crumbs(("Home", ""), ("Places", "places/"), (P["en"], f'places/{P["id"]}/')),
+              {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": f'{SITE}places/{P["id"]}/',
+               "keywords": ", ".join(keywords), "about": place_ld(P), "isBasedOn": BOOK, "publisher": PUBLISHER,
+               "hasPart": [{"@type": "CollectionPage", "url": f"{SITE}families/{f}/"} for f in dict.fromkeys(P["home"] + [f for f, _ in others])]}]
+    return title, desc, "\n".join(body), jsonld, keywords
+
+
+def places_index(PL, gi):
+    groups = {}
+    for P in PL:
+        groups.setdefault(P["area"] or "Other", []).append(P)
+    order = list(dict.fromkeys([P["area"] or "Other" for P in PL]))
+    sec = []
+    for a in order:
+        items = "".join(
+            f'<li><a href="{E(P["id"])}/"><b>{E(P["en"])}</b><span lang="mr">{E(P["mr"])}</span>'
+            f'<span>{"home of घराणे " + ", ".join(P["home"]) + " · " if P["home"] else ""}{len(P["people"])} people, {len(P["fams"])} families</span></a></li>'
+            for P in sorted(groups[a], key=lambda P: (-(len(P["home"]) * 1000 + len(P["people"])), P["en"])))
+        sec.append(f"<h2>{E(a)}</h2><ul class=\"grid\">{items}</ul>")
+    title = "Gokhale genealogy by place: every village and town of the Gokhale families · गोखले वंशावळ, ठिकाणे"
+    desc = clip(f"Gokhale genealogy by place: the {len(PL)} villages and towns in the 1978 Gokhale Kulavruttanta, from Velneshwar, Guhagar and the Konkan to Pune, Mumbai, Karnataka and beyond, each linked to its Gokhale families.")
+    body = ('<nav class="bc" aria-label="Breadcrumb"><a href="../index.html">Home</a> › ठिकाणे · Places</nav>'
+            f'<h1>Gokhale genealogy by place<small><span lang="mr">गोखले घराणी, गावागावाने</span> · {len(PL)} villages and towns</small></h1>'
+            '<p>Every place named in the <i>Gokhale Kulavruttanta</i> (1978) that we could find on a modern map: the home villages the घराणी are named after, '
+            'and the towns where family members lived by the 1970s. Each place lists its families and the people the book records there. '
+            'The <a href="../map.html">map</a> shows how the families spread, decade by decade.</p>' + "".join(sec))
+    keywords = BASE_KEYWORDS + [f"Gokhale genealogy {a}" for a in order if a != "Other"]
+    jsonld = [crumbs(("Home", ""), ("Places", "places/")),
+              {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": SITE + "places/",
+               "keywords": ", ".join(keywords), "isBasedOn": BOOK, "hasPart": [place_ld(P) for P in PL]}]
+    return title, desc, body, jsonld, keywords
 
 
 # ---------- articles ----------
@@ -403,19 +558,20 @@ def stamp(fn, path, index):
     desc = html.unescape(d.group(1)) if d else ""
     if fn == "tree.html":
         # one address for every घराणे (the # part is not sent to servers): describe the tree viewer itself
-        title = "वंशावळ · Gokhale family tree viewer · Gokhale Kulavruttanta"
+        title = "वंशावळ · Gokhale genealogy and family tree viewer · Gokhale Kulavruttanta"
         desc = "Interactive family trees of the Gokhale families from the 1978 Gokhale Kulavruttanta: follow any घराणे generation by generation, with ancestor charts, spouses and photographs."
         if not d:
             s = s.replace("</title>", f'</title>\n<meta name="description" content="{E(desc)}">', 1)
     jsonld = []
     if fn == "index.html":
-        jsonld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Gokhale Kulavruttanta", "alternateName": ["गोखले कुलवृत्तान्त", "Gokhale Kulvruttant", "Gokhale Kulavruttant", "Gokhale Kulvrutant", "Gokhale family tree", "गोखले वंशावळ"],
+        jsonld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Gokhale Kulavruttanta", "alternateName": ["गोखले कुलवृत्तान्त", "Gokhale Kulvruttant", "Gokhale Kulavruttant", "Gokhale Kulvrutant", "Gokhale genealogy", "Gokhale family tree", "गोखले वंशावळ"],
                    "url": SITE, "inLanguage": ["en", "mr"], "description": desc, "publisher": PUBLISHER, "isBasedOn": BOOK},
                   {"@context": "https://schema.org", "@type": "Dataset", "name": "Gokhale family trees (Gokhale Kulavruttanta, 1978)",
                    "description": f"Family trees of {len(index)} Gokhale families (घराणी) and {sum(g['people'] for g in index):,} people, transcribed from the 1978 Gokhale Kulavruttanta.",
                    "url": SITE, "isBasedOn": BOOK, "inLanguage": ["mr", "en"], "creator": PUBLISHER,
-                   "spatialCoverage": "Konkan, Maharashtra, Karnataka and Goa, India", "temporalCoverage": "1600/1978"}]
-    block = "<!-- seo: generated by tools/build_seo.py, edit there -->\n" + head(title, desc, path, jsonld=jsonld) + "\n<!-- /seo -->"
+                   "spatialCoverage": "Konkan, Maharashtra, Karnataka and Goa, India", "temporalCoverage": "1600/1978",
+                   "keywords": ", ".join(BASE_KEYWORDS + ["Gokhale genealogy " + x for x in ("Ratnagiri", "Sindhudurg", "Raigad", "Pune", "Mumbai", "Konkan", "Velneshwar")])}]
+    block = "<!-- seo: generated by tools/build_seo.py, edit there -->\n" + f'<meta name="keywords" content="{E(", ".join(BASE_KEYWORDS))}">\n' + head(title, desc, path, jsonld=jsonld) + "\n<!-- /seo -->"
     if "<!-- seo:" in s:
         s = re.sub(r"<!-- seo:.*?<!-- /seo -->", lambda m: block, s, count=1, flags=re.S)
     else:
@@ -434,19 +590,35 @@ def main():
     fam.mkdir(exist_ok=True)
     for old in fam.glob("*/index.html"):
         old.unlink()
+    PL, fam_places = load_places(index)
+    gi = {g["number"]: g for g in index}
     title, desc, body, jsonld = families_index(index)
     (fam / "index.html").write_text(page("families/", title, desc, body, jsonld=jsonld), encoding="utf-8")
     urls.append(("families/", git_date("source/gharane")))
     for g in index:
         d = json.loads((DATA / "gharane" / g["number"] / "data.json").read_text(encoding="utf-8"))
-        title, desc, body, jsonld = family(g, d, "../../")
+        title, desc, body, jsonld, kw = family(g, d, "../../", fam_places)
         out = fam / g["number"]
         out.mkdir(exist_ok=True)
-        (out / "index.html").write_text(page(f"families/{g['number']}/", title, desc, body, jsonld=jsonld), encoding="utf-8")
+        (out / "index.html").write_text(page(f"families/{g['number']}/", title, desc, body, jsonld=jsonld, keywords=kw), encoding="utf-8")
         urls.append((f"families/{g['number']}/", git_date(f"source/gharane/{g['number']}")))
     for p in fam.iterdir():
         if p.is_dir() and not (p / "index.html").exists():
             p.rmdir()
+
+    pls = ROOT / "places"
+    if pls.exists():
+        shutil.rmtree(pls)  # wholly generated
+    pls.mkdir()
+    title, desc, body, jsonld, kw = places_index(PL, gi)
+    (pls / "index.html").write_text(page("places/", title, desc, body, jsonld=jsonld, keywords=kw), encoding="utf-8")
+    pl_date = git_date("source/map")
+    urls.append(("places/", pl_date))
+    for P in PL:
+        title, desc, body, jsonld, kw = place_page(P, gi)
+        (pls / P["id"]).mkdir()
+        (pls / P["id"] / "index.html").write_text(page(f'places/{P["id"]}/', title, desc, body, jsonld=jsonld, keywords=kw), encoding="utf-8")
+        urls.append((f'places/{P["id"]}/', pl_date))
 
     arts = ROOT / "articles"
     aidx = json.loads((DATA / "articles" / "index.json").read_text(encoding="utf-8")) if (DATA / "articles" / "index.json").exists() else []
@@ -467,7 +639,7 @@ def main():
         if stamp(fn, path, index):
             urls.insert(0 if fn == "index.html" else len(urls), (path, git_date(fn)))
 
-    prio = lambda p: "1.0" if p == "" else "0.8" if p in ("families/", "articles.html", "map.html", "gallery.html") else "0.6"
+    prio = lambda p: "1.0" if p == "" else "0.8" if p in ("families/", "places/", "articles.html", "map.html", "gallery.html") else "0.6"
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for p, lm in urls:
         if p == "tree.html":
@@ -479,7 +651,7 @@ def main():
         "# gokhale.com: everyone welcome. source/ and tools/ are the working files behind the site.\n"
         "User-agent: *\nDisallow: /source/\nDisallow: /tools/\n\n"
         f"Sitemap: {SITE}sitemap.xml\n", encoding="utf-8")
-    print(f"seo: {len(index)} family pages, {sum(1 for p, _ in urls if p.startswith("articles/"))} article pages, {len(urls)} URLs in sitemap.xml (names: {NAMES})")
+    print(f"seo: {len(index)} family pages, {len(PL)} place pages, {sum(1 for p, _ in urls if p.startswith("articles/"))} article pages, {len(urls)} URLs in sitemap.xml (names: {NAMES})")
 
 
 if __name__ == "__main__":
