@@ -180,25 +180,30 @@ function nodeSVG(d,p,opts={}){
   if(yr)lines.push(`<text class="yr${p.life[2]?'':' est'}"%>${esc(yr)}</text>`);
   if(sp)lines.push(`<text class="sp"%>${esc(sp.length>22?sp.slice(0,21)+'…':sp)}</text>`);
   if(opts.tag)lines.push(`<text class="en"%>${esc(opts.tag)}</text>`);
-  if(p.tree_place&&mode==='tree')lines.push(`<text class="tp mr"%>📍 ${esc(p.tree_place)}</text>`);
-  const ys=horiz?[5,19,33,47,61,75]:[26,41,56,71,86,101];
-  return head+`<circle r="16" fill="transparent" class="tog"/><circle r="7" class="dot tog"/>`+lines.map((t,i)=>t.replace('%',horiz?` x="13" y="${ys[i]-(i>0?2:0)}"`:` y="${ys[i]}"`)).join('')+'</g>';
+  if(p.tree_place&&mode==='tree')lines.push(`<text class="tp mr"%>📍 ${esc(horiz&&p.tree_place.length>20?p.tree_place.slice(0,19)+'…':p.tree_place)}</text>`);
+  // horizontal: the name sits above the connector line, the rest below it
+  const ys=horiz?[-7,12,26,40,54,68]:[26,41,56,71,86,101];
+  return head+`<circle r="16" fill="transparent" class="tog"/><circle r="7" class="dot tog"/>`+lines.map((t,i)=>t.replace('%',horiz?` x="${i?12:11}" y="${ys[i]}"`:` y="${ys[i]}"`)).join('')+'</g>';
 }
-function elbow(a,b){if(horiz){const mx=b.x-24,sx=a.data.p.gender==='X'?a.x+(DATA.meta.title_mr||DATA.meta.village_mr).length*10+24:a.x+(a.data.children?172:8);return `<path class="link" d="M${sx},${a.y}H${mx}V${b.y}H${b.x-8}"/>`}
+// how many text lines a node shows, so the horizontal layout can space rows by their real height
+function nLines(p,tag){if(p.gender==='X')return 1;return 2+(lifeText(p)?1:0)+(showS&&mode==='tree'&&(p.spouse_ids||[]).some(s=>!P[s].name_mr.startsWith('('))?1:0)+(tag?1:0)+(p.tree_place&&mode==='tree'?1:0)}
+const hTop=()=>22,hBot=n=>n<=1?18:12+14*(n-2)+6;
+// d3 does not promise which of the two neighbours is above, so leave room for the taller one
+function hSep(tagOf){return (a,b)=>Math.max(hBot(nLines(a.data.p,tagOf(a))),hBot(nLines(b.data.p,tagOf(b))))+hTop()+(a.parent===b.parent?8:22)}
+function elbow(a,b){if(horiz){const mx=b.x-24,sx=a.data.p.gender==='X'?a.x+(DATA.meta.title_mr||DATA.meta.village_mr).length*10+24:a.x+7;return `<path class="link" d="M${sx},${a.y}H${mx}V${b.y}H${b.x-7}"/>`}
   const my=b.y-28;return `<path class="link" d="M${a.x},${a.y+(a.data.p.gender==='X'?17:8)}V${my}H${b.x}V${b.y-8}"/>`}
 const place=(nodes,dir)=>{for(const d of nodes){const br=d.x,dp=dir*d.depth;if(horiz){d.x=dp*HCOL;d.y=br}else{d.x=br;d.y=dp*ROWH}}};
 function draw(){
   if(mode==='ped')return drawPed();
   const build=p=>({p,children:closed.has(p.id)?null:(p.children||[]).map(c=>P[c]).filter(keep).map(build)});
   const h=d3.hierarchy(build(P.root));
-  d3.tree().nodeSize(horiz?[HROW,HCOL]:[COLW,ROWH]).separation((a,b)=>a.parent===b.parent?1:1.2)(h);
+  if(horiz)d3.tree().nodeSize([1,HCOL]).separation(hSep(()=>''))(h);
+  else d3.tree().nodeSize([COLW,ROWH]).separation((a,b)=>a.parent===b.parent?1:1.2)(h);
   layout=h;const nodes=h.descendants();place(nodes,1);
   let s='<g class="gen">';
   const gens=[...new Set(nodes.map(d=>d.depth))].filter(x=>x>0);
   const genTag=(x,y,t)=>{const w=t.length*8+18;return `<rect x="${x}" y="${y-15}" width="${w}" height="22" rx="11"/><text x="${x+w/2}" y="${y}" text-anchor="middle">${t}</text>`};
-  if(horiz){const minY=d3.min(nodes,d=>d.y)-60,maxY=d3.max(nodes,d=>d.y)+60;
-    GT=gens.map(i=>({x:i*HCOL+60,t:'पिढी '+MRN(nodes.find(n=>n.depth===i).data.p.gen??i)}));
-    for(const i of gens){const x=i*HCOL-40;s+=`<line x1="${x}" x2="${x}" y1="${minY}" y2="${maxY}"/>`}
+  if(horiz){    GT=gens.map(i=>({x:i*HCOL+60,t:'पिढी '+MRN(nodes.find(n=>n.depth===i).data.p.gen??i)}));
     genbar.innerHTML=GT.map(o=>`<span>${o.t}</span>`).join('');moveGen(d3.zoomTransform(svg.node()))}
   else{const minX=d3.min(nodes,d=>d.x)-90,maxX=d3.max(nodes,d=>d.x)+60;
     for(const i of gens){const y=i*ROWH;s+=`<line x1="${minX}" x2="${maxX}" y1="${y}" y2="${y}"/>`+genTag(minX,y-8,'पिढी '+MRN(nodes.find(n=>n.depth===i).data.p.gen??i))}}
@@ -212,7 +217,8 @@ function drawPed(){
   const seen=new Set();
   const build=(p,depth)=>{seen.add(p.id);return{p,children:depth>24?null:parentsOf(p).filter(q=>!seen.has(q.id)).map(q=>build(q,depth+1))}};
   const h=d3.hierarchy(build(P[pedRoot],0));
-  d3.tree().nodeSize(horiz?[HROW+10,HCOL]:[COLW+10,ROWH])(h);
+  const pedTag=d=>d.depth?(d.parent&&d.parent.data.p.mother_id===d.data.p.id?'m':(d.data.p.gender==='F'?'':'f')):'';
+  if(horiz)d3.tree().nodeSize([1,HCOL]).separation(hSep(pedTag))(h);else d3.tree().nodeSize([COLW+10,ROWH])(h);
   layout=h;const nodes=h.descendants();place(nodes,-1);GT=[];genbar.innerHTML='';
   let s='';
   for(const l of h.links())s+=elbow(l.target,l.source);
