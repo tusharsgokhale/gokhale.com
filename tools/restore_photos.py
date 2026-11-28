@@ -10,7 +10,7 @@ Steps, in order:
   3. upscale 4x with Real-ESRGAN, then fit to a common size (long side LONG_SIDE px)
   4. face restoration (CodeFormer at fidelity 0.7, blended 85% so faces stay theirs)
   5. colorize with DeOldify (stable), keeping the original brightness (only colour is added)
-  6. gentle, consistent tone (same black/white points on every photo) and fine film grain
+  6. add the scan's own fine detail back (sharpness, real grain), light sharpening, consistent tone
 
 Models (ONNX) are read from $MODELS (default ~/models): real_esrgan_x4.onnx,
 deoldify_stable.onnx, and for faces codeformer.onnx + yoloface_8n.onnx. They come from
@@ -183,7 +183,18 @@ def colorize(gray, size=384, sat=0.75, max_chroma=24, warm=(1.5, 4.0)):
     return (np.clip(out, 0, 1) * 255).round().astype(np.uint8)
 
 
-# ---------- 6. consistent tone and film grain ----------
+# ---------- 6. detail, sharpness, consistent tone ----------
+def add_detail(base, orig, amount, sigma=3.0):
+    o = cv2.resize(orig, base.shape[::-1], interpolation=cv2.INTER_CUBIC).astype(np.float32)
+    hp = cv2.GaussianBlur(o - cv2.GaussianBlur(o, (0, 0), sigma), (0, 0), 0.8)
+    return np.clip(base.astype(np.float32) + amount * hp, 0, 255).astype(np.uint8)
+
+
+def sharpen(gray, amount, sigma):
+    return cv2.addWeighted(gray, 1 + amount, cv2.GaussianBlur(gray, (0, 0), sigma), -amount, 0)
+
+
+
 def grain(gray, strength=3.5, seed=0):
     """Fine photographic grain so cleaned areas read as a photo, not a painting."""
     n = np.random.default_rng(seed).normal(0, strength, gray.shape).astype(np.float32)
@@ -200,8 +211,8 @@ def tone(gray):
 
 def process(src, dst, faces=False):
     gray = cv2.imread(str(src), cv2.IMREAD_GRAYSCALE)
-    g, ang = straighten(gray)
-    g = descreen(g)
+    crop, ang = straighten(gray)
+    g = descreen(crop)
     sc = LONG_SIDE / max(g.shape)
     soft = cv2.resize(g, (round(g.shape[1] * sc), round(g.shape[0] * sc)), interpolation=cv2.INTER_CUBIC)
     g = esrgan(g)
@@ -209,7 +220,9 @@ def process(src, dst, faces=False):
     g = cv2.addWeighted(g, 0.5, cv2.resize(soft, g.shape[::-1]), 0.5, 0)
     if faces:
         g = restore_faces(g)
-    g = grain(tone(g), seed=zlib.crc32(src.name.encode()))
+    # put the scan's own fine detail back on top: it keeps the photo as sharp as the
+    # original and reads as photographic grain instead of a smooth "painted" surface
+    g = tone(sharpen(add_detail(g, crop, 0.35), 0.6, 1.2))
     col = colorize(g)
     dst.parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(dst), col, [cv2.IMWRITE_JPEG_QUALITY, 88, cv2.IMWRITE_JPEG_PROGRESSIVE, 1])
