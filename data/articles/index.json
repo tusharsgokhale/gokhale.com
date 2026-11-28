@@ -1027,9 +1027,121 @@
   ],
   "words": 3247,
   "langs": {
+   "en": "full",
    "mr": "orig"
   },
   "summary_en": "Temples founded by the Gokhales and Rastes (Shri Anjaneshvar and others), the Servants of India Society (Bharat Sevak Samaj), and short lives of Gokhale Vedic scholars of Sangli, Dongar, Rajapur and Vileparle.",
+  "toc_en": [
+   {
+    "id": "temples-built-by-the-gokhales-and-rastes",
+    "title": "Temples built by the Gokhales and Rastes"
+   },
+   {
+    "id": "shri-anjaneshwar-mithgavane",
+    "title": "Shri Anjaneshwar, Mithgavane"
+   },
+   {
+    "id": "shri-ram-temple-aundh",
+    "title": "Shri Ram temple, Aundh"
+   },
+   {
+    "id": "the-rastes-ram-temple-pune",
+    "title": "The Rastes' Ram temple, Pune"
+   },
+   {
+    "id": "shri-laxmaneshwar-pune",
+    "title": "Shri Laxmaneshwar, Pune"
+   },
+   {
+    "id": "shri-ganesh-temple-wai",
+    "title": "Shri Ganesh temple, Wai"
+   },
+   {
+    "id": "shri-kashivishweshwar-wai",
+    "title": "Shri Kashivishweshwar, Wai"
+   },
+   {
+    "id": "shri-tai-raste-s-ram-temple-pune",
+    "title": "Shri Tai Raste's Ram temple, Pune"
+   },
+   {
+    "id": "the-samba-temple-at-dhaulvalli",
+    "title": "The Samba temple at Dhaulvalli"
+   },
+   {
+    "id": "shri-mallikarjun-karnataka",
+    "title": "Shri Mallikarjun, Karnataka"
+   },
+   {
+    "id": "bapu-gokhale-s-shri-ram-temple-pune",
+    "title": "Bapu Gokhale's Shri Ram temple, Pune"
+   },
+   {
+    "id": "some-institutions-founded-by-gokhales",
+    "title": "Some institutions founded by Gokhales"
+   },
+   {
+    "id": "the-servants-of-india-society-bharat-sevak-samaj",
+    "title": "The Servants of India Society (Bharat Sevak Samaj)"
+   },
+   {
+    "id": "the-ranade-economic-institute",
+    "title": "The Ranade Economic Institute"
+   },
+   {
+    "id": "the-hind-sevika-sangh",
+    "title": "The Hind Sevika Sangh"
+   },
+   {
+    "id": "kahate-gokhale-vyayamshala-nagpur",
+    "title": "Kahate–Gokhale Vyayamshala, Nagpur"
+   },
+   {
+    "id": "parvatibai-gokhale-education-society-gwalior",
+    "title": "Parvatibai Gokhale Education Society, Gwalior"
+   },
+   {
+    "id": "rani-laxmibai-mandal-pune",
+    "title": "Rani Laxmibai Mandal, Pune"
+   },
+   {
+    "id": "some-vedic-scholars-of-the-gokhale-kul",
+    "title": "Some Vedic scholars of the Gokhale kul"
+   },
+   {
+    "id": "swami-yogeshwaranand-tirth-shri-shankaracharya-puri-math",
+    "title": "Swami Yogeshwaranand Tirth (Shri Shankaracharya, Puri math)"
+   },
+   {
+    "id": "keshav-gopal-gokhale",
+    "title": "Keshav Gopal Gokhale"
+   },
+   {
+    "id": "ve-gopal-narayan-gokhale-sangli",
+    "title": "Ve. Gopal Narayan Gokhale, Sangli"
+   },
+   {
+    "id": "ve-gopal-laxman-gokhale-dongar",
+    "title": "Ve. Gopal Laxman Gokhale, Dongar"
+   },
+   {
+    "id": "ve-vaman-gopal-gokhale-rajapur",
+    "title": "Ve. Vaman Gopal Gokhale, Rajapur"
+   },
+   {
+    "id": "ve-bhaskar-parshuram-gokhale-vile-parle",
+    "title": "Ve. Bhaskar Parshuram Gokhale, Vile Parle"
+   },
+   {
+    "id": "ve-vasudev-vaman-gokhale-pune",
+    "title": "Ve. Vasudev Vaman Gokhale, Pune"
+   },
+   {
+    "id": "ve-sitaram-ballal-gokhale-rajapur",
+    "title": "Ve. Sitaram Ballal Gokhale, Rajapur"
+   }
+  ],
+  "words_en": 3830,
   "toc_mr": [
    {
     "id": "गोखले-आणि-रास्ते-यांनी-बांधलेली-देवालये",
