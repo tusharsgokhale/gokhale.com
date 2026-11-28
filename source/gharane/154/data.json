@@ -1,0 +1,369 @@
+{
+ "meta": {
+  "number": "154",
+  "number_mr": "१५४",
+  "village_mr": "नाधवडे",
+  "village_en": "Nadhavade",
+  "title_mr": "नाधवडे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "नाधवडे (कोल्हापूर district border)",
+  "source": "Gokhale Kulavruttant (1978), pages 1100-1101",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "नाधवडे",
+   "पोंभुर्ले",
+   "कोकिसरे",
+   "देवरुख",
+   "कोल्हापूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "An earlier नाधवडे family appears in this book, but this one could not be joined to it, so it is given separately. The few notes on the village were sent by श्री कृष्णाजी सावळाराम.",
+   "नाधवडे lies at the edge of कोल्हापूर district. The गोठणा river, which rises in the village itself, flows all year. There are twelve temples; at the महादेव temple a large three-day fair is held at महाशिवरात्र. The book describes the village as progressive, with primary schools, an S.T. bus service, farmers trying improved methods, and a well-run gram panchayat and co-operative society."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "नाधवडे",
+    "label_en": "बाळाजी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "नाधवडे गोखले घराणे (१५४)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of नाधवडे."
+   ]
+  },
+  {
+   "id": "g154-balaji1",
+   "parent": "root",
+   "name_mr": "बाळाजी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1100",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "राधा"
+    }
+   ]
+  },
+  {
+   "id": "g154-shripad2",
+   "parent": "g154-balaji1",
+   "name_mr": "श्रीपाद",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1957",
+   "address": "नाधवडे",
+   "occupation": "Farming",
+   "page": "1100",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "मनू",
+     "parent_or_maiden": "née मराठे, कोकिसरे"
+    }
+   ]
+  },
+  {
+   "id": "g154-savlaram3",
+   "parent": "g154-shripad2",
+   "name_mr": "सावळाराम",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1973",
+   "education": "7th standard",
+   "address": "नाधवडे",
+   "occupation": "Farming",
+   "page": "1100",
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "alias_mr": "गंगू",
+     "parent_or_maiden": "father सदाशिव नारायण करंदीकर, पोंभुर्ले"
+    }
+   ]
+  },
+  {
+   "id": "g154-krishnaji4",
+   "parent": "g154-savlaram3",
+   "name_mr": "कृष्णाजी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-6-1938",
+   "education": "Non-matric",
+   "occupation": "Primary school teacher",
+   "address": "नाधवडे, district कोल्हापूर",
+   "page": "1101",
+   "notes": [
+    "He sent the note on नाधवडे village. The family keeps the Ashvin Navaratra and performs बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "विद्या",
+     "alias_mr": "सिंधू",
+     "parent_or_maiden": "father बाळकृष्ण वामन घाणेकर, देवरुख",
+     "living": true,
+     "age": "32",
+     "education": "P.S.C."
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/krishnaji4.jpg",
+     "caption": "कृष्ण सावळाराम"
+    }
+   ]
+  },
+  {
+   "id": "g154-shashikant5",
+   "parent": "g154-krishnaji4",
+   "name_mr": "शशीकांत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-6-1968",
+   "page": "1101"
+  },
+  {
+   "id": "g154-shrikant5",
+   "parent": "g154-krishnaji4",
+   "name_mr": "श्रीकांत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-1-1971",
+   "page": "1101"
+  },
+  {
+   "id": "g154-shankar4",
+   "parent": "g154-savlaram3",
+   "name_mr": "शंकर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "32",
+   "education": "5th standard",
+   "address": "नाधवडे",
+   "occupation": "Farming",
+   "page": "1101",
+   "spouses": [
+    {
+     "name_mr": "इंदिरा",
+     "alias_mr": "कुसुम",
+     "living": true,
+     "age": "28",
+     "education": "2nd standard"
+    }
+   ]
+  },
+  {
+   "id": "g154-hanumant3",
+   "parent": "g154-shripad2",
+   "name_mr": "हनुमंत",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1100, 1101",
+   "notes": [
+    "No information received."
+   ]
+  },
+  {
+   "id": "g154-vishnu4",
+   "parent": "g154-hanumant3",
+   "name_mr": "विष्णु",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "1100, 1101",
+   "notes": [
+    "No information received."
+   ]
+  },
+  {
+   "id": "g154-laxman4",
+   "parent": "g154-hanumant3",
+   "name_mr": "लक्ष्मण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "1100, 1101",
+   "notes": [
+    "No information received."
+   ]
+  },
+  {
+   "id": "g154-gajanan3",
+   "parent": "g154-shripad2",
+   "name_mr": "गजानन",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1100, 1101",
+   "notes": [
+    "No information received."
+   ]
+  },
+  {
+   "id": "g154-madhusudan4",
+   "parent": "g154-gajanan3",
+   "name_mr": "मधुसूदन",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "1100, 1101",
+   "notes": [
+    "No information received."
+   ]
+  },
+  {
+   "id": "g154-govind4",
+   "parent": "g154-gajanan3",
+   "name_mr": "गोविंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "1100, 1101",
+   "notes": [
+    "No information received."
+   ]
+  },
+  {
+   "id": "g154-shripad2-d1",
+   "parent": "g154-shripad2",
+   "name_mr": "रंगू",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "परशराम कृष्ण करंदीकर, पोंभुर्ले",
+   "page": "1100",
+   "source": "text"
+  },
+  {
+   "id": "g154-shripad2-d2",
+   "parent": "g154-shripad2",
+   "name_mr": "चंपावती",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "यमुना",
+   "living": false,
+   "husband": "सावळाराम परांजपे",
+   "page": "1100",
+   "source": "text"
+  },
+  {
+   "id": "g154-savlaram3-d1",
+   "parent": "g154-savlaram3",
+   "name_mr": "कमल",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": true,
+   "age": "48",
+   "education": "4th standard",
+   "husband": "रामचंद्र आपटे, मालपे",
+   "page": "1100",
+   "source": "text"
+  },
+  {
+   "id": "g154-savlaram3-d2",
+   "parent": "g154-savlaram3",
+   "name_mr": "सोनू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमित्रा",
+   "living": true,
+   "age": "46",
+   "education": "6th standard",
+   "husband": "चिंतामण लेले, मुंबई",
+   "page": "1100",
+   "source": "text"
+  },
+  {
+   "id": "g154-savlaram3-d3",
+   "parent": "g154-savlaram3",
+   "name_mr": "पिलू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मालती",
+   "living": true,
+   "age": "42",
+   "education": "4th standard",
+   "husband": "महादेव मराठे, कोल्हापूर",
+   "page": "1100",
+   "source": "text"
+  },
+  {
+   "id": "g154-savlaram3-d4",
+   "parent": "g154-savlaram3",
+   "name_mr": "मालू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कमल",
+   "living": true,
+   "age": "39",
+   "education": "4th standard",
+   "husband": "यशवंत सोहनी, जुवाठी",
+   "page": "1100",
+   "source": "text"
+  },
+  {
+   "id": "g154-krishnaji4-d1",
+   "parent": "g154-krishnaji4",
+   "name_mr": "शैलजा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "31-8-1964",
+   "education": "Student",
+   "page": "1101",
+   "source": "text"
+  },
+  {
+   "id": "g154-shankar4-d1",
+   "parent": "g154-shankar4",
+   "name_mr": "संगीता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "4",
+   "page": "1101",
+   "source": "text"
+  }
+ ]
+}

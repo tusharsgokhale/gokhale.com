@@ -1,0 +1,373 @@
+{
+ "meta": {
+  "number": "156",
+  "number_mr": "१५६",
+  "village_mr": "शेढे",
+  "village_en": "Shedhe",
+  "title_mr": "शेढे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "कोल्हापूर; पुणे; सांगली",
+  "source": "Gokhale Kulavruttant (1978), page 1102",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [],
+  "places": [
+   "शेढे",
+   "ओणी",
+   "बडोदे",
+   "कोल्हापूर",
+   "पुणे",
+   "सांगली"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A small family whose recorded line begins with वामन; महादेव रामचंद्र (1876-1950) settled at कोल्हापूर. The book notes that this family has kinsmen (भाऊबंद) at शेढे and ओणी in रत्नागिरी district, and at बडोदे. The kuldev is श्री वेळणेश्वर."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "शेढे",
+    "label_en": "वामन"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "शेढे गोखले घराणे (१५६)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of शेढे."
+   ]
+  },
+  {
+   "id": "g156-vaman1",
+   "parent": "root",
+   "name_mr": "वामन",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1102",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g156-ramchandra2",
+   "parent": "g156-vaman1",
+   "name_mr": "रामचंद्र",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1102",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g156-mahadev3",
+   "parent": "g156-ramchandra2",
+   "name_mr": "महादेव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1876",
+   "died": "1950",
+   "education": "Mulki (vernacular) exam",
+   "occupation": "Service in a bullion (सराफी) shop",
+   "address": "कोल्हापूर",
+   "page": "1102",
+   "spouses": [
+    {
+     "name_mr": "सावित्री",
+     "parent_or_maiden": "father गोविंद जोशी, निवेली",
+     "note": "Died aged 24."
+    },
+    {
+     "name_mr": "पार्वती",
+     "alias_mr": "गोदावरी",
+     "parent_or_maiden": "father शिवराम सोहनी, जुवाठी",
+     "living": true,
+     "age": "70"
+    }
+   ]
+  },
+  {
+   "id": "g156-narayan4",
+   "parent": "g156-mahadev3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "70",
+   "education": "4th standard",
+   "address": "61 ख, A ward, शिवाजी पेठ, कोल्हापूर",
+   "page": "1102",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर. The family keeps the महालक्ष्मी vrat and performs बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "सुंदर",
+     "parent_or_maiden": "father दिनकर पेंडसे, आजरा",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g156-chandrakant5",
+   "parent": "g156-narayan4",
+   "name_mr": "चंद्रकांत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "29",
+   "education": "M.A., B.Ed.",
+   "occupation": "Teacher, Topiwala High School, मालवण",
+   "page": "1102",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g156-janardan4",
+   "parent": "g156-mahadev3",
+   "name_mr": "जनार्दन",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-3-1916",
+   "education": "English 6th",
+   "occupation": "Clerk in a cloth shop",
+   "address": "314 D ward, रंकाळा वेस रोड, कोल्हापूर",
+   "page": "1102",
+   "notes": [
+    "Fond of painting."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "मनू",
+     "parent_or_maiden": "father वासुदेव नारायण रानडे, आजरा",
+     "living": true,
+     "age": "51",
+     "education": "7th standard"
+    }
+   ]
+  },
+  {
+   "id": "g156-govind4",
+   "parent": "g156-mahadev3",
+   "name_mr": "गोविंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "53",
+   "education": "Matric",
+   "address": "370/47 लक्ष्मीनगर, पुणे",
+   "page": "1102"
+  },
+  {
+   "id": "g156-pandurang4",
+   "parent": "g156-mahadev3",
+   "name_mr": "पांडुरंग",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-11-1929",
+   "education": "Inter Science",
+   "occupation": "Ground and flight engineer, Indian Air Force, 1949-1970; from 1970 with Marathe Textile Mills, मिरज",
+   "address": "near the मारुती temple, गावभाग, सांगली",
+   "page": "1102",
+   "notes": [
+    "Enjoys music, serious reading, cricket and baseball."
+   ],
+   "spouses": [
+    {
+     "name_mr": "इंदुमती",
+     "alias_mr": "इंदुमती",
+     "parent_or_maiden": "father गोविंद यशवंत लिमये, सांगली",
+     "living": true,
+     "age": "40",
+     "education": "Second-year trained"
+    }
+   ]
+  },
+  {
+   "id": "g156-kalyan5",
+   "parent": "g156-pandurang4",
+   "name_mr": "कल्याण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-5-1957",
+   "education": "Second year, electronics engineering",
+   "page": "1102"
+  },
+  {
+   "id": "g156-mahadev3-d1",
+   "parent": "g156-mahadev3",
+   "name_mr": "वेणू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "husband": "व्यंकटेश विष्णु लिमये, इचलकरंजी",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-mahadev3-d2",
+   "parent": "g156-mahadev3",
+   "name_mr": "कृष्णा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मनोरमा",
+   "living": true,
+   "education": "4th standard",
+   "husband": "श्रीराम मोरेश्वर गोडबोले, बेळगाव",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-narayan4-d1",
+   "parent": "g156-narayan4",
+   "name_mr": "चंद्रभागा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "पद्मजा",
+   "living": true,
+   "age": "41",
+   "education": "Matric",
+   "husband": "विष्णु लिमये, इचलकरंजी",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-narayan4-d2",
+   "parent": "g156-narayan4",
+   "name_mr": "सुमन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "यशस्विनी",
+   "living": true,
+   "age": "40",
+   "education": "Matric",
+   "husband": "यशवंत म्हसकर, दिल्ली",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-narayan4-d3",
+   "parent": "g156-narayan4",
+   "name_mr": "उषा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "उषःप्रभा",
+   "living": true,
+   "age": "34",
+   "education": "Matric",
+   "husband": "माधवराव दिवेकर, वाटेगाव",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-narayan4-d4",
+   "parent": "g156-narayan4",
+   "name_mr": "सिंधू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुरेखा",
+   "living": true,
+   "education": "6th standard",
+   "husband": "चंद्रकांत परांजपे, सोनवडे",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-janardan4-d1",
+   "parent": "g156-janardan4",
+   "name_mr": "नीला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "23-6-1958",
+   "education": "F.Y. Commerce",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-janardan4-d2",
+   "parent": "g156-janardan4",
+   "name_mr": "सुनीता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "26-2-1960",
+   "education": "12th Commerce",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-janardan4-d3",
+   "parent": "g156-janardan4",
+   "name_mr": "सुजाता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "21-6-1966",
+   "education": "6th standard",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-pandurang4-d1",
+   "parent": "g156-pandurang4",
+   "name_mr": "गीता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "22-3-1960",
+   "education": "Commerce college",
+   "page": "1102",
+   "source": "text"
+  },
+  {
+   "id": "g156-pandurang4-d2",
+   "parent": "g156-pandurang4",
+   "name_mr": "मुक्ता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "30-10-1962",
+   "education": "S.S.C.",
+   "page": "1102",
+   "source": "text"
+  }
+ ]
+}

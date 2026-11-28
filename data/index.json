@@ -5290,5 +5290,126 @@
   "people": 1401,
   "spouses": 656,
   "generations": 17
+ },
+ {
+  "number": "154",
+  "number_mr": "१५४",
+  "village_mr": "नाधवडे",
+  "village_en": "Nadhavade",
+  "title_mr": "नाधवडे",
+  "region": "नाधवडे (कोल्हापूर district border)",
+  "source": "Gokhale Kulavruttant (1978), pages 1100-1101",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "नाधवडे",
+   "पोंभुर्ले",
+   "कोकिसरे",
+   "देवरुख",
+   "कोल्हापूर"
+  ],
+  "articles": null,
+  "people": 21,
+  "spouses": 11,
+  "generations": 5
+ },
+ {
+  "number": "155",
+  "number_mr": "१५५",
+  "village_mr": "बोरवाडी",
+  "village_en": "Borwadi",
+  "title_mr": "बोरवाडी",
+  "region": "कुडली (रोहा); पालघर; पुणे",
+  "source": "Gokhale Kulavruttant (1978), page 1101",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री महाकाली, आडिवरे"
+  ],
+  "places": [
+   "बोरवाडी",
+   "कुडली",
+   "रोहा",
+   "पालघर",
+   "पुणे"
+  ],
+  "articles": null,
+  "people": 11,
+  "spouses": 7,
+  "generations": 5
+ },
+ {
+  "number": "156",
+  "number_mr": "१५६",
+  "village_mr": "शेढे",
+  "village_en": "Shedhe",
+  "title_mr": "शेढे",
+  "region": "कोल्हापूर; पुणे; सांगली",
+  "source": "Gokhale Kulavruttant (1978), page 1102",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [],
+  "places": [
+   "शेढे",
+   "ओणी",
+   "बडोदे",
+   "कोल्हापूर",
+   "पुणे",
+   "सांगली"
+  ],
+  "articles": null,
+  "people": 20,
+  "spouses": 11,
+  "generations": 5
+ },
+ {
+  "number": "157",
+  "number_mr": "१५७",
+  "village_mr": "काकडतळे",
+  "village_en": "Kakadtale",
+  "title_mr": "काकडतळे",
+  "region": "काकडतळे",
+  "source": "Gokhale Kulavruttant (1978), page 1103",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "काकडतळे",
+   "दहीबाव",
+   "तळे",
+   "माणगाव",
+   "साखरपे",
+   "निजामपूर"
+  ],
+  "articles": null,
+  "people": 8,
+  "spouses": 5,
+  "generations": 3
+ },
+ {
+  "number": "158",
+  "number_mr": "१५८",
+  "village_mr": "ताम्हनमळा",
+  "village_en": "Tamhanmala",
+  "title_mr": "ताम्हनमळा",
+  "region": "बोरवाडी; बडोदे; वाई",
+  "source": "Gokhale Kulavruttant (1978), page 1103",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "ताम्हनमळा",
+   "बोरवाडी",
+   "बडोदे",
+   "वाई",
+   "वरंध"
+  ],
+  "articles": null,
+  "people": 8,
+  "spouses": 4,
+  "generations": 4
  }
 ]

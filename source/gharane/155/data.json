@@ -1,0 +1,227 @@
+{
+ "meta": {
+  "number": "155",
+  "number_mr": "१५५",
+  "village_mr": "बोरवाडी",
+  "village_en": "Borwadi",
+  "title_mr": "बोरवाडी",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "कुडली (रोहा); पालघर; पुणे",
+  "source": "Gokhale Kulavruttant (1978), page 1101",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री महाकाली, आडिवरे"
+  ],
+  "places": [
+   "बोरवाडी",
+   "कुडली",
+   "रोहा",
+   "पालघर",
+   "पुणे"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A small family headed बोरवाडी in the book. रघुनाथ is the earliest known ancestor; his son लक्ष्मण kept a shop at कुडली (taluka रोहा), and his grandson गजानन was a government pleader at पालघर. Another son, रामचंद्र, was adopted into the नेने family of महाळुंगे. The family's kulswamini is श्री महाकाली of आडिवरे."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "बोरवाडी",
+    "label_en": "रघुनाथ"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "बोरवाडी गोखले घराणे (१५५)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of बोरवाडी."
+   ]
+  },
+  {
+   "id": "g155-raghunath1",
+   "parent": "root",
+   "name_mr": "रघुनाथ",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1101",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा"
+    }
+   ]
+  },
+  {
+   "id": "g155-laxman2",
+   "parent": "g155-raghunath1",
+   "name_mr": "लक्ष्मण",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "28-10-1941",
+   "address": "कुडली, taluka रोहा",
+   "occupation": "Private shop",
+   "page": "1101",
+   "spouses": [
+    {
+     "name_mr": "यशोदा",
+     "alias_mr": "सुंदरा",
+     "parent_or_maiden": "née फडके"
+    }
+   ]
+  },
+  {
+   "id": "g155-gajanan3",
+   "parent": "g155-laxman2",
+   "name_mr": "गजानन",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "4-3-1903",
+   "died": "11-9-1943",
+   "education": "B.A., LL.B.",
+   "occupation": "Government pleader",
+   "address": "पालघर",
+   "page": "1101",
+   "spouses": [
+    {
+     "name_mr": "शारदा",
+     "alias_mr": "कोंडू",
+     "parent_or_maiden": "father मुकुंद विष्णु पेंडसे, तळा"
+    }
+   ]
+  },
+  {
+   "id": "g155-ramchandra4",
+   "parent": "g155-gajanan3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "11-12-1933",
+   "education": "Diploma in civil engineering",
+   "occupation": "S.D.O., Buildings and Roads, Military Engineering Services, Government of India",
+   "address": "461 Elphinstone Road, खडकी, पुणे 3",
+   "page": "1101",
+   "notes": [
+    "Kulswamini श्री महाकाली of आडिवरे. The family keeps अनंत चतुर्दशी."
+   ],
+   "spouses": [
+    {
+     "name_mr": "जयश्री",
+     "alias_mr": "विजया",
+     "parent_or_maiden": "father विष्णु गजानन गाडगीळ, पुणे",
+     "living": true,
+     "age": "31",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g155-makarand5",
+   "parent": "g155-ramchandra4",
+   "name_mr": "मकरंद",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-1-1964",
+   "education": "Student",
+   "page": "1101"
+  },
+  {
+   "id": "g155-vijay4",
+   "parent": "g155-gajanan3",
+   "name_mr": "विजय",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-12-1936",
+   "education": "B.E. (Civil)",
+   "occupation": "Assistant engineer (\"डब्लिंग\", probably railway doubling), गाडरवारा, मध्य प्रदेश",
+   "page": "1101"
+  },
+  {
+   "id": "g155-ramchandra2",
+   "parent": "g155-raghunath1",
+   "name_mr": "रामचंद्र",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1101",
+   "notes": [
+    "Adopted out; adoptive name विष्णु दामोदर नेने, of महाळुंगे."
+   ]
+  },
+  {
+   "id": "g155-laxman2-d1",
+   "parent": "g155-laxman2",
+   "name_mr": "बाबी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "उमा",
+   "living": false,
+   "husband": "माधव गोविंद आठवले, अलिबाग",
+   "page": "1101",
+   "source": "text"
+  },
+  {
+   "id": "g155-gajanan3-d1",
+   "parent": "g155-gajanan3",
+   "name_mr": "निर्मला",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमती",
+   "living": true,
+   "born": "5-3-1929",
+   "education": "S.S.C.",
+   "husband": "श्रीपाद विष्णु परांजपे, नागपूर",
+   "page": "1101",
+   "source": "text"
+  },
+  {
+   "id": "g155-gajanan3-d2",
+   "parent": "g155-gajanan3",
+   "name_mr": "वत्सला",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुलभा",
+   "living": true,
+   "born": "29-8-1931",
+   "education": "S.S.C.",
+   "husband": "मुकुंद गोपाळ देशपांडे",
+   "page": "1101",
+   "source": "text"
+  },
+  {
+   "id": "g155-ramchandra4-d1",
+   "parent": "g155-ramchandra4",
+   "name_mr": "माधुरी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "12-3-1962",
+   "education": "Student",
+   "page": "1101",
+   "source": "text"
+  }
+ ]
+}

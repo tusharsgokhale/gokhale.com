@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "number": "157",
+  "number_mr": "१५७",
+  "village_mr": "काकडतळे",
+  "village_en": "Kakadtale",
+  "title_mr": "काकडतळे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "काकडतळे",
+  "source": "Gokhale Kulavruttant (1978), page 1103",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "काकडतळे",
+   "दहीबाव",
+   "तळे",
+   "माणगाव",
+   "साखरपे",
+   "निजामपूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A small family of काकडतळे, three generations from हरी. The book adds that गणेश प्रभाकर गोखले was given in adoption out of this family."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "काकडतळे",
+    "label_en": "हरी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "काकडतळे गोखले घराणे (१५७)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of काकडतळे."
+   ]
+  },
+  {
+   "id": "g157-hari1",
+   "parent": "root",
+   "name_mr": "हरी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1103",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g157-mahadev2",
+   "parent": "g157-hari1",
+   "name_mr": "महादेव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "aged 75",
+   "education": "4th standard",
+   "occupation": "Farming",
+   "page": "1103",
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father विश्वनाथ गोरे, दहीबाव"
+    }
+   ]
+  },
+  {
+   "id": "g157-gopal3",
+   "parent": "g157-mahadev2",
+   "name_mr": "गोपाळ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-8-1915",
+   "education": "Up to matric",
+   "occupation": "Private service",
+   "address": "मु. पो. काकडतळे",
+   "page": "1103",
+   "spouses": [
+    {
+     "name_mr": "मालती",
+     "alias_mr": "कमल",
+     "parent_or_maiden": "father महादेव बापट, निजामपूर",
+     "education": "4th standard",
+     "note": "Died aged 51."
+    }
+   ]
+  },
+  {
+   "id": "g157-govind3",
+   "parent": "g157-mahadev2",
+   "name_mr": "गोविंद",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1918",
+   "address": "दहीसर (?)",
+   "page": "1103",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g157-ramchandra3",
+   "parent": "g157-mahadev2",
+   "name_mr": "रामचंद्र",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1940",
+   "page": "1103"
+  },
+  {
+   "id": "g157-mahadev2-d1",
+   "parent": "g157-mahadev2",
+   "name_mr": "काशी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "गंगा",
+   "living": true,
+   "age": "66",
+   "education": "4th standard",
+   "husband": "नारायण गणेश भावे, तळे",
+   "page": "1103",
+   "source": "text"
+  },
+  {
+   "id": "g157-mahadev2-d2",
+   "parent": "g157-mahadev2",
+   "name_mr": "गोदू",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "education": "4th standard",
+   "husband": "प्रभाकर गणेश विद्वांस, माणगाव",
+   "page": "1103",
+   "notes": [
+    "Died aged 50."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g157-mahadev2-d3",
+   "parent": "g157-mahadev2",
+   "name_mr": "इंदू",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विलासिनी",
+   "living": true,
+   "age": "40",
+   "education": "7th standard",
+   "husband": "विश्वनाथ नारायण केतकर, साखरपे",
+   "page": "1103",
+   "source": "text"
+  }
+ ]
+}

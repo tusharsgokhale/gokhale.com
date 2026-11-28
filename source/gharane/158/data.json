@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "number": "158",
+  "number_mr": "१५८",
+  "village_mr": "ताम्हनमळा",
+  "village_en": "Tamhanmala",
+  "title_mr": "ताम्हनमळा",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "बोरवाडी; बडोदे; वाई",
+  "source": "Gokhale Kulavruttant (1978), page 1103",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "ताम्हनमळा",
+   "बोरवाडी",
+   "बडोदे",
+   "वाई",
+   "वरंध"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A small family headed ताम्हनमळा, four generations from रघुनाथ. नारायण रघुनाथ was a teacher at बडोदे; his sons lived at बोरवाडी, and his grandson नारायण बाळकृष्ण was a priest at वाई."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "ताम्हनमळा",
+    "label_en": "रघुनाथ"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "ताम्हनमळा गोखले घराणे (१५८)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of ताम्हनमळा."
+   ]
+  },
+  {
+   "id": "g158-raghunath1",
+   "parent": "root",
+   "name_mr": "रघुनाथ",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1103",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g158-narayan2",
+   "parent": "g158-raghunath1",
+   "name_mr": "नारायण",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "बडोदे",
+   "occupation": "Teacher",
+   "page": "1103"
+  },
+  {
+   "id": "g158-prabhakar3",
+   "parent": "g158-narayan2",
+   "name_mr": "प्रभाकर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "बोरवाडी",
+   "page": "1103"
+  },
+  {
+   "id": "g158-ganesh4",
+   "parent": "g158-prabhakar3",
+   "name_mr": "गणेश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "बोरवाडी",
+   "page": "1103"
+  },
+  {
+   "id": "g158-balkrishna3",
+   "parent": "g158-narayan2",
+   "name_mr": "बाळकृष्ण",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "aged 70",
+   "education": "Literate",
+   "occupation": "Farming",
+   "address": "बोरवाडी",
+   "page": "1103",
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father रंगनाथ बाबा जोशी",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g158-narayan4",
+   "parent": "g158-balkrishna3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "69",
+   "education": "Vernacular Final",
+   "occupation": "Priest (भिक्षुकी)",
+   "address": "शिवरामेश्वर temple, मधली आळी, no. 424, वाई",
+   "page": "1103",
+   "spouses": [
+    {
+     "name_mr": "कमला",
+     "parent_or_maiden": "father केरो कृष्ण जोशी, नांदी near गोरेगाव, महाड",
+     "note": "Died aged 26."
+    }
+   ]
+  },
+  {
+   "id": "g158-narayan2-d1",
+   "parent": "g158-narayan2",
+   "name_mr": "कृष्णा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "साठे, वरंध",
+   "page": "1103",
+   "source": "text"
+  },
+  {
+   "id": "g158-balkrishna3-d1",
+   "parent": "g158-balkrishna3",
+   "name_mr": "यमू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "चिमू",
+   "living": true,
+   "age": "65",
+   "husband": "रामचंद्र गोविंद जोगळेकर",
+   "page": "1103",
+   "source": "text"
+  }
+ ]
+}
