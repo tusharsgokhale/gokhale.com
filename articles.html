@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>लेख · Articles · गोखले वंशावळी</title>
-<meta name="description" content="Articles from the Gokhale Kulavruttant: the Gokhale name, how to read the family trees, and the histories of the families.">
+<title>लेख · Articles · Gokhale Kulvruttant</title>
+<meta name="description" content="Articles from the Gokhale Kulvruttant: the Gokhale name, how to read the family trees, and the histories of the families.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -63,7 +63,7 @@ hr{border:0;border-top:1px solid var(--line);margin:32px 0}
 </style>
 </head>
 <body>
-<header><div class="in"><a class="brand" href="index.html">गोखले वंशावळी</a>
+<header><div class="in"><a class="brand" href="index.html">Gokhale Kulvruttant</a>
 <nav class="top" aria-label="Site"><a href="index.html">घराणी · Family trees</a><a href="articles.html" aria-current="page">लेख · Articles</a></nav></div></header>
 <div class="wrap">
   <div class="sidecol"><button class="menu" id="menu" aria-expanded="false" aria-controls="side">☰ Articles and sections</button>
@@ -83,9 +83,9 @@ function nav(){
   list.innerHTML=`<a href="#" class="${cur?'':'on'}"><span class="t">सर्व लेख</span><span class="e">All articles</span></a>`+groups().map(G=>`<h2>${esc((GR[G.g]||[G.g])[0])} · ${esc((GR[G.g]||['',''])[1])}</h2>`+G.items.map(a=>`<a href="#${esc(a.slug)}" class="${cur===a.slug?'on':''}"><span class="t">${esc(a.title_mr)}</span><span class="e">${esc(a.title_en)}</span></a>${cur===a.slug&&a.toc?.length?`<ol>${a.toc.map(t=>`<li><a href="#${esc(a.slug)}/${esc(t.id)}" data-sec="${esc(t.id)}">${esc(t.title)}</a></li>`).join('')}</ol>`:''}`).join('')).join('');
 }
 function home(){
-  cur=null;nav();document.title='लेख · Articles · गोखले वंशावळी';
+  cur=null;nav();document.title='लेख · Articles · Gokhale Kulvruttant';
   art.className='home';
-  art.innerHTML=`<h1>लेख</h1><p class="meta">Articles from the <i>Gokhale Kulavruttant</i> (1978). The opening chapters on the Gokhale kul are in Marathi as printed; the guide and family histories are translated into English with names kept in Marathi. Each family's history is also linked from its tree.</p>`+
+  art.innerHTML=`<h1>लेख</h1><p class="meta">Articles from the <i>Gokhale Kulvruttant</i> (1978). The opening chapters on the Gokhale kul are in Marathi as printed; the guide and family histories are translated into English with names kept in Marathi. Each family's history is also linked from its tree.</p>`+
     groups().map(G=>`<h2 class="mr">${esc((GR[G.g]||[G.g])[0])} <small style="font:600 15px Mukta,sans-serif;color:var(--mute)">${esc((GR[G.g]||['',''])[1])}</small></h2>`+G.items.map(a=>`<a class="card" href="#${esc(a.slug)}"><h3>${esc(a.title_mr)}</h3><p><b>${esc(a.title_en)}</b></p><p>${esc(a.summary||'')}</p><p>${a.toc?.length?a.toc.length+' sections · ':''}about ${Math.max(1,Math.round(a.words/230))} min read</p></a>`).join('')).join('');
 }
 async function show(slug,sec){
@@ -97,7 +97,7 @@ async function show(slug,sec){
     const pv=IDX[i-1],nx=IDX[i+1];
     art.innerHTML=cache[slug].replace(/<\/h1>/,`</h1><p class="meta">${esc(a.title_en)} · ${esc(a.source||'')}${a.family?` · <a href="tree.html#${encodeURIComponent(a.family)}">Open the family tree of घराणे ${MRN(a.family)} →</a>`:''}</p>`)+
       `<nav class="pn" aria-label="More articles">${pv?`<a href="#${esc(pv.slug)}"><small>← Previous</small><span class="mr">${esc(pv.title_mr)}</span></a>`:'<span></span>'}${nx?`<a class="nx" href="#${esc(nx.slug)}"><small>Next →</small><span class="mr">${esc(nx.title_mr)}</span></a>`:''}</nav>`;
-    document.title=`${a.title_mr} · ${a.title_en} · गोखले वंशावळी`;
+    document.title=`${a.title_mr} · ${a.title_en} · Gokhale Kulvruttant`;
     nav();
   }
   side.classList.remove('open');menu.setAttribute('aria-expanded','false');

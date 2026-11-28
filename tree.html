@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>गोखले वंशावळ</title>
+<title>Gokhale Kulvruttant</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -94,7 +94,7 @@ ul.tidy{padding-left:18px;margin:6px 0}ul.tidy li{margin:3px 0}
 </head>
 <body>
 <header>
-  <h1><a href="index.html" title="All families">गोखले वंशावळ</a> · <span id="gtitle"></span></h1>
+  <h1><a href="index.html" title="All families">Gokhale Kulvruttant</a> · <span id="gtitle"></span></h1>
   <p id="stats"></p>
   <a class="back" href="index.html">← सर्व घराणी (all families)</a> <a class="back" style="margin-left:0" href="articles.html">लेख (articles)</a>
 </header>
@@ -264,7 +264,7 @@ q.oninput=()=>{const t=q.value.trim().toLowerCase();hits=new Set();
 q.onkeydown=e=>{if(e.key==='Escape'){q.value='';q.oninput()}};
 fetch(BASE+'data.json').then(r=>r.json()).then(d=>{DATA=d;d.people.forEach(p=>P[p.id]=p);const M=d.meta;
   (M.vanshavali||[]).forEach(v=>{VSO.push(v.id);VSN[v.id]=v.label_mr;VSH[v.id]=v.label_en});if(VSO.length<3)document.getElementById('chips').style.display='none';
-  document.getElementById('gtitle').textContent=`घराणे क्र. ${M.number_mr||M.number}, ${M.title_mr||M.village_mr}`;document.title=`गोखले · ${M.title_mr||M.village_mr}`;
+  document.getElementById('gtitle').textContent=`घराणे क्र. ${M.number_mr||M.number}, ${M.title_mr||M.village_mr}`;document.title=`${M.title_mr||M.village_mr} · Gokhale Kulvruttant`;
   const n=d.people.filter(p=>(p.gender==='M'||p.gender==='F')&&isMember(p)).length;
   document.getElementById('stats').textContent=`${n} family members across ${d3.max(d.people.filter(isMember),p=>p.gen||0)} generations · ${M.source}`;
   chips();draw();home();about();if(innerWidth<=900)panel.classList.remove('open');if(HS[1]&&P[HS[1]]){pick(HS[1]);if(HS[2]==='ped')setMode('ped',HS[1])}
