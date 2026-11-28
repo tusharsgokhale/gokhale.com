@@ -206,7 +206,7 @@ def main():
     if out.exists():
         shutil.rmtree(out)
     (out / "gharane").mkdir(parents=True)
-    index, search = [], []
+    index, search, gallery = [], [], []
     for src in sorted((ROOT / "source" / "gharane").iterdir(), key=lambda p: (len(p.name), p.name)):
         f = src / "data.json"
         if not f.exists():
@@ -240,6 +240,14 @@ def main():
         (dst / "data.json").write_text(json.dumps({"meta": meta, "people": people}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         if (src / "photos").is_dir():
             shutil.copytree(src / "photos", dst / "photos")
+        seen = set()
+        for p in people:
+            for f in p.get("photos", []):
+                if f["src"] in seen:
+                    continue
+                seen.add(f["src"])
+                gallery.append({"g": num, "id": p["id"], "n": p.get("full_name_mr") or p["name_mr"], "e": p.get("full_name_en") or p.get("name_en", ""),
+                                "c": f.get("caption", ""), "s": f"data/gharane/{num}/{f['src']}"} | ({"r": f"data/gharane/{num}/{f['enhanced']}"} if f.get("enhanced") else {}))
         members = [p for p in people if p["gender"] in ("M", "F") and "kind" not in p]
         index.append({k: meta.get(k) for k in ("number", "number_mr", "village_mr", "village_en", "title_mr", "region", "source", "branches", "kuldev", "kuldevi", "places", "articles")}
                      | {"people": len(members), "spouses": sum(1 for p in people if p.get("kind") in ("spouse", "husband")),
@@ -250,6 +258,7 @@ def main():
             search.append([num, p["id"], p.get("full_name_mr") or p["name_mr"], p.get("full_name_en") or p.get("name_en", ""),
                            p.get("alias_mr", ""), p.get("gen", ""), 1 if p.get("living") else 0, p["gender"], p.get("kind", "")])
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / "photos.json").write_text(json.dumps(gallery, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     import build_articles
     build_articles.main()

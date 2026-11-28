@@ -8,9 +8,9 @@ Steps, in order:
   1. find the printed photo on the scan, straighten it (deskew) and trim the paper margin
   2. remove the printing screen / scan noise
   3. upscale 4x with Real-ESRGAN, then fit to a common size (long side LONG_SIDE px)
-  4. optional face restoration (CodeFormer, blended lightly so faces stay theirs)
+  4. face restoration (CodeFormer at fidelity 0.7, blended 85% so faces stay theirs)
   5. colorize with DeOldify (stable), keeping the original brightness (only colour is added)
-  6. gentle, consistent tone: same black/white points and contrast on every photo
+  6. gentle, consistent tone (same black/white points on every photo) and fine film grain
 
 Models (ONNX) are read from $MODELS (default ~/models): real_esrgan_x4.onnx,
 deoldify_stable.onnx, and for faces codeformer.onnx + yoloface_8n.onnx. They come from
@@ -21,7 +21,7 @@ Usage:
   python3 tools/restore_photos.py FILE [FILE...]  # just these
   options: --force (redo), --no-faces (skip CodeFormer), --out DIR (write elsewhere, for samples)
 """
-import argparse, os, sys, time
+import argparse, os, sys, time, zlib
 from pathlib import Path
 import numpy as np
 import cv2
@@ -137,7 +137,7 @@ def detect_faces(bgr):
     return faces
 
 
-def restore_faces(gray, weight=0.7, blend=0.65):
+def restore_faces(gray, weight=0.7, blend=0.85):
     bgr = cv2.cvtColor(gray, cv2.COLOR_GRAY2BGR)
     out = bgr.astype(np.float32)
     s = sess("codeformer")
@@ -162,7 +162,7 @@ def restore_faces(gray, weight=0.7, blend=0.65):
 
 
 # ---------- 5. colorize ----------
-def colorize(gray, size=384, sat=0.9, max_chroma=30):
+def colorize(gray, size=384, sat=0.75, max_chroma=24, warm=(1.5, 4.0)):
     """DeOldify 'stable' (the portrait model) predicts colour; we keep only its colour
     channels and put back our own brightness, so no detail is invented here."""
     s = sess("deoldify_stable")
@@ -176,13 +176,21 @@ def colorize(gray, size=384, sat=0.9, max_chroma=30):
     ab = np.stack([np.where(mag, a * 0.35, a), np.where(mag, b * 0.35, b)], -1) * sat
     c = np.linalg.norm(ab, axis=-1, keepdims=True)
     ab = cv2.GaussianBlur(ab * np.minimum(1, max_chroma / np.maximum(c, 1e-6)), (0, 0), 4)
+    ab = ab + np.array(warm, np.float32)  # a slight warm cast, like an old print
     bgr = cv2.cvtColor(gray, cv2.COLOR_GRAY2BGR).astype(np.float32) / 255
     L = cv2.cvtColor(bgr, cv2.COLOR_BGR2LAB)[:, :, :1]
     out = cv2.cvtColor(np.concatenate([L, ab], 2), cv2.COLOR_LAB2BGR)
     return (np.clip(out, 0, 1) * 255).round().astype(np.uint8)
 
 
-# ---------- 6. consistent tone ----------
+# ---------- 6. consistent tone and film grain ----------
+def grain(gray, strength=3.5, seed=0):
+    """Fine photographic grain so cleaned areas read as a photo, not a painting."""
+    n = np.random.default_rng(seed).normal(0, strength, gray.shape).astype(np.float32)
+    return np.clip(gray.astype(np.float32) + cv2.GaussianBlur(n, (0, 0), 0.7), 0, 255).astype(np.uint8)
+
+
+
 def tone(gray):
     lo, hi = np.percentile(gray, [0.5, 99.5])
     g = np.clip((gray.astype(np.float32) - lo) / max(1, hi - lo), 0, 1)
@@ -194,10 +202,14 @@ def process(src, dst, faces=False):
     gray = cv2.imread(str(src), cv2.IMREAD_GRAYSCALE)
     g, ang = straighten(gray)
     g = descreen(g)
+    sc = LONG_SIDE / max(g.shape)
+    soft = cv2.resize(g, (round(g.shape[1] * sc), round(g.shape[0] * sc)), interpolation=cv2.INTER_CUBIC)
     g = esrgan(g)
+    # half Real-ESRGAN, half plain enlargement: keeps the detail without the "painted" look
+    g = cv2.addWeighted(g, 0.5, cv2.resize(soft, g.shape[::-1]), 0.5, 0)
     if faces:
         g = restore_faces(g)
-    g = tone(g)
+    g = grain(tone(g), seed=zlib.crc32(src.name.encode()))
     col = colorize(g)
     dst.parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(dst), col, [cv2.IMWRITE_JPEG_QUALITY, 88, cv2.IMWRITE_JPEG_PROGRESSIVE, 1])

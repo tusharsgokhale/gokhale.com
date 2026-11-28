@@ -98,7 +98,7 @@ ul.tidy{padding-left:18px;margin:6px 0}ul.tidy li{margin:3px 0}
 <header>
   <h1><a href="index.html" title="All families">Gokhale Kulvruttant</a> · <span id="gtitle"></span></h1>
   <p id="stats"></p>
-  <a class="back" href="index.html">← सर्व घराणी (all families)</a> <a class="back" style="margin-left:0" href="articles.html">लेख (articles)</a> <a class="back" style="margin-left:0" id="maplink" href="map.html">नकाशा (map)</a>
+  <a class="back" href="index.html">← सर्व घराणी (all families)</a> <a class="back" style="margin-left:0" href="articles.html">लेख (articles)</a> <a class="back" style="margin-left:0" id="photolink" href="gallery.html">छायाचित्रे (photos)</a> <a class="back" style="margin-left:0" id="maplink" href="map.html">नकाशा (map)</a>
 </header>
 <div class="bar">
   <div class="srch"><input id="q" type="search" placeholder="Search a name, in Marathi or English" autocomplete="off" aria-label="Search names"><div id="results" role="listbox"></div></div>
@@ -120,6 +120,7 @@ ul.tidy{padding-left:18px;margin:6px 0}ul.tidy li{margin:3px 0}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MRN=n=>String(n).replace(/\d/g,d=>'०१२३४५६७८९'[d]);
 const HS=location.hash.slice(1).split(':'),G=decodeURIComponent(HS[0]||'48'),BASE=`data/gharane/${encodeURIComponent(G)}/`;
+{const pl=document.getElementById('photolink');if(pl)pl.href='gallery.html#'+encodeURIComponent(G);}
 {const ml=document.getElementById('maplink');if(ml)ml.href='map.html#view=all&fam='+encodeURIComponent(G);}
 let P={},DATA,VSO=['all'],VSN={all:'सर्व (All)'},VSH={},vs='all',showD=true,showS=true,closed=new Set(),sel=null,hits=new Set(),mode='tree',pedRoot=null,layout;
 const svg=d3.select('#svg'),g=svg.append('g'),panel=document.getElementById('panel');
