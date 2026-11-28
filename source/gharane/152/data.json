@@ -1,0 +1,143 @@
+{
+ "meta": {
+  "number": "152",
+  "number_mr": "१५२",
+  "village_mr": "धाऊलवल्ली",
+  "village_en": "Dhaulavalli",
+  "title_mr": "धाऊलवल्ली",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "धाऊलवल्ली; महाड; बडोदे",
+  "source": "Gokhale Kulavruttant (1978), page 1000",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "धाऊलवल्ली",
+   "महाड",
+   "बडोदे",
+   "कुर्ला",
+   "मुंबई",
+   "मुद्रे बिहाळ"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "गोविंद भैरव and विष्णु भैरव were descendants of the धाऊलवल्ली family above and were half-brothers. No information was received for this book; what is given is from श्री आपटे's book. गोपाळ गोविंद lived at महाड and नरहर गोविंद at बडोदे.",
+   "A separate note headed \"घराणे: बडोदे\", printed on the same page, gives माधव नरहर of कुर्ला; it is shown here as vanshavali 2."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "धाऊलवल्ली",
+    "label_en": "भैरव"
+   },
+   {
+    "id": "2",
+    "label_mr": "बडोदे",
+    "label_en": "माधव नरहर"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "धाऊलवल्ली गोखले घराणे (१५२)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of धाऊलवल्ली."
+   ]
+  },
+  {
+   "id": "g152-bhairav1",
+   "parent": "root",
+   "name_mr": "भैरव",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1000",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes. His sons गोविंद and विष्णु were half-brothers (सावत्र बंधू)."
+   ]
+  },
+  {
+   "id": "g152-govind2",
+   "parent": "g152-bhairav1",
+   "name_mr": "गोविंद",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1000"
+  },
+  {
+   "id": "g152-gopal3",
+   "parent": "g152-govind2",
+   "name_mr": "गोपाळ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "महाड",
+   "page": "1000"
+  },
+  {
+   "id": "g152-narhar3",
+   "parent": "g152-govind2",
+   "name_mr": "नरहर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "बडोदे",
+   "page": "1000"
+  },
+  {
+   "id": "g152-vishnu2",
+   "parent": "g152-bhairav1",
+   "name_mr": "विष्णु",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "1000"
+  },
+  {
+   "id": "g152-madhav1",
+   "parent": "root",
+   "name_mr": "माधव",
+   "gen": 1,
+   "vanshaval": "2",
+   "gender": "M",
+   "address": "10 हरिप्रसाद पाइप रोड, कुर्ला",
+   "page": "1000",
+   "notes": [
+    "माधव नरहर (deceased). His widow श्रीमती नलिनी माधव गोखले sent this information. The book prints it on the same page under the heading \"घराणे: बडोदे\", just before घराणे 152; it does not say whether his father नरहर is नरहर गोविंद of बडोदे in vanshavali 1."
+   ],
+   "spouses": [
+    {
+     "name_mr": "नलिनी",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father भगवान वासुदेव मराठे, मुद्रे बिहाळ",
+     "living": true,
+     "age": "48",
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g152-madhav1-d1",
+   "parent": "g152-madhav1",
+   "name_mr": "लता",
+   "gen": 2,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "लता",
+   "living": true,
+   "born": "19-6-1943",
+   "education": "B.Sc., B.Ed.",
+   "husband": "श्रीकांत रघुनाथ गोडबोले, मुंबई",
+   "page": "1000",
+   "source": "text"
+  }
+ ]
+}

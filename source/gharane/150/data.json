@@ -1,0 +1,547 @@
+{
+ "meta": {
+  "number": "150",
+  "number_mr": "१५०",
+  "village_mr": "धाऊलवल्ली, गोठणे",
+  "village_en": "Dhaulavalli, Gothane",
+  "title_mr": "धाऊलवल्ली, गोठणे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "धाऊलवल्ली; गोठणे; हरिपूर; कोल्हापूर; पुणे",
+  "source": "Gokhale Kulavruttant (1978), pages 993–996",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर",
+   "श्री व्यंकटेश"
+  ],
+  "kuldevi": [
+   "श्री अंबाबाई"
+  ],
+  "places": [
+   "धाऊलवल्ली",
+   "गोठणे",
+   "हरिपूर",
+   "कोल्हापूर",
+   "पुणे",
+   "इंदूर",
+   "मिरज",
+   "कोरेगाव",
+   "उगार",
+   "गुहागर",
+   "मुंबई",
+   "हैद्राबाद",
+   "नरसोबाची वाडी"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The family came originally from धाऊलवल्ली and later settled at गोठणे, हरिपूर, कोल्हापूर and पुणे. अनंत रघुनाथ was a diwan at इंदूर and banker to sardars and the Peshwas, holding fourteen villages in इनाम.",
+   "Kuldev श्री वेळणेश्वर and श्री व्यंकटेश; Kuldevi श्री अंबाबाई. They go for an ओहर, make a महालक्ष्मी उकडीचा मुखवटा and do a घागरी फुंकणे."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "रघुनाथ"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "धाऊलवल्ली, गोठणे गोखले घराणे (१५०)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of धाऊलवल्ली, गोठणे."
+   ]
+  },
+  {
+   "id": "g150-raghunath1",
+   "parent": "root",
+   "name_mr": "रघुनाथ",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "994",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g150-anant2",
+   "parent": "g150-raghunath1",
+   "name_mr": "अनंत",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Diwan at इंदूर; sawkar (banker) to many sardars and the Peshwas",
+   "page": "994",
+   "notes": [
+    "Able and enterprising, he made a large fortune and held fourteen villages in इनाम. He built wadas at हरिपूर and elsewhere, and built ghats and temples."
+   ]
+  },
+  {
+   "id": "g150-janardan3",
+   "parent": "g150-anant2",
+   "name_mr": "जनार्दन",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming and money-lending",
+   "address": "हरिपूर",
+   "page": "994"
+  },
+  {
+   "id": "g150-shankar4",
+   "parent": "g150-janardan3",
+   "name_mr": "शंकर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1867",
+   "age": "60",
+   "address": "कोल्हापूर",
+   "page": "994"
+  },
+  {
+   "id": "g150-vinayak5",
+   "parent": "g150-shankar4",
+   "name_mr": "विनायक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "30-1-1938",
+   "education": "Matric",
+   "address": "कोल्हापूर",
+   "page": "994",
+   "notes": [
+    "The family's responsibility fell on him young. An excellent sportsman and wrestler, and a tutor at the तालीम, he received a certificate for his physique from the famous Eugen Sandow.",
+    "Kuldev श्री वेळणेश्वर and श्री व्यंकटेश; Kuldevi श्री अंबाबाई. They go for an ओहर, make a महालक्ष्मी उकडीचा मुखवटा and do a घागरी फुंकणे."
+   ],
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा",
+     "alias_mr": "वेणू",
+     "parent_or_maiden": "father पांडुरंग काळे, पुणे"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/vinayak5.jpg",
+     "caption": "विनायक शंकर"
+    },
+    {
+     "src": "photos/annapurna-vinayak5.jpg",
+     "caption": "सौ. अन्नपूर्णा विनायक"
+    }
+   ]
+  },
+  {
+   "id": "g150-janardan6",
+   "parent": "g150-vinayak5",
+   "name_mr": "जनार्दन",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "2-2-1907",
+   "education": "Inter",
+   "occupation": "Retired police inspector",
+   "address": "209 सोमवार पेठ, पुणे",
+   "page": "994-995",
+   "spouses": [
+    {
+     "name_mr": "सुमती",
+     "alias_mr": "सोनू",
+     "parent_or_maiden": "father वासुदेवराव पटवर्धन, मिरज",
+     "living": true,
+     "age": "62",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g150-anant7",
+   "parent": "g150-janardan6",
+   "name_mr": "अनंत",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-5-1936",
+   "education": "S.S.C.",
+   "address": "209 सोमवार पेठ, पुणे 11",
+   "page": "995"
+  },
+  {
+   "id": "g150-suresh7",
+   "parent": "g150-janardan6",
+   "name_mr": "सुरेश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "29-5-1938",
+   "died": "17-4-1964",
+   "page": "995"
+  },
+  {
+   "id": "g150-suhas7",
+   "parent": "g150-janardan6",
+   "name_mr": "सुहास",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "29-5-1938",
+   "education": "B.A.",
+   "occupation": "Inspector, Pune District Central Co-operative Bank",
+   "address": "209 सोमवार, पुणे",
+   "page": "995",
+   "spouses": [
+    {
+     "name_mr": "शुभदा",
+     "alias_mr": "कुसुम",
+     "parent_or_maiden": "father आत्माराम गोविंद बेडेकर, आयनी मेट",
+     "living": true,
+     "age": "30",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g150-shashank8",
+   "parent": "g150-suhas7",
+   "name_mr": "शशांक",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "9-1-1968",
+   "page": "995"
+  },
+  {
+   "id": "g150-pramod7",
+   "parent": "g150-janardan6",
+   "name_mr": "प्रमोद",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "4-9-1941",
+   "education": "S.S.C.",
+   "page": "995"
+  },
+  {
+   "id": "g150-nilkanth6",
+   "parent": "g150-vinayak5",
+   "name_mr": "नीळकंठ",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "alias_mr": "बापूसाहेब",
+   "born": "31-3-1917",
+   "education": "M.A.; studied law",
+   "occupation": "Police officer; later traffic superintendent, P.M.T.; also in the film and theatre business",
+   "address": "882 सुयश बंगला, भांडारकर इन्स्टिट्यूट रोड, पुणे 4",
+   "page": "995",
+   "notes": [
+    "He studied many languages and joined the police while studying for the LL.B. A fine sportsman, he won championships in many games and about 350 prizes, and set a record swimming from कोल्हापूर to नरसोबाची वाडी. He received a certificate as an outstanding police officer and led many daring operations.",
+    "He is a writer with a deep interest in spirituality and politics, and studied Sanskrit under शंकराचार्य नरहर शास्त्री मारूलकर."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुनीती",
+     "alias_mr": "लीला",
+     "parent_or_maiden": "father नारायण गोविंद तुळपुळे, उगार",
+     "living": true,
+     "age": "49",
+     "education": "Matric; director of पद्मजा प्रकाशन; a writer, fond of music"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/nilkanth6-family.jpg",
+     "caption": "फ्ला. ले. भूषण नीळकंठ, नीळकंठ तथा बापूसाहेब विनायक, सौ. सुचित्रा वैभव, कॅ. वैभव नीळकंठ, सौ. लीला नीळकंठ, कु. पद्मजा नीळकंठ"
+    }
+   ]
+  },
+  {
+   "id": "g150-vaibhav7",
+   "parent": "g150-nilkanth6",
+   "name_mr": "वैभव",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-7-1945",
+   "education": "F.Y.B.Sc.; N.D.A. and I.M.A. courses",
+   "occupation": "Captain; first-grade army officer",
+   "address": "मुंबई",
+   "page": "995",
+   "notes": [
+    "Good at all games."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुचित्रा",
+     "alias_mr": "चित्रा (रत्नमाला)",
+     "parent_or_maiden": "father भास्कर त्रिंबक दीक्षित (पटवर्धन), गुहागर, now मुंबई",
+     "living": true,
+     "age": "26",
+     "education": "B.Sc.; skilled in painting and singing"
+    }
+   ]
+  },
+  {
+   "id": "g150-bhushan7",
+   "parent": "g150-nilkanth6",
+   "name_mr": "भूषण",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-12-1947",
+   "education": "B.Sc.; A.M.I.E.",
+   "occupation": "Flight Lieutenant, Air Force",
+   "page": "995",
+   "notes": [
+    "Skilled in singing and all games; won the silver medal for best all-round pupil pilot and the bronze medal for best in ground subjects. Posted to Iraq on special deputation. Hobbies: photography, bridge and chess."
+   ],
+   "spouses": [
+    {
+     "name_mr": "भाग्यश्री",
+     "alias_mr": "स्नेहलता",
+     "parent_or_maiden": "father डॉ. बाळकृष्ण पांडुरंग आपटे, E.N.T. surgeon and former Vice-Chancellor, पुणे",
+     "living": true,
+     "age": "25",
+     "education": "M.A."
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/bhushan7-family.jpg",
+     "caption": "फ्ला. ले. भूषण नीळकंठ, सिद्धार्थ भूषण, सौ. भाग्यश्री भूषण"
+    }
+   ]
+  },
+  {
+   "id": "g150-siddharth8",
+   "parent": "g150-bhushan7",
+   "name_mr": "सिद्धार्थ",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-2-1976",
+   "page": "996"
+  },
+  {
+   "id": "g150-gajanan6",
+   "parent": "g150-vinayak5",
+   "name_mr": "गजानन",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "12-2-1924",
+   "died": "5-1-1976",
+   "education": "F.Y.",
+   "occupation": "Ran the shop Mac Drop & Co. and the factory Mac Drop India",
+   "address": "454 शनिवार, पुणे 2",
+   "page": "996",
+   "spouses": [
+    {
+     "name_mr": "सुकीर्ती",
+     "alias_mr": "मालती",
+     "parent_or_maiden": "father ना. गो. कानिटकर",
+     "living": true,
+     "age": "42",
+     "education": "Matric"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/gajanan6.jpg",
+     "caption": "गजानन विनायक"
+    }
+   ]
+  },
+  {
+   "id": "g150-praphulla7",
+   "parent": "g150-gajanan6",
+   "name_mr": "प्रफुल्ल",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "21-2-1953",
+   "education": "B.A., B.Com.",
+   "page": "996"
+  },
+  {
+   "id": "g150-prasanna7",
+   "parent": "g150-gajanan6",
+   "name_mr": "प्रसन्न",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-12-1954",
+   "education": "B.Sc.",
+   "page": "996"
+  },
+  {
+   "id": "g150-pranam7",
+   "parent": "g150-gajanan6",
+   "name_mr": "प्रणाम",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-4-1958",
+   "education": "Student",
+   "page": "996"
+  },
+  {
+   "id": "g150-mahadev6",
+   "parent": "g150-vinayak5",
+   "name_mr": "महादेव",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "21-11-1929",
+   "education": "M.A., Ph.D.",
+   "occupation": "Lecturer at Wadia College from 1956, later head of the Marathi department",
+   "address": "19-277 लोकमान्य नगर, पुणे 30",
+   "page": "996",
+   "notes": [
+    "Schooled in पुणे at Navin Marathi Shala and New English School, Ramanbag; B.A. (Hons.) from Wadia College and M.A. from Poona University. His Ph.D. thesis 'मराठी आरती' was accepted in 1964.",
+    "He writes fiction and acts; he has acted alongside the late चिंतामणराव कोल्हटकर and नानासाहेब फाटक. He won first prize in the open essay contest for Prof. ना. सी. फडके's 60th birthday, and was twice undefeated in Pune's school debating contests.",
+    "Publications include मराठी आरती, an edition of the fifth chapter of the ज्ञानेश्वरी, seven or eight one-act plays, a novel and collections of biographical stories. In the N.C.C. since 1958."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुसंगति",
+     "alias_mr": "शशिकला",
+     "parent_or_maiden": "father कृष्णाजी गोविंद भिडे, मुंबई",
+     "living": true,
+     "age": "38",
+     "education": "Matric"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/mahadev6.jpg",
+     "caption": "महादेव विनायक"
+    },
+    {
+     "src": "photos/anandini-mahadev6.jpg",
+     "caption": "कु. आनंदिनी महादेव"
+    },
+    {
+     "src": "photos/susangati-mahadev6.jpg",
+     "caption": "सौ. सुसंगति महादेव"
+    }
+   ]
+  },
+  {
+   "id": "g150-mahadev5",
+   "parent": "g150-shankar4",
+   "name_mr": "महादेव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "education": "M.A., LL.B.",
+   "page": "996",
+   "notes": [
+    "A brilliant student of Deccan College."
+   ]
+  },
+  {
+   "id": "g150-shankar4-d1",
+   "parent": "g150-shankar4",
+   "name_mr": "अंबू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "भिडे, हैद्राबाद",
+   "page": "994",
+   "source": "text"
+  },
+  {
+   "id": "g150-shankar4-d2",
+   "parent": "g150-shankar4",
+   "name_mr": "(name not given)",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "गणपतराव मोडक, कोल्हापूर",
+   "page": "994",
+   "source": "text"
+  },
+  {
+   "id": "g150-vinayak5-d1",
+   "parent": "g150-vinayak5",
+   "name_mr": "सावित्री",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मनोरमा",
+   "living": true,
+   "born": "1916",
+   "education": "Marathi 7th standard",
+   "husband": "अच्युत चिंतामण नातू, कोरेगाव",
+   "page": "994",
+   "source": "text"
+  },
+  {
+   "id": "g150-janardan6-d1",
+   "parent": "g150-janardan6",
+   "name_mr": "विजया",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विजयालक्ष्मी",
+   "living": true,
+   "age": "37",
+   "education": "Matric",
+   "husband": "कृष्णाजी हरी वैद्य",
+   "page": "995",
+   "source": "text"
+  },
+  {
+   "id": "g150-nilkanth6-d1",
+   "parent": "g150-nilkanth6",
+   "name_mr": "पद्मजा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "4-2-1960",
+   "education": "Student",
+   "page": "995",
+   "notes": [
+    "Skilled in singing, painting and drama."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g150-mahadev6-d1",
+   "parent": "g150-mahadev6",
+   "name_mr": "आनंदिनी",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "10-8-1968",
+   "page": "996",
+   "source": "text"
+  }
+ ]
+}
