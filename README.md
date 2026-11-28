@@ -11,7 +11,9 @@ This is a static website: plain HTML, JavaScript and JSON files. It needs no dat
 | `assets/` | d3.js 7.8.5, served from your own domain (BSD licence included) | Yes |
 | `data/` | **Generated** public data: `index.json`, `search.json`, `gharane/<n>/data.json` and photos | Yes |
 | `source/gharane/<n>/` | **Full** transcribed data for each घराणे, with photos. This is the master copy you edit | **No** |
-| `tools/build_site.py` | Turns `source/` into `data/` | **No** |
+| `map.html` | Map of where the families lived: a decade slider, and every place with its count of people | Yes |
+| `source/map/` | Gazetteer (`places.tsv`), each घराणे's home village (`families.tsv`) and the list of place names not yet placed (`unresolved.tsv`) | **No** |
+| `tools/build_site.py` | Turns `source/` into `data/` (and runs `build_map.py` for `data/map.json`) | **No** |
 
 ## Build
 
@@ -70,3 +72,9 @@ The viewer's "Show ancestors" button draws a bottom-up chart from `father_id` an
 ## Place on chart (1978)
 
 Each drawn वंशावळ in the book prints a town under its last generation, showing where that branch lived when the book was compiled. These are stored per family in `source/gharane/<n>/tree_places.json` (`{"person id": "place"}`), attached to the last-generation people in that column. Where two places are stacked under one column, both are kept as "A / B". `build_site.py` adds `tree_place` (and a transliterated `tree_place_en`) to each person, and the viewer shows it under the name and as "Place on chart (1978)" in the details panel. It is kept separate from "Lived in", which comes from the text.
+
+## Map (map.html)
+
+`tools/build_map.py` runs at the end of `build_site.py` and writes `data/map.json`. For each family member it estimates a birth year (from the book where it can, otherwise about 30 years after the father and before the children), a death year (the book's, or alive to 1978 if starred, or about 62 years), and a place: the 1978 chart place, else the address, else "lived in", else a "came to …" note, else the father's place, and the घराणे's home village for founders. People are shown at their father's place until about age 20.
+
+To place a new name, add a row (or an alias) to `source/map/places.tsv` and rebuild. `source/map/unresolved.tsv` lists every place name the build could not place, most frequent first. Rows marked `l` in the `conf` column are best guesses still to be confirmed; the map draws them with a dashed circle. New families need a line in `source/map/families.tsv`.

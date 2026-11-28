@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gokhale Kulvruttant · नकाशा · Map</title>
+<meta name="description" content="Where the Gokhale families lived, decade by decade, from the 1978 Gokhale Kulvruttant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/leaflet/leaflet.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6faff,#0c1622);--paper:light-dark(#fff,#132131);--ink:light-dark(#14213d,#e6eef8);--mute:light-dark(#5a6b80,#9fb2c8);
+--green:light-dark(#1769aa,#6cb8ff);--line:light-dark(#c9d8ea,#33506e);--gold:light-dark(#d08a00,#f5c451);--band:light-dark(#1769aa,#0f3d66);--soft:light-dark(#eaf3fc,#1a2c40)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+.mr{font-family:"Tiro Devanagari Marathi",Mukta,serif}
+.topnav{background:var(--band);color:#fff;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;align-items:baseline;padding:14px max(5vw,16px)}
+.topnav a{color:#d6e8fa;text-decoration:none;font-weight:600;margin-left:18px}.topnav .brand{margin:0;color:#fff;font:400 24px "Tiro Devanagari Marathi",serif}
+@media (max-width:820px){.topnav span a{margin:0 14px 0 0}}
+header{max-width:1240px;margin:0 auto;padding:28px max(5vw,16px) 8px}
+h1{margin:0;font:400 clamp(32px,5vw,46px)/1.1 "Tiro Devanagari Marathi",serif;color:var(--green)}
+.lede{margin:8px 0 0;max-width:75ch;color:var(--mute)}
+main{max-width:1240px;margin:0 auto;padding:12px max(5vw,16px) 50px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 12px}
+.tabs button{font:600 16px Mukta,sans-serif;padding:9px 16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--green);border-color:var(--green);color:#fff}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:10px}
+select{font:16px Mukta,sans-serif;padding:8px 10px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);max-width:100%}
+label.ck{display:flex;gap:8px;align-items:center;cursor:pointer}
+label.ck input{width:20px;height:20px}
+.timeline{display:grid;grid-template-columns:auto auto 1fr;gap:12px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:10px}
+.timeline[hidden]{display:none}
+#play{font:700 16px Mukta,sans-serif;min-width:96px;min-height:44px;border-radius:10px;border:0;background:var(--gold);color:#1b1300;cursor:pointer}
+#decLabel{font:400 30px/1 "Tiro Devanagari Marathi",serif;color:var(--green);min-width:4.2ch;text-align:center}
+#dec{width:100%;accent-color:var(--green);min-height:32px}
+.tl-sub{grid-column:1/-1;color:var(--mute);font-size:15px;margin-top:-4px}
+#map{height:min(72vh,680px);border-radius:12px;border:1px solid var(--line);background:var(--soft)}
+.leaflet-container{font:15px Mukta,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)}}
+:root[data-theme=dark] .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;font-size:15px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.legend .dash{border:2px dashed var(--ink);background:none;width:14px;height:14px}
+.panel{margin-top:16px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.panel h2{margin:0 0 4px;font:400 26px/1.2 "Tiro Devanagari Marathi",serif;color:var(--green)}
+.panel .sub{margin:0 0 10px;color:var(--mute);font-size:15px}
+.people{columns:3 260px;column-gap:24px;margin:0;padding:0;list-style:none}
+.people li{break-inside:avoid;padding:3px 0;border-bottom:1px solid var(--soft);font-size:15px}
+.people a{color:var(--ink);text-decoration:none}.people a:hover{color:var(--green);text-decoration:underline}
+.people small{color:var(--mute)}
+.inf{color:var(--mute);font-style:italic}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--soft);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums}th.n{text-align:right}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--soft)}
+.tablewrap{overflow-x:auto}
+@media (max-width:600px){th:nth-child(2),td:nth-child(2),th:nth-child(4),td:nth-child(4){display:none}#map{height:62vh}.timeline{grid-template-columns:auto 1fr}#dec{grid-column:1/-1}}
+details.how{margin-top:16px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 18px}
+details.how summary{cursor:pointer;font-weight:700;color:var(--green);min-height:32px}
+details.how li{margin:4px 0}
+.btnlink{font:600 15px Mukta,sans-serif;border:1px solid var(--line);background:var(--soft);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;min-height:36px}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Site"><a class="brand" href="index.html">Gokhale Kulvruttant</a><span><a href="index.html#families">घराणी · Family trees</a><a href="map.html" aria-current="page">नकाशा · Map</a><a href="articles.html">लेख · Articles</a></span></nav>
+<header>
+  <h1>नकाशा · Where the families lived</h1>
+  <p class="lede">Every family member in the book, placed on the map. Move the slider to see where the Gokhales were living in each decade, or open “All places” for every town and village the book names, with how many people are linked to it.</p>
+</header>
+<main>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tabTime" aria-selected="true">दशक · Through the decades</button>
+    <button role="tab" id="tabAll" aria-selected="false">सर्व ठिकाणे · All places</button>
+  </div>
+  <div class="controls">
+    <select id="fam" aria-label="Choose a घराणे"><option value="">सर्व घराणी · All families</option></select>
+    <label class="ck"><input type="checkbox" id="inf" checked> Include places worked out from the father’s place</label>
+  </div>
+  <div class="timeline" id="timeline">
+    <button id="play" type="button">▶ Play</button>
+    <div id="decLabel">1900s</div>
+    <input type="range" id="dec" min="1600" max="1970" step="10" value="1900" aria-label="Decade">
+    <div class="tl-sub" id="tlSub"></div>
+  </div>
+  <div id="map" role="region" aria-label="Map"></div>
+  <div class="legend" id="legend"></div>
+  <section class="panel" id="panel"><h2>Click a circle</h2><p class="sub">Click any circle on the map to list the people there.</p></section>
+  <details class="how">
+    <summary>How the decades and places are worked out</summary>
+    <ul>
+      <li><b>Years are estimates.</b> About six in ten people have a birth year in the book (from a date, or from their age when the book was compiled in the early 1970s). Everyone else is given a year that fits the tree: about 30 years after their father and before their children. The 1978 book’s living members anchor the youngest generation.</li>
+      <li><b>Lifetimes.</b> A death year is the book’s when it gives one. People starred as living in the book are shown up to the 1970s. Others are shown for about 62 years.</li>
+      <li><b>Places from the book.</b> A person’s own place is the town printed under their line on the 1978 chart, else their address, else where the text says they lived or came to. A married daughter is shown at her husband’s town when the book names it.</li>
+      <li><b>Places worked out.</b> When the book gives no place, a person is shown at their father’s place, and the founder of a घराणे at the family’s home village. Untick the box above to hide these.</li>
+      <li><b>Moving.</b> Someone with a place of their own is shown at their father’s place until about age 20, and at their own place after.</li>
+      <li><b>Dashed circles</b> are villages whose exact position we still need to confirm. Towns and cities are exact; villages are within a few kilometres.</li>
+      <li>Only family members born Gokhale are counted; wives and husbands are not, so each person is counted once.</li>
+    </ul>
+  </details>
+</main>
+<footer>Map data © OpenStreetMap contributors. Places and years worked out from the <i>Gokhale Kulvruttant</i> (1978).</footer>
+<script src="assets/leaflet/leaflet.js"></script>
+<script>
+const COLORS={konkan:'#0f8b8d',west:'#1769aa',mumbai:'#7b4bb7',mh:'#d9822b',karnataka:'#c2413b',mp:'#3c8d2f',gujarat:'#8a5a2b',india:'#6b7a8f',abroad:'#c2477f'};
+const REGION={konkan:'Konkan and Goa',west:'Western Maharashtra',mumbai:'Mumbai and Thane',mh:'Rest of Maharashtra',karnataka:'North Karnataka',mp:'Madhya Pradesh',gujarat:'Gujarat',india:'Elsewhere in India',abroad:'Abroad'};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D,PL,PE,mode='time',layer,sel=null,timer=null;
+const map=L.map('map',{zoomSnap:.5,worldCopyJump:true}).setView([18.6,75.2],6);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:14,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+layer=L.layerGroup().addTo(map);
+$('legend').innerHTML=Object.entries(REGION).map(([k,v])=>`<span><i style="background:${COLORS[k]}"></i>${v}</span>`).join('')+'<span><i class="dash"></i>Position still to confirm</span>';
+
+fetch('data/map.json').then(r=>r.json()).then(d=>{
+  D=d;const pc=d.place_columns;PL=d.places.map(a=>Object.fromEntries(pc.map((k,i)=>[k,a[i]])));
+  const c=d.people_columns;PE=d.people.map(a=>Object.fromEntries(c.map((k,i)=>[k,a[i]])));
+  const fams=Object.entries(d.families).sort((a,b)=>+a[0]-+b[0]);
+  $('fam').insertAdjacentHTML('beforeend',fams.map(([n,[en,mr]])=>`<option value="${n}">${n}. ${esc(mr)} · ${esc(en)}</option>`).join(''));
+  const minB=Math.min(...PE.map(p=>p.born));$('dec').min=Math.max(1550,Math.floor(minB/10)*10);
+  readHash();draw();
+});
+
+function readHash(){const h=new URLSearchParams(location.hash.slice(1));
+  if(h.get('fam'))$('fam').value=h.get('fam');if(h.get('dec'))$('dec').value=h.get('dec');
+  if(h.get('view')==='all')setMode('all',true);}
+function writeHash(){const h=new URLSearchParams();if(mode==='all')h.set('view','all');else h.set('dec',$('dec').value);if($('fam').value)h.set('fam',$('fam').value);history.replaceState(null,'','#'+h)}
+
+function placeAt(p,dec){ // where person p is during decade dec, or -1
+  if(p.born>dec+9)return -1;
+  const end=p.died==null?D.params.end_year:p.died; if(end<dec)return -1;
+  const mid=Math.max(dec+5,p.born);
+  return (mid<p.born+D.params.move_age)?p.child_place:p.adult_place;
+}
+function people(){const f=$('fam').value,inf=$('inf').checked;return PE.filter(p=>(!f||p.family===f)&&(inf||p.how<2))}
+
+function groups(){
+  const g=new Map(),ps=people();
+  if(mode==='time'){const dec=+$('dec').value;
+    for(const p of ps){const i=placeAt(p,dec);if(i<0)continue;(g.get(i)||g.set(i,[]).get(i)).push(p)}}
+  else{for(const p of ps){for(const i of new Set([p.child_place,p.adult_place])){if(i<0)continue;(g.get(i)||g.set(i,[]).get(i)).push(p)}}}
+  return g;
+}
+function draw(){
+  if(!D)return;layer.clearLayers();const g=groups();
+  const max=Math.max(1,...[...g.values()].map(a=>a.length));
+  let tot=0;
+  for(const [i,a] of [...g.entries()].sort((x,y)=>y[1].length-x[1].length)){
+    const pl=PL[i];tot+=a.length;
+    const r=4+22*Math.sqrt(a.length/max);
+    const m=L.circleMarker([pl.lat,pl.lon],{radius:r,color:pl.conf==='l'?'#222':'#fff',weight:pl.conf==='l'?2:1,dashArray:pl.conf==='l'?'4 3':null,fillColor:COLORS[pl.region]||'#888',fillOpacity:.72});
+    const stated=a.filter(p=>p.how<2).length;
+    m.bindTooltip(`<b>${esc(pl.en)}</b> <span class="mr">${esc(pl.mr)}</span><br>${a.length} ${a.length===1?'person':'people'}${a.length-stated?` (${stated} from the book, ${a.length-stated} worked out)`:''}`);
+    m.on('click',()=>{sel=i;showPanel(i,a)});m.addTo(layer);
+  }
+  if(mode==='time'){const dec=+$('dec').value;$('decLabel').textContent=dec+'s';
+    $('tlSub').textContent=`${tot.toLocaleString('en-IN')} people on the map in the ${dec}s, in ${g.size} places.`}
+  if(sel!=null&&g.has(sel))showPanel(sel,g.get(sel));else if(mode==='all')showTable(g);else resetPanel();
+  writeHash();
+}
+function resetPanel(){$('panel').innerHTML='<h2>Click a circle</h2><p class="sub">Click any circle on the map to list the people there.</p>'}
+function showPanel(i,a){
+  const pl=PL[i];const title=mode==='time'?`in the ${$('dec').value}s`:'at any time';
+  const lim=400,rows=[...a].sort((x,y)=>x.born-y.born).slice(0,lim);
+  $('panel').innerHTML=`<h2>${esc(pl.en)} <span class="mr">${esc(pl.mr)}</span></h2>
+  <p class="sub">${a.length} ${a.length===1?'person':'people'} ${title} · ${REGION[pl.region]}${pl.conf==='l'?' · position still to confirm':''}. <i>Grey italics</i>: place worked out from the father’s place. Years with “c.” are estimates.</p>
+  <ul class="people">${rows.map(p=>`<li class="${p.how>=2?'inf':''}"><a href="tree.html#${encodeURIComponent(p.family)}:${encodeURIComponent(p.id)}">${esc(p.name_en)}</a> <span class="mr">${esc(p.name_mr)}</span> <small>· ${p.family} · ${p.born_from_book?'':'c. '}${p.born}${p.living?'–living 1978':'–'+(p.died??'')}</small></li>`).join('')}</ul>
+  ${a.length>lim?`<p class="sub">Showing the first ${lim} by birth year.</p>`:''}
+  ${mode==='all'?'<p><button class="btnlink" id="back">← All places</button></p>':''}`;
+  if($('back'))$('back').onclick=()=>{sel=null;draw()};
+}
+function showTable(g){
+  const rows=[...g.entries()].sort((x,y)=>y[1].length-x[1].length);
+  $('panel').innerHTML=`<h2>All places</h2><p class="sub">${rows.length} places. Click a row to see the people there.</p>
+  <div class="tablewrap"><table><thead><tr><th>Place</th><th>Region</th><th class="n">People</th><th class="n">From the book</th><th>घराणी</th></tr></thead><tbody>
+  ${rows.map(([i,a])=>{const pl=PL[i];const f=[...new Set(a.map(p=>p.family))].sort((x,y)=>x-y);
+    return `<tr data-i="${i}"><td><b>${esc(pl.en)}</b> <span class="mr">${esc(pl.mr)}</span>${pl.conf==='l'?' <small class="inf">(to confirm)</small>':''}</td><td>${REGION[pl.region]}</td><td class="n">${a.length}</td><td class="n">${a.filter(p=>p.how<2).length}</td><td>${f.slice(0,12).join(', ')}${f.length>12?' …':''}</td></tr>`}).join('')}
+  </tbody></table></div>`;
+  $('panel').querySelectorAll('tbody tr').forEach(tr=>tr.onclick=()=>{const i=+tr.dataset.i;sel=i;map.setView([PL[i].lat,PL[i].lon],Math.max(map.getZoom(),9));showPanel(i,g.get(i))});
+}
+function setMode(m,silent){mode=m;sel=null;$('tabTime').setAttribute('aria-selected',m==='time');$('tabAll').setAttribute('aria-selected',m==='all');
+  $('timeline').hidden=m!=='time';stop();if(!silent)draw();}
+function stop(){if(timer){clearInterval(timer);timer=null;$('play').textContent='▶ Play'}}
+$('tabTime').onclick=()=>setMode('time');$('tabAll').onclick=()=>setMode('all');
+$('dec').oninput=()=>{draw()};
+$('fam').onchange=()=>{sel=null;draw();fitFamily()};$('inf').onchange=draw;
+$('play').onclick=()=>{if(timer){stop();return}
+  const s=$('dec');if(+s.value>=+s.max)s.value=s.min;$('play').textContent='❚❚ Pause';
+  timer=setInterval(()=>{if(+s.value>=+s.max){stop();return}s.value=+s.value+10;draw()},900)};
+function fitFamily(){const f=$('fam').value;const ps=people();const ids=new Set();ps.forEach(p=>{if(p.adult_place>=0)ids.add(p.adult_place);if(p.child_place>=0)ids.add(p.child_place)});
+  const pts=[...ids].map(i=>[PL[i].lat,PL[i].lon]).filter(([la,lo])=>lo>60&&lo<95);
+  if(f&&pts.length)map.fitBounds(pts,{padding:[30,30],maxZoom:9});else if(!f)map.setView([18.6,75.2],6)}
+</script>
+</body>
+</html>

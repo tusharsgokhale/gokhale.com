@@ -5,14 +5,14 @@
     python3 tools/build_site.py --mode public   # hides addresses and exact birth dates of people who may be alive
 
 Input:  source/gharane/<number>/data.json  (+ optional photos/ folder)
-Output: data/gharane/<number>/data.json, data/gharane/<number>/photos/, data/index.json, data/search.json
+Output: data/gharane/<number>/data.json, data/gharane/<number>/photos/, data/index.json, data/search.json, data/map.json
 
 Besides copying, the build:
   * fills in English transliterations, full names and children lists;
   * turns every wife, every daughter's husband, and their fathers into separate linked people
     (kind = spouse / husband / inlaw), so the site can show anyone's ancestors bottom-up;
   * links each child to a mother when the book makes it clear which wife that was.
-Upload index.html, tree.html, assets/ and data/ to the web server. Do NOT upload source/ or tools/.
+Upload index.html, tree.html, map.html, articles.html, assets/ and data/ to the web server. Do NOT upload source/ or tools/.
 """
 import argparse, json, re, shutil, sys
 from pathlib import Path
@@ -246,6 +246,8 @@ def main():
     (out / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     import build_articles
     build_articles.main()
+    import build_map
+    build_map.main()
     print(f"{a.mode} build: {len(index)} घराणी, {sum(g['people'] for g in index)} family members, {len(search)} searchable names -> {out}")
 
 
