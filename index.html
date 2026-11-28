@@ -70,6 +70,15 @@ main{padding:44px max(5vw,16px) 60px;max-width:1680px;margin:0 auto}
 .card h3{margin:2px 0 4px;font:400 26px/1.15 "Tiro Devanagari Marathi",serif;color:var(--green)}
 .card p{margin:0;font-size:15px;color:var(--mute)}
 .card .n{color:var(--ink);font-weight:600}
+/* What the digital edition adds beyond the printed book */
+.adds{max-width:1680px;margin:44px auto 0;padding:0 max(5vw,16px)}
+.adds h2{margin:0;font:400 clamp(26px,3.4vw,36px)/1.2 "Tiro Devanagari Marathi",serif;color:var(--green)}
+.adds h2 small{display:block;font:600 15px Mukta,sans-serif;color:var(--mute);letter-spacing:.04em;margin-top:4px}
+.adds .intro{max-width:80ch;margin:10px 0 18px}
+.addgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
+.add{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:18px 20px}
+.add h3{margin:0 0 6px;font-size:19px;line-height:1.3}.add h3 .mr{display:block;font-weight:400;font-size:22px;color:var(--green)}
+.add p{margin:0 0 10px;color:var(--ink)}.add a{color:var(--green);font-weight:700}
 footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1680px;margin:0 auto}
 </style>
 </head>
@@ -95,10 +104,21 @@ footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1
   <p class="seq ai">And thanks to <b>Claude</b> and the AI gods, who made it possible to turn hundreds of old scanned pages into this searchable, digitized record.</p>
   </div>
 </section>
+<section class="adds" aria-labelledby="adds-h">
+  <h2 id="adds-h">१९७८ नंतर नवे<small>What this digital edition adds to the printed book</small></h2>
+  <p class="intro">The 1978 elders gathered the names. A printed book could only list them, page after page. With every घराणे now in one searchable record, we can do a few things they could not, while keeping their text exactly as printed.</p>
+  <div class="addgrid">
+    <div class="add"><h3><span class="mr">ठिकाणांचा नवा अर्थ</span>Places, read again</h3><p>Every village, town and address in the book, about 375 places in all, has been matched to a point on a modern map. Where a name was ambiguous, we chose a reading and said so. Goregaon in a 1978 address means Mumbai, while the home village of two घराणी is Goregaon in Mangaon. Places that are still best guesses are marked, so families can correct them.</p></div>
+    <div class="add"><h3><span class="mr">धागे जोडताना</span>Connecting the dots</h3><p>The book listed each घराणे on its own. Here one search covers all 13,000-plus names. More than 6,000 wives, husbands and in-laws are linked as people in their own right. An ancestor chart follows a mother's and a grandmother's families too. Adoptions point from one family to the other.</p></div>
+    <div class="add"><h3><span class="mr">नकाशा</span>A map 1978 could not draw</h3><p>The book printed a railway map of India and a list of Gokhale villages and invited readers to study how the kul spread. The new map does that study. Move a decade slider from 1600 to the 1970s and watch the families leave the Konkan for Pune, Mumbai, Karnataka and central India.</p><p><a href="map.html">Open the map →</a></p></div>
+    <div class="add"><h3><span class="mr">जुनी छायाचित्रे</span>Old photographs, restored</h3><p>The book's photographs were printed small and have faded over almost fifty years. We are trying to bring about 400 of them back: cleaning, gently sharpening and softly colouring them with AI, while always keeping the original scan one click away, so you can always compare the two.</p><p><a href="gallery.html">See the restored photos →</a></p></div>
+    <div class="add"><h3><span class="mr">आडनावाची कहाणी</span>The story of the name, retold</h3><p>A new article brings together what the book says in several chapters about the Gokhale surname, its meaning, gotra and Velneshwar roots. It adds what the trees and the map now show, and some newer public information, with sources and doubts marked.</p><p><a href="articles.html#gokhale-name">Where the Gokhale name comes from →</a></p></div>
+  </div>
+</section>
 <section class="doors" aria-label="Start here">
   <a class="door" href="#families"><span class="dk">वंशावळी</span><b>Family trees</b><span id="doorStats">Open a घराणे and follow its tree, generation by generation.</span><span class="go">Browse the घराणी →</span></a>
-  <a class="door" href="articles.html"><span class="dk">लेख</span><b>Articles</b><span>Where the Gokhale name comes from, gotra and कुलदैवत, कुलाचार, Gokhales in history, and the family histories.</span><span class="go">Read the articles →</span></a>
-  <a class="door" href="gallery.html"><span class="dk">छायाचित्रे</span><b>Photos</b><span>Every photograph from the book, restored and coloured, each linked to the person in their family tree.</span><span class="go">See the photos →</span></a>
+  <a class="door" href="articles.html"><span class="dk">लेख</span><b>Articles</b><span>A new summary of where the Gokhale name comes from, the book's chapters on gotra and कुलदैवत, कुलाचार, Gokhales in history, and the family histories.</span><span class="go">Read the articles →</span></a>
+  <a class="door" href="gallery.html"><span class="dk">छायाचित्रे</span><b>Photos</b><span>Every photograph from the book, restored and coloured as we go, each linked to the person in their family tree.</span><span class="go">See the photos →</span></a>
   <a class="door" href="map.html"><span class="dk">नकाशा</span><b>Map</b><span>Where the Gokhales lived, decade by decade, from the Konkan villages to Pune, Mumbai, Karnataka and beyond.</span><span class="go">Open the map →</span></a>
 </section>
 <section class="appeal" id="join">

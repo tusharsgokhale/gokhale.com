@@ -37,6 +37,7 @@ article h1{font:400 clamp(30px,4.5vw,44px)/1.15 "Tiro Devanagari Marathi",serif;
 article h2{font:400 26px/1.25 "Tiro Devanagari Marathi",serif;color:var(--green);margin:44px 0 10px;scroll-margin-top:16px;text-wrap:balance}
 article h3{font-size:19px;margin:28px 0 8px}
 article p{margin:0 0 14px}
+article a{color:var(--green)}
 .meta{color:var(--mute);font-size:15px;margin-bottom:22px}
 .meta a{color:var(--green)}
 figure{margin:22px 0;max-width:360px}
@@ -85,7 +86,7 @@ function nav(){
 function home(){
   cur=null;nav();document.title='लेख · Articles · Gokhale Kulvruttant';
   art.className='home';
-  art.innerHTML=`<h1>लेख</h1><p class="meta">Articles from the <i>Gokhale Kulvruttant</i> (1978). The opening chapters on the Gokhale kul are in Marathi as printed; the guide and family histories are translated into English with names kept in Marathi. Each family's history is also linked from its tree.</p>`+
+  art.innerHTML=`<h1>लेख</h1><p class="meta">Articles from the <i>Gokhale Kulvruttant</i> (1978). The opening chapters on the Gokhale kul are in Marathi as printed; the guide and family histories are translated into English with names kept in Marathi. Each family's history is also linked from its tree. <a href="#gokhale-name">Where the Gokhale name comes from</a> is a new summary written for this edition.</p>`+
     groups().map(G=>`<h2 class="mr">${esc((GR[G.g]||[G.g])[0])} <small style="font:600 15px Mukta,sans-serif;color:var(--mute)">${esc((GR[G.g]||['',''])[1])}</small></h2>`+G.items.map(a=>`<a class="card" href="#${esc(a.slug)}"><h3>${esc(a.title_mr)}</h3><p><b>${esc(a.title_en)}</b></p><p>${esc(a.summary||'')}</p><p>${a.toc?.length?a.toc.length+' sections · ':''}about ${Math.max(1,Math.round(a.words/230))} min read</p></a>`).join('')).join('');
 }
 async function show(slug,sec){

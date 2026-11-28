@@ -1,5 +1,13 @@
 [
  {
+  "slug": "gokhale-name",
+  "title_mr": "गोखले: एका आडनावाची कहाणी",
+  "title_en": "Where the Gokhale name comes from: a modern summary",
+  "summary": "New for the digital edition: the origin of the surname in plain language. The sixty Chitpavan names and the काश्यप gotra, five explanations of the word गोखले, वेळणेश्वर as the root, the oldest mentions (1488), Gokhales by other names (रास्ते, पालकर, बडे), and how the families moved from the Konkan to Pune and Mumbai, with sources.",
+  "source": "Written for the digital edition (2026), from the 1978 book and newer public sources",
+  "group": "intro"
+ },
+ {
   "slug": "intro-front",
   "title_mr": "ग्रंथारंभ: अर्पण, शुभेच्छा आणि कार्यकारी मंडळ",
   "title_en": "The book's opening: dedication, good wishes and the committee",

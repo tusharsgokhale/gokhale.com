@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Render source/articles/*.md (listed in source/articles/index.json) to data/articles/.
-A small Markdown subset: #/##/### headings, paragraphs, - and 1. lists, | tables |, > quotes,
+A small Markdown subset: [text](url) links, #/##/### headings, paragraphs, - and 1. lists, | tables |, > quotes,
 ---, ![alt](src), **bold**, *italic*, _italic_. Output: data/articles/index.json and <slug>.html fragments."""
 import html, json, re, shutil
 from pathlib import Path
@@ -10,7 +10,23 @@ SRC, DST = ROOT / "source" / "articles", ROOT / "data" / "articles"
 
 ESC = {"*": "&#42;", "_": "&#95;", "#": "#", "-": "-", ".": ".", "!": "!", "|": "|", "[": "[", "]": "]", "(": "(", ")": ")", "+": "+", "\\": "\\", "`": "`"}
 
+LINK = re.compile(r"\[([^\]]+)\]\(((?:https?://|#|[\w.-]+\.html)[^)\s]*)\)")
+
 def inline(s):
+    # [text](url) links: pulled out first so URL characters never meet the bold/italic rules
+    links = []
+    def keep(m):
+        links.append((m.group(1), m.group(2)))
+        return f"\x00{len(links) - 1}\x00"
+    s = LINK.sub(keep, s)
+    s = _inline(s)
+    def put(m):
+        t, u = links[int(m.group(1))]
+        ext = ' target="_blank" rel="noopener"' if u.startswith("http") else ""
+        return f'<a href="{html.escape(u)}"{ext}>{_inline(t)}</a>'
+    return re.sub(r"\x00(\d+)\x00", put, s)
+
+def _inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r"\\([*_#\-.!|\[\]()+\\`])", lambda m: ESC[m.group(1)], s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
