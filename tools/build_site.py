@@ -198,6 +198,7 @@ def validate(num, people):
 
 
 def main():
+    import supplement
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["public", "full"], default="full")
     a = ap.parse_args()
@@ -213,6 +214,7 @@ def main():
         d = json.loads(f.read_text(encoding="utf-8"))
         meta = d["meta"]
         num = meta["number"]
+        supplement.apply(num, d["people"])
         tp = src / "tree_places.json"
         if tp.exists():
             places = json.loads(tp.read_text(encoding="utf-8"))
