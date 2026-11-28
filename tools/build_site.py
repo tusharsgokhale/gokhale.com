@@ -230,6 +230,11 @@ def main():
         if a.mode == "public":
             people = [redact(p) for p in people]
             meta = dict(meta, privacy="For privacy, exact birth dates and addresses of people who may still be alive are not shown.")
+        for p in people:  # restored copies made by tools/restore_photos.py
+            for f in p.get("photos", []):
+                enh = Path(f["src"]).parent / "enhanced" / Path(f["src"]).name
+                if (src / enh).is_file():
+                    f["enhanced"] = enh.as_posix()
         dst = out / "gharane" / num
         dst.mkdir()
         (dst / "data.json").write_text(json.dumps({"meta": meta, "people": people}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

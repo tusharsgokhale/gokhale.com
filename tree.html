@@ -83,6 +83,8 @@ dt{color:var(--mute);font-size:14px}dd{margin:0}
 .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0}
 .photos figure{margin:0}.photos img{width:100%;border-radius:6px;filter:sepia(.15)}
 .photos figcaption{font-size:13px;color:var(--mute)}
+.photos img[data-e]{filter:none}.photos.orig img[data-e]{filter:sepia(.15)}
+.pm{font-size:12px;color:var(--mute);margin:-4px 0 10px}.pm button{font:inherit;border:1px solid var(--line,#ccc);background:none;color:inherit;padding:2px 8px;cursor:pointer}.pm button:first-child{border-radius:6px 0 0 6px}.pm button:nth-child(2){border-radius:0 6px 6px 0;margin-right:6px}.pm button.on{background:var(--ink);color:var(--bg,#fff)}
 .close{display:none}
 ul.tidy{padding-left:18px;margin:6px 0}ul.tidy li{margin:3px 0}
 @media(max-width:600px){header p{display:none}.chips{flex-wrap:nowrap;overflow-x:auto;width:100%}.chip{flex:none}.bar{gap:6px;padding:8px 12px}}
@@ -205,7 +207,9 @@ function show(p){
   <div class="badges">${ext?`<span class="badge" style="color:var(--vio)">${esc(KIND[p.kind])}${p.derived?' · name derived':''}</span>`:`<span class="badge">पिढी ${MRN(p.gen)} · generation ${p.gen}</span>${VSN[p.vanshaval]?`<span class="badge">${esc(VSN[p.vanshaval])}${VSH[p.vanshaval]?': '+esc(VSH[p.vanshaval]):''}</span>`:''}`}${p.living?'<span class="badge live">★ living when recorded</span>':''}${p.gender==='F'&&!ext?'<span class="badge" style="color:var(--rose)">daughter</span>':''}${p.birth_order?`<span class="badge">birth order ${p.birth_order}</span>`:''}${p.adopted?'<span class="badge">दत्तक (adopted)</span>':''}</div>`;
   if(ext)s+=`<p>${relLine(p)}</p>`;
   s+=`<button class="act" data-ped="${esc(p.id)}">Show ancestors (bottom-up chart)</button>`;
-  if(p.photos)s+=`<div class="photos">${p.photos.map(f=>`<figure><img src="${esc(BASE+f.src)}" alt="${esc(f.caption)}" loading="lazy"><figcaption class="mr">${esc(f.caption)}</figcaption></figure>`).join('')}</div>`;
+  if(p.photos){const enh=p.photos.some(f=>f.enhanced);
+    s+=`<div class="photos${enh&&PM==='o'?' orig':''}">${p.photos.map(f=>`<figure><img src="${esc(BASE+(f.enhanced&&PM!=='o'?f.enhanced:f.src))}"${f.enhanced?` data-o="${esc(BASE+f.src)}" data-e="${esc(BASE+f.enhanced)}"`:''} alt="${esc(f.caption)}" loading="lazy"><figcaption class="mr">${esc(f.caption)}</figcaption></figure>`).join('')}</div>`;
+    if(enh)s+=`<p class="pm"><button data-pm="e" class="${PM!=='o'?'on':''}">Restored</button><button data-pm="o" class="${PM==='o'?'on':''}">Original scan</button> <span>Restored photos are straightened, cleaned, enlarged and coloured by computer. The colours are a guess, not a record.</span></p>`}
   const life=row('Born',p.born)+row('Died',p.died)+row('Age at death',p.died_age)+row('Age (as recorded)',p.age)+row('Education',p.education)+row('Occupation',p.occupation)+row('Address',p.address)+(p.tree_place?`<dt>Place on chart (1978)</dt><dd><span class="mr">${esc(p.tree_place)}</span> · ${esc(p.tree_place_en||'')}</dd>`:'')+row('Lived in',p.residence)+(p.maiden_family_mr?`<dt>Parents' family</dt><dd class="mr">${esc(p.maiden_family_mr)}</dd>`:'')+(p.family_note?`<dt>Family</dt><dd class="mr">${esc(p.family_note)}</dd>`:'')+(p.page?row('Source',`Book page ${p.page}`):'');
   if(life)s+=`<h3>Life</h3><dl>${life}</dl>`;
   if((p.spouse_ids||[]).length)s+=`<h3>${p.spouse_ids.length>1?(p.gender==='M'?'Wives':'Spouses'):(p.gender==='M'?'Wife':'Husband')}</h3>`+p.spouse_ids.map(spCard).join('');
@@ -235,7 +239,12 @@ function chips(){document.getElementById('chips').innerHTML=VSO.map(k=>`<button 
 function setMode(m,id){mode=m;pedRoot=id||null;document.getElementById('mode').style.display=m==='ped'?'flex':'none';
   if(m==='ped')document.getElementById('modeName').textContent=P[id].full_name_mr||P[id].name_mr;
   draw();if(m==='ped'){const r=layout,H=svg.node().clientHeight,W=svg.node().clientWidth,b=g.node().getBBox();svg.interrupt();const kf=Math.min(.85,(W-40)/(b.width+40),(H-60)/(b.height+60));if(kf>=.45){svg.call(zoom.transform,d3.zoomIdentity.translate(W/2-(b.x+b.width/2)*kf,(H-b.height*kf)/2-b.y*kf).scale(kf))}else{const k=.7;svg.call(zoom.transform,d3.zoomIdentity.translate(W/2-r.x*k,H-110).scale(k))}}else{const t=sel&&isMember(P[sel])?sel:null;t?center(t):home()}}
+let PM='e';try{PM=localStorage.getItem('photoMode')||'e'}catch(_){}
 document.addEventListener('click',e=>{
+  const pm=e.target.closest('[data-pm]');if(pm){PM=pm.dataset.pm;try{localStorage.setItem('photoMode',PM)}catch(_){}
+    document.querySelectorAll('img[data-e]').forEach(i=>i.src=PM==='o'?i.dataset.o:i.dataset.e);
+    document.querySelectorAll('.photos').forEach(d=>d.classList.toggle('orig',PM==='o'));
+    document.querySelectorAll('[data-pm]').forEach(b=>b.classList.toggle('on',b.dataset.pm===PM));return}
   const ped=e.target.closest('[data-ped]');if(ped){setMode('ped',ped.dataset.ped);if(innerWidth<=900)panel.classList.remove('open');return}
   const go=e.target.closest('[data-go]');if(go){const id=go.dataset.go;document.getElementById('results').style.display='none';
     if(mode==='ped'&&layout.descendants().some(n=>n.data.p.id===id)){sel=id;draw();center(id);show(P[id]);return}
