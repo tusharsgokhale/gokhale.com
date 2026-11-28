@@ -1,0 +1,272 @@
+{
+ "meta": {
+  "number": "109",
+  "number_mr": "१०९",
+  "village_mr": "धाऊलवल्ली",
+  "village_en": "Dhaulvalli",
+  "title_mr": "धाऊलवल्ली",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "धाऊलवल्ली; मुंबई; कोल्हापूर",
+  "source": "Gokhale Kulavruttant (1978), page 896",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "धाऊलवल्ली",
+   "मुंबई",
+   "दादर",
+   "जानशी",
+   "रत्नागिरी",
+   "कोल्हापूर",
+   "वडूज"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "श्री यशवंत दिनकर writes that his family is from धाऊलवल्ली, but it could not be linked to the large धाऊलवल्ली family or to any other family, so it is given separately here.",
+   "The same page gives a second small line, from संभाजी, with information supplied by श्रीमती सरस्वती अनंत गोखले of कोल्हापूर."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ १",
+    "label_en": "श्रीधर"
+   },
+   {
+    "id": "2",
+    "label_mr": "वंशावळ २",
+    "label_en": "संभाजी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "धाऊलवल्ली गोखले घराणे (१०९)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Small lines not linked to the main धाऊलवल्ली family."
+   ]
+  },
+  {
+   "id": "g109-shridhar1",
+   "parent": "root",
+   "name_mr": "श्रीधर",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "896",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g109-dinkar2",
+   "parent": "g109-shridhar1",
+   "name_mr": "दिनकर",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "896",
+   "notes": [
+    "Died at age 55."
+   ],
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा",
+     "alias_mr": "जनाबाई",
+     "parent_or_maiden": "father फडके, जानशी"
+    }
+   ]
+  },
+  {
+   "id": "g109-yashwant3",
+   "parent": "g109-dinkar2",
+   "name_mr": "यशवंत",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "19-8-1937",
+   "education": "B.A.",
+   "occupation": "Indian Posts and Telegraphs",
+   "address": "मर्हमदी मंझील, fourth floor, गोखले रोड नॉर्थ, दादर, मुंबई 28",
+   "page": "896",
+   "notes": [
+    "He writes that his family is from धाऊलवल्ली, but it could not be linked to the large धाऊलवल्ली family or to any other, so it is given separately."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुनीता",
+     "alias_mr": "प्रतिभा",
+     "parent_or_maiden": "father गजानन रामकृष्ण आपटे, रत्नागिरी",
+     "living": true,
+     "age": "32",
+     "education": "B.A."
+    }
+   ]
+  },
+  {
+   "id": "g109-sambhaji1",
+   "parent": "root",
+   "name_mr": "संभाजी",
+   "gen": 1,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "896",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes. Information given by श्रीमती सरस्वती अनंत गोखले."
+   ]
+  },
+  {
+   "id": "g109-krishnaji2",
+   "parent": "g109-sambhaji1",
+   "name_mr": "कृष्णाजी",
+   "gen": 2,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "1926",
+   "occupation": "School master",
+   "page": "896",
+   "spouses": [
+    {
+     "name_mr": "राधा"
+    }
+   ]
+  },
+  {
+   "id": "g109-anant3",
+   "parent": "g109-krishnaji2",
+   "name_mr": "अनंत",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "died": "1935",
+   "age": "32",
+   "education": "Inter",
+   "occupation": "Post office service",
+   "address": "कोल्हापूर",
+   "page": "896",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father रघुनाथ दिवाकर नातू",
+     "living": true,
+     "age": "65"
+    }
+   ]
+  },
+  {
+   "id": "g109-narayan3",
+   "parent": "g109-krishnaji2",
+   "name_mr": "नारायण",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "education": "Inter",
+   "page": "896"
+  },
+  {
+   "id": "g109-yashwant3-d1",
+   "parent": "g109-yashwant3",
+   "name_mr": "वर्षा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "10",
+   "page": "896",
+   "source": "text"
+  },
+  {
+   "id": "g109-yashwant3-d2",
+   "parent": "g109-yashwant3",
+   "name_mr": "शिल्पा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "4",
+   "page": "896",
+   "source": "text"
+  },
+  {
+   "id": "g109-krishnaji2-d1",
+   "parent": "g109-krishnaji2",
+   "name_mr": "वाराणसी",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": false,
+   "husband": "खरे, वडूज",
+   "page": "896",
+   "source": "text"
+  },
+  {
+   "id": "g109-anant3-d1",
+   "parent": "g109-anant3",
+   "name_mr": "कुसुम",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "मनोरमा",
+   "living": true,
+   "born": "28-5-1926",
+   "education": "Matric",
+   "husband": "म. वा. बापट",
+   "page": "896",
+   "source": "text"
+  },
+  {
+   "id": "g109-anant3-d2",
+   "parent": "g109-anant3",
+   "name_mr": "लीला",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "सुलभा",
+   "living": true,
+   "born": "5-2-1929",
+   "education": "Nurse",
+   "husband": "एस्. पी. देशपांडे",
+   "page": "896",
+   "source": "text"
+  },
+  {
+   "id": "g109-anant3-d3",
+   "parent": "g109-anant3",
+   "name_mr": "कमल",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "कमल",
+   "living": true,
+   "born": "31-3-1931",
+   "education": "Nurse",
+   "husband": "शरद गोडबोले",
+   "page": "896",
+   "source": "text"
+  },
+  {
+   "id": "g109-anant3-d4",
+   "parent": "g109-anant3",
+   "name_mr": "विमल",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "प्रतिभा",
+   "living": true,
+   "born": "24-10-1933",
+   "education": "Matric",
+   "husband": "म. श्री. दीक्षित",
+   "page": "896",
+   "source": "text"
+  }
+ ]
+}

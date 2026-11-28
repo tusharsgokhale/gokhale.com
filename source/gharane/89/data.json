@@ -1,0 +1,557 @@
+{
+ "meta": {
+  "number": "89",
+  "number_mr": "८९",
+  "village_mr": "म्हसळे",
+  "village_en": "Mhasale",
+  "title_mr": "म्हसळे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "देवाचे गोठणे; म्हसळे; मुंबई; पुणे",
+  "source": "Gokhale Kulavruttant (1978), pages 874–875",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "देवाचे गोठणे",
+   "म्हसळे",
+   "श्रीवर्धन",
+   "मुंबई",
+   "गोवंडी",
+   "कुर्ला",
+   "पुणे",
+   "रोहे",
+   "आगर",
+   "केळशी",
+   "जंजिरा",
+   "पनवेल",
+   "मंडणगड",
+   "वाली",
+   "वाई",
+   "निजामपूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "हरी दत्तात्रेय writes that this family originally belonged to देवाचे गोठणे and later came to म्हसळे.",
+   "Kuldev श्री वेळणेश्वर; kuldevi श्री महालक्ष्मी. They worship महालक्ष्मी, keep the Ashvin Navaratra with माळ and दिवा, perform बोडण, make an उकडीचा मुखवटा of महालक्ष्मी, worship with घागरी फुंकणे, and offer naivedya to the family deities at देवदिवाळी."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "पांडुरंग"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "म्हसळे गोखले घराणे (८९)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Originally of देवाचे गोठणे; later at म्हसळे."
+   ]
+  },
+  {
+   "id": "g89-pandurang1",
+   "parent": "root",
+   "name_mr": "पांडुरंग",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "874",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g89-narayan2",
+   "parent": "g89-pandurang1",
+   "name_mr": "नारायण",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "भिक्षुकी (priestly work)",
+   "address": "म्हसळे",
+   "page": "874",
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "parent_or_maiden": "father खांबेटे, श्रीवर्धन"
+    }
+   ]
+  },
+  {
+   "id": "g89-gajanan3",
+   "parent": "g89-narayan2",
+   "name_mr": "गजानन",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Astrologer (ज्योतिषी)",
+   "address": "म्हसळे",
+   "page": "874",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "सीता",
+     "parent_or_maiden": "father केशव भास्कर घैसास, श्रीवर्धन"
+    }
+   ]
+  },
+  {
+   "id": "g89-pandurang3",
+   "parent": "g89-narayan2",
+   "name_mr": "पांडुरंग",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "875"
+  },
+  {
+   "id": "g89-trimbak3",
+   "parent": "g89-narayan2",
+   "name_mr": "त्र्यंबक",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "875",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g89-mahadev3",
+   "parent": "g89-narayan2",
+   "name_mr": "महादेव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "म्हसळे",
+   "page": "875"
+  },
+  {
+   "id": "g89-vinayak4",
+   "parent": "g89-gajanan3",
+   "name_mr": "विनायक",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "78",
+   "education": "Matric",
+   "address": "म्हसळे",
+   "page": "874",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g89-vitthal4",
+   "parent": "g89-gajanan3",
+   "name_mr": "विठ्ठल",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "64",
+   "education": "Final",
+   "occupation": "भिक्षुकी (priestly work)",
+   "address": "मु. गोवंडी, पदके चाळ, room no. 2, मुंबई 71",
+   "page": "874-875",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर and kuldevi श्री महालक्ष्मी. They worship महालक्ष्मी, perform बोडण and keep the Ashvin Navaratra."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "alias_mr": "यमुना",
+     "parent_or_maiden": "father हरी मोरेश्वर मनोहर, जंजिरा",
+     "living": true,
+     "age": "54",
+     "education": "4th standard"
+    }
+   ]
+  },
+  {
+   "id": "g89-ramchandra4",
+   "parent": "g89-gajanan3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "875",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g89-dattatray4",
+   "parent": "g89-pandurang3",
+   "name_mr": "दत्तात्रेय",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1928",
+   "education": "7th standard",
+   "occupation": "भिक्षुकी (priestly work)",
+   "address": "म्हसळे",
+   "page": "875",
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा",
+     "alias_mr": "धोंडी",
+     "parent_or_maiden": "father वामन गोविंद सोहनी, म्हसळे"
+    }
+   ]
+  },
+  {
+   "id": "g89-yashwant4",
+   "parent": "g89-pandurang3",
+   "name_mr": "यशवंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "पुणे",
+   "page": "875"
+  },
+  {
+   "id": "g89-raghunath5",
+   "parent": "g89-vitthal4",
+   "name_mr": "रघुनाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-7-1937",
+   "education": "Matric",
+   "occupation": "Clerk, Bombay Municipal Corporation",
+   "address": "नेहरूनगर, कुर्ला, building no. 4, room no. 157",
+   "page": "875",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g89-vaman5",
+   "parent": "g89-vitthal4",
+   "name_mr": "वामन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-2-1940",
+   "education": "Matric",
+   "occupation": "Clerk, L.I.C.",
+   "address": "गोवंडी, पदके हाऊस, मुंबई 71",
+   "page": "875",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g89-avinash5",
+   "parent": "g89-vitthal4",
+   "name_mr": "अविनाश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "17-3-1948",
+   "education": "Matric",
+   "occupation": "Service, Parke Davis; boiler attendant",
+   "page": "875"
+  },
+  {
+   "id": "g89-hemant5",
+   "parent": "g89-vitthal4",
+   "name_mr": "हेमंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-1-1955",
+   "education": "Student",
+   "page": "875"
+  },
+  {
+   "id": "g89-prakash5",
+   "parent": "g89-vitthal4",
+   "name_mr": "प्रकाश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "13-1-1957",
+   "education": "Student",
+   "page": "875"
+  },
+  {
+   "id": "g89-vilas5",
+   "parent": "g89-vitthal4",
+   "name_mr": "विलास",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "21-7-1960",
+   "education": "Student",
+   "page": "875"
+  },
+  {
+   "id": "g89-hari5",
+   "parent": "g89-dattatray4",
+   "name_mr": "हरी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "30-3-1928",
+   "education": "Marathi 7th standard; English 3rd standard",
+   "occupation": "जोशीवृत्ती; कीर्तनकार and astrologer",
+   "address": "म्हसळे",
+   "page": "875",
+   "notes": [
+    "He writes that the family originally belonged to देवाचे गोठणे and later came to म्हसळे.",
+    "Kuldev श्री वेळणेश्वर and kuldevi श्री महालक्ष्मी. They worship महालक्ष्मी, keep the Ashvin Navaratra with माळ and दिवा, perform बोडण, make an उकडीचा मुखवटा of महालक्ष्मी, worship with घागरी फुंकणे, and offer naivedya to the family deities at देवदिवाळी."
+   ],
+   "spouses": [
+    {
+     "name_mr": "विजया",
+     "alias_mr": "यमू",
+     "parent_or_maiden": "father विनायक गोविंद सोहनी, वाली",
+     "living": true,
+     "age": "45",
+     "education": "6th standard"
+    }
+   ]
+  },
+  {
+   "id": "g89-dilip5",
+   "parent": "g89-yashwant4",
+   "name_mr": "दिलीप",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true
+  },
+  {
+   "id": "g89-anant5",
+   "parent": "g89-yashwant4",
+   "name_mr": "अनंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true
+  },
+  {
+   "id": "g89-bhalchandra6",
+   "parent": "g89-hari5",
+   "name_mr": "भालचंद्र",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "22",
+   "education": "Matric",
+   "occupation": "Britannia Biscuit Co.",
+   "address": "वाडीबंदर",
+   "page": "875"
+  },
+  {
+   "id": "g89-ramakant6",
+   "parent": "g89-hari5",
+   "name_mr": "रमाकांत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "20",
+   "education": "Matric; studying further",
+   "page": "875"
+  },
+  {
+   "id": "g89-mahesh6",
+   "parent": "g89-hari5",
+   "name_mr": "महेश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "14",
+   "education": "Student",
+   "page": "875"
+  },
+  {
+   "id": "g89-narayan2-d1",
+   "parent": "g89-narayan2",
+   "name_mr": "सीता",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "874",
+   "source": "text"
+  },
+  {
+   "id": "g89-gajanan3-d1",
+   "parent": "g89-gajanan3",
+   "name_mr": "सुंदरा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुंदरा",
+   "living": true,
+   "education": "4th standard",
+   "husband": "सदाशिव बाळकृष्ण गोडबोले, रोहे",
+   "page": "874",
+   "source": "text"
+  },
+  {
+   "id": "g89-gajanan3-d2",
+   "parent": "g89-gajanan3",
+   "name_mr": "बनू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "गंगा",
+   "living": true,
+   "education": "4th standard",
+   "husband": "यशवंत नीळकंठ जोशी, आगर",
+   "page": "874",
+   "source": "text"
+  },
+  {
+   "id": "g89-gajanan3-d3",
+   "parent": "g89-gajanan3",
+   "name_mr": "बयो",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "education": "4th standard",
+   "husband": "वामन कृष्णाजी वर्तक, केळशी",
+   "page": "874",
+   "source": "text"
+  },
+  {
+   "id": "g89-vitthal4-d1",
+   "parent": "g89-vitthal4",
+   "name_mr": "कुसुम",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विजया",
+   "living": true,
+   "born": "5-4-1936",
+   "education": "Final",
+   "husband": "अनंत हरी देवधर, पनवेल",
+   "page": "874",
+   "source": "text"
+  },
+  {
+   "id": "g89-vitthal4-d2",
+   "parent": "g89-vitthal4",
+   "name_mr": "मालती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुलभा",
+   "living": true,
+   "born": "17-7-1942",
+   "education": "Matric",
+   "husband": "मनोहर यशवंत जोगळेकर, मुंबई",
+   "page": "874",
+   "source": "text"
+  },
+  {
+   "id": "g89-vitthal4-d3",
+   "parent": "g89-vitthal4",
+   "name_mr": "सुधा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "वनिता",
+   "living": true,
+   "born": "14-11-1945",
+   "education": "Matric",
+   "husband": "विजय शंकर जोशी, मंडणगड",
+   "page": "874-875",
+   "source": "text"
+  },
+  {
+   "id": "g89-vitthal4-d4",
+   "parent": "g89-vitthal4",
+   "name_mr": "शैलजा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "7-7-1950",
+   "education": "Matric",
+   "page": "875",
+   "source": "text"
+  },
+  {
+   "id": "g89-pandurang3-d1",
+   "parent": "g89-pandurang3",
+   "name_mr": "वेणू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "875",
+   "source": "text"
+  },
+  {
+   "id": "g89-pandurang3-d2",
+   "parent": "g89-pandurang3",
+   "name_mr": "गंगू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "875",
+   "source": "text"
+  },
+  {
+   "id": "g89-hari5-d1",
+   "parent": "g89-hari5",
+   "name_mr": "प्रभावती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शैलजा",
+   "living": true,
+   "age": "26",
+   "husband": "शहाजी रामचंद्र साठे, वाई",
+   "page": "875",
+   "source": "text"
+  },
+  {
+   "id": "g89-hari5-d2",
+   "parent": "g89-hari5",
+   "name_mr": "विभावरी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "माधवी",
+   "living": true,
+   "age": "24",
+   "husband": "मधुकर चिंतामण जोशी, निजामपूर",
+   "page": "875",
+   "source": "text"
+  }
+ ]
+}

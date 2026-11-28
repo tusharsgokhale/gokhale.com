@@ -1,0 +1,459 @@
+{
+ "meta": {
+  "number": "101",
+  "number_mr": "१०१",
+  "village_mr": "यवतमाळ",
+  "village_en": "Yavatmal",
+  "title_mr": "यवतमाळ",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "कलदगी; जमखंडी; यवतमाळ; परभणी; दारव्हा; करंजा",
+  "source": "Gokhale Kulavruttant (1978), pages 887–888",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)",
+   "श्री महालक्ष्मी (कोल्हापूर)"
+  ],
+  "places": [
+   "कलदगी",
+   "विजापूर",
+   "जमखंडी",
+   "हुबळी",
+   "यवतमाळ",
+   "रायपूर",
+   "दारव्हा",
+   "भुसावळ",
+   "परभणी",
+   "करंजा",
+   "मुंबई",
+   "नागपूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The book gives two separate vanshavalis for यवतमाळ (its chart labels them घराणे 100 and 101, but both are printed under घराणे 101). Line 1 descends from रामचंद्र, who came from the Konkan and settled at कलदगी in विजापूर district. Line 2 descends from बाळकृष्ण; his son धोंडोपंत was adopted into the Gokhale family.",
+   "Line 1: kuldevata श्री अंबाबाई of कोल्हापूर; they worship with घागरी फुंकणे and perform बोडण. Line 2: kuldevi श्री महालक्ष्मी of कोल्हापूर; they keep the Ashvin Navaratra, perform बोडण and hold a गोंधळ."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "यवतमाळ (१)",
+    "label_en": "रामचंद्र"
+   },
+   {
+    "id": "2",
+    "label_mr": "यवतमाळ (२)",
+    "label_en": "बाळकृष्ण"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "यवतमाळ गोखले घराणे (१०१)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Two lines from यवतमाळ."
+   ]
+  },
+  {
+   "id": "g101-ramchandra1",
+   "parent": "root",
+   "name_mr": "रामचंद्र",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming and moneylending",
+   "page": "887",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes. Came from the Konkan and settled at कलदगी in विजापूर district."
+   ],
+   "spouses": [
+    {
+     "name_mr": "जानकी"
+    }
+   ]
+  },
+  {
+   "id": "g101-vishnu2",
+   "parent": "g101-ramchandra1",
+   "name_mr": "विष्णु",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Post office service",
+   "page": "887",
+   "notes": [
+    "He had one brother."
+   ],
+   "spouses": [
+    {
+     "name_mr": "रखमा"
+    }
+   ]
+  },
+  {
+   "id": "g101-narayan3",
+   "parent": "g101-vishnu2",
+   "name_mr": "नारायण",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1931",
+   "occupation": "Compounder",
+   "address": "जमखंडी",
+   "page": "887",
+   "spouses": [
+    {
+     "name_mr": "सावित्री",
+     "alias_mr": "गोदू",
+     "parent_or_maiden": "father कुंटे, जमखंडी",
+     "died": "1957"
+    }
+   ]
+  },
+  {
+   "id": "g101-ramchandra4",
+   "parent": "g101-narayan3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1956",
+   "page": "887"
+  },
+  {
+   "id": "g101-laxman4",
+   "parent": "g101-narayan3",
+   "name_mr": "लक्ष्मण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1966",
+   "age": "60",
+   "education": "Matric",
+   "occupation": "Postmaster",
+   "address": "यवतमाळ",
+   "page": "887",
+   "notes": [
+    "Fond of writing poetry; many of his poems were published."
+   ],
+   "spouses": [
+    {
+     "name_mr": "शांता",
+     "alias_mr": "शांता",
+     "parent_or_maiden": "father रामचंद्र केशव साठे, रायपूर",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g101-vilas5",
+   "parent": "g101-laxman4",
+   "name_mr": "विलास",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "12-12-1936",
+   "education": "B.Sc.",
+   "occupation": "Cashier, Life Insurance Corporation",
+   "address": "जोगवार यांचे घर, शिवाजीनगर, यवतमाळ",
+   "page": "887",
+   "notes": [
+    "Kuldevata श्री अंबाबाई of कोल्हापूर. They worship with घागरी फुंकणे and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुधा",
+     "alias_mr": "उषा",
+     "parent_or_maiden": "father शंकर जनार्दन आठवले, भुसावळ",
+     "living": true,
+     "age": "33",
+     "education": "10th standard"
+    }
+   ]
+  },
+  {
+   "id": "g101-ramesh5",
+   "parent": "g101-laxman4",
+   "name_mr": "रमेश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1943",
+   "education": "B.Sc.",
+   "occupation": "Officer, Agriculture Department",
+   "address": "श्री शहाणे यांचे घर, विद्यानगर, परभणी",
+   "page": "888",
+   "spouses": [
+    {
+     "name_mr": "जयश्री",
+     "alias_mr": "सुहासिनी alias विजया",
+     "parent_or_maiden": "father शंकर लिमये",
+     "living": true,
+     "age": "29",
+     "education": "M.A. (Economics)"
+    }
+   ]
+  },
+  {
+   "id": "g101-vijay5",
+   "parent": "g101-laxman4",
+   "name_mr": "विजय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1953",
+   "education": "B.E.",
+   "page": "888"
+  },
+  {
+   "id": "g101-jayant6",
+   "parent": "g101-vilas5",
+   "name_mr": "जयंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "17-11-1967",
+   "page": "887"
+  },
+  {
+   "id": "g101-atul6",
+   "parent": "g101-ramesh5",
+   "name_mr": "अतुल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "4-6-1973",
+   "page": "888"
+  },
+  {
+   "id": "g101-balkrishna1",
+   "parent": "root",
+   "name_mr": "बाळकृष्ण",
+   "gen": 1,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "888",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g101-dhondopant2",
+   "parent": "g101-balkrishna1",
+   "name_mr": "धोंडोपंत",
+   "gen": 2,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "888",
+   "notes": [
+    "Died at age 48. Adopted into the Gokhale family."
+   ],
+   "spouses": [
+    {
+     "name_mr": "वेणू"
+    }
+   ]
+  },
+  {
+   "id": "g101-shankar3",
+   "parent": "g101-dhondopant2",
+   "name_mr": "शंकर",
+   "gen": 3,
+   "vanshaval": "2",
+   "gender": "M",
+   "page": "888",
+   "spouses": [
+    {
+     "name_mr": "रमा",
+     "alias_mr": "मथू",
+     "parent_or_maiden": "father गोपाळ शंकर दिवेकर, मुंबई"
+    }
+   ]
+  },
+  {
+   "id": "g101-chintaman4",
+   "parent": "g101-shankar3",
+   "name_mr": "चिंतामण",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "age": "48",
+   "education": "Matric",
+   "address": "मु. पो. करंजा",
+   "page": "888",
+   "notes": [
+    "Married."
+   ]
+  },
+  {
+   "id": "g101-dattatray4",
+   "parent": "g101-shankar3",
+   "name_mr": "दत्तात्रेय",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "born": "17-1-1935",
+   "education": "Matric",
+   "occupation": "State Bank of India",
+   "address": "नातूवाडी, सिव्हिल लाईन, दारव्हा",
+   "page": "888",
+   "notes": [
+    "Kuldevi श्री महालक्ष्मी of कोल्हापूर. They keep the Ashvin Navaratra, perform बोडण and hold a गोंधळ."
+   ],
+   "spouses": [
+    {
+     "name_mr": "निर्मला",
+     "alias_mr": "आशा",
+     "parent_or_maiden": "father मोरेश्वर कृष्णराव महाबळ, यवतमाळ",
+     "living": true,
+     "age": "31",
+     "education": "Pre-university"
+    }
+   ]
+  },
+  {
+   "id": "g101-bhalchandra4",
+   "parent": "g101-shankar3",
+   "name_mr": "भालचंद्र",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "age": "36",
+   "education": "10th standard",
+   "page": "888"
+  },
+  {
+   "id": "g101-amol5",
+   "parent": "g101-dattatray4",
+   "name_mr": "अमोल",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "M",
+   "living": true,
+   "age": "10",
+   "page": "888"
+  },
+  {
+   "id": "g101-narayan3-d1",
+   "parent": "g101-narayan3",
+   "name_mr": "गंगू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "गिरजा",
+   "living": true,
+   "husband": "विनायक मोडक, हुबळी",
+   "page": "887",
+   "source": "text"
+  },
+  {
+   "id": "g101-laxman4-d1",
+   "parent": "g101-laxman4",
+   "name_mr": "इंदुमती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कमल",
+   "living": true,
+   "born": "1934",
+   "education": "Matric",
+   "husband": "विष्णु विश्वनाथ विद्वांस, दारव्हा",
+   "page": "887",
+   "source": "text"
+  },
+  {
+   "id": "g101-laxman4-d2",
+   "parent": "g101-laxman4",
+   "name_mr": "शोभा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुलेखा",
+   "living": true,
+   "born": "1946",
+   "education": "B.A., B.Ed.; passed कोविद in first place",
+   "page": "887",
+   "source": "text"
+  },
+  {
+   "id": "g101-vilas5-d1",
+   "parent": "g101-vilas5",
+   "name_mr": "विनीता",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "5",
+   "page": "887",
+   "source": "text"
+  },
+  {
+   "id": "g101-vilas5-d2",
+   "parent": "g101-vilas5",
+   "name_mr": "प्राची",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "17-11-1972",
+   "page": "887",
+   "source": "text"
+  },
+  {
+   "id": "g101-shankar3-d1",
+   "parent": "g101-shankar3",
+   "name_mr": "कमल",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "कमल",
+   "living": true,
+   "age": "64",
+   "education": "4th standard",
+   "husband": "दत्तोपंत नारायण दिवेकर, नागपूर",
+   "page": "888",
+   "source": "text"
+  },
+  {
+   "id": "g101-shankar3-d2",
+   "parent": "g101-shankar3",
+   "name_mr": "सरल",
+   "gen": 4,
+   "vanshaval": "2",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": true,
+   "age": "46",
+   "education": "9th standard",
+   "husband": "प्रभाकर यशवंत चौधरी",
+   "page": "888",
+   "source": "text"
+  },
+  {
+   "id": "g101-dattatray4-d1",
+   "parent": "g101-dattatray4",
+   "name_mr": "आरती",
+   "gen": 5,
+   "vanshaval": "2",
+   "gender": "F",
+   "living": true,
+   "age": "8",
+   "page": "888",
+   "source": "text"
+  }
+ ]
+}

@@ -2602,7 +2602,7 @@
    "चिखलगाव"
   ],
   "articles": null,
-  "people": 39,
+  "people": 40,
   "spouses": 24,
   "generations": 7
  },
@@ -3300,5 +3300,584 @@
   "people": 20,
   "spouses": 8,
   "generations": 7
+ },
+ {
+  "number": "89",
+  "number_mr": "८९",
+  "village_mr": "म्हसळे",
+  "village_en": "Mhasale",
+  "title_mr": "म्हसळे",
+  "region": "देवाचे गोठणे; म्हसळे; मुंबई; पुणे",
+  "source": "Gokhale Kulavruttant (1978), pages 874–875",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "देवाचे गोठणे",
+   "म्हसळे",
+   "श्रीवर्धन",
+   "मुंबई",
+   "गोवंडी",
+   "कुर्ला",
+   "पुणे",
+   "रोहे",
+   "आगर",
+   "केळशी",
+   "जंजिरा",
+   "पनवेल",
+   "मंडणगड",
+   "वाली",
+   "वाई",
+   "निजामपूर"
+  ],
+  "articles": null,
+  "people": 35,
+  "spouses": 13,
+  "generations": 6
+ },
+ {
+  "number": "90",
+  "number_mr": "९०",
+  "village_mr": "गोरेगाव",
+  "village_en": "Goregaon",
+  "title_mr": "गोरेगाव",
+  "region": "गोरेगाव; मुंबई; पुणे",
+  "source": "Gokhale Kulavruttant (1978), pages 875–877",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "आडिवरे येथील देवी"
+  ],
+  "places": [
+   "गोरेगाव",
+   "मुंबई",
+   "पुणे",
+   "आडिवरे",
+   "रत्नागिरी",
+   "महाड",
+   "दिवे आगर",
+   "श्रीरामपूर"
+  ],
+  "articles": null,
+  "people": 18,
+  "spouses": 10,
+  "generations": 6
+ },
+ {
+  "number": "91",
+  "number_mr": "९१",
+  "village_mr": "महाड",
+  "village_en": "Mahad",
+  "title_mr": "महाड",
+  "region": "महाड; मुंबई; ठाणे; रोहा",
+  "source": "Gokhale Kulavruttant (1978), pages 877–879",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "महाड",
+   "मुंबई",
+   "माटुंगा",
+   "माहीम",
+   "ठाणे",
+   "रोहा",
+   "खोपोली",
+   "वडूज",
+   "पुणे",
+   "धारवाड",
+   "कोल्हापूर"
+  ],
+  "articles": null,
+  "people": 25,
+  "spouses": 14,
+  "generations": 6
+ },
+ {
+  "number": "92",
+  "number_mr": "९२",
+  "village_mr": "म्हशेळे, गोरेगाव",
+  "village_en": "Mhashele, Goregaon",
+  "title_mr": "म्हशेळे, गोरेगाव",
+  "region": "म्हशेळे; गोरेगाव; पुणे; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 879–880",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "म्हशेळे",
+   "गोरेगाव",
+   "पुणे",
+   "मुंबई",
+   "अंधेरी",
+   "महाड",
+   "मेढे",
+   "सातारा",
+   "नागाव"
+  ],
+  "articles": null,
+  "people": 10,
+  "spouses": 6,
+  "generations": 6
+ },
+ {
+  "number": "93",
+  "number_mr": "९३",
+  "village_mr": "गोरेगाव",
+  "village_en": "Goregaon",
+  "title_mr": "गोरेगाव",
+  "region": "गोरेगाव; ठाणे",
+  "source": "Gokhale Kulavruttant (1978), pages 879–880",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "गोरेगाव",
+   "ठाणे",
+   "मुंबई",
+   "रेवदंडा",
+   "मुळगाव",
+   "केळशी"
+  ],
+  "articles": null,
+  "people": 8,
+  "spouses": 5,
+  "generations": 6
+ },
+ {
+  "number": "95",
+  "number_mr": "९५",
+  "village_mr": "सांगली",
+  "village_en": "Sangli",
+  "title_mr": "सांगली",
+  "region": "सांगली; पुणे; खरगोण; डोंबिवली; मद्रास",
+  "source": "Gokhale Kulavruttant (1978), pages 881–882",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "सांगली",
+   "पुणे",
+   "मिरज",
+   "रायबाग",
+   "नगर",
+   "सातारा",
+   "चिपळूण",
+   "गराडे",
+   "खरगोण",
+   "जबलपूर",
+   "डोंबिवली",
+   "कल्याण",
+   "इंदोर",
+   "मद्रास"
+  ],
+  "articles": null,
+  "people": 32,
+  "spouses": 13,
+  "generations": 6
+ },
+ {
+  "number": "96",
+  "number_mr": "९६",
+  "village_mr": "कोल्हापूर",
+  "village_en": "Kolhapur",
+  "title_mr": "कोल्हापूर",
+  "region": "कोल्हापूर; सांगली",
+  "source": "Gokhale Kulavruttant (1978), pages 882–883",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "कोल्हापूर",
+   "सांगली",
+   "आजरा",
+   "पुणे"
+  ],
+  "articles": null,
+  "people": 14,
+  "spouses": 4,
+  "generations": 4
+ },
+ {
+  "number": "97",
+  "number_mr": "९७",
+  "village_mr": "पळस्पे",
+  "village_en": "Palaspe",
+  "title_mr": "पळस्पे",
+  "region": "पळस्पे; पनवेल",
+  "source": "Gokhale Kulavruttant (1978), pages 882–883",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "पळस्पे",
+   "पनवेल",
+   "पंचनदी",
+   "पाळे खुर्द",
+   "नेरे",
+   "मुंबई",
+   "मालाड",
+   "कल्याण",
+   "पुणे"
+  ],
+  "articles": null,
+  "people": 13,
+  "spouses": 8,
+  "generations": 5
+ },
+ {
+  "number": "98",
+  "number_mr": "९८",
+  "village_mr": "पनवेल",
+  "village_en": "Panvel",
+  "title_mr": "पनवेल",
+  "region": "पनवेल",
+  "source": "Gokhale Kulavruttant (1978), page 884",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "पनवेल",
+   "जांभुळपाडा",
+   "गोरेगाव",
+   "डोंबिवली",
+   "ठाणे",
+   "चेंबूर",
+   "कल्याण"
+  ],
+  "articles": null,
+  "people": 10,
+  "spouses": 6,
+  "generations": 3
+ },
+ {
+  "number": "99",
+  "number_mr": "९९",
+  "village_mr": "वरसई",
+  "village_en": "Varsai",
+  "title_mr": "वरसई",
+  "region": "वरसई; कान्हूर; डहाणू; पुणे; ठाणे; नाशिक",
+  "source": "Gokhale Kulavruttant (1978), pages 884–885",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर",
+   "श्री खंडोबा (जेजुरी)"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी (कोल्हापूर)"
+  ],
+  "places": [
+   "वरसई",
+   "कान्हूर",
+   "डहाणू",
+   "जबलपूर",
+   "पुणे",
+   "ठाणे",
+   "नाशिक",
+   "आगाशी",
+   "वावोशी",
+   "मुंबई",
+   "रामदुर्ग",
+   "नागपूर",
+   "लखनौ",
+   "अकोला",
+   "दोनिवडे"
+  ],
+  "articles": null,
+  "people": 24,
+  "spouses": 12,
+  "generations": 5
+ },
+ {
+  "number": "100",
+  "number_mr": "१००",
+  "village_mr": "रोहे",
+  "village_en": "Roha",
+  "title_mr": "रोहे",
+  "region": "रोहे; मुंबई; कर्जत",
+  "source": "Gokhale Kulavruttant (1978), page 886",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "रोहे",
+   "मुंबई",
+   "कर्जत",
+   "शिरवली",
+   "कल्याण",
+   "नागाव",
+   "सासवणे",
+   "दिवे आगर",
+   "जंजिरा"
+  ],
+  "articles": null,
+  "people": 23,
+  "spouses": 15,
+  "generations": 5
+ },
+ {
+  "number": "101",
+  "number_mr": "१०१",
+  "village_mr": "यवतमाळ",
+  "village_en": "Yavatmal",
+  "title_mr": "यवतमाळ",
+  "region": "कलदगी; जमखंडी; यवतमाळ; परभणी; दारव्हा; करंजा",
+  "source": "Gokhale Kulavruttant (1978), pages 887–888",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)",
+   "श्री महालक्ष्मी (कोल्हापूर)"
+  ],
+  "places": [
+   "कलदगी",
+   "विजापूर",
+   "जमखंडी",
+   "हुबळी",
+   "यवतमाळ",
+   "रायपूर",
+   "दारव्हा",
+   "भुसावळ",
+   "परभणी",
+   "करंजा",
+   "मुंबई",
+   "नागपूर"
+  ],
+  "articles": null,
+  "people": 25,
+  "spouses": 13,
+  "generations": 6
+ },
+ {
+  "number": "102",
+  "number_mr": "१०२",
+  "village_mr": "केळवे, माहीम",
+  "village_en": "Kelve Mahim",
+  "title_mr": "केळवे, माहीम",
+  "region": "केळवे माहीम; तळोजा; मुंबई; पालघर",
+  "source": "Gokhale Kulavruttant (1978), pages 888–889",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "केळवे",
+   "माहीम",
+   "तळोजा",
+   "मुंबई",
+   "पालघर",
+   "बडोदे"
+  ],
+  "articles": null,
+  "people": 14,
+  "spouses": 2,
+  "generations": 5
+ },
+ {
+  "number": "103",
+  "number_mr": "१०३",
+  "village_mr": "इचलकरंजी",
+  "village_en": "Ichalkaranji",
+  "title_mr": "इचलकरंजी",
+  "region": "वाडा पडेल; कोल्हापूर; इचलकरंजी; डोंबिवली",
+  "source": "Gokhale Kulavruttant (1978), pages 888–890",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "वाडा पडेल",
+   "कोल्हापूर",
+   "इचलकरंजी",
+   "डोंबिवली",
+   "पुणे",
+   "ठाणे",
+   "चांदा",
+   "सांगली"
+  ],
+  "articles": null,
+  "people": 13,
+  "spouses": 7,
+  "generations": 6
+ },
+ {
+  "number": "104",
+  "number_mr": "१०४",
+  "village_mr": "उज्जैन",
+  "village_en": "Ujjain",
+  "title_mr": "उज्जैन",
+  "region": "पुणे; उज्जैन; इंदोर; शिवपुरी",
+  "source": "Gokhale Kulavruttant (1978), pages 890–891",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "पुणे",
+   "उज्जैन",
+   "ग्वाल्हेर",
+   "मुंबई",
+   "दिल्ली",
+   "शिवपुरी",
+   "इंदोर",
+   "सुजालपूर",
+   "सारंगपूर",
+   "धार"
+  ],
+  "articles": null,
+  "people": 29,
+  "spouses": 10,
+  "generations": 7
+ },
+ {
+  "number": "105",
+  "number_mr": "१०५",
+  "village_mr": "सातारा",
+  "village_en": "Satara",
+  "title_mr": "सातारा",
+  "region": "सातारा; वाई; पुणे; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), page 892",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "सातारा",
+   "वाई",
+   "पुणे",
+   "मुंबई",
+   "अंधेरी",
+   "आगर वायंगणी",
+   "दापोली",
+   "दादर"
+  ],
+  "articles": null,
+  "people": 14,
+  "spouses": 7,
+  "generations": 4
+ },
+ {
+  "number": "106",
+  "number_mr": "१०६",
+  "village_mr": "नागाव",
+  "village_en": "Nagaon",
+  "title_mr": "नागाव",
+  "region": "नागाव; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 892–893",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "नागाव",
+   "मुंबई",
+   "गिरगाव",
+   "चौल",
+   "नागपूर",
+   "कल्याण",
+   "पवई"
+  ],
+  "articles": null,
+  "people": 13,
+  "spouses": 7,
+  "generations": 5
+ },
+ {
+  "number": "107",
+  "number_mr": "१०७",
+  "village_mr": "मंगळवेढे",
+  "village_en": "Mangalvedhe",
+  "title_mr": "मंगळवेढे",
+  "region": "मंगळवेढे; सोलापूर; सांगली; कोल्हापूर",
+  "source": "Gokhale Kulavruttant (1978), pages 893–894",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)",
+   "श्री महालक्ष्मी (कोल्हापूर)"
+  ],
+  "places": [
+   "मंगळवेढे",
+   "सोलापूर",
+   "सांगली",
+   "कोल्हापूर",
+   "पंढरपूर",
+   "तडवळ",
+   "सातारा",
+   "जमखंडी"
+  ],
+  "articles": null,
+  "people": 29,
+  "spouses": 12,
+  "generations": 6
+ },
+ {
+  "number": "108",
+  "number_mr": "१०८",
+  "village_mr": "ग्वाल्हेर",
+  "village_en": "Gwalior",
+  "title_mr": "ग्वाल्हेर",
+  "region": "ओमळी; ग्वाल्हेर",
+  "source": "Gokhale Kulavruttant (1978), page 895",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "ओमळी",
+   "रत्नागिरी",
+   "ग्वाल्हेर",
+   "वाराणशी",
+   "उज्जैन",
+   "अंबरनाथ"
+  ],
+  "articles": null,
+  "people": 10,
+  "spouses": 5,
+  "generations": 5
+ },
+ {
+  "number": "109",
+  "number_mr": "१०९",
+  "village_mr": "धाऊलवल्ली",
+  "village_en": "Dhaulvalli",
+  "title_mr": "धाऊलवल्ली",
+  "region": "धाऊलवल्ली; मुंबई; कोल्हापूर",
+  "source": "Gokhale Kulavruttant (1978), page 896",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "धाऊलवल्ली",
+   "मुंबई",
+   "दादर",
+   "जानशी",
+   "रत्नागिरी",
+   "कोल्हापूर",
+   "वडूज"
+  ],
+  "articles": null,
+  "people": 14,
+  "spouses": 9,
+  "generations": 4
  }
 ]

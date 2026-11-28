@@ -1,0 +1,243 @@
+{
+ "meta": {
+  "number": "103",
+  "number_mr": "१०३",
+  "village_mr": "इचलकरंजी",
+  "village_en": "Ichalkaranji",
+  "title_mr": "इचलकरंजी",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वाडा पडेल; कोल्हापूर; इचलकरंजी; डोंबिवली",
+  "source": "Gokhale Kulavruttant (1978), pages 888–890",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "वाडा पडेल",
+   "कोल्हापूर",
+   "इचलकरंजी",
+   "डोंबिवली",
+   "पुणे",
+   "ठाणे",
+   "चांदा",
+   "सांगली"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "श्री आपटे gives this family in his book. रघुनाथ भट बावजी came with his family from वाडा पडेल to कोल्हापूर. His son महादेव's mother died at his birth; रघुनाथ भट left the child on the पार (platform) of a peepal tree at कोल्हापूर and went back to the Konkan, where he married again and had a son named कृष्ण. The mother of कांताचार्य पंडित took the baby महादेव home from the पार and raised him. महादेव रघुनाथ later worked as a clerk with the फोपे family in कोल्हापूर.",
+   "Kuldevi श्री अंबाबाई of कोल्हापूर. They keep the अनंत चतुर्दशी vrat, make an उकडीचा मुखवटा, worship with घागरी फुंकणे, keep the Ashvin Navaratra and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "बावजी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "इचलकरंजी गोखले घराणे (१०३)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "From वाडा पडेल to कोल्हापूर and इचलकरंजी; given in श्री आपटे's book."
+   ]
+  },
+  {
+   "id": "g103-bavji1",
+   "parent": "root",
+   "name_mr": "बावजी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "889",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g103-raghunath2",
+   "parent": "g103-bavji1",
+   "name_mr": "रघुनाथ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "889",
+   "notes": [
+    "Came with his family from वाडा पडेल in the Konkan to कोल्हापूर, and later went back to the Konkan, where he married again."
+   ]
+  },
+  {
+   "id": "g103-mahadev3",
+   "parent": "g103-raghunath2",
+   "name_mr": "महादेव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Clerk with the फोपे family",
+   "address": "कोल्हापूर",
+   "page": "889",
+   "notes": [
+    "His mother died at his birth. His father left the baby on the platform (पार) of a peepal tree at कोल्हापूर and went back to the Konkan. The mother of कांताचार्य पंडित took him home from the पार and raised him."
+   ]
+  },
+  {
+   "id": "g103-krishna3",
+   "parent": "g103-raghunath2",
+   "name_mr": "कृष्ण",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "890",
+   "notes": [
+    "Son of रघुनाथ by his second marriage in the Konkan. No information available."
+   ]
+  },
+  {
+   "id": "g103-vasudev4",
+   "parent": "g103-mahadev3",
+   "name_mr": "वासुदेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1948",
+   "education": "Matric",
+   "occupation": "Teacher, Govindrao High School",
+   "address": "इचलकरंजी",
+   "page": "889",
+   "notes": [
+    "Kuldevi श्री अंबाबाई of कोल्हापूर. They keep the अनंत चतुर्दशी vrat, make an उकडीचा मुखवटा, worship with घागरी फुंकणे, keep the Ashvin Navaratra and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "alias_mr": "अंबू",
+     "parent_or_maiden": "father बापट, कोल्हापूर"
+    }
+   ]
+  },
+  {
+   "id": "g103-shankar5",
+   "parent": "g103-vasudev4",
+   "name_mr": "शंकर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1953",
+   "page": "889",
+   "spouses": [
+    {
+     "name_mr": "पार्वती"
+    }
+   ]
+  },
+  {
+   "id": "g103-narhar5",
+   "parent": "g103-vasudev4",
+   "name_mr": "नरहर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "60",
+   "education": "B.A.",
+   "occupation": "Military accountant",
+   "address": "जोशी बंगला, आगरकर रोड, डोंबिवली",
+   "page": "889",
+   "spouses": [
+    {
+     "name_mr": "कमलिनी",
+     "alias_mr": "कुसुम",
+     "parent_or_maiden": "father काशीनाथ सदाशिव गाडगीळ, सांगली",
+     "living": true,
+     "age": "54",
+     "education": "B.A."
+    }
+   ]
+  },
+  {
+   "id": "g103-vinayak5",
+   "parent": "g103-vasudev4",
+   "name_mr": "विनायक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "890",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g103-vasudev4-d1",
+   "parent": "g103-vasudev4",
+   "name_mr": "कुसुम",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विमल",
+   "living": true,
+   "age": "57",
+   "education": "Third year trained",
+   "husband": "अण्णासाहेब परचुरे, पुणे",
+   "page": "889",
+   "source": "text"
+  },
+  {
+   "id": "g103-shankar5-d1",
+   "parent": "g103-shankar5",
+   "name_mr": "मनोरमा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "husband": "गद्रे, पुणे",
+   "page": "889",
+   "source": "text"
+  },
+  {
+   "id": "g103-shankar5-d2",
+   "parent": "g103-shankar5",
+   "name_mr": "वृंदा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "husband": "घैसास, ठाणे",
+   "page": "889",
+   "source": "text"
+  },
+  {
+   "id": "g103-shankar5-d3",
+   "parent": "g103-shankar5",
+   "name_mr": "राधिका",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "husband": "बेडेकर, चांदा",
+   "page": "889",
+   "source": "text"
+  },
+  {
+   "id": "g103-shankar5-d4",
+   "parent": "g103-shankar5",
+   "name_mr": "मंगल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "889",
+   "notes": [
+    "Of पुणे."
+   ],
+   "source": "text"
+  }
+ ]
+}

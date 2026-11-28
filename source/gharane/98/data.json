@@ -1,0 +1,193 @@
+{
+ "meta": {
+  "number": "98",
+  "number_mr": "९८",
+  "village_mr": "पनवेल",
+  "village_en": "Panvel",
+  "title_mr": "पनवेल",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "पनवेल",
+  "source": "Gokhale Kulavruttant (1978), page 884",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "पनवेल",
+   "जांभुळपाडा",
+   "गोरेगाव",
+   "डोंबिवली",
+   "ठाणे",
+   "चेंबूर",
+   "कल्याण"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A small family of पनवेल."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "नरहर"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "पनवेल गोखले घराणे (९८)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of पनवेल."
+   ]
+  },
+  {
+   "id": "g98-narhar1",
+   "parent": "root",
+   "name_mr": "नरहर",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "884",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g98-vaman2",
+   "parent": "g98-narhar1",
+   "name_mr": "वामन",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Service in the धूतपापेश्वर factory; contracting business",
+   "address": "पनवेल",
+   "page": "884",
+   "notes": [
+    "Died at age 60."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "alias_mr": "अंबू",
+     "parent_or_maiden": "father गोविंद नारायण दीक्षित, जांभुळपाडा",
+     "living": true,
+     "age": "62",
+     "education": "4th standard"
+    }
+   ]
+  },
+  {
+   "id": "g98-dattatray3",
+   "parent": "g98-vaman2",
+   "name_mr": "दत्तात्रेय",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "39",
+   "education": "Non-matric",
+   "address": "पनवेल",
+   "page": "884"
+  },
+  {
+   "id": "g98-vaman2-d1",
+   "parent": "g98-vaman2",
+   "name_mr": "विमल",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "education": "S.S.C.",
+   "page": "884",
+   "source": "text"
+  },
+  {
+   "id": "g98-vaman2-d2",
+   "parent": "g98-vaman2",
+   "name_mr": "इन्दू",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुधा",
+   "living": true,
+   "education": "S.S.C.",
+   "husband": "सीताराम वैद्य, गोरेगाव",
+   "page": "884",
+   "source": "text"
+  },
+  {
+   "id": "g98-vaman2-d3",
+   "parent": "g98-vaman2",
+   "name_mr": "मालती",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विजया",
+   "living": true,
+   "education": "S.S.C.",
+   "husband": "शांताराम सुळे, डोंबिवली",
+   "page": "884",
+   "source": "text"
+  },
+  {
+   "id": "g98-vaman2-d4",
+   "parent": "g98-vaman2",
+   "name_mr": "प्रभा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "प्रभा",
+   "living": true,
+   "education": "S.S.C.",
+   "husband": "श्रीराम रानडे, ठाणे",
+   "page": "884",
+   "source": "text"
+  },
+  {
+   "id": "g98-vaman2-d5",
+   "parent": "g98-vaman2",
+   "name_mr": "नलिनी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शुभांगी",
+   "living": true,
+   "education": "S.S.C.",
+   "husband": "सुभाष खरे, चेंबूर",
+   "page": "884",
+   "source": "text"
+  },
+  {
+   "id": "g98-vaman2-d6",
+   "parent": "g98-vaman2",
+   "name_mr": "शालिनी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शालिनी",
+   "living": true,
+   "education": "S.S.C.",
+   "husband": "कुसुरकर, कल्याण",
+   "page": "884",
+   "source": "text"
+  },
+  {
+   "id": "g98-vaman2-d7",
+   "parent": "g98-vaman2",
+   "name_mr": "लीला",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "education": "S.S.C.",
+   "page": "884",
+   "source": "text"
+  }
+ ]
+}

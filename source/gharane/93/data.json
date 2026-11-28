@@ -1,0 +1,193 @@
+{
+ "meta": {
+  "number": "93",
+  "number_mr": "९३",
+  "village_mr": "गोरेगाव",
+  "village_en": "Goregaon",
+  "title_mr": "गोरेगाव",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "गोरेगाव; ठाणे",
+  "source": "Gokhale Kulavruttant (1978), pages 879–880",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "गोरेगाव",
+   "ठाणे",
+   "मुंबई",
+   "रेवदंडा",
+   "मुळगाव",
+   "केळशी"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of गोरेगाव (कुलाबा). महादेव गोपाळ was adopted into it from the जोगळेकर family. They keep the Ashvin Navaratra, perform बोडण and hold a गोंधळ."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "हरी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "गोरेगाव गोखले घराणे (९३)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of गोरेगाव."
+   ]
+  },
+  {
+   "id": "g93-hari1",
+   "parent": "root",
+   "name_mr": "हरी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "880",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g93-vasudev2",
+   "parent": "g93-hari1",
+   "name_mr": "वासुदेव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "880",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g93-gopal3",
+   "parent": "g93-vasudev2",
+   "name_mr": "गोपाळ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "age": "42",
+   "occupation": "Farming",
+   "address": "गोरेगाव",
+   "page": "880",
+   "notes": [
+    "Died at age 42."
+   ],
+   "spouses": [
+    {
+     "name_mr": "भागीरथी"
+    }
+   ]
+  },
+  {
+   "id": "g93-mahadev4",
+   "parent": "g93-gopal3",
+   "name_mr": "महादेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "14-3-1953",
+   "age": "45",
+   "education": "7th standard",
+   "occupation": "Farming",
+   "address": "गोरेगाव",
+   "page": "880",
+   "notes": [
+    "Adopted into this family from the जोगळेकर family.",
+    "They keep the Ashvin Navaratra, perform बोडण and hold a गोंधळ."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "alias_mr": "शांता",
+     "parent_or_maiden": "father परशराम महाजन, रेवदंडा"
+    }
+   ]
+  },
+  {
+   "id": "g93-gopal5",
+   "parent": "g93-mahadev4",
+   "name_mr": "गोपाळ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-6-1939",
+   "education": "S.S.C.",
+   "occupation": "Godrej & Boyce Mfg. Co. Pvt. Ltd., मुंबई 1",
+   "address": "अग्यारी लेन, गुप्तेवाडा, ठाणे",
+   "page": "880",
+   "spouses": [
+    {
+     "name_mr": "मीना",
+     "alias_mr": "मीना",
+     "parent_or_maiden": "father यशवंत दिनकर रानडे",
+     "living": true,
+     "age": "28",
+     "education": "S.S.C., S.T.C."
+    }
+   ]
+  },
+  {
+   "id": "g93-suresh5",
+   "parent": "g93-mahadev4",
+   "name_mr": "सुरेश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "13-3-1944",
+   "education": "S.S.C.; stenographer course",
+   "address": "31/2 दुर्गानिवास, टेंभीनाका, ठाणे",
+   "occupation": "District Court, ठाणे",
+   "page": "880",
+   "spouses": [
+    {
+     "name_mr": "सुजाता",
+     "alias_mr": "मंगला",
+     "parent_or_maiden": "father हरी विनायक साठ्ये, केळशी",
+     "living": true,
+     "education": "S.S.C.",
+     "note": "Born 3-5-1949"
+    }
+   ]
+  },
+  {
+   "id": "g93-mahadev4-d1",
+   "parent": "g93-mahadev4",
+   "name_mr": "पद्मावती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मालती",
+   "living": true,
+   "age": "41",
+   "education": "S.S.C.",
+   "husband": "मधुकर रामचंद्र जोशी, मुळगाव",
+   "page": "880",
+   "source": "text"
+  },
+  {
+   "id": "g93-gopal5-d1",
+   "parent": "g93-gopal5",
+   "name_mr": "संजीवनी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "27-2-1967",
+   "page": "880",
+   "source": "text"
+  }
+ ]
+}
