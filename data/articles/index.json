@@ -174,35 +174,11 @@
   "author_mr": "कार्यकारी मंडळ, गोखले कुलवृत्तान्त; प्रकाशक: सखाराम शंकर गोखले, पुणे",
   "toc": [
    {
-    "id": "अध्यक्ष",
-    "title": "अध्यक्ष"
-   },
-   {
-    "id": "उपाध्यक्ष",
-    "title": "उपाध्यक्ष"
-   },
-   {
-    "id": "कार्याध्यक्ष",
-    "title": "कार्याध्यक्ष"
-   },
-   {
-    "id": "कोषाध्यक्ष",
-    "title": "कोषाध्यक्ष"
-   },
-   {
-    "id": "कार्यवाह",
-    "title": "कार्यवाह"
-   },
-   {
-    "id": "सभासद",
-    "title": "सभासद"
-   },
-   {
-    "id": "प्रतिनिधी",
-    "title": "प्रतिनिधी"
+    "id": "गोखले-कुलवृत्तान्त-कार्यकारी-मंडळ",
+    "title": "गोखले कुलवृत्तान्त कार्यकारी मंडळ"
    }
   ],
-  "words": 5442,
+  "words": 8582,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -234,34 +210,6 @@
     "title": "The executive committee of the Gokhale Kulavruttanta"
    },
    {
-    "id": "president",
-    "title": "President"
-   },
-   {
-    "id": "vice-presidents",
-    "title": "Vice-presidents"
-   },
-   {
-    "id": "working-president",
-    "title": "Working president"
-   },
-   {
-    "id": "treasurer",
-    "title": "Treasurer"
-   },
-   {
-    "id": "secretaries",
-    "title": "Secretaries"
-   },
-   {
-    "id": "members",
-    "title": "Members"
-   },
-   {
-    "id": "representative",
-    "title": "Representative"
-   },
-   {
     "id": "accounts-from-the-start-april-1967-to-april-1978",
     "title": "Accounts from the start (April 1967) to April 1978"
    },
@@ -270,38 +218,14 @@
     "title": "List of donors to the publication of the Gokhale Kulavruttanta"
    }
   ],
-  "words_en": 5983,
+  "words_en": 9137,
   "toc_mr": [
    {
-    "id": "अध्यक्ष",
-    "title": "अध्यक्ष"
-   },
-   {
-    "id": "उपाध्यक्ष",
-    "title": "उपाध्यक्ष"
-   },
-   {
-    "id": "कार्याध्यक्ष",
-    "title": "कार्याध्यक्ष"
-   },
-   {
-    "id": "कोषाध्यक्ष",
-    "title": "कोषाध्यक्ष"
-   },
-   {
-    "id": "कार्यवाह",
-    "title": "कार्यवाह"
-   },
-   {
-    "id": "सभासद",
-    "title": "सभासद"
-   },
-   {
-    "id": "प्रतिनिधी",
-    "title": "प्रतिनिधी"
+    "id": "गोखले-कुलवृत्तान्त-कार्यकारी-मंडळ",
+    "title": "गोखले कुलवृत्तान्त कार्यकारी मंडळ"
    }
   ],
-  "words_mr": 5442
+  "words_mr": 8582
  },
  {
   "slug": "intro-trust",

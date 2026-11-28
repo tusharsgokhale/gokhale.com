@@ -170,53 +170,25 @@ The Executive Committee, Gokhale Kulavruttanta
 
 ## The executive committee of the Gokhale Kulavruttanta
 
-## President
-
-Shri Ramchandra Ganesh Gokhale, Pune
-
-The late Shrimant Sardar Madhavrao Anandrao Raste, Pune (died April 1974)
-
-## Vice-presidents
-
-The late Bhalchandra Krishna Gokhale, Pune (died October 1973)
-
-Samajbhushan Purushottam Pandurang Gokhale, Karad
-
-Shri Yashwant Laxman Gokhale, Pune
-
-## Working president
-
-Shri Govind Hari Gokhale, Pune
-
-## Treasurer
-
-Shri Gangadhar Kashinath Gokhale, Pune
-
-## Secretaries
-
-Shri Shankar Vishnu Gokhale, Pune
-
-Shri Sakharam Shankar Gokhale, Pune
-
-Shri Tryambak Mahadev Gokhale, Pune
-
-Shri Ramchandra Murlidhar Gokhale, Pune
-
-## Members
-
-Shri Dattatray Janardan Gokhale, Pune
-
-Shri Vishwanath Yashwant Raste, Pune
-
-Shri Ramchandra Keshav Gokhale, Pune
-
-Shri Pandurang Ranganath Gokhale, Pune
-
-Dr. Sau. Kamalabai Gokhale, Pune
-
-## Representative
-
-Shri Vishnu Mahadev Gokhale, Thane
+| Role | Name | Place |
+| :---- | :---- | :---- |
+| President | Shri Ramchandra Ganesh Gokhale | Pune |
+| President | The late Shrimant Sardar Madhavrao Anandrao Raste (died April 1974) | Pune |
+| Vice-president | The late Bhalchandra Krishna Gokhale (died October 1973) | Pune |
+| Vice-president | Samajbhushan Purushottam Pandurang Gokhale | Karad |
+| Vice-president | Shri Yashwant Laxman Gokhale | Pune |
+| Working president | Shri Govind Hari Gokhale | Pune |
+| Treasurer | Shri Gangadhar Kashinath Gokhale | Pune |
+| Secretary | Shri Shankar Vishnu Gokhale | Pune |
+| Secretary | Shri Sakharam Shankar Gokhale | Pune |
+| Secretary | Shri Tryambak Mahadev Gokhale | Pune |
+| Secretary | Shri Ramchandra Murlidhar Gokhale | Pune |
+| Member | Shri Dattatray Janardan Gokhale | Pune |
+| Member | Shri Vishwanath Yashwant Raste | Pune |
+| Member | Shri Ramchandra Keshav Gokhale | Pune |
+| Member | Shri Pandurang Ranganath Gokhale | Pune |
+| Member | Dr. Sau. Kamalabai Gokhale | Pune |
+| Representative | Shri Vishnu Mahadev Gokhale | Thane |
 
 ![](intro/image8.png)
 
@@ -226,9 +198,15 @@ Shri Ramchandra Ganesh Gokhale, president of the executive committee
 
 The executive committee of the Gokhale Kulavruttanta
 
-Seated, from left: Shri Dattatray Janardan Gokhale, Shri Govind Hari Gokhale, Sau. Kamalabai Gokhale, Shri Purushottam Pandurang Gokhale, Shri Sadashiv Ramchandra Gokhale, Shri Gangadhar Kashinath Gokhale, Shri Gangadhar Ramchandra Pathak.
-
-Standing, from left: Shri Pandurang Ranganath Gokhale, Shri Sakharam Shankar Gokhale, Shri Tryambak Mahadev Gokhale, Shri Shankar Vishnu Gokhale, Shri Vishwanath Yashwant Raste, Shri Ramchandra Keshav Gokhale.
+| From left | Seated | Standing |
+| :---- | :---- | :---- |
+| 1 | Shri Dattatray Janardan Gokhale | Shri Pandurang Ranganath Gokhale |
+| 2 | Shri Govind Hari Gokhale | Shri Sakharam Shankar Gokhale |
+| 3 | Sau. Kamalabai Gokhale | Shri Tryambak Mahadev Gokhale |
+| 4 | Shri Purushottam Pandurang Gokhale | Shri Shankar Vishnu Gokhale |
+| 5 | Shri Sadashiv Ramchandra Gokhale | Shri Vishwanath Yashwant Raste |
+| 6 | Shri Gangadhar Kashinath Gokhale | Shri Ramchandra Keshav Gokhale |
+| 7 | Shri Gangadhar Ramchandra Pathak |  |
 
 ![](intro/image10.png)
 
@@ -270,45 +248,566 @@ One look at the whole of this book gives an idea of the money its publication ne
 It had been decided to name in the book everyone who gave fifty-one rupees or more. With a slight change, those who gave fifty rupees or more are named below. Everyone will see for themselves how vast this undertaking was and how many hands it needed. We thank with gratitude all who gave financial help, whether named here or not. Since nearly all those named are members of the Gokhale kul, the surname Gokhale is not repeated. This list names those who gave up to March 1978.
 
 
-_Names in the donor list below are in English letters, transliterated automatically from the printed list; some OCR errors in the original scan remain._
+_The list follows the order of the printed pages. Where the book gives one amount for a group ("each"), it is shown against every name in the group; a blank means the book prints no amount. Names are in English letters, transliterated automatically from the printed Marathi, and a few letters may be misread._
 
-| **Over 1,000 rupees:**  Shri Yashwant Lakshman 1101 **Over 500 rupees:** Shri Lakshman Kashinanth 801 Shri Yashwant Bhoreshvar 602 Shri Madhusudan Shankar 599.84  Shri Krishnaji Vishnu 501  Shri Suresh Shivram 501 Shri Damodar Sakharam and Bandhu 501-00 **Over 302 rupees:**  Shri Sharachchandr Damodar 476  Shri Gajanan Gopal 452 Shri Gopal Lakshman 450 Smt. Indumati Vaman (in memory of her husband the late Vamanarav) 351 Shri Keshav Hari 351 Shri Shripad La6man 310  | Shri Narayan Damodar 302 **301 rupees each:**  Shri Vitthal Bhargav  Smt. Prabhat Ramchandra (in memory of her husband the late Ramchandra Gopal) Shri Vishnu Dattatreya  Shri Ramchandra Mahadev Shri Mahardev Vishwanath 250 Shri Nilkanth Sakharam 250 Shri Narayan Ramchandra (America) 225-39  **202 rupees each:**  Shri Balkrishna Dattatray Shri Ramchandra Vishwanath  Shri Narayan Gangadharah  Shri Shivram Ramchandra (the late in memory of his wife, 51 Dharun) Shri Krishnaji Pandurang  |
-| :---- | :---- |
-
-| **202 rupees each:**  Shri Balkrishna Dattatray Shri Ramchandra Vishwanath  Shri Narayan Gangadharah  Shri Shivram Ramchandra (the late in memory of his wife, 51 Dharun)  Shri Krishnaji Pandurang Shri Yashwant Narhar 201-00  Shri Krishna Ramchandra 201-00  Shri Balkrishna Govind 186-56  Shri Gopal alias Vasant Shankar 176-0 0  Shri Shrikrishna Lakshman 176-00  Ku. Mohak Shankar Gokhale 174-67 (America) Shri Vishnu Chitaman and Shri Vinayak Moreshwar 172 **152 rupees each:**  Shri Govind Narayan  Shri Mahadev Vishwanath Raste Shri Vinayak Sadashiv Shri Vasudev Govind Shri Bhalchandra Prabhakar **151 rupees each:**  Shri Achyut Atmiाram  Shri Shrikrishna Lakshman  Shri Manohar Dattashray Gharapure Jyuvelars (Ajoba the late. Hari Keshav Gokhale)  Shri Ramchandra AfTmaram  Shri Vitthal Vaman Shri Shriram Anant Kunte (Aji Smt. Lakshmibai Gopal Gokhalen) | Shri Manohar Bhalchandra 150  Shri Jayaram Bhaskar 131 Shri Vasat Bhaskar 131 Pratyekin **126 rupees:**  Shri Mahadevashastri  Shri Shankar Shivram   Shri Anand  Sadashiv and Smt. Lilabai Sadashiv  Shri Vinayak Vishwanath  Shri Achyut Vishwanath **125 rupees each:**  Shri Sita Ram Gopal  Shri Sadashiv Gopal  Shri Madhav Ganesh **121 rupees each:** Shri Vishnu Vaman  Shri Prabhakar Vaman Shri Vabhan Govind Shri Ganesh Narayan 115-0 0 **112 rupees each:**  Shri Lakshman Hari Shri Krishnaji Vishwanath  Shri Manohar Vinayak  Shri Pandurang Balwant (Abaji) 105 Shri Anand Vaman (America) 104.61 Shri Shrikant Vinayak 103-00 |
-| :---- | :---- |
-
-| Pratyeki Rupayen Ekashendon Shri Bhalavandr Bhikaji  Shri Govind Hari  Shri Arun Keshav  Shri Keshav Pandurang  Shri Bhaskar Damodar  Shri Bhalchandra Krishnaji  Shri Parshuram Chintaman  Shri Padmanabh Gangadhar   Shri Basant Trimbak   Shri Shridhar Vishnu Palkar  Shri Dinakar Ramchandra Palkar  Shri Shrikant Govind  Shri Prabhakar Shankar  Shri Gajanan Mahadev Shri Purushottam Gopal 101-50 **101 rupees each:**  Shri Sakharam Shankar  Shri Dattatray Janardan Shri Purushottam Pandurang  Shri Vinayak Vaman Shri Ganesh Hari  Shri Shriram Bhaskarah  Shri Gagadhar Kashinath  Shri Vasant Narayan Shri Dattatray Lakshman  Shri Pandurang Ganesh  Shri Ramchandra Ganesh | **101 rupees each:**  Shri Narayan Vaman  Shri Mahadev Moreshwar  Shri Narayan Lakshman  Shri Ramchandra Krishnaji  Shri Govid Kashinath  Shri Diganbar Gangadhar  Shri Ramchandra Chintaman  Shri Ramchandra Ganesh  Shri Vasudev Vishwanath  Shri Purushottam Vishwanath  Shri Gopal Krishna  Shri Shrikant Harihar Raste  Shri Basudev Vaman  Shri Prabhakar Vasudev  Shri Moreshvaran Dinakar Shri Shankar Ramchandra  Si. Indirabai Vaman Pethe (Jyuvelars) (Vadil Moshale Raste Shri Sardar Madhavrao Anandrao Raste  Shri Shrikant Vishnu  Shri Vinayak Raghunath  Shri Vijay Govind   Shri Govind Dattattrey Shri Ashok Givid  Shri Krishnaji Anand  Shri Aाtmaram Narayan  Shri Krishnaji Mahadev  |
-| :---- | :---- |
-
-| **101 rupees each:**  Shri Hari Sadashiv Palkar Shri Trimbak Mahadev  Shri Vishnu Mahadevr  Shri Shripad Dattatreya Palkar  Shri Dattatreya Jagannath Badaे  Shri Shankar Vishnu  Shri Prabhakar Krishna  Shri Vasant Aाtmaram  Shri Vishwanath Bapuji  Shri Bhaskar Mahadev  Shri Shripad Haro  Sau.. Sindhutai Gopal Godase (Vadil the late Ganesh Kashinath)  Shri Narayan Narhar  Shri Dattatreya Narhar Shri Diganbar Chitamani  Shri Bhalchandra Narayan  Shri Chintaman Ramchandra  Shri Vishnu Ramchandra  Shri Madhav Purushottam  Shri Moreshwar Vishnuh  Shri Ganesh Mahadev  Shri Nilkanth Govid  Shri Vasant Sadashiv  Shri Mukund Narayan  Shri Suresh Bhaskar   | **101 rupees each:**  Shri Ravindra Bhaskar  Smt. Gangabai Bhaskar  Shri Arvind Vishnu  Shri Shankarrao Madhavrao Raste  Shri Damodar Vaman and Bandhu Shri Damodar Keshav  Shri Jayant Sadashiv  Shri Purushottam Vinayak  Shri Mukund Bhaskar  Shri Balkrishna Damodar Shri Jagannath Shripadan  Shri Shrinivas Govind  Sau. Kumudini Ar. Ninbalakar  Shri Govid Keshav  Shri Chitaman Narayan  Shri Vinayak Anant  Shri Vijay Chintamana  Shri Kamalakar Moreshwar  Shri Anant Ramchandra  Shri Vishwanath Narayan  Shri Keshav Vishnu  Shri Shankar Dattatreya  Shri Mahadev Hari  Shri Shripad Anant  Shri Vasant Anant  Shri Pravin Hari   |
-| :---- | :---- |
-
-| **101 rupees each:**  Smt. Kamalabai Nanasaheb in memory of her husband the late Nanasaheb Shri Gopal Tryanbak Shri Vidyadhar Dattatreya  Shri Nilkanth (Neel) Gangadhar  Shri Narayan Ramakrushn  Shri Shirish Kashinath  Shri Ramachandran Vishwanath  Shri Arun Namadev  Shri Vitthal Dattatreya  Shri Madhusudan Vaman  Shri Yashwant and Raghunath Ramchandra  Shri Shankar Govind  Shri Pundalik Vitthal  Shri Rajanikant Ganesh  Shri Yashwant Vaman  Shri Vasant Pandurang  Shri Gopal Narayan (Matuhshri and Vadil Lakshmi, Narayan) Shri Achyut Anant  Shri Muralidhar Ganesh Shri Ramchandra Keshav  | **100 rupees each:**  Shri Prabhaka2 Gajanan  Shri Shripad Ganesh  Shri Balkrishna Lakshman  Shri Vaman Parshuram  Shri Dhananjay Vaman  Shri Purushottam Hari Palkar  Shri Mukund Narayan  Shri Sharad Ramchandra  Shri Narayan Shivaranm  Shri Bhikaji Vasudev Shri Prabhakar Keshav 87  Shri Vinayak Pandurang 86  Shri Shrikrishna Pandurang 86 Pratyeki Ekyaainshi Rupayen  Shri Dattatranth Narayan  Shri Narayan Narhar  Shri Prabhakar Purushottam Shri Achyut Purushottam Shri Bhikajaी Ganesh  Shri Narhar Dhondo Palkar  Shri Vinayak alias Prakash Shankar Raste **75 rupees each:** Shri Vasudev Vyankatensh  Smt. Manoramabai Bhalchandra (in memory of her husband the late Bhalchandra Krishna I.C.S.Yanche Smaranarth)  Shri Dattatray Narsinha Dattatray Shankar |
-| :---- | :---- |
-
-| Shri Yashwant Chintaman 71 Shri Mukund Govind  71 Shri Ganesh Sadashiv 70 Shri Purushottam Annaji 70 Shri Shrikrishna Vitthal 66 Shri Ramchandra Muralidhar 65 Shri Pandurang Vaman 65 **61 rupees each:**  Shri Narayan Dattannay Shri Keshav Kruऽn  Shri Vasudev Ramchandra  Smt. Parvati Bai Sadashiv (in memory of her husband the late Sadashiv Dattatray)  Shri Shridhar Vitthal  Shri Shamrao Gopal Shri Damodar Ramchandra  Shri Sadashiv Hari **60 rupees each:**  Shri Vijayakumar Achyut  Shri Balkrishna Vitul  Shri Hari Anant  Shri Dhondo Ganesh  Shri Shridhar Kashinath  | **56 rupees each:**  Shri Sadashiv Vasudev and Bandhu Shri Shivram Vasudev  Shri Vaman Menghashyam  Shri Shankar Ramachadr  Shri Madhav Vasudev  Shri Pramod Vishnu  Shri Anant Pandurang Pratyeki Bavann Rupaye  Shri Mukund Yashwant  Shri Shankar Govid  Shri Mukund Yashwant  Shri Pandurang Vasudev  Shri Narayan Balkrishna  Shri Lakshman Gokhale Pratyeki Ekabann Rupaye  Shri Sitaram Keshav  Shri Vinayak Shankar  Shri Anant Dattatreya  Shri Vasudev Mahadev  Shri Narayan Vishnu  Shri Balkrishna Vishnu  Shri Sanjeev Sadashiv  Shri Anant Mahadev Shri Namadev Aाtmaram  Shri Kashinath Dvarakanath Bade  Shri Prabhakar Anant  Shri SakhIRam Krishna  Shri Prabhakar Raghunath and Vasant Raghunath  |
-| :---- | :---- |
-
-
-
-| Pratyekin **51 rupees:** Shri Prabhakar Mahadeb  Shri Damodar Govid  Shri Lakshman Dinakar  Shri Sharad Lakshman Shri Raghunath Lakshman  Shri Sadashiv Dattatreya  Shri Anant Vishnu  Shri Madhav Janardan Shri Raghunath Govind  Shri Shridhar Hruri  Shri Sadashiv Balwant  Shri Shankar Dattatreya  Shri Mohan Vasudev  Shri Anand Mahadev  Shri Prabhakar Govid  Shri Prabhakar Dattatreya  Shri Sharachchandr Vishwanath  Shri Shriram Bhikaji  Shri Madhukar Jayaram  Shri Balkrishna Bhikaji  Shri Sakharam Vitthal  Shri Vishwanath Purushottam | Pratyekin **51 rupees:** Shri Rajaram Chintaman  Shri Pandurang Gangadhar  Shri Bhaska2 Atmaram  Shri Pandurang Keshav  Shri Manohar Vinayak  Shri Simeshvar Sadashiv Shri Girish Shankar Shri Damodar Krishnaji  Shri Vaman Shankar  Shri Parshuram Ramchandra  Shri Parshuram Vinayak  Shri Vishnu Raghunath  Shri Sumant Damodar  Shri Shivram Shridhar Shri Gajanan Vishnu  Shri Sadashiv Kashinath  Shri Vasant Vishwanath  Shri Lakshman Narayan Shri Nilkanth Dattatray  Shri Shankar Parshuram Shri Bharat Bindumadhav  Shri Madhusudan Malharrao Raste  Shri Anant Vaman |
-| :---- | :---- |
-
-| Pratyekin **51 rupees:** Shri Yashanant More3var  Shri Vasudev Govind  Shri Krishnaji Hari  Shri Gajanan Narayan  Shri Anant Ramakrushn  Shri Dinakar Mahadev  Shri Makarand Dattatreya and Bhadhusudan Gangadhar  Shri Shivram Dattashray Palkar  Shri Ramakrushn Achyut  Shri Vishwas Valakrushn  Shri Achyut Shivram  Shri Bhaskar Narayan  Shri Pandurang Govind  Shri Dattatreya Krishna  Shri Madhukar Hari  Shri Vishwas Vasudev  Shri Ramakrushn Raghunath  Shri Shripad Vishvana Dhr  Shri Raghunath Vishnu Shri Madhav Yujhavant  Shri Vinayakumar Nanasaheb  Shri Lakshman Damodar  Shri Madhusudan Balkrishna Shri Akshik Bhalchandra  Shri Gajanan Ramchandra Shri Yashwant Keshavrao  Shri Gonvid Prabhakar  | Pratyekin **51 rupees:** Shri Vasant Dattatreya Shri Shrikrishna Ganesh  Shri BhTLachandr Vinayak Shri Vinayak Vishnu Shri Gokhale Bhandayache Vyapari Shri Parshuram Ganesh and Bandhu Kolhapur  Shri Rajaram Anat  Shri Prabhakar Narayan  Shri Suresh Anant  Shri Madhav Vishnu  Shri Ganesh Vaman  Shri Vishnu Balwant  Shri Rabhichandr Govid  Shri Kashinath Ramchandra  Shri Vishwanath Raghunath  Shri Sharad Vasudev  Shri Vaman Gopal Baden  Shri Dattatreya Vasudev  Shri Ghanashyam Bapuji  Shri Keshav Narayanin Shri Anant Svoreshvar Shri Prabhakar Harihar  Shri Thayankatesh Ganesh  Shri Vaman Narayan  Shri Ketan Kamalakar  Shri Gajanan Vinayak  Shri Dattatreya Vasudev  |
-| :---- | :---- |
-
-| Shri Madhusudan Vitthal  Shri Govind Hari  Shri Vijay Gajanan  Shri Raghunath Sitaram  Shri Dhananjay Gopal Shri Damodar Janardan Smt. Indumati Vasant Bhide (Vadil the late. Gangadhar Narayan Gokhanle)  Shri Shridharan Sitan Ram Shri Vishwanath Tribak  Shri Nagesh Keshav Shri Raghunath Bhoreshvar  Shri Vishnu Gopal Shri Vishwas Narayan (Vadil Narayan Vitthal) Shri Keshav Narhar  Shri Rajiv Sadashiv  Shri Mahadev Vinayak  Shri Sharachchandr Govid  Shro Vinayak Vittal  Shri Narayan Purushottam Shri Moreshwar Narayan  Shri Sadashiv Nilkanth  Shri Yashwant Moreshwar Smt. Vijayabai Siddhanath  Shri Narhar Vithul  Shri Arun Krishna  Shri Arvind Ganesh Palkar  | Shri Vishwanath Ganesh Shri Krishnaji Savalaram Shri Manohar Lakshman  Shri Mahrudeिv Shrighar  Shri Ramchandra Govid  Shri Achyut Krishna  Shri Chandrakant Raghunath  Shri Muskar Shchibak  Shri Jayan Madhav Shri Anant Ganesh C/o Gokhale Ranaden Kanpani Kolhapur  Shri Jagannath Huri  Shri Gopal Govindan  Shri Haribhau Dattatray Joshi (Gokhale)  Shri Vijay Vishnu  Shri Shankar Vishnu  Shri Dattatreya Ke Shri Mahadev Govid Shri Gopal Krishnaji Shri Sadashivan Ramchandra  Shri Vithul Moreshwar  Shri Dattatreya Moreshwar  Smt. Lakshmibai Balkrishna  Shri Vitthal Dinakar  Shri Keshav Mahadev  Shri Shriram Na Ranhri  Shri Sadi Ishav Anant  Shri Shivram Ekanath  Shri Balkrishna Shivram  |
-| :---- | :---- |
-
-| Shri Dattatray Huri  Shri Pandurang Maheshvar  Shri Vinayak Mahadev  Shri Vaman Parshuram  Shri Vidyanad Ke Shav  Shri Aravid Sitaram  Shri Chitamani Sitaram  Shri Janardan Vinayak  Shri Shrikrishna Vishnu  Shri Sadanand Pandurang  Shri Gajanan Shamrao  Shri Madhav Vasudev Shri Ghanashyam Kashinath Shri Nitin Chandrakant  Shri Sharachchandr Raghunath  Ku Leela Vishwanath Shri Narayan Ganesh  Shri Suhas Govind Shri Vaman Vinayak  Shri Vishwanath Dattatreg  Shri Shrikrishna Govind  Shri Vijay Hari Shri Balkrishna Damodar  Shri Ashok Keshav Shri Madhav Ashmarahm Shri Shridharan Chhanahamaram  Shri GopILa Aाtmaram Shri Sadashiv Krushnan  | Shri Govind Ganesh  Shri Vaman Keshav  Shri Parshuram Chitaman  Shri Dattatray Mahadev  Shri Haribhau Madhav  Shri Vaman Shronpad  Shri Gopal ShivarTBh  Shri Rangnath Chitaman  Shri Sharachchandran Purushottam Shri Prabhakar Gopal  Shri Bhaskar Vishnu  Shri Dattatray Krishnaji  Shri Vinayak Va Man  Shri Balkrishna Hari  Shri Aravid Dattatray  Shri Mukund Anant  Shri Narayanah Sitaram Shri Sadashiv Shridhar  Shri Sudhir Mahadev  Shri Dattatray Gangadhar Shri Kashinath Narayan  Shri Vinayakumar Sanbhajirav  Shri Madhav Kevav  Shri Ravikant Gurunath  Shri Shrihari Sitaram  Shri Dinesh Balachhushn  Shri Purushottam Vishnu  Shri Vishwanath Dattatreya |
-| :---- | :---- |
-
-| Shri Keshav Shridhar  Shri Arun Ramchandra and Jagannath Ramchandra  Shri Damodar Ramchandra Rasten Shri Madhukar Keshav Shri Keshav Vinayak Shri Vasant Dinakar  Shri Bhalchandra Anant Shri Shrirang Chitaman Vade  Shri Dattatray Narhar  Shri Prabhakar Moreshwar Shri Mahadev Vamanan  Shri Anant Trinbakan  Shri Vaman Anant  Shri Vinayak Kashinanth  Shri Prabhakar Krishna  Shri Suresh Anant  Shri Suresh Shankar (the late. Vadil Shankar Vishnu)  Shri Ram Mendhashyam  Shri Vasant Shiv Ram Shri Gangadhar Vishwanath  Shri Dinakar Ramakrushn  Shri Bhalchandra Gangadhar  Shri Arun Shripad Palkar Shri Dattatray Purushottam Shri Vasant Ganesh  Shri Shankar Keshav  Shri Mukund Vishwanath  | Shri Prabhakar Janardem Shri Purushottam Mahrudeिv  Shri Vishwas Govindan  Shri Bapuji Moreshwar  Shri Hrunamant Shridhar  Shri Ganesh Ramchandra Palkar  Shri Shamasundar Sadashiv  Shri Ksh C/o Vishnu Mahrudeिv  Shri Shridharan Vaman  Shri Madhusudan Dattatray  Shri Dattatray Ramchandra  Shri Muralidhar Purushottam Bade  Shri Sakha Ram Purushottam Bade  Shrruी Madhav Dat\[Tray  Shri Yanshavant Vishnu  Shri Janardan Dinakar Shri More3var Yashwant Shri Pru6shottam Dinakar  Shri Anantan Shankar  Shri Pushpachandr Dattatray  Shri Govaॆिd Narayan  Shri Shankar Lakshman  Shri Damodar Chitaman  Shri Ganesh Dhondopant  Shri Shamasundar Bhalchandra  Shri Balkrishna Vishnu  Shro Purushottam Vinashyakt Shri Moreshvaran Mahrudeिv  |
-| :---- | :---- |
-
-| Shri Madhusudan Janardan Shri Shankar Kashinan1Th  Shri Balkrishna Narhar  Shri Ashok Vasudev  Shri Ramchandra Anant  Shri Vasant Sadashiv  Shri Dattatray Hari  Shri Narayan Hruranी  Shri Vasant Mangadhar  Shri ChandrakfNt Nilakath  Shri Trivikram Ganeksh  Shri Gopal Dattatray  Shri Moreshwar Narayan  Shri Madan Vaman  Shri Purushottam Goveिd  Shri Ramchandra Vitthal Bade Shri Lakshman Vyankatesh  Shri Ganesh Dattatray  Shri Keshav Sadashiv Shri Suresh Narsinha  Shri Mukund Krishnaji  Shri Gajanan Dattatray  Shri Arvind Dattatray  Shri Prabhakanr Ganesh  Shri Mukund Ganesh Palkar  Shri Vasudev Sadashiv Palkar  Shri Diwakar Shankar  Shri Madhav Ganesh  | Shri Vidyadhar Sitaram  Shri Anant Hari  Shri Anant Chitabhan  Shri Sadhav Dattatreya  Shri Bhikaji Gopal  Shri Ganesh Daji  Shri Prabhakar Mahadev  Shri Ganesh Miri  Shri Madhukar Vasudev  Shri Madhav Sadashiv  Shri Krishnaji Shankar Palkar  Shri Prabhakar Govind  Shri Vasant Mahadev  Shri Madhav Jhankar  Shri Sadashiv Vasudev  Shri Binayak Balkrishna  Shri Dhananjay Ramchandra  Shri Diganbaran Shankar  Shri Madhav Chhaghanbak Shri Mahadev Ganesh Shri Ravindra Ramchandra  Shri Dvarakanath Krishnaji  Shri Ramchandra Parshuram  Shri Vinayak Trayanbak  Shri Raghunath Tryanbak  Shri Jagannath Bithul  Shri Pandurang Hari  Shri Krishnaji Bhaskar and Bandhu  |
-| :---- | :---- |
-
-| Shri Sadashiv Vishnu  Shri Bhaskar Govind  Shri Mukund Anant  Shri Bhahadev Anant Gokhale  Shri Ashok Sadashiv **50 rupees each:**  Shri Govind Chitaman  Shri Sitaram Narayan  Shri Suryakant Vaman  Shri Sadashi and Yashwant  Shri Madhav Balkrishna Shri Gopal Keshav Shri Vishwanath Yashwant Raste  Shri Dattatray Keshav  Shri Pandurang Rangnath  Shri Bhalchandra Rabhachandr  Sau. Shantabai Anant |  |
-| :---- | :---- |
+| No. | Donor | Amount (Rs.) |
+| :---- | :---- | :---- |
+| 1 | Shri Yashwant Lakshman | 1,101 |
+| 2 | Shri Lakshman Kashinanth | 801 |
+| 3 | Shri Yashwant Bhoreshvar | 602 |
+| 4 | Shri Madhusudan Shankar | 599.84 |
+| 5 | Shri Krishnaji Vishnu | 501 |
+| 6 | Shri Suresh Shivram | 501 |
+| 7 | Shri Damodar Sakharam and Bandhu | 501 |
+| 8 | Shri Sharachchandr Damodar | 476 |
+| 9 | Shri Gajanan Gopal | 452 |
+| 10 | Shri Gopal Lakshman | 450 |
+| 11 | Shrimati Indumati Vaman (Pati the late. Vamanarav Yanche Smaranarth) | 351 |
+| 12 | Shri Keshav Hari | 351 |
+| 13 | Shri Shripad La6man | 310 |
+| 14 | Shri Narayan Damodar | 302 |
+| 15 | Shri Vitthal Bhargav | 301 |
+| 16 | Shrimati Prabhat Ramchandra (Pati the late. Ramchandra Gopal Yanche Smaranarth) | 301 |
+| 17 | Shri Vishnu Dattatreya | 301 |
+| 18 | Shri Ramchandra Mahadev | 301 |
+| 19 | Shri Mahardev Vishwanath | 250 |
+| 20 | Shri Nilkanth Sakharam | 250 |
+| 21 | Shri Narayan Ramchandra (Amerika) | 225.39 |
+| 22 | Shri Balkrishna Dattatray | 202 |
+| 23 | Shri Ramchandra Vishwanath | 202 |
+| 24 | Shri Narayan Gangadharah | 202 |
+| 25 | Shri Shivram Ramchandra (the late Patniche Smaranarth 51 Dharun) | 202 |
+| 26 | Shri Krishnaji Pandurang | 202 |
+| 27 | Shri Yashwant Narhar | 201 |
+| 28 | Shri Krishna Ramchandra | 201 |
+| 29 | Shri Balkrishna Govind | 186.56 |
+| 30 | Shri Gopal Urph Vasant Shankar | 176 |
+| 31 | Shri Shrikrishna Lakshman | 176 |
+| 32 | Ku. Mohak Shankar Gokhale (Amerika) | 174.67 |
+| 33 | Shri Vishnu Chitaman and Shri Vinayak Moreshwar | 172 |
+| 34 | Shri Govind Narayan | 152 |
+| 35 | Shri Mahadev Vishwanath Raste | 152 |
+| 36 | Shri Vinayak Sadashiv | 152 |
+| 37 | Shri Vasudev Govind | 152 |
+| 38 | Shri Bhalchandra Prabhakar | 152 |
+| 39 | Shri Achyut Atmiाram | 151 |
+| 40 | Shri Shrikrishna Lakshman | 151 |
+| 41 | Shri Manohar Dattashray Gharapure Jyuvelars (Ajoba the late. Hari Keshav Gokhale Yanche Smaranarth) | 151 |
+| 42 | Shri Ramchandra AfTmaram | 151 |
+| 43 | Shri Vitthal Vaman | 151 |
+| 44 | Shri Shriram Anant Kunte (Aji | 151 |
+| 45 | Shrimati Lakshmibai Gopal Gokhalen Yanche Smaranarth) | 151 |
+| 46 | Shri Manohar Bhalchandra | 150 |
+| 47 | Shri Jayaram Bhaskar | 131 |
+| 48 | Shri Vasat Bhaskar | 131 |
+| 49 | Shri Mahadevashastri | 126 |
+| 50 | Shri Shankar Shivram | 126 |
+| 51 | Shri Anand Sadashiv and Shrimati Lilabai Sadashiv | 126 |
+| 52 | Shri Vinayak Vishwanath | 126 |
+| 53 | Shri Achyut Vishwanath | 126 |
+| 54 | Shri Sita Ram Gopal | 125 |
+| 55 | Shri Sadashiv Gopal | 125 |
+| 56 | Shri Madhav Ganesh | 125 |
+| 57 | Shri Vishnu Vaman | 121 |
+| 58 | Shri Prabhakar Vaman | 121 |
+| 59 | Shri Vabhan Govind | 121 |
+| 60 | Shri Ganesh Narayan | 115 |
+| 61 | Shri Lakshman Hari | 112 |
+| 62 | Shri Krishnaji Vishwanath | 112 |
+| 63 | Shri Manohar Vinayak | 112 |
+| 64 | Shri Pandurang Balwant (Abaji) | 105 |
+| 65 | Shri Anand Vaman (Amerika) | 104.61 |
+| 66 | Shri Shrikant Vinayak | 103 |
+| 67 | Shri Bhalavandr Bhikaji | 102 |
+| 68 | Shri Govind Hari | 102 |
+| 69 | Shri Arun Keshav | 102 |
+| 70 | Shri Keshav Pandurang | 102 |
+| 71 | Shri Bhaskar Damodar | 102 |
+| 72 | Shri Bhalchandra Krishnaji | 102 |
+| 73 | Shri Parshuram Chintaman | 102 |
+| 74 | Shri Padmanabh Gangadhar | 102 |
+| 75 | Shri Basant Trimbak | 102 |
+| 76 | Shri Shridhar Vishnu Palkar | 102 |
+| 77 | Shri Dinakar Ramchandra Palkar | 102 |
+| 78 | Shri Shrikant Govind | 102 |
+| 79 | Shri Prabhakar Shankar | 102 |
+| 80 | Shri Gajanan Mahadev | 102 |
+| 81 | Shri Purushottam Gopal | 101.50 |
+| 82 | Shri Sakharam Shankar | 101 |
+| 83 | Shri Dattatray Janardan | 101 |
+| 84 | Shri Purushottam Pandurang | 101 |
+| 85 | Shri Vinayak Vaman | 101 |
+| 86 | Shri Ganesh Hari | 101 |
+| 87 | Shri Shriram Bhaskarah | 101 |
+| 88 | Shri Gagadhar Kashinath | 101 |
+| 89 | Shri Vasant Narayan | 101 |
+| 90 | Shri Dattatray Lakshman | 101 |
+| 91 | Shri Pandurang Ganesh | 101 |
+| 92 | Shri Ramchandra Ganesh | 101 |
+| 93 | Shri Narayan Vaman | 101 |
+| 94 | Shri Mahadev Moreshwar | 101 |
+| 95 | Shri Narayan Lakshman | 101 |
+| 96 | Shri Ramchandra Krishnaji | 101 |
+| 97 | Shri Govid Kashinath | 101 |
+| 98 | Shri Diganbar Gangadhar | 101 |
+| 99 | Shri Ramchandra Chintaman | 101 |
+| 100 | Shri Ramchandra Ganesh | 101 |
+| 101 | Shri Vasudev Vishwanath | 101 |
+| 102 | Shri Purushottam Vishwanath | 101 |
+| 103 | Shri Gopal Krishna | 101 |
+| 104 | Shri Shrikant Harihar Raste | 101 |
+| 105 | Shri Basudev Vaman | 101 |
+| 106 | Shri Prabhakar Vasudev | 101 |
+| 107 | Shri Moreshvaran Dinakar | 101 |
+| 108 | Shri Shankar Ramchandra | 101 |
+| 109 | Si. Indirabai Vaman Pethe (Jyuvelars) (Vadil Moshale Raste Yanche Smaranarth | 101 |
+| 110 | Shri Sardar Madhavrao Anandrao Raste | 101 |
+| 111 | Shri Shrikant Vishnu | 101 |
+| 112 | Shri Vinayak Raghunath | 101 |
+| 113 | Shri Vijay Govind | 101 |
+| 114 | Shri Govind Dattattrey | 101 |
+| 115 | Shri Ashok Givid | 101 |
+| 116 | Shri Krishnaji Anand | 101 |
+| 117 | Shri Aाtmaram Narayan | 101 |
+| 118 | Shri Krishnaji Mahadev | 101 |
+| 119 | Shri Hari Sadashiv Palkar | 101 |
+| 120 | Shri Trimbak Mahadev | 101 |
+| 121 | Shri Vishnu Mahadevr | 101 |
+| 122 | Shri Shripad Dattatreya Palkar | 101 |
+| 123 | Shri Dattatreya Jagannath Badaे | 101 |
+| 124 | Shri Shankar Vishnu | 101 |
+| 125 | Shri Prabhakar Krishna | 101 |
+| 126 | Shri Vasant Aाtmaram | 101 |
+| 127 | Shri Vishwanath Bapuji | 101 |
+| 128 | Shri Bhaskar Mahadev | 101 |
+| 129 | Shri Shripad Haro | 101 |
+| 130 | Sau.. Sindhutai Gopal Godase (Vadil the late Ganesh Kashinath Yanche Smaranarth) | 101 |
+| 131 | Shri Narayan Narhar | 101 |
+| 132 | Shri Dattatreya Narhar | 101 |
+| 133 | Shri Diganbar Chitamani | 101 |
+| 134 | Shri Bhalchandra Narayan | 101 |
+| 135 | Shri Chintaman Ramchandra | 101 |
+| 136 | Shri Vishnu Ramchandra | 101 |
+| 137 | Shri Madhav Purushottam | 101 |
+| 138 | Shri Moreshwar Vishnuh | 101 |
+| 139 | Shri Ganesh Mahadev | 101 |
+| 140 | Shri Nilkanth Govid | 101 |
+| 141 | Shri Vasant Sadashiv | 101 |
+| 142 | Shri Mukund Narayan | 101 |
+| 143 | Shri Suresh Bhaskar | 101 |
+| 144 | Shri Ravindra Bhaskar | 101 |
+| 145 | Shrimati Gangabai Bhaskar | 101 |
+| 146 | Shri Arvind Vishnu | 101 |
+| 147 | Shri Shankarrao Madhavrao Raste | 101 |
+| 148 | Shri Damodar Vaman and Bandhu | 101 |
+| 149 | Shri Damodar Keshav | 101 |
+| 150 | Shri Jayant Sadashiv | 101 |
+| 151 | Shri Purushottam Vinayak | 101 |
+| 152 | Shri Mukund Bhaskar | 101 |
+| 153 | Shri Balkrishna Damodar | 101 |
+| 154 | Shri Jagannath Shripadan | 101 |
+| 155 | Shri Shrinivas Govind | 101 |
+| 156 | Sau. Kumudini Ar. Ninbalakar | 101 |
+| 157 | Shri Govid Keshav | 101 |
+| 158 | Shri Chitaman Narayan | 101 |
+| 159 | Shri Vinayak Anant | 101 |
+| 160 | Shri Vijay Chintamana | 101 |
+| 161 | Shri Kamalakar Moreshwar | 101 |
+| 162 | Shri Anant Ramchandra | 101 |
+| 163 | Shri Vishwanath Narayan | 101 |
+| 164 | Shri Keshav Vishnu | 101 |
+| 165 | Shri Shankar Dattatreya | 101 |
+| 166 | Shri Mahadev Hari | 101 |
+| 167 | Shri Shripad Anant | 101 |
+| 168 | Shri Vasant Anant | 101 |
+| 169 | Shri Pravin Hari | 101 |
+| 170 | Shrimati Kamalabai Nanasaheb Pati the late. Nanasaheb Yanche Smaranarth | 101 |
+| 171 | Shri Gopal Tryanbak | 101 |
+| 172 | Shri Vidyadhar Dattatreya | 101 |
+| 173 | Shri Nilkanth (Neel) Gangadhar | 101 |
+| 174 | Shri Narayan Ramakrushn | 101 |
+| 175 | Shri Shirish Kashinath | 101 |
+| 176 | Shri Ramachandran Vishwanath | 101 |
+| 177 | Shri Arun Namadev | 101 |
+| 178 | Shri Vitthal Dattatreya | 101 |
+| 179 | Shri Madhusudan Vaman | 101 |
+| 180 | Shri Yashwant and Raghunath Ramchandra | 101 |
+| 181 | Shri Shankar Govind | 101 |
+| 182 | Shri Pundalik Vitthal | 101 |
+| 183 | Shri Rajanikant Ganesh | 101 |
+| 184 | Shri Yashwant Vaman | 101 |
+| 185 | Shri Vasant Pandurang | 101 |
+| 186 | Shri Gopal Narayan (Matuhshri and Vadil Lakshmi, Narayan Yanche Smaranarth) | 101 |
+| 187 | Shri Achyut Anant | 101 |
+| 188 | Shri Muralidhar Ganesh | 101 |
+| 189 | Shri Ramchandra Keshav | 101 |
+| 190 | Shri Prabhaka2 Gajanan | 100 |
+| 191 | Shri Shripad Ganesh | 100 |
+| 192 | Shri Balkrishna Lakshman | 100 |
+| 193 | Shri Vaman Parshuram | 100 |
+| 194 | Shri Dhananjay Vaman | 100 |
+| 195 | Shri Purushottam Hari Palkar | 100 |
+| 196 | Shri Mukund Narayan | 100 |
+| 197 | Shri Sharad Ramchandra | 100 |
+| 198 | Shri Narayan Shivaranm | 100 |
+| 199 | Shri Bhikaji Vasudev | 100 |
+| 200 | Shri Prabhakar Keshav | 87 |
+| 201 | Shri Vinayak Pandurang | 86 |
+| 202 | Shri Shrikrishna Pandurang | 86 |
+| 203 | Shri Dattatranth Narayan | 81 |
+| 204 | Shri Narayan Narhar | 81 |
+| 205 | Shri Prabhakar Purushottam | 81 |
+| 206 | Shri Achyut Purushottam | 81 |
+| 207 | Shri Bhikajaी Ganesh | 81 |
+| 208 | Shri Narhar Dhondo Palkar | 81 |
+| 209 | Shri Vinayak Urph Prakash Shankar Raste | 81 |
+| 210 | Shri Vasudev Vyankatensh | 75 |
+| 211 | Shrimati Manoramabai Bhalchandra (Pati the late. Bhalchandra Krishna I.C.S.Yanche Smaranarth) | 75 |
+| 212 | Shri Dattatray Narsinha Dattatray Shankar | 75 |
+| 213 | Shri Yashwant Chintaman | 71 |
+| 214 | Shri Mukund Govind | 71 |
+| 215 | Shri Ganesh Sadashiv | 70 |
+| 216 | Shri Purushottam Annaji | 70 |
+| 217 | Shri Shrikrishna Vitthal | 66 |
+| 218 | Shri Ramchandra Muralidhar | 65 |
+| 219 | Shri Pandurang Vaman | 65 |
+| 220 | Shri Narayan Dattannay | 61 |
+| 221 | Shri Keshav Kruऽn | 61 |
+| 222 | Shri Vasudev Ramchandra | 61 |
+| 223 | Shrimati Parvati Bai Sadashiv (Pati the late. Sadashiv Dattatray Yanche Smaranarth) | 61 |
+| 224 | Shri Shridhar Vitthal | 61 |
+| 225 | Shri Shamrao Gopal | 61 |
+| 226 | Shri Damodar Ramchandra | 61 |
+| 227 | Shri Sadashiv Hari | 61 |
+| 228 | Shri Vijayakumar Achyut | 60 |
+| 229 | Shri Balkrishna Vitul | 60 |
+| 230 | Shri Hari Anant | 60 |
+| 231 | Shri Dhondo Ganesh | 60 |
+| 232 | Shri Shridhar Kashinath | 60 |
+| 233 | Shri Sadashiv Vasudev and Bandhu | 56 |
+| 234 | Shri Shivram Vasudev | 56 |
+| 235 | Shri Vaman Menghashyam | 56 |
+| 236 | Shri Shankar Ramachadr | 56 |
+| 237 | Shri Madhav Vasudev | 56 |
+| 238 | Shri Pramod Vishnu | 56 |
+| 239 | Shri Anant Pandurang | 56 |
+| 240 | Shri Mukund Yashwant | 52 |
+| 241 | Shri Shankar Govid | 52 |
+| 242 | Shri Mukund Yashwant | 52 |
+| 243 | Shri Pandurang Vasudev | 52 |
+| 244 | Shri Narayan Balkrishna | 52 |
+| 245 | Shri Lakshman Gokhale | 52 |
+| 246 | Shri Sitaram Keshav | 51 |
+| 247 | Shri Vinayak Shankar | 51 |
+| 248 | Shri Anant Dattatreya | 51 |
+| 249 | Shri Vasudev Mahadev | 51 |
+| 250 | Shri Narayan Vishnu | 51 |
+| 251 | Shri Balkrishna Vishnu | 51 |
+| 252 | Shri Sanjeev Sadashiv | 51 |
+| 253 | Shri Anant Mahadev | 51 |
+| 254 | Shri Namadev Aाtmaram | 51 |
+| 255 | Shri Kashinath Dvarakanath Bade | 51 |
+| 256 | Shri Prabhakar Anant | 51 |
+| 257 | Shri SakhIRam Krishna | 51 |
+| 258 | Shri Prabhakar Raghunath and Vasant Raghunath | 51 |
+| 259 | Shri Prabhakar Mahadeb | 51 |
+| 260 | Shri Damodar Govid | 51 |
+| 261 | Shri Lakshman Dinakar | 51 |
+| 262 | Shri Sharad Lakshman | 51 |
+| 263 | Shri Raghunath Lakshman | 51 |
+| 264 | Shri Sadashiv Dattatreya | 51 |
+| 265 | Shri Anant Vishnu | 51 |
+| 266 | Shri Madhav Janardan | 51 |
+| 267 | Shri Raghunath Govind | 51 |
+| 268 | Shri Shridhar Hruri | 51 |
+| 269 | Shri Sadashiv Balwant | 51 |
+| 270 | Shri Shankar Dattatreya | 51 |
+| 271 | Shri Mohan Vasudev | 51 |
+| 272 | Shri Anand Mahadev | 51 |
+| 273 | Shri Prabhakar Govid | 51 |
+| 274 | Shri Prabhakar Dattatreya | 51 |
+| 275 | Shri Sharachchandr Vishwanath | 51 |
+| 276 | Shri Shriram Bhikaji | 51 |
+| 277 | Shri Madhukar Jayaram | 51 |
+| 278 | Shri Balkrishna Bhikaji | 51 |
+| 279 | Shri Sakharam Vitthal | 51 |
+| 280 | Shri Vishwanath Purushottam | 51 |
+| 281 | Shri Rajaram Chintaman | 51 |
+| 282 | Shri Pandurang Gangadhar | 51 |
+| 283 | Shri Bhaska2 Atmaram | 51 |
+| 284 | Shri Pandurang Keshav | 51 |
+| 285 | Shri Manohar Vinayak | 51 |
+| 286 | Shri Simeshvar Sadashiv | 51 |
+| 287 | Shri Girish Shankar | 51 |
+| 288 | Shri Damodar Krishnaji | 51 |
+| 289 | Shri Vaman Shankar | 51 |
+| 290 | Shri Parshuram Ramchandra | 51 |
+| 291 | Shri Parshuram Vinayak | 51 |
+| 292 | Shri Vishnu Raghunath | 51 |
+| 293 | Shri Sumant Damodar | 51 |
+| 294 | Shri Shivram Shridhar | 51 |
+| 295 | Shri Gajanan Vishnu | 51 |
+| 296 | Shri Sadashiv Kashinath | 51 |
+| 297 | Shri Vasant Vishwanath | 51 |
+| 298 | Shri Lakshman Narayan | 51 |
+| 299 | Shri Nilkanth Dattatray | 51 |
+| 300 | Shri Shankar Parshuram | 51 |
+| 301 | Shri Bharat Bindumadhav | 51 |
+| 302 | Shri Madhusudan Malharrao Raste | 51 |
+| 303 | Shri Anant Vaman | 51 |
+| 304 | Shri Yashanant More3var | 51 |
+| 305 | Shri Vasudev Govind | 51 |
+| 306 | Shri Krishnaji Hari | 51 |
+| 307 | Shri Gajanan Narayan | 51 |
+| 308 | Shri Anant Ramakrushn | 51 |
+| 309 | Shri Dinakar Mahadev | 51 |
+| 310 | Shri Makarand Dattatreya and Bhadhusudan Gangadhar | 51 |
+| 311 | Shri Shivram Dattashray Palkar | 51 |
+| 312 | Shri Ramakrushn Achyut | 51 |
+| 313 | Shri Vishwas Valakrushn | 51 |
+| 314 | Shri Achyut Shivram | 51 |
+| 315 | Shri Bhaskar Narayan | 51 |
+| 316 | Shri Pandurang Govind | 51 |
+| 317 | Shri Dattatreya Krishna | 51 |
+| 318 | Shri Madhukar Hari | 51 |
+| 319 | Shri Vishwas Vasudev | 51 |
+| 320 | Shri Ramakrushn Raghunath | 51 |
+| 321 | Shri Shripad Vishvana Dhr | 51 |
+| 322 | Shri Raghunath Vishnu | 51 |
+| 323 | Shri Madhusudan Vitthal | 51 |
+| 324 | Shri Govind Hari | 51 |
+| 325 | Shri Vijay Gajanan | 51 |
+| 326 | Shri Raghunath Sitaram | 51 |
+| 327 | Shri Dhananjay Gopal | 51 |
+| 328 | Shri Damodar Janardan | 51 |
+| 329 | Shrimati Indumati Vasant Bhide (Vadil the late. Gangadhar Narayan Gokhanle Yanche Smaranarth) | 51 |
+| 330 | Shri Shridharan Sitan Ram | 51 |
+| 331 | Shri Vishwanath Tribak | 51 |
+| 332 | Shri Nagesh Keshav | 51 |
+| 333 | Shri Raghunath Bhoreshvar | 51 |
+| 334 | Shri Vishnu Gopal | 51 |
+| 335 | Shri Vishwas Narayan (Vadil Narayan Vitthal Yanche Smaranarth) | 51 |
+| 336 | Shri Keshav Narhar | 51 |
+| 337 | Shri Rajiv Sadashiv | 51 |
+| 338 | Shri Mahadev Vinayak | 51 |
+| 339 | Shri Sharachchandr Govid | 51 |
+| 340 | Shri Vinayak Vittal | 51 |
+| 341 | Shri Narayan Purushottam | 51 |
+| 342 | Shri Moreshwar Narayan | 51 |
+| 343 | Shri Sadashiv Nilkanth | 51 |
+| 344 | Shri Yashwant Moreshwar | 51 |
+| 345 | Shrimati Vijayabai Siddhanath | 51 |
+| 346 | Shri Narhar Vithul | 51 |
+| 347 | Shri Arun Krishna | 51 |
+| 348 | Shri Arvind Ganesh Palkar | 51 |
+| 349 | Shri Vishwanath Ganesh | 51 |
+| 350 | Shri Krishnaji Savalaram | 51 |
+| 351 | Shri Manohar Lakshman | 51 |
+| 352 | Shri Mahrudeिv Shrighar | 51 |
+| 353 | Shri Ramchandra Govid | 51 |
+| 354 | Shri Achyut Krishna | 51 |
+| 355 | Shri Chandrakant Raghunath | 51 |
+| 356 | Shri Muskar Shchibak | 51 |
+| 357 | Shri Jayan Madhav | 51 |
+| 358 | Shri Anant Ganesh C/o Gokhale Ranaden Kanpani Kolhapur | 51 |
+| 359 | Shri Jagannath Huri | 51 |
+| 360 | Shri Gopal Govindan | 51 |
+| 361 | Shri Haribhau Dattatray Joshi (Gokhale) | 51 |
+| 362 | Shri Vijay Vishnu | 51 |
+| 363 | Shri Shankar Vishnu | 51 |
+| 364 | Shri Dattatreya Ke | 51 |
+| 365 | Shri Mahadev Govid | 51 |
+| 366 | Shri Gopal Krishnaji | 51 |
+| 367 | Shri Sadashivan Ramchandra | 51 |
+| 368 | Shri Vithul Moreshwar | 51 |
+| 369 | Shri Dattatreya Moreshwar | 51 |
+| 370 | Shrimati Lakshmibai Balkrishna | 51 |
+| 371 | Shri Vitthal Dinakar | 51 |
+| 372 | Shri Keshav Mahadev | 51 |
+| 373 | Shri Shriram Na Ranhri | 51 |
+| 374 | Shri Sadi Ishav Anant | 51 |
+| 375 | Shri Shivram Ekanath | 51 |
+| 376 | Shri Balkrishna Shivram | 51 |
+| 377 | Shri Dattatray Huri | 51 |
+| 378 | Shri Pandurang Maheshvar | 51 |
+| 379 | Shri Vinayak Mahadev | 51 |
+| 380 | Shri Vaman Parshuram | 51 |
+| 381 | Shri Vidyanad Ke Shav | 51 |
+| 382 | Shri Aravid Sitaram | 51 |
+| 383 | Shri Chitamani Sitaram | 51 |
+| 384 | Shri Janardan Vinayak | 51 |
+| 385 | Shri Shrikrishna Vishnu | 51 |
+| 386 | Shri Sadanand Pandurang | 51 |
+| 387 | Shri Gajanan Shamrao | 51 |
+| 388 | Shri Madhav Vasudev | 51 |
+| 389 | Shri Ghanashyam Kashinath | 51 |
+| 390 | Shri Nitin Chandrakant | 51 |
+| 391 | Shri Sharachchandr Raghunath | 51 |
+| 392 | Ku Leela Vishwanath | 51 |
+| 393 | Shri Narayan Ganesh | 51 |
+| 394 | Shri Suhas Govind | 51 |
+| 395 | Shri Vaman Vinayak | 51 |
+| 396 | Shri Vishwanath Dattatreg | 51 |
+| 397 | Shri Shrikrishna Govind | 51 |
+| 398 | Shri Vijay Hari | 51 |
+| 399 | Shri Balkrishna Damodar | 51 |
+| 400 | Shri Ashok Keshav | 51 |
+| 401 | Shri Madhav Ashmarahm | 51 |
+| 402 | Shri Shridharan Chhanahamaram | 51 |
+| 403 | Shri GopILa Aाtmaram | 51 |
+| 404 | Shri Sadashiv Krushnan | 51 |
+| 405 | Shri Govind Ganesh | 51 |
+| 406 | Shri Vaman Keshav | 51 |
+| 407 | Shri Parshuram Chitaman | 51 |
+| 408 | Shri Dattatray Mahadev | 51 |
+| 409 | Shri Haribhau Madhav | 51 |
+| 410 | Shri Vaman Shronpad | 51 |
+| 411 | Shri Gopal ShivarTBh | 51 |
+| 412 | Shri Rangnath Chitaman | 51 |
+| 413 | Shri Sharachchandran Purushottam | 51 |
+| 414 | Shri Prabhakar Gopal | 51 |
+| 415 | Shri Bhaskar Vishnu | 51 |
+| 416 | Shri Dattatray Krishnaji | 51 |
+| 417 | Shri Vinayak Va Man | 51 |
+| 418 | Shri Balkrishna Hari | 51 |
+| 419 | Shri Aravid Dattatray | 51 |
+| 420 | Shri Mukund Anant | 51 |
+| 421 | Shri Narayanah Sitaram | 51 |
+| 422 | Shri Sadashiv Shridhar | 51 |
+| 423 | Shri Sudhir Mahadev | 51 |
+| 424 | Shri Dattatray Gangadhar | 51 |
+| 425 | Shri Kashinath Narayan | 51 |
+| 426 | Shri Vinayakumar Sanbhajirav | 51 |
+| 427 | Shri Madhav Kevav | 51 |
+| 428 | Shri Ravikant Gurunath | 51 |
+| 429 | Shri Shrihari Sitaram | 51 |
+| 430 | Shri Dinesh Balachhushn | 51 |
+| 431 | Shri Purushottam Vishnu | 51 |
+| 432 | Shri Vishwanath Dattatreya | 51 |
+| 433 | Shri Keshav Shridhar | 51 |
+| 434 | Shri Arun Ramchandra and Jagannath Ramchandra | 51 |
+| 435 | Shri Damodar Ramchandra Rasten | 51 |
+| 436 | Shri Madhukar Keshav | 51 |
+| 437 | Shri Keshav Vinayak | 51 |
+| 438 | Shri Vasant Dinakar | 51 |
+| 439 | Shri Bhalchandra Anant | 51 |
+| 440 | Shri Shrirang Chitaman Vade | 51 |
+| 441 | Shri Dattatray Narhar | 51 |
+| 442 | Shri Prabhakar Moreshwar | 51 |
+| 443 | Shri Mahadev Vamanan | 51 |
+| 444 | Shri Anant Trinbakan | 51 |
+| 445 | Shri Vaman Anant | 51 |
+| 446 | Shri Vinayak Kashinanth | 51 |
+| 447 | Shri Prabhakar Krishna | 51 |
+| 448 | Shri Suresh Anant | 51 |
+| 449 | Shri Suresh Shankar (the late. Vadil Shankar Vishnu Yanche Smaranarth) | 51 |
+| 450 | Shri Ram Mendhashyam | 51 |
+| 451 | Shri Vasant Shiv Ram | 51 |
+| 452 | Shri Gangadhar Vishwanath | 51 |
+| 453 | Shri Dinakar Ramakrushn | 51 |
+| 454 | Shri Bhalchandra Gangadhar | 51 |
+| 455 | Shri Arun Shripad Palkar | 51 |
+| 456 | Shri Dattatray Purushottam | 51 |
+| 457 | Shri Vasant Ganesh | 51 |
+| 458 | Shri Shankar Keshav | 51 |
+| 459 | Shri Mukund Vishwanath | 51 |
+| 460 | Shri Prabhakar Janardem | 51 |
+| 461 | Shri Purushottam Mahrudeिv | 51 |
+| 462 | Shri Vishwas Govindan | 51 |
+| 463 | Shri Bapuji Moreshwar | 51 |
+| 464 | Shri Hrunamant Shridhar | 51 |
+| 465 | Shri Ganesh Ramchandra Palkar | 51 |
+| 466 | Shri Shamasundar Sadashiv | 51 |
+| 467 | Shri Ksh C/o Vishnu Mahrudeिv | 51 |
+| 468 | Shri Shridharan Vaman | 51 |
+| 469 | Shri Madhusudan Dattatray | 51 |
+| 470 | Shri Dattatray Ramchandra | 51 |
+| 471 | Shri Muralidhar Purushottam Bade | 51 |
+| 472 | Shri Sakha Ram Purushottam Bade | 51 |
+| 473 | Shri Madhav Dat\[Tray | 51 |
+| 474 | Shri Yanshavant Vishnu | 51 |
+| 475 | Shri Janardan Dinakar | 51 |
+| 476 | Shri More3var Yashwant | 51 |
+| 477 | Shri Pru6shottam Dinakar | 51 |
+| 478 | Shri Anantan Shankar | 51 |
+| 479 | Shri Pushpachandr Dattatray | 51 |
+| 480 | Shri Govaॆिd Narayan | 51 |
+| 481 | Shri Shankar Lakshman | 51 |
+| 482 | Shri Damodar Chitaman | 51 |
+| 483 | Shri Ganesh Dhondopant | 51 |
+| 484 | Shri Shamasundar Bhalchandra | 51 |
+| 485 | Shri Balkrishna Vishnu | 51 |
+| 486 | Shri Purushottam Vinashyakt | 51 |
+| 487 | Shri Moreshvaran Mahrudeिv | 51 |
+| 488 | Shri Madhusudan Janardan | 51 |
+| 489 | Shri Shankar Kashinan1Th | 51 |
+| 490 | Shri Balkrishna Narhar | 51 |
+| 491 | Shri Ashok Vasudev | 51 |
+| 492 | Shri Ramchandra Anant | 51 |
+| 493 | Shri Vasant Sadashiv | 51 |
+| 494 | Shri Dattatray Hari | 51 |
+| 495 | Shri Narayan Hruranी | 51 |
+| 496 | Shri Vasant Mangadhar | 51 |
+| 497 | Shri ChandrakfNt Nilakath | 51 |
+| 498 | Shri Trivikram Ganeksh | 51 |
+| 499 | Shri Gopal Dattatray | 51 |
+| 500 | Shri Moreshwar Narayan | 51 |
+| 501 | Shri Madan Vaman | 51 |
+| 502 | Shri Purushottam Goveिd | 51 |
+| 503 | Shri Ramchandra Vitthal Bade | 51 |
+| 504 | Shri Lakshman Vyankatesh | 51 |
+| 505 | Shri Ganesh Dattatray | 51 |
+| 506 | Shri Keshav Sadashiv | 51 |
+| 507 | Shri Suresh Narsinha | 51 |
+| 508 | Shri Mukund Krishnaji | 51 |
+| 509 | Shri Gajanan Dattatray | 51 |
+| 510 | Shri Arvind Dattatray | 51 |
+| 511 | Shri Prabhakanr Ganesh | 51 |
+| 512 | Shri Mukund Ganesh Palkar | 51 |
+| 513 | Shri Vasudev Sadashiv Palkar | 51 |
+| 514 | Shri Diwakar Shankar | 51 |
+| 515 | Shri Madhav Ganesh | 51 |
+| 516 | Shri Vidyadhar Sitaram | 51 |
+| 517 | Shri Anant Hari | 51 |
+| 518 | Shri Anant Chitabhan | 51 |
+| 519 | Shri Sadhav Dattatreya | 51 |
+| 520 | Shri Bhikaji Gopal | 51 |
+| 521 | Shri Ganesh Daji | 51 |
+| 522 | Shri Prabhakar Mahadev | 51 |
+| 523 | Shri Ganesh Miri | 51 |
+| 524 | Shri Madhukar Vasudev | 51 |
+| 525 | Shri Madhav Sadashiv | 51 |
+| 526 | Shri Krishnaji Shankar Palkar | 51 |
+| 527 | Shri Prabhakar Govind | 51 |
+| 528 | Shri Vasant Mahadev | 51 |
+| 529 | Shri Madhav Jhankar | 51 |
+| 530 | Shri Sadashiv Vasudev | 51 |
+| 531 | Shri Binayak Balkrishna | 51 |
+| 532 | Shri Dhananjay Ramchandra | 51 |
+| 533 | Shri Diganbaran Shankar | 51 |
+| 534 | Shri Madhav Chhaghanbak | 51 |
+| 535 | Shri Mahadev Ganesh | 51 |
+| 536 | Shri Ravindra Ramchandra | 51 |
+| 537 | Shri Dvarakanath Krishnaji | 51 |
+| 538 | Shri Ramchandra Parshuram | 51 |
+| 539 | Shri Vinayak Trayanbak | 51 |
+| 540 | Shri Raghunath Tryanbak | 51 |
+| 541 | Shri Jagannath Bithul | 51 |
+| 542 | Shri Pandurang Hari | 51 |
+| 543 | Shri Krishnaji Bhaskar and Bandhu | 51 |
+| 544 | Shri Sadashiv Vishnu | 51 |
+| 545 | Shri Bhaskar Govind | 51 |
+| 546 | Shri Mukund Anant | 51 |
+| 547 | Shri Bhahadev Anant Gokhale | 51 |
+| 548 | Shri Ashok Sadashiv | 51 |
+| 549 | Shri Govind Chitaman | 50 |
+| 550 | Shri Sitaram Narayan | 50 |
+| 551 | Shri Suryakant Vaman | 50 |
+| 552 | Shri Sadashi and Yashwant | 50 |
+| 553 | Shri Madhav Balkrishna | 50 |
+| 554 | Shri Gopal Keshav | 50 |
+| 555 | Shri Vishwanath Yashwant Raste | 50 |
+| 556 | Shri Dattatray Keshav | 50 |
+| 557 | Shri Pandurang Rangnath | 50 |
+| 558 | Shri Bhalchandra Rabhachandr | 50 |
+| 559 | Sau. Shantabai Anant | 50 |
