@@ -12,12 +12,12 @@ Vishnubuva Brahmachari (Vishnu Bhikaji Gokhale), visionary thinker and reformer
 
 ![](intro/image16.png)
 
-Members of the Gokhale Kulvruttant committee
+Members of the Gokhale Kulavruttanta committee
 
 > _If we come to know the true history of our family from early times, we can see what our ancestors' frame of mind was, what qualities they chiefly had, and what their character was. We can then weigh, by comparison, how far the change between their circumstances and ours is good or bad for the nation. For this it is most necessary that such family histories be published._
 > Lokmanya Bal Gangadhar Tilak
 
-I am very glad that this Gokhale Kulvruttant is being published. If I say that I am gladder than anyone, that will be only natural. About five years ago I became connected with this work. It is true that I gave four or five years of my life to it, and that gives me the deepest satisfaction.
+I am very glad that this Gokhale Kulavruttanta is being published. If I say that I am gladder than anyone, that will be only natural. About five years ago I became connected with this work. It is true that I gave four or five years of my life to it, and that gives me the deepest satisfaction.
 
 Western nations have no idea of caste like ours. But it cannot be said that they have no idea of family; the idea of a house and a lineage is found everywhere. Everyone is proud of their home and their family, and a proper pride in one's home and lineage is necessary. It awakens ambition in a person's heart and a pull towards betterment. The Lokmanya's words quoted above deserve deep thought from this point of view. He linked family history with the good of the nation. The link is very subtle, but just as strong. All parents wish that the next generation, their son or daughter, will make a name through their achievements and bring honour to the family. The same feeling, on a wider scale, should be in our hearts about a family history. If pride in one's house, family or kul leads people to strive for something noble and great, it will be good for society and will add to the nation's prosperity in every way.
 

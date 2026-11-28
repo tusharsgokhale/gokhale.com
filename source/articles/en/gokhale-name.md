@@ -95,9 +95,9 @@ If your family has papers, letters or stories that bear on any of this, please [
 
 ## Sources
 
-- _Gokhale Kulavruttant_ (1978): the essay by Purushottam Pandurang Gokhale ([Why family histories matter](#intro-kulvruttant-bharati)), the chapter on the kul ([Veda, gotra and family deities](#intro-kul)), the chapter on the growth of the kul ([How the Gokhale kul grew](#intro-vikas)), and the history of family 1 ([The Gokhales of Velneshwar, or Raste](#g1-history)).
+- _Gokhale Kulavruttanta_ (1978): the essay by Purushottam Pandurang Gokhale ([Why family histories matter](#intro-kulvruttant-bharati)), the chapter on the kul ([Veda, gotra and family deities](#intro-kul)), the chapter on the growth of the kul ([How the Gokhale kul grew](#intro-vikas)), and the history of family 1 ([The Gokhales of Velneshwar, or Raste](#g1-history)).
 - The family trees and map on this site, built from the same book ([map](map.html)).
-- Wikipedia, [Gokhale](https://en.wikipedia.org/wiki/Gokhale), which itself cites the 1978 _Gokhale Kulavruttant_.
+- Wikipedia, [Gokhale](https://en.wikipedia.org/wiki/Gokhale), which itself cites the 1978 _Gokhale Kulavruttanta_.
 - Wikipedia, [Chitpavan Brahmins](https://en.wikipedia.org/wiki/Chitpavan_Brahmins), for the Parashurama tradition, the theories of origin and the rise under the Peshwas.
 - Wikipedia, [Velneshwar](https://en.wikipedia.org/wiki/Velneshwar), for the list of families who trace their roots to the village (marked "citation needed").
 - [Name Census](https://namecensus.com/last-names/gokhale-surname-popularity) and [HowManyOfMe](https://howmanyofme.org/last-names/gokhale/), for the 2020 US census count. Name Census's claim about a village called Gokhale has no source and is not relied on here.
