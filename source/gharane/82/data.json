@@ -1,0 +1,392 @@
+{
+ "meta": {
+  "number": "82",
+  "number_mr": "८२",
+  "village_mr": "वसई",
+  "village_en": "Vasai",
+  "title_mr": "वसई",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वसई; मुंबई; मालाड",
+  "source": "Gokhale Kulavruttant (1978), pages 864–865",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "वसई",
+   "मुंबई",
+   "मालाड",
+   "मनमाड",
+   "माहुली",
+   "फणसवणे",
+   "California"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This book uses the vanshavali sent by श्री लक्ष्मण गोपाळ. The family has lived at वसई for the last six or seven generations.",
+   "In 1949 the Brahman community of वसई honoured गोपाळ वासुदेव, a दशग्रंथी and fine tabla player, and presented him with a मानपत्र."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "मुकुंद"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "वसई गोखले घराणे (८२)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "At वसई for six or seven generations. Vanshavali sent by श्री लक्ष्मण गोपाळ."
+   ]
+  },
+  {
+   "id": "g82-mukund1",
+   "parent": "root",
+   "name_mr": "मुकुंद",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "864",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g82-gopal2",
+   "parent": "g82-mukund1",
+   "name_mr": "गोपाळ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "864",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g82-vishnu3",
+   "parent": "g82-gopal2",
+   "name_mr": "विष्णु",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "864",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g82-vasudev4",
+   "parent": "g82-vishnu3",
+   "name_mr": "वासुदेव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "864",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g82-krishna5",
+   "parent": "g82-vasudev4",
+   "name_mr": "कृष्ण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "वसई",
+   "page": "864"
+  },
+  {
+   "id": "g82-vinayak5",
+   "parent": "g82-vasudev4",
+   "name_mr": "विनायक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "864",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g82-gopal5",
+   "parent": "g82-vasudev4",
+   "name_mr": "गोपाळ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1882",
+   "died": "1964",
+   "education": "दशग्रंथी (Vedic scholar)",
+   "address": "वसई",
+   "page": "864",
+   "notes": [
+    "An excellent tabla player. In 1949 the Brahman community of वसई honoured him and presented him with an address (मानपत्र)."
+   ],
+   "spouses": [
+    {
+     "name_mr": "रमा"
+    }
+   ]
+  },
+  {
+   "id": "g82-vishnu6",
+   "parent": "g82-krishna5",
+   "name_mr": "विष्णु",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "7-4-1968",
+   "address": "वसई",
+   "page": "864",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g82-ramchandra6",
+   "parent": "g82-gopal5",
+   "name_mr": "रामचंद्र",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "9-9-1909",
+   "died": "11-10-1965",
+   "education": "Matric",
+   "occupation": "Teacher, Aryan Education Society's boys' school",
+   "page": "864-865",
+   "notes": [
+    "A great lover of learning, cultured and witty by nature. He liked to write and was keen to be useful to others. An excellent teacher, who in 1942 encouraged many students. He wrote good poetry and sang well, and with hard work and encouragement made it possible for his wife to study further."
+   ],
+   "spouses": [
+    {
+     "name_mr": "प्रभात",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father जनार्दन श्रीधर गोडबोले, माहुली",
+     "living": true,
+     "age": "55",
+     "education": "B.A., B.T.; teacher. She gave him great support in his work and ambitions."
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/ramchandra6.jpg",
+     "caption": "रामचंद्र गोपाळ"
+    },
+    {
+     "src": "photos/prabhat-family.jpg",
+     "caption": "श्रीमती प्रभात रामचंद्र, कन्या, जामात आणि पुत्रांसमवेत"
+    }
+   ]
+  },
+  {
+   "id": "g82-laxman6",
+   "parent": "g82-gopal5",
+   "name_mr": "लक्ष्मण",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-7-1915",
+   "education": "Up to matric",
+   "occupation": "Service",
+   "address": "मामलेदारवाडी, रोड नं. 6, इंगळेवाडी, मालाड (पश्चिम), मुंबई 64",
+   "page": "865",
+   "notes": [
+    "He sent this vanshavali for the book."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुलभा",
+     "alias_mr": "सखू",
+     "parent_or_maiden": "father बापू गणेश वझे",
+     "living": true,
+     "age": "50",
+     "education": "4th standard"
+    }
+   ]
+  },
+  {
+   "id": "g82-sadashiv6",
+   "parent": "g82-gopal5",
+   "name_mr": "सदाशिव",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "56",
+   "education": "Up to matric",
+   "occupation": "Clerk, Central Railway",
+   "address": "कन्सारा चाळ, दादीशेठ रोड, मालाड, मुंबई 64",
+   "page": "865",
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "गंगू",
+     "parent_or_maiden": "father काशिनाथ विष्णु घाणेकर, फणसवणे",
+     "living": true,
+     "age": "43",
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g82-anand7",
+   "parent": "g82-ramchandra6",
+   "name_mr": "आनंद",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "16-11-1940",
+   "education": "B.Sc., B.Tech. (Powai), M.S. (Los Angeles), Ph.D. (Berkeley, California)",
+   "occupation": "Works at manager level in California",
+   "address": "100 D वाडेकर बिल्डिंग, जगन्नाथ शंकरशेट मार्ग, मुंबई 4",
+   "page": "865",
+   "notes": [
+    "Received a project award in July 1974. Plays the sitar well; a good sportsman and fond of chess."
+   ]
+  },
+  {
+   "id": "g82-ulhas7",
+   "parent": "g82-ramchandra6",
+   "name_mr": "उल्हास",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-7-1948",
+   "education": "B.E.",
+   "page": "865",
+   "notes": [
+    "Fond of singing and of chess."
+   ]
+  },
+  {
+   "id": "g82-prakash7",
+   "parent": "g82-laxman6",
+   "name_mr": "प्रकाश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-7-1950",
+   "education": "Inter Science",
+   "occupation": "Mahindra & Mahindra, मुंबई",
+   "page": "865"
+  },
+  {
+   "id": "g82-vijay7",
+   "parent": "g82-laxman6",
+   "name_mr": "विजय",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "18-10-1953",
+   "education": "B.A.",
+   "page": "865"
+  },
+  {
+   "id": "g82-deepak7",
+   "parent": "g82-sadashiv6",
+   "name_mr": "दीपक",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "9-12-1956",
+   "education": "Student",
+   "page": "865"
+  },
+  {
+   "id": "g82-gopal5-d1",
+   "parent": "g82-gopal5",
+   "name_mr": "गोदी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": false,
+   "husband": "आत्माराम पटवर्धन",
+   "page": "864",
+   "source": "text"
+  },
+  {
+   "id": "g82-gopal5-d2",
+   "parent": "g82-gopal5",
+   "name_mr": "काशी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": true,
+   "husband": "अनंत दातार, मनमाड",
+   "page": "864",
+   "source": "text"
+  },
+  {
+   "id": "g82-ramchandra6-d1",
+   "parent": "g82-ramchandra6",
+   "name_mr": "नीला",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "नीला",
+   "living": true,
+   "born": "14-8-1942",
+   "education": "B.Sc., M.B.B.S., D.C.H.; a fine poet, a skilled speaker, prize-winning singer and accomplished in भरतनाट्यम्",
+   "husband": "डॉ. अशोक गोपाळ काळे",
+   "page": "865",
+   "source": "text"
+  },
+  {
+   "id": "g82-laxman6-d1",
+   "parent": "g82-laxman6",
+   "name_mr": "शोभा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "26-2-1948",
+   "education": "Inter",
+   "page": "865",
+   "source": "text"
+  },
+  {
+   "id": "g82-laxman6-d2",
+   "parent": "g82-laxman6",
+   "name_mr": "समता",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "7-3-1956",
+   "education": "Student",
+   "page": "865",
+   "source": "text"
+  },
+  {
+   "id": "g82-sadashiv6-d1",
+   "parent": "g82-sadashiv6",
+   "name_mr": "ज्वाला",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "26-1-1954",
+   "education": "Student (science)",
+   "page": "865",
+   "source": "text"
+  }
+ ]
+}

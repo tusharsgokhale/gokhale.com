@@ -1,0 +1,327 @@
+{
+ "meta": {
+  "number": "88",
+  "number_mr": "८८",
+  "village_mr": "मिठेखार",
+  "village_en": "Mithekhar",
+  "title_mr": "मिठेखार",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "मिठेखार; कोर्लई; मुरूड",
+  "source": "Gokhale Kulavruttant (1978), page 873",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "मिठेखार",
+   "कोर्लई",
+   "मुरूड",
+   "कुलाबा",
+   "पालव",
+   "अलिबाग",
+   "पेण",
+   "हरेश्वर",
+   "महाड",
+   "चौल"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of मिठेखार, near कोर्लई in मुरूड taluka (कुलाबा district).",
+   "Kuldev श्री वेळणेश्वर; kuldevata श्री महालक्ष्मी. They make an उकडीचा मुखवटा (mask) of महालक्ष्मी, worship with घागरी फुंकणे and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "वासुदेव"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "मिठेखार गोखले घराणे (८८)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of मिठेखार (मुरूड, कुलाबा)."
+   ]
+  },
+  {
+   "id": "g88-vasudev1",
+   "parent": "root",
+   "name_mr": "वासुदेव",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "873",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g88-ganesh2",
+   "parent": "g88-vasudev1",
+   "name_mr": "गणेश",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "873",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g88-shridhar3",
+   "parent": "g88-ganesh2",
+   "name_mr": "श्रीधर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "873",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g88-gangadhar4",
+   "parent": "g88-shridhar3",
+   "name_mr": "गंगाधर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "भिक्षुकी (priestly work)",
+   "page": "873"
+  },
+  {
+   "id": "g88-vinayak5",
+   "parent": "g88-gangadhar4",
+   "name_mr": "विनायक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "873"
+  },
+  {
+   "id": "g88-maruti5",
+   "parent": "g88-gangadhar4",
+   "name_mr": "मारुती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "873",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g88-bhikaji5",
+   "parent": "g88-gangadhar4",
+   "name_mr": "भिकाजी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "873",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g88-trimbak5",
+   "parent": "g88-gangadhar4",
+   "name_mr": "त्र्यंबक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming and भिक्षुकी",
+   "address": "मिठेखार",
+   "page": "873",
+   "notes": [
+    "Died at age 55."
+   ],
+   "spouses": [
+    {
+     "name_mr": "आनंदी",
+     "alias_mr": "गंगू",
+     "parent_or_maiden": "father वासुदेव बोडस, हरेश्वर"
+    }
+   ]
+  },
+  {
+   "id": "g88-vasant6",
+   "parent": "g88-trimbak5",
+   "name_mr": "वसंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-6-1940",
+   "education": "S.S.C., D.Ed.; Ambar Charkha teacher course; Gram Swarajya assistant course; cooperative secretary course; second drawing exam",
+   "occupation": "Primary teacher",
+   "address": "मु. मिठेखार, पो. कोर्लई, ता. मुरूड, जि. कुलाबा",
+   "page": "873",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर and kuldevata श्री महालक्ष्मी. They make an उकडीचा मुखवटा (mask) of महालक्ष्मी, worship with घागरी फुंकणे and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "साधना",
+     "alias_mr": "तारामती",
+     "parent_or_maiden": "father शंकर गणेश जोशी",
+     "living": true,
+     "age": "29",
+     "education": "Junior trained; primary teacher, Kulaba Zilla Parishad"
+    }
+   ]
+  },
+  {
+   "id": "g88-ashok6",
+   "parent": "g88-trimbak5",
+   "name_mr": "अशोक",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "20",
+   "education": "S.S.C.",
+   "occupation": "Primary teacher",
+   "page": "873"
+  },
+  {
+   "id": "g88-sanjay7",
+   "parent": "g88-vasant6",
+   "name_mr": "संजय",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "9-1-1971",
+   "page": "873"
+  },
+  {
+   "id": "g88-vidyadhar7",
+   "parent": "g88-vasant6",
+   "name_mr": "विद्याधर",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-6-1972",
+   "page": "873"
+  },
+  {
+   "id": "g88-gangadhar4-d1",
+   "parent": "g88-gangadhar4",
+   "name_mr": "अंबू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "husband": "हरी सीताराम दातार, पालव",
+   "page": "873",
+   "source": "text"
+  },
+  {
+   "id": "g88-vinayak5-d1",
+   "parent": "g88-vinayak5",
+   "name_mr": "वत्सला",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "husband": "गजानन लोंढे, अलिबाग",
+   "page": "873",
+   "source": "text"
+  },
+  {
+   "id": "g88-vinayak5-d2",
+   "parent": "g88-vinayak5",
+   "name_mr": "लीला",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "husband": "नारायण नेने, पेण",
+   "page": "873",
+   "source": "text"
+  },
+  {
+   "id": "g88-trimbak5-d1",
+   "parent": "g88-trimbak5",
+   "name_mr": "काशी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमती",
+   "living": true,
+   "age": "42",
+   "education": "3rd standard",
+   "husband": "दत्तात्रेय दामोदर चितळे, मुरूड",
+   "page": "873",
+   "source": "text"
+  },
+  {
+   "id": "g88-trimbak5-d2",
+   "parent": "g88-trimbak5",
+   "name_mr": "सुमन",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमन",
+   "living": true,
+   "age": "33",
+   "education": "3rd standard",
+   "husband": "मधुकर विनायक सुरत्रान, महाड",
+   "page": "873",
+   "source": "text"
+  },
+  {
+   "id": "g88-trimbak5-d3",
+   "parent": "g88-trimbak5",
+   "name_mr": "लीला",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "विजया",
+   "living": true,
+   "age": "30",
+   "education": "6th standard",
+   "husband": "प्रभाकर गोपाळ मनोहर, चौल",
+   "page": "873",
+   "source": "text"
+  },
+  {
+   "id": "g88-trimbak5-d4",
+   "parent": "g88-trimbak5",
+   "name_mr": "विमल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "27",
+   "education": "6th standard",
+   "page": "873",
+   "source": "text"
+  },
+  {
+   "id": "g88-trimbak5-d5",
+   "parent": "g88-trimbak5",
+   "name_mr": "कुसुम",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "25",
+   "education": "7th standard",
+   "page": "873",
+   "source": "text"
+  }
+ ]
+}

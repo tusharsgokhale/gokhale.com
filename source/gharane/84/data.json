@@ -1,0 +1,377 @@
+{
+ "meta": {
+  "number": "84",
+  "number_mr": "८४",
+  "village_mr": "दोडवाड",
+  "village_en": "Dodwad",
+  "title_mr": "दोडवाड",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "डोंगर (राजापूर); दोडवाड; होनवाड; विजापूर; सांगली",
+  "source": "Gokhale Kulavruttant (1978), pages 868–869",
+  "branches": [],
+  "kuldev": [
+   "श्री मारुती"
+  ],
+  "kuldevi": [
+   "भरतलक्ष्मी"
+  ],
+  "places": [
+   "डोंगर",
+   "राजापूर",
+   "दोडवाड",
+   "अथणी",
+   "बेळगाव",
+   "होनवाड",
+   "विजापूर",
+   "सांगली",
+   "जमखंडी",
+   "मिरज"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This family originally belonged to the village of डोंगर near राजापूर. Its kuldevi is भरतलक्ष्मी.",
+   "व्यंकाजी रामचंद्र came from डोंगर with three sons and a daughter to दोडवाड, a village on the Krishna in अथणी taluka of बेळगाव district, where he performed the puja of श्री मारुती and farmed. The family came to the दाते family's Maruti temple at दोडवाड on the advice of the दाते family, which is why मारुती is their deity. They keep a नंदादीप for मारुती and the Ashvin Navaratra, and perform बोडण every three years and on occasion."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "रामचंद्र"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "दोडवाड गोखले घराणे (८४)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Originally of डोंगर near राजापूर; later दोडवाड and होनवाड."
+   ]
+  },
+  {
+   "id": "g84-ramchandra1",
+   "parent": "root",
+   "name_mr": "रामचंद्र",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "868",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g84-vyankaji2",
+   "parent": "g84-ramchandra1",
+   "name_mr": "व्यंकाजी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "868",
+   "notes": [
+    "First came with his three sons and a daughter from डोंगर to दोडवाड, a village on the Krishna in अथणी taluka, बेळगाव district. There he performed the puja of श्री मारुती and farmed."
+   ],
+   "spouses": [
+    {
+     "name_mr": "रमा"
+    }
+   ]
+  },
+  {
+   "id": "g84-vasudev3",
+   "parent": "g84-vyankaji2",
+   "name_mr": "वासुदेव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "868",
+   "notes": [
+    "Had no children."
+   ]
+  },
+  {
+   "id": "g84-bapurao3",
+   "parent": "g84-vyankaji2",
+   "name_mr": "बापूराव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "868",
+   "notes": [
+    "Had no children."
+   ]
+  },
+  {
+   "id": "g84-krishnaji3",
+   "parent": "g84-vyankaji2",
+   "name_mr": "कृष्णाजी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "education": "Vernacular Final; studied Kannada at अथणी and विजापूर, living by वार (meals at different houses)",
+   "occupation": "Primary teacher",
+   "address": "होनवाड",
+   "page": "868-869",
+   "notes": [
+    "Acquired a good deal of farmland."
+   ],
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father पटवर्धन"
+    }
+   ]
+  },
+  {
+   "id": "g84-narayan4",
+   "parent": "g84-krishnaji3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1950",
+   "age": "60",
+   "education": "English 2nd standard",
+   "occupation": "Farming",
+   "address": "होनवाड",
+   "page": "869",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "parent_or_maiden": "father वामनराव घारे, जमखंडी",
+     "note": "First wife"
+    },
+    {
+     "name_mr": "आनंदी",
+     "alias_mr": "मनू",
+     "parent_or_maiden": "father गोपाळराव परांजपे, जमखंडी"
+    },
+    {
+     "name_mr": "रमा",
+     "parent_or_maiden": "father हरी बळवंत दिवेकर, मिरज",
+     "living": true,
+     "note": "Third wife"
+    }
+   ]
+  },
+  {
+   "id": "g84-ganesh5",
+   "parent": "g84-narayan4",
+   "name_mr": "गणेश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "22-8-1914",
+   "education": "B.A., LL.B.",
+   "occupation": "Lawyer",
+   "address": "विजापूर",
+   "page": "869",
+   "notes": [
+    "They keep a नंदादीप for श्री मारुती and the Ashvin Navaratra, and perform बोडण every three years and on occasion. Maruti became their deity because their great-grandfather, on the advice of the दाते family, came from डोंगर to the Desh and settled at the दाते family's Maruti temple in दोडवाड."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लीला",
+     "alias_mr": "लीला",
+     "parent_or_maiden": "father नागेश विनायक सोहनी",
+     "living": true,
+     "age": "52",
+     "education": "English 3rd standard"
+    }
+   ]
+  },
+  {
+   "id": "g84-vasudev5",
+   "parent": "g84-narayan4",
+   "name_mr": "वासुदेव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "सांगली",
+   "page": "869",
+   "spouses": [
+    {
+     "name_mr": "रखमा"
+    }
+   ]
+  },
+  {
+   "id": "g84-ramchandra5",
+   "parent": "g84-narayan4",
+   "name_mr": "रामचंद्र",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "होनवाड",
+   "page": "869",
+   "spouses": [
+    {
+     "name_mr": "हेमलता"
+    }
+   ]
+  },
+  {
+   "id": "g84-laxman5",
+   "parent": "g84-narayan4",
+   "name_mr": "लक्ष्मण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "सांगली",
+   "page": "869",
+   "spouses": [
+    {
+     "name_mr": "इंदिरा"
+    }
+   ]
+  },
+  {
+   "id": "g84-vinayak5",
+   "parent": "g84-narayan4",
+   "name_mr": "विनायक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "868",
+   "notes": [
+    "Shown on the chart; the text has no entry for him."
+   ]
+  },
+  {
+   "id": "g84-prakash6",
+   "parent": "g84-ganesh5",
+   "name_mr": "प्रकाश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-5-1942",
+   "education": "B.A., LL.B.",
+   "occupation": "Lawyer",
+   "address": "विजापूर",
+   "page": "869",
+   "spouses": [
+    {
+     "name_mr": "जयलक्ष्मी",
+     "alias_mr": "प्रभा",
+     "parent_or_maiden": "father गणेश हरी घाणेकर, जमखंडी",
+     "living": true,
+     "age": "27",
+     "education": "10th standard"
+    }
+   ]
+  },
+  {
+   "id": "g84-dattatray6",
+   "parent": "g84-vasudev5",
+   "name_mr": "दत्तात्रेय",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true
+  },
+  {
+   "id": "g84-narayan6",
+   "parent": "g84-ramchandra5",
+   "name_mr": "नारायण",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "education": "B.A.",
+   "page": "869"
+  },
+  {
+   "id": "g84-uday6",
+   "parent": "g84-ramchandra5",
+   "name_mr": "उदय",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "education": "Ayurveda college",
+   "page": "869"
+  },
+  {
+   "id": "g84-dilip6",
+   "parent": "g84-ramchandra5",
+   "name_mr": "दिलीप",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "education": "B.Sc. (Agri.)",
+   "page": "869"
+  },
+  {
+   "id": "g84-bapu6",
+   "parent": "g84-laxman5",
+   "name_mr": "बापू",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true
+  },
+  {
+   "id": "g84-umesh7",
+   "parent": "g84-prakash6",
+   "name_mr": "उमेश",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "869"
+  },
+  {
+   "id": "g84-krishnaji3-d1",
+   "parent": "g84-krishnaji3",
+   "name_mr": "गोदू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अन्नपूर्णा",
+   "living": false,
+   "husband": "हरीभाऊ साठ्ये, पुणे",
+   "page": "869",
+   "source": "text"
+  },
+  {
+   "id": "g84-narayan4-d1",
+   "parent": "g84-narayan4",
+   "name_mr": "कृष्णा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुशीला",
+   "living": true,
+   "age": "42",
+   "education": "Kannada primary",
+   "husband": "विष्णुपंत अभ्यंकर",
+   "page": "869",
+   "source": "text"
+  },
+  {
+   "id": "g84-prakash6-d1",
+   "parent": "g84-prakash6",
+   "name_mr": "वसुधा",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "page": "869",
+   "source": "text"
+  }
+ ]
+}

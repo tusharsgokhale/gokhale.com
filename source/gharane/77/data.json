@@ -1,0 +1,305 @@
+{
+ "meta": {
+  "number": "77",
+  "number_mr": "७७",
+  "village_mr": "आचरे",
+  "village_en": "Achare",
+  "title_mr": "आचरे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "आचरे; बडोदे; गोधरा; अहमदाबाद; धुवारण",
+  "source": "Gokhale Kulavruttant (1978), pages 858–859",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर",
+   "ब्राह्मण देव",
+   "रामेश्वर"
+  ],
+  "kuldevi": [
+   "खाजना देवी"
+  ],
+  "places": [
+   "आचरे",
+   "बडोदे",
+   "सिद्धपूर",
+   "सोजित्रा",
+   "नडियाद",
+   "अहमदाबाद",
+   "गोरज",
+   "वाघोडिया",
+   "गोधरा",
+   "धुवारण",
+   "खेडा",
+   "भावनगर",
+   "ठाणे"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This family originally belonged to आचरे. Its later homes were बडोदे, सिद्धपूर, सोजित्रा, नडियाद and अहमदाबाद.",
+   "रामचंद्र बल्लाळ held devasthan inam land, granted by the Gaikwad government, at the village of गोरज in वाघोडिया taluka, बडोदे district. He performed the puja at the devasthan's गणपती temple.",
+   "Their gods in the Konkan are खाजना देवी, ब्राह्मण देव, रामेश्वर and श्री वेळणेश्वर. They observe ललितापंचमी, worship महालक्ष्मी with घागरी फुंकणे, keep the Ashvin Navaratra and perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गोविंद"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "आचरे गोखले घराणे (७७)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Originally of आचरे; later in Gujarat."
+   ]
+  },
+  {
+   "id": "g77-govind1",
+   "parent": "root",
+   "name_mr": "गोविंद",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "858",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g77-ballal2",
+   "parent": "g77-govind1",
+   "name_mr": "बल्लाळ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "858",
+   "spouses": [
+    {
+     "name_mr": "गंगा"
+    }
+   ]
+  },
+  {
+   "id": "g77-ramchandra3",
+   "parent": "g77-ballal2",
+   "name_mr": "रामचंद्र",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "858",
+   "notes": [
+    "Held devasthan inam land at the village of गोरज in वाघोडिया taluka, बडोदे district, granted by the Gaikwad government. The devasthan has a temple of श्री गणपती, and रामचंद्र performed its puja."
+   ],
+   "spouses": [
+    {
+     "name_mr": "गोपिका",
+     "alias_mr": "जानकी"
+    }
+   ]
+  },
+  {
+   "id": "g77-ganesh4",
+   "parent": "g77-ramchandra3",
+   "name_mr": "गणेश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1932",
+   "education": "R.M.P.",
+   "occupation": "Doctor",
+   "page": "858",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "मनकर्णिका",
+     "parent_or_maiden": "father गंगाधर सखाराम गोगटे, बडोदे"
+    }
+   ]
+  },
+  {
+   "id": "g77-vishnu5",
+   "parent": "g77-ganesh4",
+   "name_mr": "विष्णु",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1968",
+   "age": "52",
+   "education": "B.Sc., B.T.",
+   "occupation": "Headmaster, Government High School, गोधरा",
+   "address": "गोधरा",
+   "page": "858",
+   "spouses": [
+    {
+     "name_mr": "सुलोचना",
+     "alias_mr": "तारा",
+     "parent_or_maiden": "father पुरुषोत्तम विश्वनाथ जोशी, विलेपार्ले",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g77-yashwant5",
+   "parent": "g77-ganesh4",
+   "name_mr": "यशवंत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "2-7-1929",
+   "education": "Diploma in Electrical Engineering",
+   "occupation": "Deputy Engineer, Thermal Power Station, Gujarat Electricity Board, धुवारण",
+   "address": "Quarter no. D-54, Thermal Power Station, धुवारण, जि. खेडा",
+   "page": "859",
+   "spouses": [
+    {
+     "name_mr": "सुनीता",
+     "alias_mr": "सिंधू",
+     "parent_or_maiden": "father श्रीधर गोपाळ गोंधळेकर, ठाणे",
+     "living": true,
+     "age": "38",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g77-jayant6",
+   "parent": "g77-vishnu5",
+   "name_mr": "जयंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-10-1945",
+   "education": "B.Sc.",
+   "occupation": "Clerk, Central Bank, सैजपूर बोघा branch, अहमदाबाद",
+   "address": "929/57 D कृष्णनगर हौसिंग सोसायटी, सैजपूर बोघा, नरोडा रोड, अहमदाबाद",
+   "page": "858",
+   "notes": [
+    "Their gods in the Konkan are खाजना देवी, ब्राह्मण देव, रामेश्वर and श्री वेळणेश्वर. They observe ललितापंचमी, worship महालक्ष्मी with घागरी फुंकणे, keep the Ashvin Navaratra and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "शोभा",
+     "alias_mr": "शोभा",
+     "parent_or_maiden": "father विनायक वैद्य, भावनगर",
+     "living": true,
+     "age": "25",
+     "education": "B.A.; fond of music"
+    }
+   ]
+  },
+  {
+   "id": "g77-prakash6",
+   "parent": "g77-vishnu5",
+   "name_mr": "प्रकाश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-12-1947",
+   "education": "B.Sc.",
+   "occupation": "Clerk, Central Bank of India",
+   "address": "929/57 D कृष्णनगर हौ. सो., सैजपूर बोघा, नरोडा रोड, अहमदाबाद",
+   "page": "859",
+   "spouses": [
+    {
+     "name_mr": "प्रतिभा",
+     "alias_mr": "प्रतिभा",
+     "parent_or_maiden": "father गोपाळ आत्माराम रानडे, भिवंडी",
+     "living": true,
+     "age": "23",
+     "education": "B.A.; fond of embroidery (भरतकाम)"
+    }
+   ]
+  },
+  {
+   "id": "g77-rajiv6",
+   "parent": "g77-yashwant5",
+   "name_mr": "राजीव",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "31-1-1959",
+   "education": "Student",
+   "page": "859"
+  },
+  {
+   "id": "g77-avinash6",
+   "parent": "g77-yashwant5",
+   "name_mr": "अविनाश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "23-8-1960",
+   "education": "Student",
+   "page": "859"
+  },
+  {
+   "id": "g77-vishnu5-d1",
+   "parent": "g77-vishnu5",
+   "name_mr": "उषा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "उषा",
+   "living": true,
+   "age": "32",
+   "education": "B.A., B.Ed.",
+   "husband": "मनोहर भालचंद्र साठे",
+   "page": "858",
+   "source": "text"
+  },
+  {
+   "id": "g77-vishnu5-d2",
+   "parent": "g77-vishnu5",
+   "name_mr": "नीला",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "नीला",
+   "living": true,
+   "age": "29",
+   "education": "B.Sc., B.Ed.",
+   "husband": "शरद हेरंब बापट",
+   "page": "858",
+   "source": "text"
+  },
+  {
+   "id": "g77-vishnu5-d3",
+   "parent": "g77-vishnu5",
+   "name_mr": "माया",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मनीषा",
+   "living": true,
+   "age": "25",
+   "education": "B.A.",
+   "husband": "माधव नातू, ठाणे",
+   "page": "858",
+   "source": "text"
+  },
+  {
+   "id": "g77-jayant6-d1",
+   "parent": "g77-jayant6",
+   "name_mr": "स्नेहल",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "3",
+   "page": "858",
+   "source": "text"
+  }
+ ]
+}

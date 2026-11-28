@@ -1,0 +1,638 @@
+{
+ "meta": {
+  "number": "74",
+  "number_mr": "७४",
+  "village_mr": "माळशिरस",
+  "village_en": "Malshiras",
+  "title_mr": "माळशिरस",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "माळशिरस; नातेपुते; सोलापूर; कल्याण; पुणे; डोंबिवली; दापोली",
+  "source": "Gokhale Kulavruttant (1978), pages 852–854",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "माळशिरस",
+   "नातेपुते",
+   "सोलापूर",
+   "कल्याण",
+   "पुणे",
+   "डोंबिवली",
+   "दापोली",
+   "जालगाव",
+   "मंगळवेढे",
+   "सांगली",
+   "कर्जत",
+   "पाली"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "श्री आपटे's book gives a vanshavali under the name \"माळशिरस घराणे\", printed separately within the गोवळ vanshavali in his tables. The माळशिरस family described here is a different family. Its vanshavali was sent by श्री पांडुरंग गणेश गोखले.",
+   "Kuldevi श्री अंबाबाई of कोल्हापूर. They observe अनंत चतुर्दशी, go to ओहर, worship with घागरी फुंकणे, and keep गौरी, गणपती and the Navaratra with माळ and नंदादीप. They perform बोडण for a कार्य and at the birth of a son."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "श्रीधर"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "माळशिरस गोखले घराणे (७४)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of माळशिरस (सोलापूर district). Vanshavali sent by श्री पांडुरंग गणेश गोखले."
+   ]
+  },
+  {
+   "id": "g74-shridhar1",
+   "parent": "root",
+   "name_mr": "श्रीधर",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "853",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी"
+    }
+   ]
+  },
+  {
+   "id": "g74-babaji2",
+   "parent": "g74-shridhar1",
+   "name_mr": "बाबाजी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Stamp vendor",
+   "address": "माळशिरस",
+   "page": "853",
+   "spouses": [
+    {
+     "name_mr": "रमा"
+    }
+   ]
+  },
+  {
+   "id": "g74-ganesh3",
+   "parent": "g74-babaji2",
+   "name_mr": "गणेश",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1918",
+   "education": "7th standard",
+   "occupation": "Postman",
+   "address": "माळशिरस",
+   "page": "853",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "parent_or_maiden": "father रामचंद्र अनंत फडके"
+    }
+   ]
+  },
+  {
+   "id": "g74-maruti4",
+   "parent": "g74-ganesh3",
+   "name_mr": "मारुती",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1960",
+   "occupation": "Deputy Registrar, retired",
+   "page": "853",
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "parent_or_maiden": "father महादेवराव मोडक, पुणे"
+    }
+   ]
+  },
+  {
+   "id": "g74-pandurang4",
+   "parent": "g74-ganesh3",
+   "name_mr": "पांडुरंग",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "15-7-1880",
+   "died": "28-1-1970",
+   "education": "English 5th standard",
+   "occupation": "Retired",
+   "address": "नातेपुते",
+   "page": "853",
+   "notes": [
+    "He sent this vanshavali for the book."
+   ],
+   "spouses": [
+    {
+     "name_mr": "रखमा",
+     "alias_mr": "ताई",
+     "parent_or_maiden": "father सखाराम बाळाजी दाते",
+     "living": true,
+     "age": "74"
+    }
+   ]
+  },
+  {
+   "id": "g74-vishnu4",
+   "parent": "g74-ganesh3",
+   "name_mr": "विष्णु",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1923",
+   "education": "Matric",
+   "occupation": "Postmaster",
+   "address": "पुणे",
+   "page": "854",
+   "spouses": [
+    {
+     "name_mr": "सत्यभामा",
+     "alias_mr": "सोनू",
+     "parent_or_maiden": "father गणेशपंत फडके, सोमेश्वर"
+    }
+   ]
+  },
+  {
+   "id": "g74-shripad4",
+   "parent": "g74-ganesh3",
+   "name_mr": "श्रीपाद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1918",
+   "page": "854",
+   "notes": [
+    "Unmarried."
+   ]
+  },
+  {
+   "id": "g74-bhagwan5",
+   "parent": "g74-maruti4",
+   "name_mr": "भगवान",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "31-1-1938",
+   "education": "D.C.E.",
+   "occupation": "Town Planning Department, Old Custom House, मुंबई 1",
+   "address": "अलविन टॉकिज शेजारी, सबनीस वाडा, कल्याण",
+   "page": "853",
+   "notes": [
+    "Kuldevi श्री अंबाबाई of कोल्हापूर. They observe अनंत चतुर्दशी, go to ओहर, worship with घागरी फुंकणे, and keep गौरी, गणपती and the Navaratra with माळ and नंदादीप. They perform बोडण for a कार्य and at the birth of a son."
+   ],
+   "spouses": [
+    {
+     "name_mr": "वर्षा",
+     "alias_mr": "पुष्पा",
+     "parent_or_maiden": "father दामोदरपंत दाते, कोल्हापूर",
+     "living": true,
+     "age": "29",
+     "education": "B.A."
+    }
+   ]
+  },
+  {
+   "id": "g74-umakant5",
+   "parent": "g74-maruti4",
+   "name_mr": "उमाकांत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1941",
+   "education": "S.S.C.; draughtsman civil course",
+   "occupation": "Draughtsman, Central Railway, Chief Engineer (Construction) office, drawing office, 7th floor, new building, मुंबई",
+   "address": "लेले आळी, विनायक प्रिंटिंग प्रेसजवळ, टिळक चौक, कल्याण",
+   "page": "853",
+   "spouses": [
+    {
+     "name_mr": "स्वाती",
+     "alias_mr": "ललिता",
+     "parent_or_maiden": "father दत्तात्रेय विठ्ठल घाणेकर",
+     "living": true,
+     "age": "26",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g74-gopal5",
+   "parent": "g74-maruti4",
+   "name_mr": "गोपाळ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1944",
+   "education": "S.S.C.",
+   "address": "गोखलेवाडा, माळशिरस",
+   "page": "853"
+  },
+  {
+   "id": "g74-govind5",
+   "parent": "g74-pandurang4",
+   "name_mr": "गोविंद",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "23-4-1923",
+   "education": "M.Sc. (Agriculture)",
+   "occupation": "Assistant Professor, Agricultural College, दापोली",
+   "address": "458 जालगाव, पो. दापोली",
+   "page": "853",
+   "notes": [
+    "Their gods in the Konkan are श्री गंगोबा, लोभ्या, महेश्वर, नवलादेवी, वीणेश्वर and ब्रह्मदेव (names as read)."
+   ],
+   "spouses": [
+    {
+     "name_mr": "नलिनी",
+     "alias_mr": "शरयू",
+     "parent_or_maiden": "father रा. म. कालेकर, पुणे",
+     "living": true,
+     "age": "49",
+     "education": "Matric, S.T.C."
+    }
+   ]
+  },
+  {
+   "id": "g74-vaman5",
+   "parent": "g74-pandurang4",
+   "name_mr": "वामन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "7-7-1927",
+   "education": "D.C.E.",
+   "occupation": "Service, Irrigation and Power",
+   "address": "4 B flat, रामबाग वसाहत, पुणे",
+   "page": "853",
+   "spouses": [
+    {
+     "name_mr": "उषा",
+     "alias_mr": "मालती",
+     "parent_or_maiden": "father अनंत नारायण कर्वे, पुणे",
+     "living": true,
+     "age": "44",
+     "education": "Inter Arts; government typing exam; embroidery"
+    }
+   ]
+  },
+  {
+   "id": "g74-hari5",
+   "parent": "g74-pandurang4",
+   "name_mr": "हरी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "13-11-1929",
+   "education": "M.B.B.S.",
+   "occupation": "Doctor; medical officer of the primary health unit at नातेपुते 1955–1969; from July 1969 his own hospital, Sanjivani",
+   "address": "मु. पो. नातेपुते, ता. माळशिरस, जि. सोलापूर",
+   "page": "854",
+   "spouses": [
+    {
+     "name_mr": "प्रभावती",
+     "alias_mr": "सुधा",
+     "parent_or_maiden": "father अनंत हरी कुंटे, पाली",
+     "living": true,
+     "age": "40",
+     "education": "English 6th standard"
+    }
+   ]
+  },
+  {
+   "id": "g74-moreshwar5",
+   "parent": "g74-vishnu4",
+   "name_mr": "मोरेश्वर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-2-1918",
+   "education": "Matric",
+   "occupation": "Photographer; loudspeakers, radio mechanic; electrical and camera repair business",
+   "address": "201 उत्तर कसबा, फडकेवाडा, सोलापूर",
+   "page": "854",
+   "spouses": [
+    {
+     "name_mr": "शारदा",
+     "alias_mr": "मथुरा",
+     "parent_or_maiden": "father कृष्णाजी शिवराम फडके, जवळगी",
+     "living": true,
+     "education": "S.S.C., S.T.C.; tailoring",
+     "note": "Born 25-3-1926"
+    }
+   ]
+  },
+  {
+   "id": "g74-balkrishna5",
+   "parent": "g74-vishnu4",
+   "name_mr": "बाळकृष्ण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "52",
+   "education": "S.S.C.",
+   "occupation": "Tracer, P.W.D.",
+   "address": "जोशी हायस्कूलजवळ, बर्वे बिल्डिंग, डोंबिवली",
+   "page": "854",
+   "spouses": [
+    {
+     "name_mr": "कमल",
+     "alias_mr": "कमल",
+     "parent_or_maiden": "father काशीनाथ ना. भिडे, कर्जत",
+     "living": true,
+     "age": "47",
+     "education": "B.A., B.T.; teacher"
+    }
+   ]
+  },
+  {
+   "id": "g74-dilip6",
+   "parent": "g74-govind5",
+   "name_mr": "दिलीप",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "20",
+   "education": "Student",
+   "page": "853"
+  },
+  {
+   "id": "g74-madhav6",
+   "parent": "g74-vaman5",
+   "name_mr": "माधव",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "9-3-1955",
+   "education": "Student",
+   "page": "854"
+  },
+  {
+   "id": "g74-ravi6",
+   "parent": "g74-hari5",
+   "name_mr": "रवी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "19-11-1959",
+   "education": "Student",
+   "page": "854"
+  },
+  {
+   "id": "g74-nishikant6",
+   "parent": "g74-hari5",
+   "name_mr": "निशिकांत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-8-1964",
+   "education": "Student",
+   "page": "854"
+  },
+  {
+   "id": "g74-vibhakar6",
+   "parent": "g74-moreshwar5",
+   "name_mr": "विभाकर",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-7-1946",
+   "education": "S.S.C.; I.T.I. radio and TV course",
+   "page": "854"
+  },
+  {
+   "id": "g74-hemant6",
+   "parent": "g74-moreshwar5",
+   "name_mr": "हेमंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "27-11-1955",
+   "education": "I.T.I. civil course; stenographer",
+   "page": "854"
+  },
+  {
+   "id": "g74-ganesh3-d1",
+   "parent": "g74-ganesh3",
+   "name_mr": "काशी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रुक्मिणी",
+   "living": false,
+   "husband": "विठ्ठल नारायण कानिटकर, मंगळवेढे",
+   "page": "853",
+   "source": "text"
+  },
+  {
+   "id": "g74-ganesh3-d2",
+   "parent": "g74-ganesh3",
+   "name_mr": "प्रयाग",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "आनंदी",
+   "living": false,
+   "husband": "दत्तात्रेय महादेव परांजपे, माळशिरस",
+   "page": "853",
+   "source": "text"
+  },
+  {
+   "id": "g74-maruti4-d1",
+   "parent": "g74-maruti4",
+   "name_mr": "यमू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "प्रमीला",
+   "living": true,
+   "education": "Literate",
+   "husband": "विश्वनाथ गोमटे, हरिपूर, सांगली",
+   "page": "853",
+   "source": "text"
+  },
+  {
+   "id": "g74-maruti4-d2",
+   "parent": "g74-maruti4",
+   "name_mr": "धोंडू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "नलिनी",
+   "living": true,
+   "education": "Literate",
+   "husband": "सखाराम मराठे, कल्याण",
+   "page": "853",
+   "source": "text"
+  },
+  {
+   "id": "g74-maruti4-d3",
+   "parent": "g74-maruti4",
+   "name_mr": "धारु",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुशीला",
+   "living": true,
+   "education": "Final",
+   "husband": "दामोदर गोरे, कल्याण",
+   "page": "853",
+   "notes": [
+    "The first name is hard to read; it may be धारु."
+   ],
+   "source": "text"
+  },
+  {
+   "id": "g74-maruti4-d4",
+   "parent": "g74-maruti4",
+   "name_mr": "कमला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुधा",
+   "living": true,
+   "education": "Final",
+   "husband": "गंगाधर ओक, पुणे",
+   "page": "853",
+   "source": "text"
+  },
+  {
+   "id": "g74-pandurang4-d1",
+   "parent": "g74-pandurang4",
+   "name_mr": "छबू",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "आनंदी",
+   "living": false,
+   "born": "1915",
+   "education": "4th standard",
+   "husband": "धोंडो महादेव गाडगीळ, सोलापूर",
+   "page": "853",
+   "source": "text"
+  },
+  {
+   "id": "g74-pandurang4-d2",
+   "parent": "g74-pandurang4",
+   "name_mr": "वत्सला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "853",
+   "source": "text"
+  },
+  {
+   "id": "g74-govind5-d1",
+   "parent": "g74-govind5",
+   "name_mr": "पद्मजा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "15",
+   "education": "Student",
+   "page": "853",
+   "source": "text"
+  },
+  {
+   "id": "g74-vaman5-d1",
+   "parent": "g74-vaman5",
+   "name_mr": "संध्या",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "14-5-1952",
+   "education": "P.D. Science",
+   "page": "853",
+   "source": "text"
+  },
+  {
+   "id": "g74-hari5-d1",
+   "parent": "g74-hari5",
+   "name_mr": "सुलोचना",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "13-6-1957",
+   "education": "Student",
+   "page": "854",
+   "source": "text"
+  },
+  {
+   "id": "g74-moreshwar5-d1",
+   "parent": "g74-moreshwar5",
+   "name_mr": "प्रभावती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुहासिनी",
+   "living": true,
+   "born": "12-12-1948",
+   "education": "S.S.C., T.D., P.D.",
+   "husband": "श्रीपाद नारायण वैशंपायन",
+   "page": "854",
+   "source": "text"
+  },
+  {
+   "id": "g74-moreshwar5-d2",
+   "parent": "g74-moreshwar5",
+   "name_mr": "शोभा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लीना",
+   "living": true,
+   "born": "28-1-1951",
+   "education": "M.Sc.",
+   "husband": "रमेश विश्वनाथ बेडेकर, पुणे",
+   "page": "854",
+   "source": "text"
+  },
+  {
+   "id": "g74-moreshwar5-d3",
+   "parent": "g74-moreshwar5",
+   "name_mr": "अरुंधती",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "17",
+   "education": "Student",
+   "page": "854",
+   "source": "text"
+  }
+ ]
+}

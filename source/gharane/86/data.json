@@ -1,0 +1,347 @@
+{
+ "meta": {
+  "number": "86",
+  "number_mr": "८६",
+  "village_mr": "विजापूर",
+  "village_en": "Bijapur",
+  "title_mr": "विजापूर",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "विजापूर; अमरावती; अकोला; सेलू",
+  "source": "Gokhale Kulavruttant (1978), pages 869–871",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "विजापूर",
+   "अमरावती",
+   "अकोला",
+   "सेलू",
+   "नागपूर",
+   "पुणे",
+   "इंदूर"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "Page 462 of this book gives information about नारायण लक्ष्मण, who mentions that विठ्ठल of this family was given in adoption to दत्तात्रय. श्री विजय यशवंत likewise writes that his uncle विठ्ठल was adopted by दत्तात्रय. Both mentions probably refer to the same person.",
+   "Kuldev श्री वेळणेश्वर; kuldevata श्री अंबाबाई of कोल्हापूर. They go to ओहर and keep the Ashvin Navaratra from ललितापंचमी to दसरा."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "भिकाजी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "विजापूर गोखले घराणे (८६)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of विजापूर; later अमरावती and अकोला."
+   ]
+  },
+  {
+   "id": "g86-bhikaji1",
+   "parent": "root",
+   "name_mr": "भिकाजी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "870",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g86-bhimrao2",
+   "parent": "g86-bhikaji1",
+   "name_mr": "भीमराव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Compounder",
+   "address": "विजापूर",
+   "page": "870",
+   "notes": [
+    "Died at age 35."
+   ],
+   "spouses": [
+    {
+     "name_mr": "रमा"
+    }
+   ]
+  },
+  {
+   "id": "g86-ramkrishna3",
+   "parent": "g86-bhimrao2",
+   "name_mr": "रामकृष्ण",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "869",
+   "notes": [
+    "Shown on the chart; the text has no entry for him."
+   ]
+  },
+  {
+   "id": "g86-yashwant3",
+   "parent": "g86-bhimrao2",
+   "name_mr": "यशवंत",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "14-8-1889",
+   "education": "Inter Science",
+   "occupation": "Sub-Registrar; retired",
+   "address": "अमरावती",
+   "page": "870",
+   "notes": [
+    "Died at age 71."
+   ],
+   "spouses": [
+    {
+     "name_mr": "विमला",
+     "alias_mr": "मथुरा",
+     "parent_or_maiden": "father लक्ष्मण कृष्ण आठवले",
+     "living": true
+    },
+    {
+     "name_mr": "कमला",
+     "alias_mr": "कुंती",
+     "parent_or_maiden": "father भातखंडे, मुंबई",
+     "living": true
+    }
+   ]
+  },
+  {
+   "id": "g86-shripad3",
+   "parent": "g86-bhimrao2",
+   "name_mr": "श्रीपाद",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "869",
+   "notes": [
+    "Shown on the chart; the text has no entry for him."
+   ]
+  },
+  {
+   "id": "g86-vitthal3",
+   "parent": "g86-bhimrao2",
+   "name_mr": "विठ्ठल (दत्तक गेले)",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "870",
+   "notes": [
+    "Given in adoption to दत्तात्रय. The book notes that नारायण लक्ष्मण (p. 462) mentions a विठ्ठल of this family adopted by दत्तात्रय, and that विजय यशवंत writes that his uncle विठ्ठल was adopted by दत्तात्रय; both probably refer to the same person."
+   ]
+  },
+  {
+   "id": "g86-sharachchandra4",
+   "parent": "g86-yashwant3",
+   "name_mr": "शरच्चंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "46",
+   "education": "B.Sc., LL.B.",
+   "address": "सेलू",
+   "page": "870"
+  },
+  {
+   "id": "g86-vijaykumar4",
+   "parent": "g86-yashwant3",
+   "name_mr": "विजयकुमार",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-11-1939",
+   "education": "M.Sc. (Chemistry)",
+   "occupation": "Lecturer in chemistry, Radhakisan Laxminarayan Toshniwal College of Science, अकोला",
+   "address": "रुक्मिणी सदन, रामदास पेठ, अकोला",
+   "page": "870-871",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर and kuldevata श्री अंबाबाई of कोल्हापूर. They go to ओहर and keep the Ashvin Navaratra from ललितापंचमी to दसरा."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुनीता",
+     "alias_mr": "कमलिनी",
+     "parent_or_maiden": "father गोविंद विनायक फडके, इंदूर",
+     "living": true,
+     "age": "33",
+     "education": "B.A."
+    }
+   ]
+  },
+  {
+   "id": "g86-mukund4",
+   "parent": "g86-yashwant3",
+   "name_mr": "मुकुंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-6-1943",
+   "education": "M.Sc. (Maths), Applied Mathematics, first class and first rank, Shivaji University, 1974",
+   "occupation": "Lecturer, Mathematics Department, Engineering College, अमरावती",
+   "address": "सगणे बंगला, रुक्मिणीनगर, अमरावती",
+   "page": "871",
+   "spouses": [
+    {
+     "name_mr": "माधवी",
+     "alias_mr": "ज्योत्स्ना",
+     "parent_or_maiden": "father मोरेश्वर मुरलीधर दामले, नागपूर",
+     "living": true,
+     "age": "27",
+     "education": "B.A."
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/mukund4.jpg",
+     "caption": "मुकुंद यशवंत"
+    }
+   ]
+  },
+  {
+   "id": "g86-viraj5",
+   "parent": "g86-vijaykumar4",
+   "name_mr": "विराज",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "23-5-1969",
+   "page": "871"
+  },
+  {
+   "id": "g86-bhimrao2-d1",
+   "parent": "g86-bhimrao2",
+   "name_mr": "द्वारका",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "जोशी",
+   "page": "870",
+   "source": "text"
+  },
+  {
+   "id": "g86-yashwant3-d1",
+   "parent": "g86-yashwant3",
+   "name_mr": "लीला",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सरला",
+   "living": true,
+   "age": "56",
+   "education": "Matric",
+   "husband": "वासुदेव लक्ष्मण खरे, नागपूर",
+   "page": "870",
+   "source": "text"
+  },
+  {
+   "id": "g86-yashwant3-d2",
+   "parent": "g86-yashwant3",
+   "name_mr": "शांता",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शीला",
+   "living": true,
+   "age": "54",
+   "education": "8th standard",
+   "husband": "वसंत भालेकर",
+   "page": "870",
+   "source": "text"
+  },
+  {
+   "id": "g86-yashwant3-d3",
+   "parent": "g86-yashwant3",
+   "name_mr": "इंदू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "निर्मला",
+   "living": true,
+   "age": "50",
+   "education": "Matric",
+   "husband": "पी. जी. पेठे",
+   "page": "870",
+   "source": "text"
+  },
+  {
+   "id": "g86-yashwant3-d4",
+   "parent": "g86-yashwant3",
+   "name_mr": "कुसुम",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुनीला",
+   "living": true,
+   "age": "41",
+   "education": "B.A.",
+   "husband": "एम्. डी. साठे, पुणे",
+   "page": "870",
+   "source": "text"
+  },
+  {
+   "id": "g86-yashwant3-d5",
+   "parent": "g86-yashwant3",
+   "name_mr": "अरुणा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुनीती",
+   "living": true,
+   "age": "39",
+   "education": "B.A.",
+   "husband": "आर. जी. दांडेकर",
+   "page": "870",
+   "source": "text"
+  },
+  {
+   "id": "g86-yashwant3-d6",
+   "parent": "g86-yashwant3",
+   "name_mr": "चित्रा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुचित्रा",
+   "living": true,
+   "age": "28",
+   "education": "B.A.",
+   "husband": "एस्. एन्. देशपांडे, पुणे",
+   "page": "870",
+   "source": "text"
+  },
+  {
+   "id": "g86-mukund4-d1",
+   "parent": "g86-mukund4",
+   "name_mr": "नयना",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "28-10-1970",
+   "page": "871",
+   "source": "text"
+  }
+ ]
+}

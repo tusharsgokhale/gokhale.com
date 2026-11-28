@@ -1,0 +1,302 @@
+{
+ "meta": {
+  "number": "81",
+  "number_mr": "८१",
+  "village_mr": "नेर",
+  "village_en": "Ner",
+  "title_mr": "नेर",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "धाऊलवल्ली; राजापूर; भिवंडी; नेर; नागपूर; जमशेटपूर",
+  "source": "Gokhale Kulavruttant (1978), page 863",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "धाऊलवल्ली",
+   "राजापूर",
+   "भिवंडी",
+   "नेर",
+   "नागपूर",
+   "जमशेटपूर",
+   "मद्रास",
+   "वाई",
+   "वर्धा"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This family originally belonged to धाऊलवल्ली near राजापूर. भास्कर बळवंत later went from भिवंडी to नेर.",
+   "Kuldevi श्री अंबाबाई of कोल्हापूर. They perform बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "रावजी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "नेर गोखले घराणे (८१)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Originally of धाऊलवल्ली (राजापूर); later at नेर."
+   ]
+  },
+  {
+   "id": "g81-ravji1",
+   "parent": "root",
+   "name_mr": "रावजी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "863",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g81-balwant2",
+   "parent": "g81-ravji1",
+   "name_mr": "बळवंत",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "863",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g81-bhaskar3",
+   "parent": "g81-balwant2",
+   "name_mr": "भास्कर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Farming",
+   "page": "863",
+   "notes": [
+    "Went from भिवंडी to नेर."
+   ]
+  },
+  {
+   "id": "g81-krishna4",
+   "parent": "g81-bhaskar3",
+   "name_mr": "कृष्ण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1923",
+   "age": "55",
+   "occupation": "Railway service; station master",
+   "page": "863",
+   "spouses": [
+    {
+     "name_mr": "रुक्मिणी"
+    }
+   ]
+  },
+  {
+   "id": "g81-ramchandra5",
+   "parent": "g81-krishna4",
+   "name_mr": "रामचंद्र",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-2-1913",
+   "education": "Matric",
+   "occupation": "Trade in insecticides",
+   "address": "मुळेभवन, टिकेकर रोड, नागपूर",
+   "page": "863",
+   "notes": [
+    "Kuldevi श्री अंबाबाई of कोल्हापूर. They perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "प्रमिला",
+     "alias_mr": "प्रमीला",
+     "parent_or_maiden": "father रामचंद्र गंगाधर जोशी",
+     "living": true,
+     "age": "50",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g81-pandurang5",
+   "parent": "g81-krishna4",
+   "name_mr": "पांडुरंग",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "863",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g81-manohar5",
+   "parent": "g81-krishna4",
+   "name_mr": "मनोहर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-8-1921",
+   "education": "Matric",
+   "occupation": "Deputy Controller of Purchase, TELCO",
+   "address": "K.D. flat no. 8, P.O. Telco Works, जमशेटपूर 4",
+   "page": "863",
+   "spouses": [
+    {
+     "name_mr": "मालती",
+     "alias_mr": "शकुंतला",
+     "parent_or_maiden": "father दत्तात्रय मोरेश्वर मनोहर, वर्धा",
+     "living": true,
+     "age": "50",
+     "education": "Pre-matric"
+    }
+   ]
+  },
+  {
+   "id": "g81-anil6",
+   "parent": "g81-ramchandra5",
+   "name_mr": "अनिल",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-10-1952",
+   "education": "B.Sc.",
+   "page": "863"
+  },
+  {
+   "id": "g81-vijay6",
+   "parent": "g81-manohar5",
+   "name_mr": "विजय",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-7-1945",
+   "education": "B.Tech. (Chemical), I.I.T. Madras",
+   "page": "863"
+  },
+  {
+   "id": "g81-jayant6",
+   "parent": "g81-manohar5",
+   "name_mr": "जयंत",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-2-1947",
+   "education": "B.Com., Madras",
+   "page": "863"
+  },
+  {
+   "id": "g81-pradeep6",
+   "parent": "g81-manohar5",
+   "name_mr": "प्रदीप",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-3-1950",
+   "education": "Electrical engineering",
+   "page": "863"
+  },
+  {
+   "id": "g81-bhaskar3-d1",
+   "parent": "g81-bhaskar3",
+   "name_mr": "दुर्गा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "863",
+   "source": "text"
+  },
+  {
+   "id": "g81-krishna4-d1",
+   "parent": "g81-krishna4",
+   "name_mr": "तारामती",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": true,
+   "born": "1910",
+   "education": "Basic (जुजबी)",
+   "husband": "नीलकंठ महादेव गद्रे",
+   "page": "863",
+   "source": "text"
+  },
+  {
+   "id": "g81-krishna4-d2",
+   "parent": "g81-krishna4",
+   "name_mr": "वाराणशी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुशीला",
+   "living": true,
+   "born": "1916",
+   "education": "10th standard",
+   "husband": "विनायक भास्कर पटवर्धन, वाई",
+   "page": "863",
+   "source": "text"
+  },
+  {
+   "id": "g81-ramchandra5-d1",
+   "parent": "g81-ramchandra5",
+   "name_mr": "शोभना",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शोभना",
+   "living": true,
+   "born": "6-10-1946",
+   "education": "B.Sc.",
+   "husband": "विनायक वासुदेव केसकर",
+   "page": "863",
+   "source": "text"
+  },
+  {
+   "id": "g81-ramchandra5-d2",
+   "parent": "g81-ramchandra5",
+   "name_mr": "लता",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "17-6-1950",
+   "education": "M.Sc. (first class)",
+   "page": "863",
+   "source": "text"
+  },
+  {
+   "id": "g81-ramchandra5-d3",
+   "parent": "g81-ramchandra5",
+   "name_mr": "रेखा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "3-2-1955",
+   "education": "B.Sc.",
+   "page": "863",
+   "source": "text"
+  }
+ ]
+}

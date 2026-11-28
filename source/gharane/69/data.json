@@ -1,0 +1,342 @@
+{
+ "meta": {
+  "number": "69",
+  "number_mr": "६९",
+  "village_mr": "अक्षी, नागाव, भाईंदर",
+  "village_en": "Akshi, Nagaon, Bhayander",
+  "title_mr": "अक्षी, नागाव, भाईंदर",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "अक्षी; नागाव; भाईंदर; ठाणे",
+  "source": "Gokhale Kulavruttant (1978), pages 843–845",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "अक्षी",
+   "नागाव",
+   "भाईंदर",
+   "ठाणे",
+   "मुंबई",
+   "काशी",
+   "खेड",
+   "धुळे",
+   "पेण",
+   "बडोदे",
+   "अमरावती"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The family came from the Konkan (अक्षी, नागाव) and settled at भाईंदर, where गोपाळ गणेश worked as a Salt Inspector around 1880. Around 1875–1880 he built a three-room school at नागाव and gave 301 rupees for a वेदशाळा.",
+   "Around 1912 a plague epidemic killed गणेश गोपाळ, his father गोपाळ गणेश and his mother राधाबाई within 38 days. Afterwards the family property was lost to two clerks who tricked the widow सावित्रीबाई into signing papers.",
+   "Kuldev श्री वेळणेश्वर; kuldevi श्री महालक्ष्मी. They worship महालक्ष्मी, have पिठोरी and keep the Ashvin Navaratra."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गणेश"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "अक्षी, नागाव, भाईंदर गोखले घराणे (६९)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of अक्षी and नागाव, later भाईंदर."
+   ]
+  },
+  {
+   "id": "g69-ganesh1",
+   "parent": "root",
+   "name_mr": "गणेश",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "843",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "जानकी"
+    }
+   ]
+  },
+  {
+   "id": "g69-gopal2",
+   "parent": "g69-ganesh1",
+   "name_mr": "गोपाळ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1912",
+   "age": "80",
+   "education": "Matric",
+   "occupation": "Salt Inspector, Salt Department of the central government, भाईंदर (about 1880)",
+   "page": "843",
+   "notes": [
+    "Originally from the Konkan. Well over six feet tall and strong, so people called him \"रावणे\" गोखले. The family was well off. Between 1908 and 1912 he made the काशी pilgrimage by bullock cart with his wife, son, daughter-in-law and grandson.",
+    "Some time after the return, around 1912, a plague epidemic killed his son गणेश गोपाळ, himself and his wife राधाबाई within just 38 days.",
+    "About a hundred years earlier, around 1875–1880, he built a three-room school at नागाव and gave 301 rupees to build a वेदशाळा."
+   ],
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "parent_or_maiden": "father रामभाऊ घाणेकर"
+    }
+   ]
+  },
+  {
+   "id": "g69-ganesh3",
+   "parent": "g69-gopal2",
+   "name_mr": "गणेश",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1912",
+   "age": "35",
+   "address": "नागाव",
+   "page": "843",
+   "notes": [
+    "The family was well off, so गणेशपंत never took a job. After his death the whole burden fell on his wife सावित्रीबाई. Two brothers who worked as their clerks tricked her into signing papers and took over all the property. In the court case the judges themselves wondered how clerks had become owners, but because her signatures were on the papers the case went against सावित्रीबाई. These events took place after 1918."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सावित्री",
+     "alias_mr": "काशी",
+     "parent_or_maiden": "father वासुदेव बापट, भाईंदर"
+    }
+   ]
+  },
+  {
+   "id": "g69-vishnu4",
+   "parent": "g69-ganesh3",
+   "name_mr": "विष्णु",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "82",
+   "education": "Vernacular Final",
+   "occupation": "Worked for a salt-pan owner (भिवंडीवाला); now retired",
+   "address": "श्रीराम मंदिराजवळ, भाईंदर",
+   "page": "843-844",
+   "notes": [
+    "Worked for wages from 22 rupees up to two hundred rupees. Undaunted by circumstances, he educated his sons and daughters. His savings deposited at भाईंदर were lost when the bank failed, but he did not lose heart.",
+    "Kuldev श्री वेळणेश्वर and kuldevi श्री महालक्ष्मी. They worship महालक्ष्मी and have पिठोरी; they keep the Ashvin Navaratra."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "दुर्गा",
+     "parent_or_maiden": "father श्रीधर धोंडदेव दीक्षित, खेड",
+     "age": "65",
+     "education": "2nd standard",
+     "died": "9-2-1971"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/vishnu4-family.jpg",
+     "caption": "बसलेले: सौ. राधा कृष्णाजी (मांडीवर गणेश अरविंद), कृष्णाजी विष्णु, विष्णु गणेश, सौ. लक्ष्मी विष्णु (मांडीवर विवेक अरविंद), रघुनाथ विष्णु, सौ. जानकी रघुनाथ. उभे: अरविंद विष्णु, सौ. शुभदा अरविंद"
+    }
+   ]
+  },
+  {
+   "id": "g69-gopal5",
+   "parent": "g69-vishnu4",
+   "name_mr": "गोपाळ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "18-12-1944",
+   "occupation": "Service in the Morarji mill",
+   "page": "844",
+   "notes": [
+    "Died young."
+   ]
+  },
+  {
+   "id": "g69-krishnaji5",
+   "parent": "g69-vishnu4",
+   "name_mr": "कृष्णाजी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "6-5-1927",
+   "education": "Up to matric",
+   "occupation": "Officer, Morarji Gokuldas Mill",
+   "address": "भाईंदर",
+   "page": "844",
+   "notes": [
+    "After his elder brother died he left school and took a 40-rupee job in a cooperative grain society. In 1946 he got a 90-rupee clerk's job in the Morarji Gokuldas Mill, and through honesty and hard work rose to be an officer earning a four-figure salary.",
+    "Active in public work in his village. Member of the भाईंदर gram panchayat for the last 19 years, and has served as उपसरपंच and सरपंच. Chairman of the panchayat's works committee; also chairman of the school committee and deputy chairman of the standing committee. Member of the school committee of the भाईंदर English school and of the भाईंदर Seva Sahakar; founder, president, vice-president and secretary of the Brahman Sabha; a trustee. Well respected by the government for 25 years of public work."
+   ],
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "alias_mr": "रोहिणी",
+     "parent_or_maiden": "father भास्कर गंगाधर मोडक, धुळे",
+     "living": true,
+     "age": "45",
+     "education": "Vernacular Final; second-year trained; primary school teacher"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/krishnaji5-radha.jpg",
+     "caption": "कृष्णाजी विष्णु, सौ. राधा कृष्णाजी"
+    }
+   ]
+  },
+  {
+   "id": "g69-raghunath5",
+   "parent": "g69-vishnu4",
+   "name_mr": "रघुनाथ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "29-11-1929",
+   "education": "B.A., LL.B.; Welfare Officer and Personnel Manager diploma (1971); diploma in Advanced Accountancy and Commerce",
+   "occupation": "Welfare Officer, Thane Electric Supply Co. (from 1966)",
+   "address": "गांगल बिल्डिंग, महर्षी कर्वे मार्ग, ठाणे",
+   "page": "845",
+   "notes": [
+    "Passed S.S.C. in 1948 and joined the Western Railway in मुंबई the same year. B.A. 1957, LL.B. 1965. Kept up his studies while earning.",
+    "Worked hard to found the Brahman Sabha at भाईंदर and was its secretary for ten years. In the भाईंदर RSS shakha from 1940 he served as swayamsevak, karyavah, mukhya shikshak, baudhik pramukh and mukhya mantri; also vibhag mantri of the Vishwa Hindu Parishad, भाईंदर branch, 1964–1966."
+   ],
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "alias_mr": "अहिल्या alias पुष्पा",
+     "parent_or_maiden": "father रामचंद्र विष्णु दाते, बडोदे",
+     "living": true,
+     "age": "40",
+     "education": "B.A.; works with BEST"
+    }
+   ]
+  },
+  {
+   "id": "g69-arvind5",
+   "parent": "g69-vishnu4",
+   "name_mr": "अरविंद",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-6-1939",
+   "education": "S.S.C.",
+   "occupation": "Service, Suburban Electric Supply Co., सांताक्रूझ, मुंबई 55",
+   "address": "श्रीराम मंदिराजवळ, भाईंदर",
+   "page": "845",
+   "notes": [
+    "Also active in public work in the village."
+   ],
+   "spouses": [
+    {
+     "name_mr": "शुभदा",
+     "alias_mr": "मीना",
+     "parent_or_maiden": "father रामचंद्र गोपाळ बापट, अमरावती",
+     "living": true,
+     "education": "S.S.C.",
+     "note": "Born 1-7-1945"
+    }
+   ]
+  },
+  {
+   "id": "g69-ganesh6",
+   "parent": "g69-arvind5",
+   "name_mr": "गणेश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-11-1965",
+   "education": "Student",
+   "page": "845"
+  },
+  {
+   "id": "g69-vivek6",
+   "parent": "g69-arvind5",
+   "name_mr": "विवेक",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "21-6-1967",
+   "page": "845"
+  },
+  {
+   "id": "g69-ashish6",
+   "parent": "g69-arvind5",
+   "name_mr": "आशीष",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "1",
+   "page": "845",
+   "photos": [
+    {
+     "src": "photos/ashish6.jpg",
+     "caption": "आशीष अरविंद"
+    }
+   ]
+  },
+  {
+   "id": "g69-gopal2-d1",
+   "parent": "g69-gopal2",
+   "name_mr": "सीता",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "गणेश आठवले, नागाव",
+   "page": "843",
+   "source": "text"
+  },
+  {
+   "id": "g69-vishnu4-d1",
+   "parent": "g69-vishnu4",
+   "name_mr": "मंजुळा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "वसुधा",
+   "living": true,
+   "age": "40",
+   "education": "Vernacular Final",
+   "husband": "वसंत दत्तात्रेय लिमये, पेण",
+   "page": "843",
+   "source": "text"
+  },
+  {
+   "id": "g69-vishnu4-d2",
+   "parent": "g69-vishnu4",
+   "name_mr": "शकुंतला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "जयश्री",
+   "living": true,
+   "age": "38",
+   "education": "Vernacular Final",
+   "husband": "गोविंद विष्णु भावे, पांढरकवडा (अकोला)",
+   "page": "843",
+   "source": "text"
+  }
+ ]
+}

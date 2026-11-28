@@ -1,0 +1,531 @@
+{
+ "meta": {
+  "number": "73",
+  "number_mr": "७३",
+  "village_mr": "अमळनेर, मालेगाव",
+  "village_en": "Amalner, Malegaon",
+  "title_mr": "अमळनेर, मालेगाव",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "खोल; पेण; धुळे; अमळनेर; मालेगाव; मनमाड; मुंबई",
+  "source": "Gokhale Kulavruttant (1978), pages 850–852",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर",
+   "श्री कोटेश्वर",
+   "श्री ब्राह्मणदेव",
+   "श्री रामेश्वर",
+   "श्री गणपती"
+  ],
+  "kuldevi": [
+   "श्री अंबाबाई (कोल्हापूर)"
+  ],
+  "places": [
+   "खोल",
+   "विजयदुर्ग",
+   "पेण",
+   "धुळे",
+   "अमळनेर",
+   "मालेगाव",
+   "मनमाड",
+   "घाटकोपर",
+   "मुंबई",
+   "डोंबिवली",
+   "महाड",
+   "रत्नागिरी"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "The village of खोल lies about two and a half miles from विजयदुर्ग. This family first lived at खोल, and from there went to धुळे, अमळनेर and मालेगाव.",
+   "वामन गोपाळ came to पेण in कुलाबा district around 1873 and went to धुळे as a vaccinator inspector around 1893. His complete handwritten गुरुचरित्र pothi, on handmade paper, is still in excellent condition.",
+   "Kuldev श्री वेळणेश्वर, श्री कोटेश्वर, श्री ब्राह्मणदेव, श्री रामेश्वर and श्री गणपती; kulswamini श्री अंबाबाई of कोल्हापूर. They observe ललितापंचमी and अनंत चतुर्दशी, and perform बोडण on occasion."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "गोविंद"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "अमळनेर, मालेगाव गोखले घराणे (७३)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Originally of खोल near विजयदुर्ग; later धुळे, अमळनेर, मालेगाव."
+   ]
+  },
+  {
+   "id": "g73-govind1",
+   "parent": "root",
+   "name_mr": "गोविंद",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "851",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g73-krishnaji2",
+   "parent": "g73-govind1",
+   "name_mr": "कृष्णाजी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "851",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g73-baburao3",
+   "parent": "g73-krishnaji2",
+   "name_mr": "बाबूराव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "851",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g73-chimanbhat4",
+   "parent": "g73-baburao3",
+   "name_mr": "चिमणभट",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "851",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g73-gopal5",
+   "parent": "g73-chimanbhat4",
+   "name_mr": "गोपाळ",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "address": "खोल",
+   "page": "851",
+   "notes": [
+    "Lived at खोल; he was a शास्त्री."
+   ]
+  },
+  {
+   "id": "g73-vaman6",
+   "parent": "g73-gopal5",
+   "name_mr": "वामन",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Vaccinator inspector, धुळे",
+   "page": "851",
+   "notes": [
+    "Came to पेण in कुलाबा district around 1873, and went to धुळे as a vaccinator inspector around 1893. His complete handwritten गुरुचरित्र pothi, written on handmade paper, is still in excellent condition."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "parent_or_maiden": "maiden name गोडबोले"
+    }
+   ]
+  },
+  {
+   "id": "g73-hari6",
+   "parent": "g73-gopal5",
+   "name_mr": "हरी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "851",
+   "notes": [
+    "A दशग्रंथी वैदिक (Vedic scholar)."
+   ]
+  },
+  {
+   "id": "g73-gajanan7",
+   "parent": "g73-vaman6",
+   "name_mr": "गजानन",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "30-7-1951",
+   "education": "Final",
+   "occupation": "Vaccinator (देवी डॉक्टर)",
+   "address": "घाटकोपर",
+   "page": "851",
+   "notes": [
+    "From 1943 to 1948 he ran a centre at घाटकोपर, with help from volunteers, to spread awareness of medicines."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "कृष्णा",
+     "parent_or_maiden": "father विष्णु गोविंद खरे, महाड"
+    }
+   ]
+  },
+  {
+   "id": "g73-chintaman7",
+   "parent": "g73-hari6",
+   "name_mr": "चिंतामण",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1959",
+   "education": "B.A.",
+   "occupation": "Headmaster, Chhatre New English School",
+   "address": "मनमाड",
+   "page": "852",
+   "spouses": [
+    {
+     "name_mr": "गंगा",
+     "parent_or_maiden": "father रामचंद्र अनंत करंदीकर, गडदे"
+    }
+   ]
+  },
+  {
+   "id": "g73-dattatray8",
+   "parent": "g73-gajanan7",
+   "name_mr": "दत्तात्रेय",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "16-12-1925",
+   "education": "English 3rd standard",
+   "occupation": "Watch repairer; astrologer",
+   "address": "मोतीबाग, नवरोजी लेन, घाटकोपर, मुंबई 86",
+   "page": "851",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर, श्री कोटेश्वर, श्री ब्राह्मणदेव, श्री रामेश्वर and श्री गणपती; kulswamini श्री अंबाबाई of कोल्हापूर. They observe ललितापंचमी and अनंत चतुर्दशी, and perform बोडण on occasion."
+   ],
+   "spouses": [
+    {
+     "name_mr": "मंगला",
+     "alias_mr": "कुसुम",
+     "parent_or_maiden": "father महादेव शिवराम पटवर्धन",
+     "living": true,
+     "age": "41",
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g73-shantaram8",
+   "parent": "g73-gajanan7",
+   "name_mr": "शांताराम",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-6-1928",
+   "education": "English 9th standard",
+   "occupation": "Port Trust",
+   "address": "मोतीबाग, room 16, first floor, नवरोजी लेन, मुंबई 86",
+   "page": "851",
+   "spouses": [
+    {
+     "name_mr": "नीला",
+     "alias_mr": "अंबू",
+     "parent_or_maiden": "father मोरेश्वर बाळकृष्ण गद्रे",
+     "living": true,
+     "age": "42",
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g73-gopal8",
+   "parent": "g73-gajanan7",
+   "name_mr": "गोपाळ",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "7-5-1931",
+   "education": "B.A.",
+   "occupation": "Bank of India, मुंबई",
+   "address": "शाळेश्वर शिखर, building no. 3112, third floor, 60 फुटी रस्ता, मुंबई 77",
+   "page": "851",
+   "spouses": [
+    {
+     "name_mr": "विभावरी",
+     "alias_mr": "शकुंतला",
+     "parent_or_maiden": "father दत्तात्रेय गोपाळ जोशी, मुंबई",
+     "living": true,
+     "age": "36",
+     "education": "Up to matric"
+    }
+   ]
+  },
+  {
+   "id": "g73-prabhakar8",
+   "parent": "g73-gajanan7",
+   "name_mr": "प्रभाकर",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-1-1933",
+   "education": "Matric",
+   "occupation": "Bombay Telephones, मुंबई",
+   "address": "शास्त्रीनगर, गोरेगाव, room 1705/38, मुंबई",
+   "page": "851",
+   "spouses": [
+    {
+     "name_mr": "शुभांगी",
+     "alias_mr": "उषा",
+     "parent_or_maiden": "father रघुनाथ कृष्ण घाणेकर, रत्नागिरी",
+     "living": true,
+     "age": "33",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g73-kishor8",
+   "parent": "g73-chintaman7",
+   "name_mr": "किशोर",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "3-5-1944",
+   "education": "Matric",
+   "occupation": "Clerk, Dena Bank",
+   "address": "कोलगडे वाडा, मनमाड",
+   "page": "852"
+  },
+  {
+   "id": "g73-arun9",
+   "parent": "g73-dattatray8",
+   "name_mr": "अरुण",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "18-12-1952",
+   "education": "Student (commerce)",
+   "page": "851"
+  },
+  {
+   "id": "g73-shrikant9",
+   "parent": "g73-dattatray8",
+   "name_mr": "श्रीकांत",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "2-1-1957",
+   "education": "Student",
+   "page": "851"
+  },
+  {
+   "id": "g73-vinayak9",
+   "parent": "g73-shantaram8",
+   "name_mr": "विनायक",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "13",
+   "education": "Student",
+   "page": "851"
+  },
+  {
+   "id": "g73-vinit9",
+   "parent": "g73-shantaram8",
+   "name_mr": "विनीत",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "11",
+   "education": "Student",
+   "page": "851"
+  },
+  {
+   "id": "g73-gajanan9",
+   "parent": "g73-gopal8",
+   "name_mr": "गजानन",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-11-1961",
+   "education": "Student",
+   "page": "851"
+  },
+  {
+   "id": "g73-kiran9",
+   "parent": "g73-gopal8",
+   "name_mr": "किरण",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "27-3-1963",
+   "education": "Student",
+   "page": "851"
+  },
+  {
+   "id": "g73-sachin9",
+   "parent": "g73-gopal8",
+   "name_mr": "सचिन",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-5-1965",
+   "education": "Student",
+   "page": "851"
+  },
+  {
+   "id": "g73-dattatray8-d1",
+   "parent": "g73-dattatray8",
+   "name_mr": "जयश्री",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "29-6-1959",
+   "education": "Student",
+   "page": "851",
+   "source": "text"
+  },
+  {
+   "id": "g73-dattatray8-d2",
+   "parent": "g73-dattatray8",
+   "name_mr": "ज्योती",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "31-7-1963",
+   "education": "Student",
+   "page": "851",
+   "source": "text"
+  },
+  {
+   "id": "g73-shantaram8-d1",
+   "parent": "g73-shantaram8",
+   "name_mr": "शशीकला",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "18",
+   "education": "Student",
+   "page": "851",
+   "source": "text"
+  },
+  {
+   "id": "g73-shantaram8-d2",
+   "parent": "g73-shantaram8",
+   "name_mr": "उज्ज्वला",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "16",
+   "education": "Student",
+   "page": "851",
+   "source": "text"
+  },
+  {
+   "id": "g73-prabhakar8-d1",
+   "parent": "g73-prabhakar8",
+   "name_mr": "चारुलता",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "27-8-1963",
+   "education": "Student",
+   "page": "851",
+   "source": "text"
+  },
+  {
+   "id": "g73-prabhakar8-d2",
+   "parent": "g73-prabhakar8",
+   "name_mr": "अंजली",
+   "gen": 9,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "3-3-1966",
+   "education": "Student",
+   "page": "851",
+   "source": "text"
+  },
+  {
+   "id": "g73-chintaman7-d1",
+   "parent": "g73-chintaman7",
+   "name_mr": "यमुना",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "कमल",
+   "living": true,
+   "born": "1-1-1926",
+   "education": "10th standard",
+   "husband": "विनायक वासुदेव साठे, पावस",
+   "page": "852",
+   "source": "text"
+  },
+  {
+   "id": "g73-chintaman7-d2",
+   "parent": "g73-chintaman7",
+   "name_mr": "गोदावरी",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शैलजा",
+   "living": true,
+   "age": "48",
+   "education": "B.A., B.T.",
+   "husband": "शिवराम दत्तात्रेय अभ्यंकर",
+   "page": "852",
+   "source": "text"
+  },
+  {
+   "id": "g73-chintaman7-d3",
+   "parent": "g73-chintaman7",
+   "name_mr": "सुमन",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "education": "Matric",
+   "page": "852",
+   "source": "text"
+  },
+  {
+   "id": "g73-chintaman7-d4",
+   "parent": "g73-chintaman7",
+   "name_mr": "सुधा",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "नीला",
+   "living": true,
+   "age": "34",
+   "education": "Matric",
+   "husband": "सुधाकर भास्कर दीक्षित, पडेल",
+   "page": "852",
+   "source": "text"
+  }
+ ]
+}

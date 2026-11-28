@@ -1,0 +1,396 @@
+{
+ "meta": {
+  "number": "80",
+  "number_mr": "८०",
+  "village_mr": "देवाचे गोठणे",
+  "village_en": "Devache Gothane",
+  "title_mr": "देवाचे गोठणे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "देवाचे गोठणे; नाते; अलिबाग; डोंबिवली; पुणे",
+  "source": "Gokhale Kulavruttant (1978), page 862",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "देवाचे गोठणे",
+   "नाते",
+   "अलिबाग",
+   "डोंबिवली",
+   "पुणे",
+   "पेण",
+   "पाली",
+   "किहीम",
+   "गोरेगाव"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This family was first at देवाचे गोठणे. Its later homes were नाते and अलिबाग.",
+   "Kuldev श्री वेळणेश्वर; kuldevi श्री महालक्ष्मी. They keep the महालक्ष्मी vrat."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "बाबाजी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "देवाचे गोठणे गोखले घराणे (८०)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of देवाचे गोठणे; later नाते and अलिबाग."
+   ]
+  },
+  {
+   "id": "g80-babaji1",
+   "parent": "root",
+   "name_mr": "बाबाजी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "862",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g80-krishnaji2",
+   "parent": "g80-babaji1",
+   "name_mr": "कृष्णाजी",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "862",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g80-mahadev3",
+   "parent": "g80-krishnaji2",
+   "name_mr": "महादेव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "862",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g80-anant4",
+   "parent": "g80-mahadev3",
+   "name_mr": "अनंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1928",
+   "age": "55",
+   "education": "Final",
+   "occupation": "Government service",
+   "address": "अलिबाग",
+   "page": "862",
+   "spouses": [
+    {
+     "name_mr": "राधा",
+     "alias_mr": "साळू",
+     "parent_or_maiden": "father गोविंद ठोसर, पेण"
+    }
+   ]
+  },
+  {
+   "id": "g80-vishnu4",
+   "parent": "g80-mahadev3",
+   "name_mr": "विष्णु",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "862",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g80-ramchandra4",
+   "parent": "g80-mahadev3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "862",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g80-hari5",
+   "parent": "g80-anant4",
+   "name_mr": "हरी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-7-1910",
+   "education": "Matric",
+   "occupation": "Retired Deputy Collector",
+   "address": "5 गौरीशंकर, गणेशमंदिर रोड, डोंबिवली",
+   "page": "862",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर and kuldevi श्री महालक्ष्मी. They keep the महालक्ष्मी vrat."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुशीला",
+     "alias_mr": "इंदिरा",
+     "parent_or_maiden": "father हरी त्र्यंबक रानडे, पाली",
+     "living": true,
+     "age": "57",
+     "education": "Vernacular Final"
+    }
+   ]
+  },
+  {
+   "id": "g80-achyut5",
+   "parent": "g80-anant4",
+   "name_mr": "अच्युत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "56",
+   "education": "B.A.",
+   "occupation": "Proof reader, Corporation Press, घोले रोड, शिवाजीनगर, पुणे",
+   "address": "451 शनिवार, परांजपे वाडा, पुणे 2",
+   "page": "862",
+   "spouses": [
+    {
+     "name_mr": "मंगला",
+     "alias_mr": "मालती",
+     "parent_or_maiden": "father गणेश रघुनाथ परांजपे, पुणे",
+     "living": true,
+     "age": "44",
+     "education": "B.A., S.T.C."
+    }
+   ]
+  },
+  {
+   "id": "g80-suresh6",
+   "parent": "g80-hari5",
+   "name_mr": "सुरेश",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "21-7-1939",
+   "education": "B.Com., LL.B.",
+   "occupation": "Income tax and sales tax practitioner",
+   "address": "5 गौरीशंकर, गणेशमंदिर रोड, डोंबिवली",
+   "page": "862",
+   "spouses": [
+    {
+     "name_mr": "सुलभा",
+     "alias_mr": "पद्मावती",
+     "parent_or_maiden": "father सदाशिव हरी रानडे, पाली",
+     "living": true,
+     "age": "26",
+     "education": "S.S.C., S.T.C."
+    }
+   ]
+  },
+  {
+   "id": "g80-chintamani6",
+   "parent": "g80-hari5",
+   "name_mr": "चिंतामणी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "19-9-1952",
+   "education": "Commerce",
+   "page": "862"
+  },
+  {
+   "id": "g80-sadanand6",
+   "parent": "g80-hari5",
+   "name_mr": "सदानंद",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "12-11-1955",
+   "education": "Student",
+   "page": "862"
+  },
+  {
+   "id": "g80-nitin6",
+   "parent": "g80-achyut5",
+   "name_mr": "नितिन",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-11-1963",
+   "education": "Student",
+   "page": "862"
+  },
+  {
+   "id": "g80-ajit7",
+   "parent": "g80-suresh6",
+   "name_mr": "अजित",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "15-1-1968",
+   "page": "862"
+  },
+  {
+   "id": "g80-bal7",
+   "parent": "g80-suresh6",
+   "name_mr": "बाळ",
+   "gen": 7,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-4-1970",
+   "page": "862"
+  },
+  {
+   "id": "g80-anant4-d1",
+   "parent": "g80-anant4",
+   "name_mr": "भीमा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "लक्ष्मी",
+   "living": true,
+   "age": "75",
+   "education": "Can read and write",
+   "husband": "गणेश पांडुरंग कर्वे, पेण",
+   "page": "862",
+   "source": "text"
+  },
+  {
+   "id": "g80-anant4-d2",
+   "parent": "g80-anant4",
+   "name_mr": "चंद्रभागा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "इंदिरा",
+   "living": true,
+   "age": "73",
+   "husband": "नरहर गणेश मोने, गोरेगाव",
+   "page": "862",
+   "source": "text"
+  },
+  {
+   "id": "g80-anant4-d3",
+   "parent": "g80-anant4",
+   "name_mr": "रतन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "रत्नप्रभा",
+   "living": true,
+   "age": "59",
+   "education": "Trained teacher",
+   "husband": "शरच्चंद्र रघुनाथ परांजपे, पुणे",
+   "page": "862",
+   "source": "text"
+  },
+  {
+   "id": "g80-anant4-d4",
+   "parent": "g80-anant4",
+   "name_mr": "वत्सला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "निर्मला",
+   "living": true,
+   "age": "57",
+   "education": "Vernacular Final",
+   "husband": "सखाराम त्र्यंबक कर्वे, किहीम",
+   "page": "862",
+   "source": "text"
+  },
+  {
+   "id": "g80-anant4-d5",
+   "parent": "g80-anant4",
+   "name_mr": "कमला",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "पद्मावती",
+   "living": true,
+   "age": "53",
+   "education": "8th standard",
+   "husband": "रंगनाथ गणेश रानडे, पुणे",
+   "page": "862",
+   "source": "text"
+  },
+  {
+   "id": "g80-hari5-d1",
+   "parent": "g80-hari5",
+   "name_mr": "शोभना",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "7-3-1946",
+   "education": "F.Y. Arts",
+   "page": "862",
+   "source": "text"
+  },
+  {
+   "id": "g80-hari5-d2",
+   "parent": "g80-hari5",
+   "name_mr": "विभावरी",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "10-10-1948",
+   "education": "B.D.S.",
+   "page": "862",
+   "source": "text"
+  },
+  {
+   "id": "g80-achyut5-d1",
+   "parent": "g80-achyut5",
+   "name_mr": "उषा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "24",
+   "education": "S.S.C.",
+   "page": "862",
+   "source": "text"
+  },
+  {
+   "id": "g80-achyut5-d2",
+   "parent": "g80-achyut5",
+   "name_mr": "अरुणा",
+   "gen": 6,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "21",
+   "page": "862",
+   "source": "text"
+  }
+ ]
+}

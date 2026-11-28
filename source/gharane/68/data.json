@@ -1,0 +1,395 @@
+{
+ "meta": {
+  "number": "68",
+  "number_mr": "६८",
+  "village_mr": "आंजर्ले",
+  "village_en": "Anjarle",
+  "title_mr": "आंजर्ले",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "आंजर्ले; नागपूर; डोंबिवली; कांदिवली",
+  "source": "Gokhale Kulavruttant (1978), page 842",
+  "branches": [],
+  "kuldev": [
+   "श्री वेळणेश्वर"
+  ],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "आंजर्ले",
+   "नागपूर",
+   "डोंबिवली",
+   "कांदिवली",
+   "केळशी",
+   "बागलकोट",
+   "करजगाव",
+   "रोहे",
+   "आसूद"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A small family from आंजर्ले, described on a single page. Kuldev श्री वेळणेश्वर; kuldevata श्री महालक्ष्मी. They keep the Ashvin Navaratra.",
+   "महादेव त्र्यंबक was also called बापूजी, and the book adds that name in brackets after his sons' names."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "त्र्यंबक"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "आंजर्ले गोखले घराणे (६८)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of आंजर्ले."
+   ]
+  },
+  {
+   "id": "g68-trimbak1",
+   "parent": "root",
+   "name_mr": "त्र्यंबक",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "842",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी"
+    }
+   ]
+  },
+  {
+   "id": "g68-mahadev2",
+   "parent": "g68-trimbak1",
+   "name_mr": "महादेव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1932",
+   "age": "90",
+   "occupation": "Farming",
+   "address": "आंजर्ले",
+   "page": "842",
+   "notes": [
+    "Also called बापूजी."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "parent_or_maiden": "father परांजपे, केळशी"
+    }
+   ]
+  },
+  {
+   "id": "g68-keshav3",
+   "parent": "g68-mahadev2",
+   "name_mr": "केशव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "842",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g68-narayan3",
+   "parent": "g68-mahadev2",
+   "name_mr": "नारायण",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1955",
+   "age": "67",
+   "page": "842",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "नागू",
+     "parent_or_maiden": "father शिवराम ओक, बागलकोट"
+    }
+   ]
+  },
+  {
+   "id": "g68-krishna3",
+   "parent": "g68-mahadev2",
+   "name_mr": "कृष्ण",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1967",
+   "age": "76",
+   "education": "Final",
+   "address": "आंजर्ले",
+   "page": "842",
+   "spouses": [
+    {
+     "name_mr": "रखमा",
+     "alias_mr": "यमुना",
+     "parent_or_maiden": "father भिकाजी बेडेकर, करजगाव"
+    }
+   ]
+  },
+  {
+   "id": "g68-dhondo4",
+   "parent": "g68-keshav3",
+   "name_mr": "धोंडो",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "occupation": "Sub-editor (उपसंपादक), महाराष्ट्र, नागपूर",
+   "address": "नागपूर",
+   "page": "842"
+  },
+  {
+   "id": "g68-dattatray4",
+   "parent": "g68-keshav3",
+   "name_mr": "दत्तात्रेय",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "page": "842",
+   "notes": [
+    "No information received."
+   ]
+  },
+  {
+   "id": "g68-sadashiv4",
+   "parent": "g68-narayan3",
+   "name_mr": "सदाशिव",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "51",
+   "education": "Matric",
+   "occupation": "Clerk, BEST, कुलाबा, मुंबई",
+   "address": "गोखले बंगला, यशवंत गादी कारखान्याजवळ, डोंबिवली",
+   "page": "842",
+   "spouses": [
+    {
+     "name_mr": "विजया",
+     "alias_mr": "शांता",
+     "parent_or_maiden": "father जनार्दन विष्णु दांडेकर, रोहे",
+     "living": true,
+     "age": "43",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g68-govind4",
+   "parent": "g68-krishna3",
+   "name_mr": "गोविंद",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "50",
+   "education": "English 4th standard",
+   "occupation": "Writer in the ticket and cash section, Santacruz depot, BEST Undertaking (joined as conductor 1944; starter 1965; writer 1967)",
+   "address": "B-18, BEST staff quarters, S.V. Road, कांदिवली",
+   "page": "842",
+   "notes": [
+    "Kuldev श्री वेळणेश्वर and kuldevata श्री महालक्ष्मी. They keep the Ashvin Navaratra."
+   ],
+   "spouses": [
+    {
+     "name_mr": "लीला",
+     "alias_mr": "मालती",
+     "parent_or_maiden": "father केशव वासुदेव जोशी, आसूद",
+     "education": "Marathi 4th standard",
+     "died": "1961"
+    }
+   ]
+  },
+  {
+   "id": "g68-uday5",
+   "parent": "g68-sadashiv4",
+   "name_mr": "उदय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "8-5-1954",
+   "page": "842"
+  },
+  {
+   "id": "g68-girish5",
+   "parent": "g68-sadashiv4",
+   "name_mr": "गिरीश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "13-10-1963",
+   "page": "842"
+  },
+  {
+   "id": "g68-shekhar5",
+   "parent": "g68-govind4",
+   "name_mr": "शेखर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "28-4-1958",
+   "page": "842"
+  },
+  {
+   "id": "g68-mahadev2-d1",
+   "parent": "g68-mahadev2",
+   "name_mr": "कृष्णा",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "करंदीकर",
+   "page": "842",
+   "source": "text"
+  },
+  {
+   "id": "g68-mahadev2-d2",
+   "parent": "g68-mahadev2",
+   "name_mr": "आवडी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "करंदीकर, पालगड",
+   "page": "842",
+   "source": "text"
+  },
+  {
+   "id": "g68-mahadev2-d3",
+   "parent": "g68-mahadev2",
+   "name_mr": "बयो",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "जोशी, श्रीवर्धन",
+   "page": "842",
+   "source": "text"
+  },
+  {
+   "id": "g68-narayan3-d1",
+   "parent": "g68-narayan3",
+   "name_mr": "विमल",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "अन्नपूर्णा",
+   "living": true,
+   "age": "59",
+   "education": "Non-matric",
+   "husband": "त्र्यंबक गोविंद रानडे",
+   "page": "842",
+   "source": "text"
+  },
+  {
+   "id": "g68-narayan3-d2",
+   "parent": "g68-narayan3",
+   "name_mr": "रंगू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमती",
+   "living": true,
+   "age": "57",
+   "education": "Non-matric",
+   "husband": "बाळकृष्ण विनायक विद्वांस, गुळसुंदे",
+   "page": "842",
+   "source": "text"
+  },
+  {
+   "id": "g68-narayan3-d3",
+   "parent": "g68-narayan3",
+   "name_mr": "इंदू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुलभा",
+   "living": true,
+   "age": "49",
+   "education": "Non-matric",
+   "husband": "गजानन दामोदर फाटक",
+   "page": "842",
+   "source": "text"
+  },
+  {
+   "id": "g68-narayan3-d4",
+   "parent": "g68-narayan3",
+   "name_mr": "सिंधू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शैलजा",
+   "living": true,
+   "age": "47",
+   "education": "Non-matric",
+   "husband": "सदाशिव नरहर अभ्यंकर, कुंदगोळ",
+   "page": "842",
+   "source": "text"
+  },
+  {
+   "id": "g68-krishna3-d1",
+   "parent": "g68-krishna3",
+   "name_mr": "सखू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मालती",
+   "living": true,
+   "age": "52",
+   "education": "Marathi 4th standard",
+   "husband": "मोरेश्वर वासुदेव फडणीस",
+   "page": "842",
+   "source": "text"
+  },
+  {
+   "id": "g68-krishna3-d2",
+   "parent": "g68-krishna3",
+   "name_mr": "सुशीला",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "निर्मला",
+   "living": true,
+   "age": "46",
+   "education": "Final; English 3rd standard",
+   "husband": "पुरुषोत्तम अनंत मराठे, मुंबई",
+   "page": "842",
+   "source": "text"
+  },
+  {
+   "id": "g68-krishna3-d3",
+   "parent": "g68-krishna3",
+   "name_mr": "मीनाक्षी",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मीनाक्षी",
+   "living": true,
+   "age": "35",
+   "education": "Final; 9th standard",
+   "husband": "द. गो. खरे, पार्ले",
+   "page": "842",
+   "source": "text"
+  }
+ ]
+}

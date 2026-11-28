@@ -1,0 +1,474 @@
+{
+ "meta": {
+  "number": "78",
+  "number_mr": "७८",
+  "village_mr": "राजापूर",
+  "village_en": "Rajapur",
+  "title_mr": "राजापूर",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "आडिवरे; राजापूर; बदलापूर; कल्याण",
+  "source": "Gokhale Kulavruttant (1978), pages 859–860",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "आडिवरे",
+   "राजापूर",
+   "बदलापूर",
+   "कल्याण",
+   "बरेली",
+   "हर्णे",
+   "मुरूड",
+   "खेड",
+   "शहापूर",
+   "वाडा",
+   "मोहपाडा"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "This family once lived for some time at राजापूर, and later at बदलापूर. वसंत पुरुषोत्तम records that its original home was आडिवरे.",
+   "They make an उकडीचा मुखवटा (mask) of महालक्ष्मी and perform बोडण after a कार्य. रामचंद्र हरी's household worships महालक्ष्मी and keeps the Ashvin Navaratra."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "सदाशिव"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "राजापूर गोखले घराणे (७८)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Once at राजापूर; later बदलापूर. Original home said to be आडिवरे."
+   ]
+  },
+  {
+   "id": "g78-sadashiv1",
+   "parent": "root",
+   "name_mr": "सदाशिव",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "859",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ],
+   "spouses": [
+    {
+     "name_mr": "अन्नपूर्णा"
+    }
+   ]
+  },
+  {
+   "id": "g78-vinayak2",
+   "parent": "g78-sadashiv1",
+   "name_mr": "विनायक",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Teacher",
+   "address": "बदलापूर",
+   "page": "859",
+   "spouses": [
+    {
+     "name_mr": "सरस्वती",
+     "alias_mr": "पिलूताई",
+     "parent_or_maiden": "father परांजपे, आडिवरे"
+    }
+   ]
+  },
+  {
+   "id": "g78-purushottam3",
+   "parent": "g78-vinayak2",
+   "name_mr": "पुरुषोत्तम",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1917",
+   "education": "Trained, third year",
+   "occupation": "Primary teacher",
+   "address": "बदलापूर",
+   "page": "859",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "मथुरा",
+     "parent_or_maiden": "father वासुदेव गोविंद भिडे, हर्णे मुरूड"
+    }
+   ]
+  },
+  {
+   "id": "g78-keshav3",
+   "parent": "g78-vinayak2",
+   "name_mr": "केशव",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "859",
+   "notes": [
+    "Died unmarried."
+   ]
+  },
+  {
+   "id": "g78-hari3",
+   "parent": "g78-vinayak2",
+   "name_mr": "हरी",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1959",
+   "education": "Vernacular Final",
+   "occupation": "Talathi",
+   "address": "बदलापूर",
+   "page": "859",
+   "spouses": [
+    {
+     "name_mr": "रखमा",
+     "alias_mr": "कृष्णा"
+    }
+   ]
+  },
+  {
+   "id": "g78-vasant4",
+   "parent": "g78-purushottam3",
+   "name_mr": "वसंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-2-1917",
+   "education": "Second year trained",
+   "occupation": "Teacher; headmaster of a primary school, कल्याण",
+   "address": "मु. पो. बदलापूर",
+   "page": "859",
+   "notes": [
+    "He records that the family's original home was आडिवरे. They make an उकडीचा मुखवटा (mask) of महालक्ष्मी and perform बोडण after a कार्य."
+   ],
+   "spouses": [
+    {
+     "name_mr": "मालती",
+     "alias_mr": "कमल",
+     "parent_or_maiden": "father वासुदेव गंगाधर दात्ये, खेड",
+     "living": true,
+     "age": "48",
+     "education": "Marathi 6th standard"
+    }
+   ]
+  },
+  {
+   "id": "g78-ramchandra4",
+   "parent": "g78-hari3",
+   "name_mr": "रामचंद्र",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-5-1920",
+   "education": "Vernacular Final",
+   "occupation": "His own milk business at बदलापूर",
+   "address": "बदलापूर",
+   "page": "859-860",
+   "notes": [
+    "They worship महालक्ष्मी and keep the Ashvin Navaratra."
+   ],
+   "spouses": [
+    {
+     "name_mr": "सुधा",
+     "alias_mr": "सिंधू",
+     "parent_or_maiden": "father नारायण ज. परांजपे, शहापूर",
+     "living": true,
+     "age": "47",
+     "education": "English 9th standard"
+    }
+   ]
+  },
+  {
+   "id": "g78-vishnu4",
+   "parent": "g78-hari3",
+   "name_mr": "विष्णु",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "22-4-1927",
+   "education": "Matric",
+   "occupation": "Service in a private industrial firm, K. T. Steel Industries Pvt. Ltd., मुंबई 9",
+   "address": "कैलासकुंज, block 28, गणपती चौक, कल्याण",
+   "page": "860",
+   "spouses": [
+    {
+     "name_mr": "मंगला",
+     "parent_or_maiden": "father वैद्य, पुणे",
+     "note": "First wife"
+    },
+    {
+     "name_mr": "सुमित्रा",
+     "alias_mr": "शांता",
+     "living": true,
+     "age": "43",
+     "education": "B.A., B.Ed.; teacher, J. A. Society's New High School, कल्याण",
+     "note": "Second wife"
+    }
+   ]
+  },
+  {
+   "id": "g78-jayant4",
+   "parent": "g78-hari3",
+   "name_mr": "जयंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "2-10-1932",
+   "education": "Matric",
+   "occupation": "Army service; subedar",
+   "address": "A.S.C. School, बरेली",
+   "page": "860",
+   "spouses": [
+    {
+     "name_mr": "निता",
+     "alias_mr": "सुमन",
+     "parent_or_maiden": "father गोपाळ खरे, मोहपाडा",
+     "living": true,
+     "age": "37",
+     "education": "10th standard"
+    }
+   ]
+  },
+  {
+   "id": "g78-bhagwan4",
+   "parent": "g78-hari3",
+   "name_mr": "भगवान",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1930",
+   "page": "860"
+  },
+  {
+   "id": "g78-shrikant5",
+   "parent": "g78-vasant4",
+   "name_mr": "श्रीकांत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "28",
+   "education": "9th standard",
+   "page": "859",
+   "notes": [
+    "Physically disabled (पंगू)."
+   ]
+  },
+  {
+   "id": "g78-vijay5",
+   "parent": "g78-vasant4",
+   "name_mr": "विजय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "26",
+   "education": "S.S.C.",
+   "page": "859"
+  },
+  {
+   "id": "g78-prakash5",
+   "parent": "g78-vasant4",
+   "name_mr": "प्रकाश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "24",
+   "education": "S.S.C.",
+   "page": "859"
+  },
+  {
+   "id": "g78-pravin5",
+   "parent": "g78-vasant4",
+   "name_mr": "प्रवीण",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "20",
+   "education": "S.S.C.",
+   "page": "859"
+  },
+  {
+   "id": "g78-shashikant5",
+   "parent": "g78-ramchandra4",
+   "name_mr": "शशिकांत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "4-6-1948",
+   "education": "S.S.C. (not passed)",
+   "occupation": "Service in a private company",
+   "page": "860"
+  },
+  {
+   "id": "g78-vishwas5",
+   "parent": "g78-ramchandra4",
+   "name_mr": "विश्वास",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "19-4-1950",
+   "education": "Pre-degree exam",
+   "page": "860"
+  },
+  {
+   "id": "g78-vivek5",
+   "parent": "g78-ramchandra4",
+   "name_mr": "विवेक",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-10-1960",
+   "education": "Student",
+   "page": "860"
+  },
+  {
+   "id": "g78-vikas5",
+   "parent": "g78-vishnu4",
+   "name_mr": "विकास",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-7-1971",
+   "page": "860"
+  },
+  {
+   "id": "g78-nitin5",
+   "parent": "g78-jayant4",
+   "name_mr": "नितिन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "10-11-1968",
+   "page": "860"
+  },
+  {
+   "id": "g78-vinayak2-d1",
+   "parent": "g78-vinayak2",
+   "name_mr": "यमू",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "पार्वती",
+   "living": false,
+   "husband": "महाजन, कल्याण",
+   "page": "859",
+   "source": "text"
+  },
+  {
+   "id": "g78-vasant4-d1",
+   "parent": "g78-vasant4",
+   "name_mr": "प्रमोदिनी",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "22",
+   "education": "10th standard",
+   "page": "859",
+   "source": "text"
+  },
+  {
+   "id": "g78-hari3-d1",
+   "parent": "g78-hari3",
+   "name_mr": "इंदू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुधा",
+   "living": true,
+   "age": "47",
+   "education": "Vernacular Final",
+   "husband": "विनायक रामचंद्र गोगटे, वाडा",
+   "page": "859",
+   "source": "text"
+  },
+  {
+   "id": "g78-ramchandra4-d1",
+   "parent": "g78-ramchandra4",
+   "name_mr": "विद्या",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "13-5-1952",
+   "education": "S.S.C.",
+   "page": "860",
+   "source": "text"
+  },
+  {
+   "id": "g78-ramchandra4-d2",
+   "parent": "g78-ramchandra4",
+   "name_mr": "संध्या",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "4-12-1957",
+   "education": "Student",
+   "page": "860",
+   "source": "text"
+  },
+  {
+   "id": "g78-ramchandra4-d3",
+   "parent": "g78-ramchandra4",
+   "name_mr": "सुनंदा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "12-3-1963",
+   "education": "Student",
+   "page": "860",
+   "source": "text"
+  },
+  {
+   "id": "g78-vishnu4-d1",
+   "parent": "g78-vishnu4",
+   "name_mr": "वर्षा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "26-5-1968",
+   "page": "860",
+   "source": "text"
+  },
+  {
+   "id": "g78-jayant4-d1",
+   "parent": "g78-jayant4",
+   "name_mr": "निलम",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "6-1-1967",
+   "page": "860",
+   "source": "text"
+  }
+ ]
+}

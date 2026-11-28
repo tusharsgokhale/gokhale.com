@@ -1,0 +1,492 @@
+{
+ "meta": {
+  "number": "79",
+  "number_mr": "७९",
+  "village_mr": "सातारा",
+  "village_en": "Satara",
+  "title_mr": "सातारा",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "वडूथ; सातारा; पुणे; डोंबिवली; मुलुंड; दिल्ली",
+  "source": "Gokhale Kulavruttant (1978), pages 860–861",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [
+   "श्री महालक्ष्मी"
+  ],
+  "places": [
+   "वडूथ",
+   "सातारा",
+   "वाई",
+   "पुणे",
+   "डोंबिवली",
+   "मुलुंड",
+   "दिल्ली",
+   "रत्नागिरी"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of सातारा district. काशीनाथ चिंतामण (died 1903) was the village registrar at वडूथ, and his descendants settled mainly in पुणे.",
+   "The household of जगन्नाथ शंकर worships महालक्ष्मी and performs बोडण."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "चिंतामण"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "सातारा गोखले घराणे (७९)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of सातारा (वडूथ)."
+   ]
+  },
+  {
+   "id": "g79-chintaman1",
+   "parent": "root",
+   "name_mr": "चिंतामण",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "861",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes."
+   ]
+  },
+  {
+   "id": "g79-kashinath2",
+   "parent": "g79-chintaman1",
+   "name_mr": "काशीनाथ",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1903",
+   "occupation": "Village registrar",
+   "address": "वडूथ",
+   "page": "861",
+   "spouses": [
+    {
+     "name_mr": "लक्ष्मी",
+     "alias_mr": "मनू",
+     "parent_or_maiden": "father आपटे, वाई"
+    }
+   ]
+  },
+  {
+   "id": "g79-shankar3",
+   "parent": "g79-kashinath2",
+   "name_mr": "शंकर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "born": "1899",
+   "died": "1958",
+   "occupation": "Main surveyor, Land Records Department",
+   "address": "पुणे",
+   "page": "861",
+   "spouses": [
+    {
+     "name_mr": "पार्वती",
+     "alias_mr": "सोनू",
+     "parent_or_maiden": "father कृष्णाजी शिवराम मराठे, पुणे"
+    }
+   ]
+  },
+  {
+   "id": "g79-raghunath3",
+   "parent": "g79-kashinath2",
+   "name_mr": "रघुनाथ",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1951",
+   "education": "Vernacular Final",
+   "occupation": "Teacher",
+   "page": "861",
+   "spouses": [
+    {
+     "name_mr": "जानकी",
+     "parent_or_maiden": "father वैद्य, वाई"
+    }
+   ]
+  },
+  {
+   "id": "g79-jagannath4",
+   "parent": "g79-shankar3",
+   "name_mr": "जगन्नाथ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-10-1933",
+   "education": "S.S.C.",
+   "occupation": "Junior auditor, Maharashtra Housing Board, मुंबई",
+   "address": "नाफडे बंगला, डोंबिवली, ठाणे",
+   "page": "861",
+   "notes": [
+    "They worship महालक्ष्मी and perform बोडण."
+   ],
+   "spouses": [
+    {
+     "name_mr": "उषा",
+     "alias_mr": "माणिक",
+     "parent_or_maiden": "father महादेव कृष्ण गोंधळेकर, पुणे",
+     "living": true,
+     "age": "33",
+     "education": "S.S.C."
+    }
+   ]
+  },
+  {
+   "id": "g79-manohar4",
+   "parent": "g79-shankar3",
+   "name_mr": "मनोहर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "38",
+   "education": "S.S.C.",
+   "occupation": "Service, Vishwanath & Co., near पासोड्या विठोबा",
+   "address": "475 शिवाजीनगर, जोशी गल्ली, पुणे 5",
+   "page": "861",
+   "spouses": [
+    {
+     "name_mr": "सुषमा",
+     "alias_mr": "मंगला",
+     "parent_or_maiden": "father गणेश विश्वनाथ जोशी, पुणे",
+     "living": true,
+     "age": "32",
+     "education": "S.S.C.; three music exams"
+    }
+   ]
+  },
+  {
+   "id": "g79-narayan4",
+   "parent": "g79-shankar3",
+   "name_mr": "नारायण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-3-1939",
+   "education": "B.A., B.Ed.",
+   "occupation": "Teacher, Bharat English School, शिवाजीनगर, पुणे",
+   "address": "475 शिवाजीनगर, रोकडोबाच्या पिछाडीस, पुणे 5",
+   "page": "861",
+   "spouses": [
+    {
+     "name_mr": "नीला",
+     "alias_mr": "कला",
+     "parent_or_maiden": "father मोरेश्वर गोपाळ चाफेकर, पुणे",
+     "living": true,
+     "age": "32",
+     "education": "S.S.C., S.T.C., P.Ed., Hindi Pandit; teacher, Modern Girls' High School"
+    }
+   ]
+  },
+  {
+   "id": "g79-shrikant4",
+   "parent": "g79-shankar3",
+   "name_mr": "श्रीकांत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1942",
+   "education": "S.S.C.",
+   "occupation": "Service, Kirloskar Oil Engines, खडकी, पुणे",
+   "address": "475 शिवाजीनगर, रोकडोबाच्या देवळामागे, पुणे",
+   "page": "861",
+   "spouses": [
+    {
+     "name_mr": "अंजली",
+     "alias_mr": "प्रभा",
+     "parent_or_maiden": "father परशुराम हरी बापट, रत्नागिरी",
+     "living": true,
+     "age": "30",
+     "education": "S.S.C., S.T.C.; works at Balak Mandir; skilled in embroidery"
+    }
+   ]
+  },
+  {
+   "id": "g79-vinayak4",
+   "parent": "g79-raghunath3",
+   "name_mr": "विनायक",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "59",
+   "education": "Matric",
+   "address": "पुणे",
+   "page": "861"
+  },
+  {
+   "id": "g79-ramkrishna4",
+   "parent": "g79-raghunath3",
+   "name_mr": "रामकृष्ण",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "54",
+   "education": "Matric",
+   "address": "रामकृष्णपुरम, दिल्ली",
+   "page": "861"
+  },
+  {
+   "id": "g79-gopal4",
+   "parent": "g79-raghunath3",
+   "name_mr": "गोपाळ",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "48",
+   "education": "Matric",
+   "occupation": "Storekeeper, Mulund General Hospital",
+   "address": "Mulund General Hospital, मुलुंड",
+   "page": "861",
+   "spouses": [
+    {
+     "name_mr": "मंदाकिनी",
+     "alias_mr": "सुमन",
+     "parent_or_maiden": "father गोविंद केशव फडके",
+     "living": true,
+     "age": "40",
+     "education": "Matric"
+    }
+   ]
+  },
+  {
+   "id": "g79-dattatray4",
+   "parent": "g79-raghunath3",
+   "name_mr": "दत्तात्रेय",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "education": "English 3rd standard",
+   "occupation": "Railway service",
+   "address": "112 A शनिवार, जैन वाडा, नेने घाट, पुणे 30",
+   "page": "861",
+   "notes": [
+    "Died at age 40."
+   ],
+   "spouses": [
+    {
+     "name_mr": "वत्सला",
+     "alias_mr": "सुन्दर",
+     "parent_or_maiden": "father रामकृष्ण हरी बर्वे",
+     "living": true,
+     "age": "39",
+     "education": "Final"
+    }
+   ]
+  },
+  {
+   "id": "g79-satish5",
+   "parent": "g79-jagannath4",
+   "name_mr": "सतीश",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "12",
+   "education": "Student",
+   "page": "861"
+  },
+  {
+   "id": "g79-sanjay5",
+   "parent": "g79-manohar4",
+   "name_mr": "संजय",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "26-4-1962",
+   "page": "861"
+  },
+  {
+   "id": "g79-nitin5",
+   "parent": "g79-manohar4",
+   "name_mr": "नितिन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "14-5-1965",
+   "page": "861"
+  },
+  {
+   "id": "g79-sandeep5",
+   "parent": "g79-narayan4",
+   "name_mr": "संदीप",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-11-1967",
+   "page": "861"
+  },
+  {
+   "id": "g79-sameer5",
+   "parent": "g79-narayan4",
+   "name_mr": "समीर",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "24-1-1974",
+   "page": "861"
+  },
+  {
+   "id": "g79-prashant5",
+   "parent": "g79-shrikant4",
+   "name_mr": "प्रशांत",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "20-8-1972",
+   "page": "861"
+  },
+  {
+   "id": "g79-gajanan5",
+   "parent": "g79-gopal4",
+   "name_mr": "गजानन",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "age": "13",
+   "education": "Student",
+   "page": "861"
+  },
+  {
+   "id": "g79-madhav5",
+   "parent": "g79-dattatray4",
+   "name_mr": "माधव",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "25-12-1956",
+   "page": "861"
+  },
+  {
+   "id": "g79-shankar3-d1",
+   "parent": "g79-shankar3",
+   "name_mr": "सुन्दर",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मंगला",
+   "living": true,
+   "age": "48",
+   "education": "S.S.C.",
+   "husband": "नारायण गोळे, पुणे",
+   "page": "861",
+   "source": "text"
+  },
+  {
+   "id": "g79-jagannath4-d1",
+   "parent": "g79-jagannath4",
+   "name_mr": "चित्रा",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "13",
+   "education": "Student",
+   "page": "861",
+   "source": "text"
+  },
+  {
+   "id": "g79-raghunath3-d1",
+   "parent": "g79-raghunath3",
+   "name_mr": "सखू",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "husband": "साने",
+   "page": "861",
+   "source": "text"
+  },
+  {
+   "id": "g79-raghunath3-d2",
+   "parent": "g79-raghunath3",
+   "name_mr": "विमल",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": false,
+   "page": "861",
+   "source": "text"
+  },
+  {
+   "id": "g79-raghunath3-d3",
+   "parent": "g79-raghunath3",
+   "name_mr": "अनसूया",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "मालती",
+   "living": true,
+   "age": "56",
+   "education": "Final",
+   "husband": "लक्ष्मण नारायण भागवत, सातारा",
+   "page": "861",
+   "source": "text"
+  },
+  {
+   "id": "g79-gopal4-d1",
+   "parent": "g79-gopal4",
+   "name_mr": "हेमलता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "21",
+   "education": "Student",
+   "page": "861",
+   "source": "text"
+  },
+  {
+   "id": "g79-gopal4-d2",
+   "parent": "g79-gopal4",
+   "name_mr": "ललिता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "17",
+   "education": "Student",
+   "page": "861",
+   "source": "text"
+  },
+  {
+   "id": "g79-gopal4-d3",
+   "parent": "g79-gopal4",
+   "name_mr": "सरिता",
+   "gen": 5,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "age": "10",
+   "education": "Student",
+   "page": "861",
+   "source": "text"
+  }
+ ]
+}

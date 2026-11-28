@@ -1,0 +1,245 @@
+{
+ "meta": {
+  "number": "85",
+  "number_mr": "८५",
+  "village_mr": "बडोदे",
+  "village_en": "Baroda",
+  "title_mr": "बडोदे",
+  "surname_mr": "गोखले",
+  "surname_en": "Gokhale",
+  "region": "बडोदे; पिलानी",
+  "source": "Gokhale Kulavruttant (1978), pages 869–870",
+  "branches": [],
+  "kuldev": [],
+  "kuldevi": [],
+  "places": [
+   "बडोदे",
+   "पिलानी",
+   "गोंडळ",
+   "महू",
+   "दापोली"
+  ],
+  "legend": {
+   "living": "marks names starred in the book, living when the data was collected (early 1970s)"
+  },
+  "intro": [
+   "A family of बडोदे, where the founder हरी was a government teacher."
+  ],
+  "vanshavali": [
+   {
+    "id": "1",
+    "label_mr": "वंशावळ",
+    "label_en": "हरी"
+   }
+  ]
+ },
+ "people": [
+  {
+   "id": "root",
+   "parent": null,
+   "name_mr": "बडोदे गोखले घराणे (८५)",
+   "gen": 0,
+   "gender": "X",
+   "notes": [
+    "Family of बडोदे."
+   ]
+  },
+  {
+   "id": "g85-hari1",
+   "parent": "root",
+   "name_mr": "हरी",
+   "gen": 1,
+   "vanshaval": "1",
+   "gender": "M",
+   "occupation": "Government teacher",
+   "address": "बडोदे",
+   "page": "870",
+   "notes": [
+    "Founder (मूळ पुरुष) as far as the information goes. Died at age 50."
+   ]
+  },
+  {
+   "id": "g85-mahadev2",
+   "parent": "g85-hari1",
+   "name_mr": "महादेव",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "870",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g85-gangadhar2",
+   "parent": "g85-hari1",
+   "name_mr": "गंगाधर",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "page": "870",
+   "notes": [
+    "No information available."
+   ]
+  },
+  {
+   "id": "g85-trimbak2",
+   "parent": "g85-hari1",
+   "name_mr": "त्र्यंबक",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "died": "1962",
+   "age": "65",
+   "education": "Matric",
+   "occupation": "Government service",
+   "address": "बडोदे",
+   "page": "870",
+   "spouses": [
+    {
+     "name_mr": "गिरजा",
+     "alias_mr": "नबू",
+     "parent_or_maiden": "father वासुदेव नातू, गोंडळ"
+    }
+   ]
+  },
+  {
+   "id": "g85-bhalchandra2",
+   "parent": "g85-hari1",
+   "name_mr": "भालचंद्र",
+   "gen": 2,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "address": "पिलानी",
+   "page": "870"
+  },
+  {
+   "id": "g85-moreshwar3",
+   "parent": "g85-trimbak2",
+   "name_mr": "मोरेश्वर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "29-12-1923",
+   "education": "D.E.E., D.M.E. (first class)",
+   "address": "न्यू कोठी रोड, शास्त्री लेन नं. 2, गोळवाड, बडोदे 5",
+   "page": "870",
+   "spouses": [
+    {
+     "name_mr": "मंदाकिनी",
+     "alias_mr": "लीला",
+     "parent_or_maiden": "father शंकर काशीनाथ भावे",
+     "living": true,
+     "age": "42",
+     "education": "Pre-matric"
+    }
+   ]
+  },
+  {
+   "id": "g85-prabhakar3",
+   "parent": "g85-trimbak2",
+   "name_mr": "प्रभाकर",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1926",
+   "education": "M.A.",
+   "address": "बडोदे",
+   "page": "870"
+  },
+  {
+   "id": "g85-vasant3",
+   "parent": "g85-trimbak2",
+   "name_mr": "वसंत",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-1-1932",
+   "education": "Matric",
+   "occupation": "Teaches typing and shorthand",
+   "address": "शास्त्री पोळ नं. 2, रावपुरा, बडोदे",
+   "page": "870",
+   "spouses": [
+    {
+     "name_mr": "कुमुदिनी",
+     "alias_mr": "शीलवती",
+     "parent_or_maiden": "father विश्वनाथ रामचंद्र बेहेरे, दापोली",
+     "living": true,
+     "age": "37",
+     "education": "Non-matric"
+    }
+   ]
+  },
+  {
+   "id": "g85-satish4",
+   "parent": "g85-moreshwar3",
+   "name_mr": "सतीश",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "1-2-1954",
+   "education": "Student (commerce)",
+   "page": "870"
+  },
+  {
+   "id": "g85-hemant4",
+   "parent": "g85-moreshwar3",
+   "name_mr": "हेमंत",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "M",
+   "living": true,
+   "born": "22-11-1956",
+   "education": "Student",
+   "page": "870"
+  },
+  {
+   "id": "g85-trimbak2-d1",
+   "parent": "g85-trimbak2",
+   "name_mr": "शकुंतला",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "शकुंतला",
+   "living": true,
+   "born": "1931",
+   "education": "Ayurvedic vaidya",
+   "husband": "खंडूभाई छ. बारोट, बडोदे",
+   "page": "870",
+   "source": "text"
+  },
+  {
+   "id": "g85-trimbak2-d2",
+   "parent": "g85-trimbak2",
+   "name_mr": "सुमन",
+   "gen": 3,
+   "vanshaval": "1",
+   "gender": "F",
+   "alias_mr": "सुमन",
+   "living": true,
+   "born": "1934",
+   "education": "Matric",
+   "husband": "मनोहर गोडबोले, महू",
+   "page": "870",
+   "source": "text"
+  },
+  {
+   "id": "g85-moreshwar3-d1",
+   "parent": "g85-moreshwar3",
+   "name_mr": "सुलभा",
+   "gen": 4,
+   "vanshaval": "1",
+   "gender": "F",
+   "living": true,
+   "born": "8-8-1952",
+   "education": "B.A.",
+   "page": "870",
+   "source": "text"
+  }
+ ]
+}
