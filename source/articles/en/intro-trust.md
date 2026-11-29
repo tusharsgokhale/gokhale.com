@@ -2,6 +2,8 @@
 
 _An English translation, made for the digital edition, of pages printed in Marathi in the 1978 book. Names are written in English letters. Where the printed page breaks off, the translation does too._
 
+## Great men of the kul
+
 ![](intro/image14.png)
 
 Naravir (the hero) Bapu Gokhale, the last commander-in-chief of independent Maharashtra
@@ -14,6 +16,8 @@ Vishnubuva Brahmachari (Vishnu Bhikaji Gokhale), visionary thinker and reformer
 
 Members of the Gokhale Kulavruttanta committee
 
+## Preface
+
 > _If we come to know the true history of our family from early times, we can see what our ancestors' frame of mind was, what qualities they chiefly had, and what their character was. We can then weigh, by comparison, how far the change between their circumstances and ours is good or bad for the nation. For this it is most necessary that such family histories be published._
 > Lokmanya Bal Gangadhar Tilak
 
@@ -24,6 +28,8 @@ Western nations have no idea of caste like ours. But it cannot be said that they
 In the last seventy-five years many family histories have been published in Maharashtra. Most of them are of Chitpavan families. This is naturally something for Chitpavans to be proud of. But here a thought came to my mind...
 
 _(The printed page breaks off here.)_
+
+## Chapters and their authors
 
 ![](intro/image17.png)
 
@@ -67,6 +73,8 @@ Your trustees,
 1. Parshuram Vinayak Gokhale, Velneshwar
 2. Makarand Sitaram Gokhale (Mandavwale), Pune
 3. Shripad Laxman Gokhale, "Pitru Smruti", 4/26 Erandwana, Karve Road, Pune 4
+
+## Photographs
 
 ![](intro/image18.png)
 
