@@ -85,6 +85,11 @@ def render(md, slug):
             src = f"data/articles/{m.group(2)}" if not m.group(2).startswith("http") else m.group(2)
             cap = f"<figcaption class=\"mr\">{inline(m.group(1))}</figcaption>" if m.group(1) else ""
             alt = m.group(1) or ALT.get(m.group(2), "")
+            enh = enhanced(m.group(2))
+            if enh:  # restored copy made by tools/restore_photos.py: show it, link to the scan
+                note = "<span class=\"restored\">Restored and coloured by computer · <a href=\"" + html.escape(src) + "\">see the original scan</a></span>"
+                cap = cap.replace("</figcaption>", "<br>" + note + "</figcaption>") if cap else f"<figcaption>{note}</figcaption>"
+                src = f"data/articles/{enh}"
             out.append(f"<figure><img src=\"{html.escape(src)}\" alt=\"{html.escape(alt)}\" loading=\"lazy\">{cap}</figure>")
             i += 1; continue
         if ln.startswith("|"):
@@ -136,11 +141,20 @@ def auto_en(md, title=None):
         md = re.sub(r"^# .*$", lambda m: "# " + title, md, count=1, flags=re.M)
     return re.sub(r"[\u0900-\u097F]+(?: [\u0900-\u097F]+)*", run, md)
 
+def enhanced(im):
+    """Path (relative to source/articles) of the restored copy of an image, if there is one."""
+    if im.startswith("http") or im.endswith(".svg"):
+        return None
+    e = Path(im).parent / "enhanced" / (Path(im).stem + ".jpg")
+    return e.as_posix() if (SRC / e).is_file() else None
+
+
 def copy_imgs(md):
     for im in set(re.findall(r"!\[[^\]]*\]\(([^)h][^)]*)\)", md)):
-        d = DST / im
-        d.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy(SRC / im, d)
+        for f in [im] + ([enhanced(im)] if enhanced(im) else []):
+            d = DST / f
+            d.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(SRC / f, d)
 
 def main():
     if not (SRC / "index.json").exists():

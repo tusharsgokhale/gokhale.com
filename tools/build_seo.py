@@ -122,7 +122,7 @@ a{color:var(--green)}a:focus-visible{outline:3px solid var(--gold);outline-offse
 .grid a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:inherit;height:100%}
 .grid a:hover{border-color:var(--green)}.grid b{display:block;font:400 22px "Tiro Devanagari Marathi",serif;color:var(--green)}.grid span{color:var(--mute);font-size:15px}
 article{max-width:760px}article figure{margin:22px 0;max-width:360px}article img{max-width:100%;border-radius:8px;display:block}
-figcaption{font-size:15px;color:var(--mute)}blockquote{margin:16px 0;padding:10px 18px;border-left:4px solid var(--gold);background:var(--soft);border-radius:0 8px 8px 0}
+figcaption{font-size:15px;color:var(--mute)}.restored{display:inline-block;font-size:13px;font-family:Mukta,system-ui,sans-serif}blockquote{margin:16px 0;padding:10px 18px;border-left:4px solid var(--gold);background:var(--soft);border-radius:0 8px 8px 0}
 .tw{overflow-x:auto}table{border-collapse:collapse;font-size:16px;width:100%}th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
 .note{color:var(--mute);font-size:15px}
 ul.cols{columns:3 300px;column-gap:28px;padding-left:18px}ul.cols li{break-inside:avoid}

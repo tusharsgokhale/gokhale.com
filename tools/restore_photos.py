@@ -19,7 +19,13 @@ https://github.com/facefusion/facefusion-assets/releases (models-3.0.0).
 Usage:
   python3 tools/restore_photos.py                 # every photo that has no enhanced copy yet
   python3 tools/restore_photos.py FILE [FILE...]  # just these
-  options: --force (redo), --no-faces (skip CodeFormer), --out DIR (write elsewhere, for samples)
+  options: --force (redo), --no-faces (skip CodeFormer: use for deities and paintings),
+           --colour-only (real photographs, not halftone prints), --out DIR (write elsewhere, for samples)
+
+The intro images of the articles are done by hand with the right options:
+  python3 tools/restore_photos.py source/articles/intro/image{8,9,15,16,18,21}.png
+  python3 tools/restore_photos.py --no-faces source/articles/intro/image{3,5,6,7,12,13,14,19,20,25}.png
+  python3 tools/restore_photos.py --colour-only source/articles/img/velneshwar-*.jpg
 """
 import argparse, os, sys, time, zlib
 from pathlib import Path
@@ -228,8 +234,13 @@ def tone(gray):
     return cv2.createCLAHE(clipLimit=1.5, tileGridSize=(8, 8)).apply(g)
 
 
-def process(src, dst, faces=False):
+def process(src, dst, faces=False, colour_only=False):
     gray = cv2.imread(str(src), cv2.IMREAD_GRAYSCALE)
+    if colour_only:  # a real photograph, not a halftone print: only add colour
+        col = colorize(tone(gray))
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        cv2.imwrite(str(dst), col, [cv2.IMWRITE_JPEG_QUALITY, 90, cv2.IMWRITE_JPEG_PROGRESSIVE, 1])
+        return 0.0
     crop, ang = straighten(gray)
     g = descreen(crop)
     sc = LONG_SIDE / max(g.shape)
@@ -256,17 +267,18 @@ def main():
     ap.add_argument("files", nargs="*")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--no-faces", dest="faces", action="store_false")
+    ap.add_argument("--colour-only", action="store_true", help="photographs that are not halftone prints")
     ap.add_argument("--out")
     a = ap.parse_args()
     files = [Path(f) for f in a.files] or sorted(ROOT.glob("source/gharane/*/photos/*.jpg"))
     for f in files:
         if f.name in SKIP:
             continue
-        dst = Path(a.out) / f"{f.parent.parent.name}-{f.name}" if a.out else f.parent / "enhanced" / f.name
+        dst = Path(a.out) / f"{f.parent.parent.name}-{f.stem}.jpg" if a.out else f.parent / "enhanced" / f"{f.stem}.jpg"
         if dst.exists() and not a.force:
             continue
         t = time.time()
-        ang = process(f, dst, a.faces)
+        ang = process(f, dst, a.faces, a.colour_only)
         print(f"{f.relative_to(ROOT) if f.is_absolute() else f}  tilt {ang:+.1f}°  {time.time() - t:.0f}s", flush=True)
 
 

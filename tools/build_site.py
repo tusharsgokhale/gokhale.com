@@ -264,7 +264,13 @@ def main():
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     pp = ROOT / "source/articles/place-photos.json"   # photos of places (Velneshwar), shown first in the gallery
     if pp.exists():
-        gallery[:0] = [{"g": "", "id": ""} | p for p in json.loads(pp.read_text(encoding="utf-8"))]
+        places = [{"g": "", "id": ""} | p for p in json.loads(pp.read_text(encoding="utf-8"))]
+        for p in places:  # restored copy (tools/restore_photos.py --colour-only), served by build_articles
+            rel = Path(p["s"]).relative_to("data/articles")
+            enh = rel.parent / "enhanced" / (rel.stem + ".jpg")
+            if (ROOT / "source/articles" / enh).is_file():
+                p["r"] = f"data/articles/{enh.as_posix()}"
+        gallery[:0] = places
     (out / "photos.json").write_text(json.dumps(gallery, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     import build_map
