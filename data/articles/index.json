@@ -422,8 +422,8 @@
   "author_mr": "समाजभूषण पुरुषोत्तम पांडुरंग गोखले, कऱ्हाड",
   "toc": [
    {
-    "id": "प्रेपन्नीतील-ब्रेधातिरपिटी",
-    "title": "प्रेपन्नीतील ब्रेधातिरपिटी"
+    "id": "त्रेपन्नीतील-त्रेधातिरपिटी",
+    "title": "त्रेपन्नीतील त्रेधातिरपिटी"
    },
    {
     "id": "गोखले-कुलवृत्तान्ताचा-सरपोत",
@@ -434,8 +434,8 @@
     "title": "गोखले आडनाव आले कसे ?"
    },
    {
-    "id": "पात्रतासिद्धीची-पविन्नके",
-    "title": "पात्रतासिद्धीची पविन्नके"
+    "id": "पात्रतासिद्धीची-पवित्रके",
+    "title": "पात्रतासिद्धीची पवित्रके"
    },
    {
     "id": "कृष्ण-यजुर्वेद",
@@ -458,16 +458,16 @@
     "title": "गोखले कुलवृत्तांत दर्शन"
    },
    {
-    "id": "कृण्वन्तो-विइवमार्यम्-च-उदय-गृहशिक्षणात",
-    "title": "‘कृण्वन्तो विइवमार्यम् ’ च उदय गृहशिक्षणात"
+    "id": "कृण्वन्तो-विश्वमार्यम्-चा-उदय-गृहशिक्षणात",
+    "title": "‘कृण्वन्तो विश्वमार्यम्’ चा उदय गृहशिक्षणात"
    },
    {
     "id": "आवश्यक-दक्षताकडे-लक्ष",
     "title": "आवश्यक दक्षताकडे लक्ष"
    },
    {
-    "id": "भन-मेंदू-व-मनगट-बळकटच-हवे",
-    "title": "भन, मेंदू व मनगट बळकटच हवे"
+    "id": "मन-मेंदू-व-मनगट-बळकटच-हवे",
+    "title": "मन, मेंदू व मनगट बळकटच हवे"
    },
    {
     "id": "सहकार-समन्वयातून-संवर्धन",
@@ -482,15 +482,87 @@
     "title": "राष्ट्रीय उभारणीत सर्वसामान्याचे महत्व"
    }
   ],
-  "words": 25360,
+  "words": 25359,
   "langs": {
+   "en": "full",
    "mr": "orig"
   },
   "summary_en": "A long essay by Samajabhushan Purushottam Pandurang Gokhale of Kaऱ्had: the purpose of a kulavruttanta, how the surname Gokhale arose, the Kashyap gotra and its three pravaras, the Krishna Yajurved Taittiriy Shakha, the origins of the Kokanasth Chitpavan, family life and family gatherings.",
+  "toc_en": [
+   {
+    "id": "foreword-kulavruttanta-bharati",
+    "title": "Foreword: Kulavruttanta-Bharati"
+   },
+   {
+    "id": "the-upheavals-of-fifty-three-years",
+    "title": "The upheavals of fifty-three years"
+   },
+   {
+    "id": "the-thread-of-the-gokhale-family-history",
+    "title": "The thread of the Gokhale family history"
+   },
+   {
+    "id": "how-did-the-surname-gokhale-come-about",
+    "title": "How did the surname Gokhale come about?"
+   },
+   {
+    "id": "the-credentials-of-merit",
+    "title": "The credentials of merit"
+   },
+   {
+    "id": "the-krishna-yajurveda",
+    "title": "The Krishna Yajurveda"
+   },
+   {
+    "id": "konkanastha-and-chitpavan",
+    "title": "Konkanastha and Chitpavan"
+   },
+   {
+    "id": "if-not-a-shivaji-then-a-jivaji",
+    "title": "If not a Shivaji, then a Jivaji"
+   },
+   {
+    "id": "a-way-to-measure-worth",
+    "title": "A way to measure worth"
+   },
+   {
+    "id": "a-look-at-the-gokhale-family-history",
+    "title": "A look at the Gokhale family history"
+   },
+   {
+    "id": "do-not-put-out-the-lamp-of-knowledge-within",
+    "title": "Do not put out the lamp of knowledge within"
+   },
+   {
+    "id": "make-the-whole-world-noble-begins-with-teaching-at-home",
+    "title": "\"Make the whole world noble\" begins with teaching at home"
+   },
+   {
+    "id": "attending-to-the-care-that-is-needed",
+    "title": "Attending to the care that is needed"
+   },
+   {
+    "id": "mind-brain-and-wrist-must-be-strong",
+    "title": "Mind, brain and wrist must be strong"
+   },
+   {
+    "id": "growth-through-cooperation-and-harmony",
+    "title": "Growth through cooperation and harmony"
+   },
+   {
+    "id": "family-gatherings",
+    "title": "Family gatherings"
+   },
+   {
+    "id": "the-importance-of-ordinary-people-in-building-the-nation",
+    "title": "The importance of ordinary people in building the nation"
+   }
+  ],
+  "words_en": 35839,
   "toc_mr": [
    {
-    "id": "प्रेपन्नीतील-ब्रेधातिरपिटी",
-    "title": "प्रेपन्नीतील ब्रेधातिरपिटी"
+    "id": "त्रेपन्नीतील-त्रेधातिरपिटी",
+    "title": "त्रेपन्नीतील त्रेधातिरपिटी"
    },
    {
     "id": "गोखले-कुलवृत्तान्ताचा-सरपोत",
@@ -501,8 +573,8 @@
     "title": "गोखले आडनाव आले कसे ?"
    },
    {
-    "id": "पात्रतासिद्धीची-पविन्नके",
-    "title": "पात्रतासिद्धीची पविन्नके"
+    "id": "पात्रतासिद्धीची-पवित्रके",
+    "title": "पात्रतासिद्धीची पवित्रके"
    },
    {
     "id": "कृष्ण-यजुर्वेद",
@@ -525,16 +597,16 @@
     "title": "गोखले कुलवृत्तांत दर्शन"
    },
    {
-    "id": "कृण्वन्तो-विइवमार्यम्-च-उदय-गृहशिक्षणात",
-    "title": "‘कृण्वन्तो विइवमार्यम् ’ च उदय गृहशिक्षणात"
+    "id": "कृण्वन्तो-विश्वमार्यम्-चा-उदय-गृहशिक्षणात",
+    "title": "‘कृण्वन्तो विश्वमार्यम्’ चा उदय गृहशिक्षणात"
    },
    {
     "id": "आवश्यक-दक्षताकडे-लक्ष",
     "title": "आवश्यक दक्षताकडे लक्ष"
    },
    {
-    "id": "भन-मेंदू-व-मनगट-बळकटच-हवे",
-    "title": "भन, मेंदू व मनगट बळकटच हवे"
+    "id": "मन-मेंदू-व-मनगट-बळकटच-हवे",
+    "title": "मन, मेंदू व मनगट बळकटच हवे"
    },
    {
     "id": "सहकार-समन्वयातून-संवर्धन",
@@ -549,7 +621,7 @@
     "title": "राष्ट्रीय उभारणीत सर्वसामान्याचे महत्व"
    }
   ],
-  "words_mr": 25360
+  "words_mr": 25359
  },
  {
   "slug": "intro-historical",
