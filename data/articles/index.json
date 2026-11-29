@@ -844,9 +844,101 @@
   ],
   "words": 10548,
   "langs": {
+   "en": "full",
    "mr": "orig"
   },
   "summary_en": "The Vedas and the Krishna Yajurved, what Shakhadhyayan means, gotra and pravara, Kulaname and the oldest mention of the Gokhale name, Kashyap and Parshuram, Mahadev Shiv as the first deity of the Gokhale kul, Shivaratri and its symbols, and Shri Jogeshvari.",
+  "toc_en": [
+   {
+    "id": "special-information-about-the-kul",
+    "title": "Special information about the kul"
+   },
+   {
+    "id": "the-vedas-and-the-vedic-texts",
+    "title": "The Vedas and the Vedic texts"
+   },
+   {
+    "id": "the-krishna-yajurveda",
+    "title": "The Krishna Yajurveda"
+   },
+   {
+    "id": "what-is-the-study-of-a-shakha",
+    "title": "What is the study of a shakha?"
+   },
+   {
+    "id": "gotra-and-pravara",
+    "title": "Gotra and pravara"
+   },
+   {
+    "id": "the-three-pravaras",
+    "title": "The three pravaras"
+   },
+   {
+    "id": "family-names",
+    "title": "Family names"
+   },
+   {
+    "id": "an-early-mention-of-the-gokhale-family-name",
+    "title": "An early mention of the Gokhale family name"
+   },
+   {
+    "id": "kashyapa-father-of-the-gods",
+    "title": "Kashyapa, father of the gods"
+   },
+   {
+    "id": "parashurama-the-radiant",
+    "title": "Parashurama the radiant"
+   },
+   {
+    "id": "mahadev-shiva-the-first-deity-of-the-gokhale-kul",
+    "title": "Mahadev Shiva: the first deity of the Gokhale kul"
+   },
+   {
+    "id": "shivaratri",
+    "title": "Shivaratri"
+   },
+   {
+    "id": "rites-and-customs",
+    "title": "Rites and customs"
+   },
+   {
+    "id": "the-bel-vow",
+    "title": "The bel vow"
+   },
+   {
+    "id": "bel",
+    "title": "Bel"
+   },
+   {
+    "id": "nandikeshwar-shankar-s-mount",
+    "title": "Nandikeshwar: Shankar's mount"
+   },
+   {
+    "id": "the-damaru-shankar-s-drum",
+    "title": "The damaru: Shankar's drum"
+   },
+   {
+    "id": "the-trishul-shankar-s-weapon",
+    "title": "The trishul: Shankar's weapon"
+   },
+   {
+    "id": "bhasma-shankar-s-sandal-paste",
+    "title": "Bhasma: Shankar's sandal paste"
+   },
+   {
+    "id": "rudraksha-shankar-s-pearls",
+    "title": "Rudraksha: Shankar's pearls"
+   },
+   {
+    "id": "shri-jogeshwari",
+    "title": "Shri Jogeshwari"
+   },
+   {
+    "id": "shri-jogeshwari-2",
+    "title": "Shri Jogeshwari"
+   }
+  ],
+  "words_en": 13303,
   "toc_mr": [
    {
     "id": "कुलाविषयी-विशेष-माहिती",
