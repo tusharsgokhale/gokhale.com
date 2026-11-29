@@ -34,6 +34,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-vis
 .opt span b{display:block}
 .check{display:flex;gap:10px;align-items:flex-start;margin:10px 0;line-height:1.4}
 .check input{margin-top:4px;accent-color:var(--green);flex:none;width:18px;height:18px}
+.tel{display:flex;gap:8px}.tel select{flex:0 0 auto;width:auto;max-width:46%}.tel input{flex:1}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 button{font:700 18px Mukta,sans-serif;background:var(--green);color:light-dark(#fff,#0c1622);border:0;border-radius:10px;padding:12px 22px;min-height:48px;cursor:pointer}
 button[disabled]{opacity:.6;cursor:wait}
@@ -72,7 +73,7 @@ button[disabled]{opacity:.6;cursor:wait}
     <label class="f"><span class="lbl">Email <small>· ईमेल</small> <span class="req">*</span></span><input type="email" name="email" required maxlength="160" autocomplete="email"></label>
   </div>
   <div class="row">
-    <label class="f"><span class="lbl">Phone, with country code <small>· फोन</small> <span class="req">*</span></span><input type="tel" name="phone" required maxlength="30" autocomplete="tel" placeholder="+91 98xxx xxxxx" pattern="[+0-9 ()\-]{7,30}"></label>
+    <label class="f"><span class="lbl">Phone, with country code <small>· फोन</small> <span class="req">*</span></span><span class="tel"><select name="cc" aria-label="Country code" autocomplete="tel-country-code"><option value="+1" selected>+1 US/CA</option><option value="+91">+91 IN</option><option value="+44">+44 UK</option><option value="+61">+61 AU</option><option value="+64">+64 NZ</option><option value="+65">+65 SG</option><option value="+971">+971 AE</option><option value="+974">+974 QA</option><option value="+966">+966 SA</option><option value="+968">+968 OM</option><option value="+973">+973 BH</option><option value="+965">+965 KW</option><option value="+49">+49 DE</option><option value="+31">+31 NL</option><option value="+33">+33 FR</option><option value="+41">+41 CH</option><option value="+46">+46 SE</option><option value="+353">+353 IE</option><option value="+27">+27 ZA</option><option value="+254">+254 KE</option><option value="+60">+60 MY</option><option value="+81">+81 JP</option><option value="+852">+852 HK</option><option value="+977">+977 NP</option></select><input type="tel" name="phone_local" required maxlength="24" autocomplete="tel-national" placeholder="xxx xxx xxxx" pattern="[0-9 ()\-]{6,24}" aria-label="Phone number"></span></label>
     <label class="f"><span class="lbl">Preferred language <small>· पसंतीची भाषा</small></span>
       <select name="language"><option value="">Choose…</option><option>Marathi · मराठी</option><option>English</option><option>Either · दोन्ही</option><option>Hindi · हिंदी</option></select></label>
   </div>
@@ -141,7 +142,8 @@ form.addEventListener('submit', async e => {
   }
   const fd = new FormData(form);
   const body = new URLSearchParams();
-  for (const [k, v] of fd) if (k !== 'roles') body.append(k, v);
+  for (const [k, v] of fd) if (!['roles', 'cc', 'phone_local'].includes(k)) body.append(k, v);
+  body.append('phone', fd.get('cc') + ' ' + String(fd.get('phone_local')).trim());
   body.append('roles', roles.map(r => r.value).join('; '));
   body.append('elapsed', String(Math.round((Date.now() - started) / 1000)));
   body.append('page_lang', navigator.language || '');
