@@ -2,8 +2,6 @@
 
 _An English translation, made for the digital edition, of the opening pages printed in Marathi in the 1978 book. Names are written in English letters. The hymns are given in prose. The donors' names at the end are written in English letters automatically, so a few may be spelled oddly; switch to Mixed or मराठी to see them as printed._
 
-> **Golden jubilee.** The second edition of the Gokhale Kulavruttanta came out on Akshaya Tritiya, Shaka 1900 (1978). On Akshaya Tritiya, Shaka 1950 (2028), it turns fifty. This digital edition is made for that golden jubilee: the names gathered fifty years ago can now be searched, and the generations born since 1978 can be added.
-
 ![](intro/image1.png)
 
 ![](intro/image2.png)
