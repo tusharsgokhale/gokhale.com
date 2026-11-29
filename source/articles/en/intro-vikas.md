@@ -56,9 +56,8 @@ Among the men of the Gokhale kul, living and dead, 4,445 studied up to the seven
 
 Long-lived Gokhales must also be mentioned. Between seventy and eighty years, 205 have died and 218 are living. Between eighty-one and ninety, 72 have died and 49 are living. Between ninety-one and ninety-nine, 12 have died and 12 are living. In this way the growth of the Gokhale kul is seen to be unbroken.
 
-## Gangadhar Ramchandra Pathak
-
-## Supplementary list of donors to the Gokhale Kulavruttanta
+_Gangadhar Ramchandra Pathak_
+## Supplementary list of donors
 
 The list of donors up to March 1978 is printed earlier in this book. The supplementary list of donors up to April 1978 is given here.
 
@@ -90,8 +89,7 @@ Because he distinguished himself with the sword in a campaign against Tipu Sulta
 
 After that, however, the English and the Peshwa fell out over the Treaty of Pandharpur. At this time the English tried to win Bapu away from the Peshwa, but in vain. In the battle at Garpir [the battle of Khadki], his men and sardars such as Vinchurkar fled. Then Bapu told Shrimant Peshwa to go to Saswad, and with his own picked troops he gave protection to the Peshwa as he moved through Jejuri, Deur, Pandharpur, Kheri and Brahmanwadi. At last a fierce battle between the English and the Peshwa took place near Koregaon and Ashti. Elphinstone from the east and Smith from the south both advanced on the Peshwa. Bapu held both of them off and brought the Peshwa safely to Satara. During this flight, in February 1818 at Ashti, when the Peshwa had sat down to his early-morning meal, Bapu warned the Shrimant again of Smith's attack. But the Shrimant was angry with Bapu, so Bapu, stung, went defiantly to face the enemy, fought fiercely and fell. One of his sons, Govinda, was killed in the same battle, and another had died as a child. Govinda's wife became sati. But Bapu's wife Yamunabai, in the innocent belief that her husband was not dead, lived on as a married woman, like Parvatibai Peshwe, until her death in 1842. In the historical stories collected by Lokhitwadi (no. 8), Haribhau Deshmukh gave this testimony: he saw two soldiers who would go dancing with joy as soon as they heard news of a battle. One was Bapu Gokhale and the other Parshurambhau Patwardhan. Even when bullets were bouncing up from the ground and raining down from every side, these two men would go there and stand firm. If a horse was shot under them, they would call for another on the spot and mount it, but they never stepped back even two paces! This Narhari, himself as clean in conduct as washed rice, also took the greatest care to keep his men upright.
 
-Samajbhushan Purushottam Pandurang Gokhale
-
+_Samajbhushan Purushottam Pandurang Gokhale_
 ## Vishnubuva Brahmachari
 
 The late Vishnubuva Brahmachari (Gokhale) left an autobiography, which records that he was born in 1825 at Shirvali, taluka Rajapuri, peta Nizampur, in Thane district. He died at the Vitthal temple in Mumbai in 1871, on the night of Mahashivratri, at 1 a.m., on a Saturday.
@@ -108,8 +106,7 @@ His views that caste distinctions should end, and that divorce and remarriage sh
 
 His lectures at Chowpatty were so effective that the Christian missionaries had to pack up and leave the place. Then in 1857 the government of the day banned his speeches. He later went to Calcutta, Madras and other places to preach. He then went to Kashi for darshan of Vishwanath and came back to Mumbai by way of Calcutta in 1871. In the end he died of cholera. At the time he was writing the eighteenth chapter of his commentary on the Gita. He had sympathy for the Parsi religion, which he saw as having become a little different from the Hindu religion through time and place, so much so that Parsi leaders such as Sir Jamsetjee respected him. Pestonji Framji Cama even printed his translation of the Bhagavad Gita. So this first missionary of the Hindu religion died at only 46. We bow again and again to his memory!
 
-Shankar Vishnu Gokhale, Pune
-
+_Shankar Vishnu Gokhale, Pune_
 ## Gopal Krishna Gokhale
 
 The Honourable Gopal Krishna has won an unshakeable place in the history of modern India. In the last years of the nineteenth century and the first of the twentieth, alongside ideas of imperial power, new ideas of the equality of all peoples arose. These two schools of thought were opposed to each other, and the conflict between them was entirely new. It was not a war of weapon against weapon. It was a war of words against weapons, and words without hatred: words that set the principles of the public good against the power of the empire and spoke for the welfare of ordinary people!
@@ -126,4 +123,4 @@ Just as the Honourable Gopal Krishna was the disciple of Justice Mahadev Govind 
 
 In Shri Apte's history of the Gokhales and Rastes, Shri Apte gave the Honourable Gokhale a somewhat lesser place. In the period when he lived, the words "extremist" and "moderate" held sway in people's minds, and there were differences, sensible and senseless, about how India's struggle for freedom should be fought. In the times ahead parliamentary politics matters, and rightly so. There is no doubt that in this new age the Honourable Gopal Krishna's work will be seen and judged afresh. When that happens, the charge once made against him, that he acted timidly when he apologised over his evidence in England, will be fully answered, and it will become plain that he acted with steadiness, seriousness and high principle.
 
-Gangadhar Ramchandra Pathak
+_Gangadhar Ramchandra Pathak_

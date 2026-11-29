@@ -10,6 +10,8 @@ _An English translation, made for the digital edition, of the opening pages prin
 
 ![](intro/image3.png)
 
+## Title page
+
 **Gokhale Kulavruttanta**
 
 Edited by the members of the executive committee (_karyakari mandal_)
@@ -25,6 +27,8 @@ Publisher: Shri Sakharam Shankar Gokhale, 743 Sadashiv Peth, Pune 30
 All the history collected and printed in this book is based chiefly on information received from many members of the kul and on other available historical sources. It has been put together here as free of error as possible. However, the executive committee and the editors bear no legal responsibility of any kind for it.
 
 Printer: Shri Abhaykumar Gangadhar Pathak, 461/1 Sadashiv Peth, Tilak Road, Pune 30
+
+## Dedication
 
 _Om namah Shivaya._
 
@@ -93,6 +97,8 @@ Germany is Dr. Lederle's land of birth and India his land of work, and he knows 
 "Western countries have no idea of gotra. Even in India, people of one gotra need not be descendants of one man or one family. In Western countries there is no marriage within the same line of descent; the rule is that at least three generations must be left. Priests can give exemptions from some religious rules, but no one can give exemption from natural law. One should not marry into the family of one's godfather or godmother.
 
 "Wotan is a male god; the name is also pronounced Wodan or Odin. Around two hundred years after Christ his worship was current in north Germany. He was regarded as the lord of the souls of the dead, and for a time he was the chief god, regarded as lord of heaven. A horse and two ravens went with him."
+
+## The family deities
 
 ![](intro/image5.png)
 
@@ -168,9 +174,9 @@ Members of the Gokhale kul are spread everywhere, and these distant members have
 
 > _May all be happy; may all be free from illness; may all see what is good; may no one come to sorrow._
 
-The Executive Committee, Gokhale Kulavruttanta
+_The Executive Committee, Gokhale Kulavruttanta_
 
-## The executive committee of the Gokhale Kulavruttanta
+## The executive committee
 
 | Role | Name | Place |
 | :---- | :---- | :---- |
@@ -222,7 +228,7 @@ The Gokhales' Shri Ram temple, Aundh
 
 Kala (Time), Parashuram, Kama
 
-## Accounts from the start (April 1967) to April 1978
+## Accounts: April 1967 to April 1978
 
 | Item | Received (Rs.) | Spent (Rs.) |
 | :---- | :---- | :---- |
@@ -243,7 +249,7 @@ Kala (Time), Parashuram, Kama
 
 \* Though this amount is now in the bank, much work on the book remains: the rest of the printing, a picture for the cover, its blocks, paper and printing, the binding, and the cost of the release function. About sixteen thousand rupees more are needed for these, so the book's accounts may show a deficit of about five or six thousand rupees. We firmly trust that the members of the Gokhale kul will make it up.
 
-## List of donors to the publication of the Gokhale Kulavruttanta
+## List of donors
 
 One look at the whole of this book gives an idea of the money its publication needed. Many members of the Gokhale kul have helped this enormous work in their own way. Many daughters of the Gokhale kul, and people closely related to it, have also helped with money. With the help of them all this Govardhan has been lifted. Of course the finger of the Lord's blessing was surely there with them all in this work, and it is by the grace of Harihar that this book has been completed.
 

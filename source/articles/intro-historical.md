@@ -598,10 +598,6 @@ _Gokhales in history. Marathi text as printed in the 1978 edition, from the digi
 
 ( श्री. ह. त्र्यं. देसाई यांच्या घराण्यातील अप्रकाशित पत्रे )
 
-## ऐतिहासिक काळातील गोखले
-
-## गोखले घराण्यातील विशेष व्यक्ती
-
 ## काही ऐतिहासिक कागद
 
 ![](intro/image21.png)
@@ -796,7 +792,7 @@ _Gokhales in history. Marathi text as printed in the 1978 edition, from the digi
 
 बिश्वासराव ( कैफीयतीचा लेखक )
 
-## ऐतिहासिक कालातील गोखले
+## ऐतिहासिक कालातील गोखले: नामावली
 
 १ कृष्णाजी गणेश. लिंगाणा फडणीस १७८१
 
