@@ -12,6 +12,7 @@ This is a static website: plain HTML, JavaScript and JSON files. It needs no dat
 | `data/` | **Generated** public data: `index.json`, `search.json`, `gharane/<n>/data.json` and photos | Yes |
 | `source/gharane/<n>/` | **Full** transcribed data for each घराणे, with photos. This is the master copy you edit | **No** |
 | `gallery.html` | Every photo from the book in one grid, with a Restored / Original switch and a link to each person's tree. Reads `data/photos.json` | Yes |
+| `join.html` | "Join the team" volunteer form. Answers go to a private Google Sheet; setup in `tools/join-form/README.md` | Yes |
 | `map.html` | Map of where the families lived: a decade slider, and every place with its count of people | Yes |
 | `source/map/` | Gazetteer (`places.tsv`), each घराणे's home village (`families.tsv`) and the list of place names not yet placed (`unresolved.tsv`) | **No** |
 | `tools/restore_photos.py` | Makes the restored copy of every photo in `source/gharane/<n>/photos/enhanced/` (straighten, descreen, enlarge, face cleanup, colour). Originals are never changed | **No** |
