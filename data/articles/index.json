@@ -58,7 +58,7 @@
     "title": "Sources"
    }
   ],
-  "words": 2154,
+  "words": 2119,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -110,7 +110,7 @@
     "title": "Sources"
    }
   ],
-  "words_en": 2117,
+  "words_en": 2077,
   "toc_mr": [
    {
     "id": "थोडक्यात",
@@ -157,7 +157,7 @@
     "title": "स्रोत"
    }
   ],
-  "words_mr": 1681
+  "words_mr": 1660
  },
  {
   "slug": "intro-front",
@@ -354,7 +354,7 @@
     "title": "छायाचित्रे"
    }
   ],
-  "words": 790,
+  "words": 769,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -382,7 +382,7 @@
     "title": "Photographs"
    }
   ],
-  "words_en": 975,
+  "words_en": 935,
   "toc_mr": [
    {
     "id": "कुलातील-थोर-पुरुष",
@@ -405,7 +405,7 @@
     "title": "छायाचित्रे"
    }
   ],
-  "words_mr": 790
+  "words_mr": 769
  },
  {
   "slug": "intro-kulvruttant-bharati",
