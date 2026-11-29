@@ -62,7 +62,10 @@ def git_date(*paths):
 def head(title, desc, path, *, og_type="website", image=OG_IMAGE, jsonld=None, lang_alt=True):
     url = SITE + path
     t = [f'<link rel="canonical" href="{E(url)}">',
+         '<link rel="icon" href="/favicon.ico" sizes="32x32">',
          '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">',
+         '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">',
+         '<link rel="manifest" href="/site.webmanifest">',
          '<meta name="theme-color" content="#1769aa">',
          f'<meta property="og:site_name" content="{E(SITE_NAME)}">',
          f'<meta property="og:type" content="{og_type}">',

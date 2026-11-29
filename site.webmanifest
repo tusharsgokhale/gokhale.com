@@ -1,0 +1,17 @@
+{
+  "name": "Gokhale Kulavruttanta · गोखले कुलवृत्तान्त",
+  "short_name": "गोखले",
+  "description": "The 1978 Gokhale Kulavruttanta, digitized: family trees of every Gokhale घराणे, a map, articles and photographs.",
+  "lang": "mr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6faff",
+  "theme_color": "#1769aa",
+  "icons": [
+    {"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"},
+    {"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
