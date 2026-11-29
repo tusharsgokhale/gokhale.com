@@ -298,7 +298,7 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 36 | Shri Vinayak Sadashiv | 152 |
 | 37 | Shri Vasudev Govind | 152 |
 | 38 | Shri Bhalchandra Prabhakar | 152 |
-| 39 | Shri Achyut Atmiाram | 151 |
+| 39 | Shri Achyut Atmaram | 151 |
 | 40 | Shri Shrikrishna Lakshman | 151 |
 | 41 | Shri Manohar Dattashray Gharapure Jyuvelars (Ajoba the late. Hari Keshav Gokhale Yanche Smaranarth) | 151 |
 | 42 | Shri Ramchandra AfTmaram | 151 |
@@ -376,16 +376,16 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 114 | Shri Govind Dattattrey | 101 |
 | 115 | Shri Ashok Givid | 101 |
 | 116 | Shri Krishnaji Anand | 101 |
-| 117 | Shri Aाtmaram Narayan | 101 |
+| 117 | Shri Atmaram Narayan | 101 |
 | 118 | Shri Krishnaji Mahadev | 101 |
 | 119 | Shri Hari Sadashiv Palkar | 101 |
 | 120 | Shri Trimbak Mahadev | 101 |
 | 121 | Shri Vishnu Mahadevr | 101 |
 | 122 | Shri Shripad Dattatreya Palkar | 101 |
-| 123 | Shri Dattatreya Jagannath Badaे | 101 |
+| 123 | Shri Dattatreya Jagannath Bade | 101 |
 | 124 | Shri Shankar Vishnu | 101 |
 | 125 | Shri Prabhakar Krishna | 101 |
-| 126 | Shri Vasant Aाtmaram | 101 |
+| 126 | Shri Vasant Atmaram | 101 |
 | 127 | Shri Vishwanath Bapuji | 101 |
 | 128 | Shri Bhaskar Mahadev | 101 |
 | 129 | Shri Shripad Haro | 101 |
@@ -466,7 +466,7 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 204 | Shri Narayan Narhar | 81 |
 | 205 | Shri Prabhakar Purushottam | 81 |
 | 206 | Shri Achyut Purushottam | 81 |
-| 207 | Shri Bhikajaी Ganesh | 81 |
+| 207 | Shri Bhikaji Ganesh | 81 |
 | 208 | Shri Narhar Dhondo Palkar | 81 |
 | 209 | Shri Vinayak Urph Prakash Shankar Raste | 81 |
 | 210 | Shri Vasudev Vyankatensh | 75 |
@@ -513,7 +513,7 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 251 | Shri Balkrishna Vishnu | 51 |
 | 252 | Shri Sanjeev Sadashiv | 51 |
 | 253 | Shri Anant Mahadev | 51 |
-| 254 | Shri Namadev Aाtmaram | 51 |
+| 254 | Shri Namadev Atmaram | 51 |
 | 255 | Shri Kashinath Dvarakanath Bade | 51 |
 | 256 | Shri Prabhakar Anant | 51 |
 | 257 | Shri SakhIRam Krishna | 51 |
@@ -611,7 +611,7 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 349 | Shri Vishwanath Ganesh | 51 |
 | 350 | Shri Krishnaji Savalaram | 51 |
 | 351 | Shri Manohar Lakshman | 51 |
-| 352 | Shri Mahrudeिv Shrighar | 51 |
+| 352 | Shri Mahadev Shrighar | 51 |
 | 353 | Shri Ramchandra Govid | 51 |
 | 354 | Shri Achyut Krishna | 51 |
 | 355 | Shri Chandrakant Raghunath | 51 |
@@ -662,7 +662,7 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 400 | Shri Ashok Keshav | 51 |
 | 401 | Shri Madhav Ashmarahm | 51 |
 | 402 | Shri Shridharan Chhanahamaram | 51 |
-| 403 | Shri GopILa Aाtmaram | 51 |
+| 403 | Shri GopILa Atmaram | 51 |
 | 404 | Shri Sadashiv Krushnan | 51 |
 | 405 | Shri Govind Ganesh | 51 |
 | 406 | Shri Vaman Keshav | 51 |
@@ -720,13 +720,13 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 458 | Shri Shankar Keshav | 51 |
 | 459 | Shri Mukund Vishwanath | 51 |
 | 460 | Shri Prabhakar Janardem | 51 |
-| 461 | Shri Purushottam Mahrudeिv | 51 |
+| 461 | Shri Purushottam Mahadev | 51 |
 | 462 | Shri Vishwas Govindan | 51 |
 | 463 | Shri Bapuji Moreshwar | 51 |
 | 464 | Shri Hrunamant Shridhar | 51 |
 | 465 | Shri Ganesh Ramchandra Palkar | 51 |
 | 466 | Shri Shamasundar Sadashiv | 51 |
-| 467 | Shri Ksh C/o Vishnu Mahrudeिv | 51 |
+| 467 | Shri Ksh C/o Vishnu Mahadev | 51 |
 | 468 | Shri Shridharan Vaman | 51 |
 | 469 | Shri Madhusudan Dattatray | 51 |
 | 470 | Shri Dattatray Ramchandra | 51 |
@@ -739,14 +739,14 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 477 | Shri Pru6shottam Dinakar | 51 |
 | 478 | Shri Anantan Shankar | 51 |
 | 479 | Shri Pushpachandr Dattatray | 51 |
-| 480 | Shri Govaॆिd Narayan | 51 |
+| 480 | Shri Govind Narayan | 51 |
 | 481 | Shri Shankar Lakshman | 51 |
 | 482 | Shri Damodar Chitaman | 51 |
 | 483 | Shri Ganesh Dhondopant | 51 |
 | 484 | Shri Shamasundar Bhalchandra | 51 |
 | 485 | Shri Balkrishna Vishnu | 51 |
 | 486 | Shri Purushottam Vinashyakt | 51 |
-| 487 | Shri Moreshvaran Mahrudeिv | 51 |
+| 487 | Shri Moreshvaran Mahadev | 51 |
 | 488 | Shri Madhusudan Janardan | 51 |
 | 489 | Shri Shankar Kashinan1Th | 51 |
 | 490 | Shri Balkrishna Narhar | 51 |
@@ -754,14 +754,14 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 492 | Shri Ramchandra Anant | 51 |
 | 493 | Shri Vasant Sadashiv | 51 |
 | 494 | Shri Dattatray Hari | 51 |
-| 495 | Shri Narayan Hruranी | 51 |
+| 495 | Shri Narayan Hari | 51 |
 | 496 | Shri Vasant Mangadhar | 51 |
 | 497 | Shri ChandrakfNt Nilakath | 51 |
 | 498 | Shri Trivikram Ganeksh | 51 |
 | 499 | Shri Gopal Dattatray | 51 |
 | 500 | Shri Moreshwar Narayan | 51 |
 | 501 | Shri Madan Vaman | 51 |
-| 502 | Shri Purushottam Goveिd | 51 |
+| 502 | Shri Purushottam Govind | 51 |
 | 503 | Shri Ramchandra Vitthal Bade | 51 |
 | 504 | Shri Lakshman Vyankatesh | 51 |
 | 505 | Shri Ganesh Dattatray | 51 |
