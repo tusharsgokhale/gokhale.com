@@ -42,13 +42,9 @@ Here the 1978 writers are honest: "there is no origin that can be stated exactly
 
 ## Velneshwar: the root
 
-![वेळणेश्वर मंदिराचे प्रवेशद्वार · The gate of the Velneshwar temple, with the deepmal and domes among coconut palms.](img/velneshwar-gate.jpg)
-
 All Gokhales look to **श्री वेळणेश्वर** as their first family deity, and the village of Velneshwar in Guhagar taluka is regarded as the original home of all Gokhales. The history of घराणे १ ([वेळणेश्वर येथील गोखले अथवा रास्ते](#g1-history)) tells it this way. The Gokhales first lived on the bank of a small river, the वैतरणी, about half a mile north of the temple, at a place still called वाकी. Where the river meets the sea there was an old Shiva temple called वेळेश्वर, from वेळा, the seashore. The Gokhales later moved south of the river, rebuilt the small temple, and the village took the god's name. The large temple that stands today was built about 450 years before 1978 by a wealthy गाडगीळ, in thanks for a debt repaid without asking.
 
 The book is careful here too. It says Gokhales cannot be traced further back than Velneshwar, but it cannot say whether they got the name there, or came from somewhere else already called Gokhale. It suggests they may have come from the north, by sea or by land. Velneshwar is also the first deity of several other Chitpavan families. Wikipedia today lists it as the root of the Gokhale, Raste, Gadgil, Govande, Savarkar, Tulpule, Velankar and Ghag families, although that list carries a "citation needed" tag.
-
-![श्री वेळणेश्वराचे शिवलिंग · The shivling of Shri Velneshwar, with the nag hood, brass mukhavta and samai.](img/velneshwar-shivling.jpg)
 
 ## The oldest mentions
 
