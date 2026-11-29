@@ -41,7 +41,7 @@ h1{margin:0;font:400 clamp(32px,5vw,46px)/1.1 "Tiro Devanagari Marathi",serif;co
 main{max-width:1240px;margin:0 auto;padding:12px max(5vw,16px) 50px}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 12px}
 .tabs button{font:600 16px Mukta,sans-serif;padding:9px 16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--green);border-color:var(--green);color:#fff}
+.tabs button[aria-selected=true]{background:var(--green);border-color:var(--green);color:light-dark(#fff,#0c1622)}
 .controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:10px}
 select{font:16px Mukta,sans-serif;padding:8px 10px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);max-width:100%}
 label.ck{display:flex;gap:8px;align-items:center;cursor:pointer}
@@ -54,7 +54,8 @@ label.ck input{width:20px;height:20px}
 .tl-sub{grid-column:1/-1;color:var(--mute);font-size:15px;margin-top:-4px}
 #map{height:min(72vh,680px);border-radius:12px;border:1px solid var(--line);background:light-dark(#cfe3f2,#0b2236)}
 .plabel{background:none;border:0;box-shadow:none;padding:0;font:600 12px Mukta,sans-serif;color:light-dark(#14213d,#e6eef8);text-shadow:0 0 3px light-dark(#fff,#000),0 0 3px light-dark(#fff,#000)}.plabel::before{display:none}
-.slabel{background:none;border:0;box-shadow:none;font:italic 13px Mukta,sans-serif;color:light-dark(#7a8aa0,#7f93ab);letter-spacing:.08em;text-transform:uppercase}.slabel::before{display:none}
+.leaflet-popup-content a,.abroad a{color:var(--green)}
+.slabel{background:none;border:0;box-shadow:none;font:italic 13px Mukta,sans-serif;color:light-dark(#4f5f75,#9fb2c8);letter-spacing:.08em;text-transform:uppercase}.slabel::before{display:none}
 .abroad{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:13px;max-width:200px;line-height:1.4}
 .leaflet-container{font:15px Mukta,system-ui,sans-serif}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;font-size:15px;color:var(--mute)}

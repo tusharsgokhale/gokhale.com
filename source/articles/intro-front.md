@@ -2,8 +2,6 @@
 
 _The book's opening: dedication, good wishes and the committee. Marathi text as printed in the 1978 edition, from the digitized copy; a few letters may be misread._
 
-> **सुवर्णमहोत्सव.** गोखले कुलवृत्तान्ताची दुसरी आवृत्ती शके १९०० च्या अक्षय्य तृतीयेला (इ.स. १९७८) प्रसिद्ध झाली. शके १९५० च्या अक्षय्य तृतीयेला (इ.स. २०२८) त्या आवृत्तीला पन्नास वर्षे पूर्ण होतील. ही डिजिटल आवृत्ती त्या सुवर्णमहोत्सवासाठी आहे: पन्नास वर्षांपूर्वी जमवलेली नावे आता शोधता येतात, आणि १९७८ नंतर जन्मलेल्या पिढ्यांची भर घालता येईल.
-
 ![](intro/image1.png)
 
 ![](intro/image2.png)

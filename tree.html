@@ -32,7 +32,7 @@
    LAYOUT: slim title band, toolbar, tree canvas filling the screen, detail panel on the right (bottom sheet on phones). */
 :root{color-scheme:light dark;
 --bg:light-dark(#f6faff,#0c1622);--paper:light-dark(#ffffff,#132131);--ink:light-dark(#14213d,#e6eef8);--mute:light-dark(#5a6b80,#9fb2c8);
---blue:light-dark(#1769aa,#6cb8ff);--line:light-dark(#b8cbe0,#33506e);--gold:light-dark(#d08a00,#f5c451);--rose:light-dark(#d0455b,#ff8fa0);
+--blue:light-dark(#1769aa,#6cb8ff);--line:light-dark(#b8cbe0,#33506e);--gold:light-dark(#a86e00,#f5c451);--rose:light-dark(#c03a52,#ff8fa0);
 --vio:light-dark(#6a4fc8,#b6a4ff);--band:light-dark(#1769aa,#0f3d66);--soft:light-dark(#eaf3fc,#1a2c40);--warn:light-dark(#fff4d9,#3b3014)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -101,7 +101,7 @@ dt{color:var(--mute);font-size:14px}dd{margin:0}
 .sp{display:block;width:100%;text-align:left;padding:10px 12px;border-radius:8px;background:var(--soft);margin:6px 0;border:1px solid transparent;font-weight:400}
 .sp:hover{border-color:var(--vio)}
 .sp small{color:var(--mute)}
-.act{background:var(--blue);color:#fff;border-color:var(--blue);margin:6px 0}
+.act{background:var(--blue);color:light-dark(#fff,#0c1622);border-color:var(--blue);margin:6px 0}
 .warn{background:var(--warn);border-radius:8px;padding:10px 12px;margin:6px 0;font-size:15px}
 .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0}
 .photos figure{margin:0}.photos img{width:100%;border-radius:6px;filter:sepia(.15)}

@@ -58,7 +58,7 @@
     "title": "Sources"
    }
   ],
-  "words": 2209,
+  "words": 2154,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -110,7 +110,7 @@
     "title": "Sources"
    }
   ],
-  "words_en": 2172,
+  "words_en": 2117,
   "toc_mr": [
    {
     "id": "थोडक्यात",
@@ -157,7 +157,7 @@
     "title": "स्रोत"
    }
   ],
-  "words_mr": 1730
+  "words_mr": 1681
  },
  {
   "slug": "intro-front",
@@ -218,7 +218,7 @@
     "title": "देणगीदारांची यादी"
    }
   ],
-  "words": 8634,
+  "words": 8585,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -270,7 +270,7 @@
     "title": "List of donors"
    }
   ],
-  "words_en": 9187,
+  "words_en": 9132,
   "toc_mr": [
    {
     "id": "मुखपृष्ठ",
@@ -317,7 +317,7 @@
     "title": "देणगीदारांची यादी"
    }
   ],
-  "words_mr": 8634
+  "words_mr": 8585
  },
  {
   "slug": "intro-trust",
