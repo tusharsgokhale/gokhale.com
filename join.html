@@ -41,6 +41,14 @@ button[disabled]{opacity:.6;cursor:wait}
 #msg.ok{display:block;background:var(--soft);border-left:4px solid var(--green)}
 #msg.err{display:block;background:var(--soft);border-left:4px solid var(--gold)}
 .privacy{font-size:15px;color:var(--mute)}
+.roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px;margin:0 0 28px}
+.role{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.role h3{margin:0 0 2px;font-size:19px;color:var(--green)}.role h3 small{font:400 15px "Tiro Devanagari Marathi",serif;color:var(--mute)}
+.role .t{font-size:14px;color:var(--gold);font-weight:700;margin:0 0 6px}
+.role ul{margin:0;padding-left:18px;font-size:16px;line-height:1.5}.role li{margin:3px 0}
+.role details{margin-top:4px}.role summary{cursor:pointer;color:var(--green);font-weight:600;font-size:15px}
+.ground{background:var(--soft);border-radius:12px;padding:14px 18px;margin:0 0 18px;font-size:16px}
+.ground ul{margin:6px 0 0;padding-left:18px}
 </style>
 </head>
 <body>
@@ -49,8 +57,20 @@ button[disabled]{opacity:.6;cursor:wait}
 <main>
 <nav class="bc" aria-label="Breadcrumb"><a href="index.html">Home</a> › Join the team</nav>
 <h1><span lang="mr">सहभागी व्हा</span><small>Join the team that will take the Kulavruttanta further</small></h1>
-<p class="lede">The digital Kulavruttanta is a volunteer effort. We are forming a small team to guide it, build it and keep it accurate. Tell us a little about yourself and how you would like to help. It takes about five minutes. <span class="mr">हा फॉर्म इंग्रजी किंवा मराठीत भरू शकता.</span></p>
+<p class="lede">The digital Kulavruttanta is a volunteer effort. We are forming a small team to guide it, build it and keep it accurate. Read what each role involves below, then tell us a little about yourself. The form takes about five minutes. <span class="mr">हा फॉर्म इंग्रजी किंवा मराठीत भरू शकता.</span></p>
 
+<h2>What each role involves <small style="font:400 17px Mukta,sans-serif;color:var(--mute)">· जबाबदाऱ्या</small></h2>
+<div class="ground"><b>For every volunteer:</b> this is unpaid work done in spare time, so the times below are a guide, not a promise. <ul><li>Say what you can do, and tell the group when life gets busy. Stepping back is always fine.</li><li>Treat family details with care: nothing private is shared outside the team, and living people's details are published only with consent.</li><li>Check against the book before changing anything, and note your source.</li><li>Be kind and patient: many relatives are elderly or new to computers.</li></ul></div>
+<div class="roles">
+<div class="role"><h3>Board member <small>· मंडळ सदस्य</small></h3><p class="t">About 2 hours a week, plus a monthly call</p><ul><li>Set direction and priorities for each year: which घराणी, features and outreach come first.</li><li>Make the decisions that need more than one person: data privacy rules, what gets published, partnerships, any money.</li><li>Help form a light structure when the time is right, such as a trust or society, and look after the domain and accounts with at least two people holding access.</li></ul><details><summary>More</summary><ul><li>Open doors: introduce the project to family associations, elders and other Gokhale groups.</li><li>Join a 60-minute video call once a month and reply to decisions on the group within a week.</li></ul></details></div>
+<div class="role"><h3>Developer <small>· तंत्रज्ञ</small></h3><p class="t">2 to 5 hours a week, at your own pace</p><ul><li>Pick up small, well-described tasks from the GitHub list: fixes, search, the tree view, the map, accessibility.</li><li>Keep the site fast and free to host: static pages, no servers, no tracking.</li><li>Review another volunteer's change before it goes live, so nothing ships unseen.</li></ul><details><summary>More</summary><ul><li>Help with the data tools that turn corrections into the site's family trees.</li><li>Write short notes on what you changed, so the next volunteer can carry on.</li></ul></details></div>
+<div class="role"><h3>Content editor <small>· संपादक</small></h3><p class="t">1 to 3 hours a week</p><ul><li>Adopt one or two घराणी: check names, dates and relationships against the scanned book pages.</li><li>Collect and enter family updates since 1978 (births, marriages, deaths), with the family's consent.</li><li>Gather photographs and old papers, and add captions and sources.</li></ul><details><summary>More</summary><ul><li>Proofread Marathi and English text, and flag doubtful readings rather than guess.</li><li>Never publish details about living people without their family's agreement.</li></ul></details></div>
+<div class="role"><h3>Legal expert <small>· कायदा सल्लागार</small></h3><p class="t">A few hours a month, on request</p><ul><li>Advise on copyright for the 1978 book, photographs and family papers, and on permission from the original publishers or their heirs.</li><li>Guide privacy: what may be shown about living people, consent wording, and handling requests to remove data (including India's DPDP Act 2023).</li><li>Review the site's terms, privacy notice and contributor agreement.</li></ul><details><summary>More</summary><ul><li>Advise if the project forms a trust, society or Section 8 company, or accepts donations.</li><li>Act as a sounding board for the board; formal legal representation is not expected.</li></ul></details></div>
+<div class="role"><h3>Translator or transcriber <small>· अनुवाद / टंकलेखन</small></h3><p class="t">1 to 3 hours a week</p><ul><li>Type up or correct pages from the scanned book, in Marathi.</li><li>Translate histories and articles between Marathi and English.</li><li>Read Modi script documents, if you can.</li></ul></div>
+<div class="role"><h3>Researcher or genealogist <small>· संशोधक</small></h3><p class="t">As you like</p><ul><li>Link people across घराणी and to families of other surnames.</li><li>Find sources: gazetteers, temple records, old letters, newspapers.</li><li>Answer questions from relatives trying to find their branch.</li></ul></div>
+<div class="role"><h3>Photos and archives <small>· छायाचित्रे व कागदपत्रे</small></h3><p class="t">As you like</p><ul><li>Scan photographs and papers at good quality, and record who, where and when.</li><li>Help restore damaged photos, always keeping the original.</li><li>Keep a simple catalogue of what has been collected.</li></ul></div>
+<div class="role"><h3>Outreach and events <small>· संपर्क</small></h3><p class="t">1 to 2 hours a week</p><ul><li>Reach Gokhale families in your city or abroad and invite them to check their entry.</li><li>Run the WhatsApp group and share updates.</li><li>Help organise an occasional meet-up or a visit to an ancestral village.</li></ul></div>
+</div>
 <form id="join" novalidate>
 <fieldset>
   <legend>About you <small>· तुमच्याविषयी</small></legend>
