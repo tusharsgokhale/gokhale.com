@@ -4,59 +4,45 @@ _A personal note. I put this digital edition together. This note is new in 2026 
 
 ## My grandfather's stories
 
-I grew up hearing my grandfather's stories about our family. Our family is [घराणे 48](tree.html#48), the Gokhales of Ajgaon, a small village near Vengurle in the southern Konkan, known for its shrine of श्री वेताळ.
+I grew up hearing my grandfather's stories about our family, [घराणे 48](tree.html#48), the Gokhales of Ajgaon, a small village near Vengurle in the Konkan.
 
-My grandfather told us how his own grandfather came to Haripur in the early 1800s. Haripur sits right next to Sangli, where the Krishna and Warana rivers meet. The Patwardhan rulers of Sangli were settling the village then, and he was given a role at its vedshala, the school of Vedic learning.
+He told us how his own grandfather came to Haripur, right next to Sangli, in the early 1800s. The Patwardhan rulers of Sangli were settling the village then, and he was given a role at its vedshala, the school of Vedic learning. He also told us about his father, my great-grandfather, who left behind a musical legacy.
 
-He also told us about his own father, my great-grandfather, who left behind a musical legacy.
-
-After the 1948 jalit, the burnings that followed Mahatma Gandhi's death, my grandfather moved to Sangli, just a short way from Haripur.
-
-## The book we never had
-
-We knew about the Gokhale Kulavruttanta, but we never had a copy at home in Sangli. I looked for one for years.
+After the 1948 jalit, the burnings that followed Mahatma Gandhi's death, my grandfather moved to Sangli. We knew about the Gokhale Kulavruttanta, but we never had a copy at home. I looked for one for years.
 
 ## 2004: I finally saw it
 
-In 2004 I was working in Pune. A friend lent me the copy her family had, and I saw the book for the first time. It was fascinating. I turned to घराणे 48 and found my own family, just as my grandfather had described it.
+In 2004, while I was working in Pune, a friend lent me her family's copy. I turned to घराणे 48 and found my own family, just as my grandfather had described it.
 
-The book names यज्ञेश्वर, who farmed in Haripur. It names his son रामचंद्र, a vaidik and a musician with the title संगीतरत्न, who walked from Haripur to Sangli every day. It names my grandfather बळवंत, a primary-school teacher in Sangli. And under his name it lists three students: सुरेश, रमेश and सुहास. They are my father and my two uncles.
+The book names यज्ञेश्वर, who farmed in Haripur, and his son रामचंद्र, a vaidik and musician with the title संगीतरत्न, who walked to Sangli every day. It names my grandfather बळवंत, a primary-school teacher in Sangli, and under him three students: सुरेश, रमेश and सुहास, my father and my two uncles.
 
 I knew right away that I wanted to put this book online.
 
-## Life got busy
-
-Then I moved to America, and I had no access to the book. With work and family, the dream sat on the back burner.
-
 ## 2017: a fresh start
 
-In 2017, a conversation with my brother-in-law Amit brought it back. He is working on putting the Godbole Kulavruttanta online, and talking with him, I started looking for our book again.
+Then I moved to America, with no access to the book, and with work and family the dream sat on the back burner.
 
-Then a happy coincidence: my second cousin, a friend of Amit's, had a copy. Amit photocopied the entire book, almost 1,500 pages, at his office, and I carried the pages back to America on one of my trips. At last I had my own copy.
+In 2017, a conversation with my brother-in-law Amit, who is putting the Godbole Kulavruttanta online, brought it back. By a happy coincidence, my second cousin, a friend of Amit's, had a copy. Amit photocopied the entire book, almost 1,500 pages, at his office, and I carried it back to America on one of my trips.
 
-After that, I began turning the pages into text with Google Docs, which could convert PDF pages in batches. I started with the articles. But scanning and converting was slow, clumsy work, and checking every line for mistakes was very hard. Once again, the project slowed down.
+After that, I began turning the pages into text with Google Docs, starting with the articles. But it was slow, clumsy work, and checking every line was very hard. Once again, the project slowed down.
 
-## gokhale.com
+## gokhale.com, and then AI
 
 Around then, Milind Gokhale, who had owned gokhale.com for years, gave the domain to me.
 
-## Then came AI
-
-Then came AI. I tried Claude, ChatGPT and Gemini, and the project finally came together, and fast. Today you can search every family in the book, explore it as a tree, and read the book's own words next to it. You can read more in [What's new in the digital edition](#digital-edition).
+Then came AI. I tried Claude, ChatGPT and Gemini, and the project finally came together, and fast. Today you can search every family in the book, explore it as a tree, and read the book's own words beside it. See [What's new in the digital edition](#digital-edition).
 
 ## Why I care
 
-Printed copies of the book are hard to find now, and the book stops in 1978. Many families, like mine, have heard of it but never held it. I want any Gokhale, anywhere in the world, to find their family in seconds, read the stories their grandparents told, and add the generations that came after.
+Printed copies are hard to find, and the book stops in 1978. I want any Gokhale, anywhere, to find their family in seconds, read the stories their grandparents told, and add the generations that came after.
 
 ## A humble request
 
-This site is a start. It is far from finished, and it rests on the work of the elders who made the 1978 book. I am grateful to them.
+This site is a start, far from finished, and it rests on the work of the elders who made the 1978 book. We now have a chance to take it further and keep it safe. I can't do it alone, and I would be grateful for your help.
 
-We now have a chance to take this further and keep this work safe. I can't do it alone, and I would be grateful for your help.
-
-- **Tell me what you think.** Big or small, every comment helps: [share your feedback](feedback.html).
-- **Join me.** If you would like to be part of what comes next, [get involved](join.html).
-- **Fix a mistake.** If something in your family's entry is wrong, [suggest a correction](correct.html).
+- **Tell me what you think.** Every comment helps: [share your feedback](feedback.html).
+- **Join me.** Be part of what comes next: [get involved](join.html).
+- **Fix a mistake.** Something wrong in your family's entry? [Suggest a correction](correct.html).
 
 Thank you for reading.
 

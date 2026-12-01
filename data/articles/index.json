@@ -374,28 +374,16 @@
     "title": "My grandfather's stories"
    },
    {
-    "id": "the-book-we-never-had",
-    "title": "The book we never had"
-   },
-   {
     "id": "2004-i-finally-saw-it",
     "title": "2004: I finally saw it"
-   },
-   {
-    "id": "life-got-busy",
-    "title": "Life got busy"
    },
    {
     "id": "2017-a-fresh-start",
     "title": "2017: a fresh start"
    },
    {
-    "id": "gokhale-com",
-    "title": "gokhale.com"
-   },
-   {
-    "id": "then-came-ai",
-    "title": "Then came AI"
+    "id": "gokhale-com-and-then-ai",
+    "title": "gokhale.com, and then AI"
    },
    {
     "id": "why-i-care",
@@ -406,7 +394,7 @@
     "title": "A humble request"
    }
   ],
-  "words": 759,
+  "words": 620,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -418,28 +406,16 @@
     "title": "My grandfather's stories"
    },
    {
-    "id": "the-book-we-never-had",
-    "title": "The book we never had"
-   },
-   {
     "id": "2004-i-finally-saw-it",
     "title": "2004: I finally saw it"
-   },
-   {
-    "id": "life-got-busy",
-    "title": "Life got busy"
    },
    {
     "id": "2017-a-fresh-start",
     "title": "2017: a fresh start"
    },
    {
-    "id": "gokhale-com",
-    "title": "gokhale.com"
-   },
-   {
-    "id": "then-came-ai",
-    "title": "Then came AI"
+    "id": "gokhale-com-and-then-ai",
+    "title": "gokhale.com, and then AI"
    },
    {
     "id": "why-i-care",
@@ -450,35 +426,23 @@
     "title": "A humble request"
    }
   ],
-  "words_en": 708,
+  "words_en": 569,
   "toc_mr": [
    {
     "id": "आजोबांच्या-गोष्टी",
     "title": "आजोबांच्या गोष्टी"
    },
    {
-    "id": "घरी-नसलेला-ग्रंथ",
-    "title": "घरी नसलेला ग्रंथ"
-   },
-   {
     "id": "२००४-अखेर-ग्रंथ-पाहिला",
     "title": "२००४: अखेर ग्रंथ पाहिला"
-   },
-   {
-    "id": "आयुष्याची-धावपळ",
-    "title": "आयुष्याची धावपळ"
    },
    {
     "id": "२०१७-नवी-सुरुवात",
     "title": "२०१७: नवी सुरुवात"
    },
    {
-    "id": "gokhale-com",
-    "title": "gokhale.com"
-   },
-   {
-    "id": "मग-आले-ai",
-    "title": "मग आले AI"
+    "id": "gokhale-com-आणि-मग-ai",
+    "title": "gokhale.com, आणि मग AI"
    },
    {
     "id": "मला-हे-का-महत्त्वाचे-वाटते",
@@ -489,7 +453,7 @@
     "title": "एक नम्र विनंती"
    }
   ],
-  "words_mr": 590
+  "words_mr": 485
  },
  {
   "slug": "intro-front",
