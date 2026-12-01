@@ -402,8 +402,8 @@
     "title": "Why I care"
    },
    {
-    "id": "will-you-help",
-    "title": "Will you help?"
+    "id": "a-humble-request",
+    "title": "A humble request"
    }
   ],
   "words": 759,
@@ -446,8 +446,8 @@
     "title": "Why I care"
    },
    {
-    "id": "will-you-help",
-    "title": "Will you help?"
+    "id": "a-humble-request",
+    "title": "A humble request"
    }
   ],
   "words_en": 708,
@@ -485,11 +485,11 @@
     "title": "मला हे का महत्त्वाचे वाटते"
    },
    {
-    "id": "तुम्ही-मदत-कराल-का",
-    "title": "तुम्ही मदत कराल का?"
+    "id": "एक-नम्र-विनंती",
+    "title": "एक नम्र विनंती"
    }
   ],
-  "words_mr": 591
+  "words_mr": 590
  },
  {
   "slug": "intro-front",

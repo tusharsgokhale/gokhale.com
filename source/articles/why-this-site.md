@@ -50,7 +50,7 @@ Then came AI. I tried Claude, ChatGPT and Gemini, and the project finally came t
 
 Printed copies of the book are hard to find now, and the book stops in 1978. Many families, like mine, have heard of it but never held it. I want any Gokhale, anywhere in the world, to find their family in seconds, read the stories their grandparents told, and add the generations that came after.
 
-## Will you help?
+## A humble request
 
 This site is a start. It is far from finished, and it rests on the work of the elders who made the 1978 book. I am grateful to them.
 
