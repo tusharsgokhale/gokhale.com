@@ -10,7 +10,7 @@ I grew up hearing my grandfather's stories about our family, [घराणे 48
 
 He told us how his own grandfather came to Haripur, right next to Sangli, in the early 1800s. The Patwardhan rulers of Sangli were settling the village then, and he was given a role at its vedshala, the school of Vedic learning. He also told us about his father, my great-grandfather, who left behind a musical legacy.
 
-After the 1948 jalit, the burnings that followed Mahatma Gandhi's death, my grandfather moved to Sangli. We knew about the Gokhale Kulavruttanta, but we never had a copy at home. I looked for one for years.
+After the 1948 jalit, the burnings that followed Mahatma Gandhi's assassination, my grandfather moved to Sangli. We knew about the Gokhale Kulavruttanta, but we never had a copy at home. I looked for one for years.
 
 ## 2004: I finally saw it
 
