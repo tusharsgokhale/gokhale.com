@@ -38,7 +38,7 @@ After that, I began turning the pages into text with Google Docs, which could co
 
 ## gokhale.com
 
-Around then, Milind Gokhale, who had owned gokhale.com for years, gave the domain to me. Looking back, I think that is what pushed me to start again.
+Around then, Milind Gokhale, who had owned gokhale.com for years, gave the domain to me.
 
 ## Then came AI
 
