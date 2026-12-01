@@ -49,6 +49,7 @@ button[disabled]{opacity:.6;cursor:wait}
 .role{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
 .role h3{margin:0 0 2px;font-size:19px;color:var(--green)}.role h3 small{font:400 15px "Tiro Devanagari Marathi",serif;color:var(--mute)}
 .role ul{margin:0;padding-left:18px;font-size:16px;line-height:1.5}.role li{margin:3px 0}
+.ctx{background:var(--soft);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 14px;margin:0 0 18px;font-size:16px}
 </style>
 </head>
 <body>
@@ -69,6 +70,7 @@ button[disabled]{opacity:.6;cursor:wait}
 </div>
 <p class="note" style="margin:-12px 0 24px">There is no rush. We are growing slowly and on purpose, so you will not be asked to start straight away. I will get in touch when there is a good fit, starting with an unhurried conversation. Later, an hour or two a week, whatever suits you, would be plenty.</p>
 
+<p class="ctx">Spotted a mistake in your family’s entry, or have news since 1978? You don’t need to join to fix it: <a href="correct.html">suggest a correction →</a> <span class="mr">चूक आढळल्यास सुधारणा सुचवा.</span></p>
 <form id="join" novalidate>
 <fieldset>
   <legend>About you <small>· तुमच्याविषयी</small></legend>
@@ -150,6 +152,7 @@ form.addEventListener('submit', async e => {
   for (const [k, v] of fd) if (!['roles', 'cc', 'phone_local'].includes(k)) body.append(k, v);
   body.append('phone', fd.get('cc') + ' ' + String(fd.get('phone_local')).trim());
   body.append('roles', roles.map(r => r.value).join('; '));
+  body.append('form', 'join');
   body.append('elapsed', String(Math.round((Date.now() - started) / 1000)));
   body.append('page_lang', navigator.language || '');
   send.disabled = true; show('ok', 'Sending… <span class="mr">पाठवत आहे…</span>');
@@ -158,7 +161,7 @@ form.addEventListener('submit', async e => {
     const j = await r.json();
     if (!j.ok) throw new Error(j.error || 'failed');
     form.reset();
-    show('ok', '<b>Thank you. There is no rush: I’ll be in touch when the time is right.</b> <span class="mr">धन्यवाद! योग्य वेळी संपर्क करेन.</span>');
+    show('ok', '<b>Thank you. There is no rush: I’ll be in touch when the time is right. A confirmation email is on its way.</b> <span class="mr">धन्यवाद! योग्य वेळी संपर्क करेन.</span> Meanwhile, if you spot a mistake in your family’s records, you can <a href="correct.html">suggest a correction</a>.');
     msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
   } catch (err) {
     show('err', `Sorry, that did not go through. Please try again, or <a href="${FALLBACK}">write to me by email</a>.`);

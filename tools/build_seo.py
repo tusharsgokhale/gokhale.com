@@ -19,6 +19,7 @@ exact dates, education and work stay in the interactive tree. NAMES decides who 
           and anyone below a starred person who has no recorded death
   "none"  no names at all, only each family's summary
 """
+from urllib.parse import quote
 import html, json, re, shutil, subprocess
 from datetime import date
 from pathlib import Path
@@ -153,7 +154,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <main>
 {body}
 </main>
-<footer>Source: <i>Gokhale Kulavruttanta</i> (1978), digitized. Corrections and additions are welcome: <a href="{up}index.html#join">join the effort</a>.</footer>
+<footer>Source: <i>Gokhale Kulavruttanta</i> (1978), digitized. Spotted a mistake? <a href="{up}correct.html?page={quote(path)}">Suggest a correction</a>, or <a href="{up}join.html">get involved</a>.</footer>
 </body>
 </html>
 """
