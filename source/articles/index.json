@@ -14,6 +14,20 @@
   "author_mr": "या डिजिटल आवृत्तीसाठी नव्याने लिहिलेला, २०२६"
  },
  {
+  "slug": "digital-edition",
+  "title_mr": "डिजिटल आवृत्तीत नवे काय",
+  "title_en": "What's new in the digital edition",
+  "summary": "New for the digital edition: everything the website adds to the 1978 book. Search across all 157 families, trees you can explore, families linked to each other, a map of about 375 places, about 400 restored photographs, English translations, corrections without a reprint, a way to keep the record growing after 1978, safekeeping, privacy for the living, and ideas for what could come next.",
+  "source": "Written for the digital edition (2026)",
+  "group": "intro",
+  "orig": "en",
+  "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: १९७८ च्या ग्रंथात वेबसाइटने काय भर घातली. सर्व १५७ घराण्यांत एकाच ठिकाणी शोध, फिरून पाहता येणाऱ्या वंशावळी, एकमेकांशी जोडलेली घराणी, सुमारे ३७५ गावांचा नकाशा, सुमारे ४०० जुन्या छायाचित्रांचे पुनरुज्जीवन, इंग्रजी अनुवाद, पुनर्मुद्रणाशिवाय दुरुस्ती, १९७८ नंतरची माहिती जोडण्याची संधी, सुरक्षित जतन, जिवंत व्यक्तींची गोपनीयता, आणि पुढील कल्पना.",
+  "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६)",
+  "origin": "new",
+  "author_en": "Written for this digital edition, 2026",
+  "author_mr": "या डिजिटल आवृत्तीसाठी नव्याने लिहिलेला, २०२६"
+ },
+ {
   "slug": "intro-front",
   "title_mr": "ग्रंथारंभ: अर्पण, शुभेच्छा आणि कार्यकारी मंडळ",
   "title_en": "The book's opening: dedication, good wishes and the committee",

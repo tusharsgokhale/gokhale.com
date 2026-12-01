@@ -160,6 +160,202 @@
   "words_mr": 1660
  },
  {
+  "slug": "digital-edition",
+  "title_mr": "डिजिटल आवृत्तीत नवे काय",
+  "title_en": "What's new in the digital edition",
+  "summary": "New for the digital edition: everything the website adds to the 1978 book. Search across all 157 families, trees you can explore, families linked to each other, a map of about 375 places, about 400 restored photographs, English translations, corrections without a reprint, a way to keep the record growing after 1978, safekeeping, privacy for the living, and ideas for what could come next.",
+  "source": "Written for the digital edition (2026)",
+  "group": "intro",
+  "orig": "en",
+  "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: १९७८ च्या ग्रंथात वेबसाइटने काय भर घातली. सर्व १५७ घराण्यांत एकाच ठिकाणी शोध, फिरून पाहता येणाऱ्या वंशावळी, एकमेकांशी जोडलेली घराणी, सुमारे ३७५ गावांचा नकाशा, सुमारे ४०० जुन्या छायाचित्रांचे पुनरुज्जीवन, इंग्रजी अनुवाद, पुनर्मुद्रणाशिवाय दुरुस्ती, १९७८ नंतरची माहिती जोडण्याची संधी, सुरक्षित जतन, जिवंत व्यक्तींची गोपनीयता, आणि पुढील कल्पना.",
+  "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६)",
+  "origin": "new",
+  "author_en": "Written for this digital edition, 2026",
+  "author_mr": "या डिजिटल आवृत्तीसाठी नव्याने लिहिलेला, २०२६",
+  "toc": [
+   {
+    "id": "the-book-stays-the-book",
+    "title": "The book stays the book"
+   },
+   {
+    "id": "find-anyone-in-seconds",
+    "title": "Find anyone in seconds"
+   },
+   {
+    "id": "family-trees-you-can-explore",
+    "title": "Family trees you can explore"
+   },
+   {
+    "id": "families-linked-to-each-other",
+    "title": "Families linked to each other"
+   },
+   {
+    "id": "a-map-of-where-we-came-from",
+    "title": "A map of where we came from"
+   },
+   {
+    "id": "old-photographs-restored",
+    "title": "Old photographs, restored"
+   },
+   {
+    "id": "readable-in-english-and-in-marathi",
+    "title": "Readable in English, and in Marathi"
+   },
+   {
+    "id": "new-articles",
+    "title": "New articles"
+   },
+   {
+    "id": "corrections-without-waiting-for-a-reprint",
+    "title": "Corrections without waiting for a reprint"
+   },
+   {
+    "id": "keeping-the-legacy-going",
+    "title": "Keeping the legacy going"
+   },
+   {
+    "id": "safe-from-loss",
+    "title": "Safe from loss"
+   },
+   {
+    "id": "free-and-open-to-everyone",
+    "title": "Free and open to everyone"
+   },
+   {
+    "id": "privacy-for-the-living",
+    "title": "Privacy for the living"
+   },
+   {
+    "id": "what-could-come-next",
+    "title": "What could come next"
+   }
+  ],
+  "words": 1215,
+  "langs": {
+   "en": "full",
+   "mr": "full"
+  },
+  "summary_en": "New for the digital edition: everything the website adds to the 1978 book. Search across all 157 families, trees you can explore, families linked to each other, a map of about 375 places, about 400 restored photographs, English translations, corrections without a reprint, a way to keep the record growing after 1978, safekeeping, privacy for the living, and ideas for what could come next.",
+  "toc_en": [
+   {
+    "id": "the-book-stays-the-book",
+    "title": "The book stays the book"
+   },
+   {
+    "id": "find-anyone-in-seconds",
+    "title": "Find anyone in seconds"
+   },
+   {
+    "id": "family-trees-you-can-explore",
+    "title": "Family trees you can explore"
+   },
+   {
+    "id": "families-linked-to-each-other",
+    "title": "Families linked to each other"
+   },
+   {
+    "id": "a-map-of-where-we-came-from",
+    "title": "A map of where we came from"
+   },
+   {
+    "id": "old-photographs-restored",
+    "title": "Old photographs, restored"
+   },
+   {
+    "id": "readable-in-english-and-in-marathi",
+    "title": "Readable in English, and in Marathi"
+   },
+   {
+    "id": "new-articles",
+    "title": "New articles"
+   },
+   {
+    "id": "corrections-without-waiting-for-a-reprint",
+    "title": "Corrections without waiting for a reprint"
+   },
+   {
+    "id": "keeping-the-legacy-going",
+    "title": "Keeping the legacy going"
+   },
+   {
+    "id": "safe-from-loss",
+    "title": "Safe from loss"
+   },
+   {
+    "id": "free-and-open-to-everyone",
+    "title": "Free and open to everyone"
+   },
+   {
+    "id": "privacy-for-the-living",
+    "title": "Privacy for the living"
+   },
+   {
+    "id": "what-could-come-next",
+    "title": "What could come next"
+   }
+  ],
+  "words_en": 1155,
+  "toc_mr": [
+   {
+    "id": "ग्रंथ-तसाच-राहतो",
+    "title": "ग्रंथ तसाच राहतो"
+   },
+   {
+    "id": "कोणालाही-काही-क्षणांत-शोधा",
+    "title": "कोणालाही काही क्षणांत शोधा"
+   },
+   {
+    "id": "फिरून-पाहता-येणाऱ्या-वंशावळी",
+    "title": "फिरून पाहता येणाऱ्या वंशावळी"
+   },
+   {
+    "id": "एकमेकांशी-जोडलेली-घराणी",
+    "title": "एकमेकांशी जोडलेली घराणी"
+   },
+   {
+    "id": "आपण-कुठून-आलो-याचा-नकाशा",
+    "title": "आपण कुठून आलो याचा नकाशा"
+   },
+   {
+    "id": "जुनी-छायाचित्रे-नव्या-रूपात",
+    "title": "जुनी छायाचित्रे, नव्या रूपात"
+   },
+   {
+    "id": "इंग्रजीत-आणि-मराठीत-वाचता-येईल",
+    "title": "इंग्रजीत आणि मराठीत वाचता येईल"
+   },
+   {
+    "id": "नवे-लेख",
+    "title": "नवे लेख"
+   },
+   {
+    "id": "पुनर्मुद्रणाची-वाट-न-पाहता-दुरुस्ती",
+    "title": "पुनर्मुद्रणाची वाट न पाहता दुरुस्ती"
+   },
+   {
+    "id": "वारसा-पुढे-चालवणे",
+    "title": "वारसा पुढे चालवणे"
+   },
+   {
+    "id": "नष्ट-होण्यापासून-सुरक्षित",
+    "title": "नष्ट होण्यापासून सुरक्षित"
+   },
+   {
+    "id": "सर्वांसाठी-मोफत-आणि-खुले",
+    "title": "सर्वांसाठी मोफत आणि खुले"
+   },
+   {
+    "id": "जिवंत-व्यक्तींची-गोपनीयता",
+    "title": "जिवंत व्यक्तींची गोपनीयता"
+   },
+   {
+    "id": "पुढे-काय-होऊ-शकेल",
+    "title": "पुढे काय होऊ शकेल"
+   }
+  ],
+  "words_mr": 957
+ },
+ {
   "slug": "intro-front",
   "title_mr": "ग्रंथारंभ: अर्पण, शुभेच्छा आणि कार्यकारी मंडळ",
   "title_en": "The book's opening: dedication, good wishes and the committee",
