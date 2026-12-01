@@ -1,6 +1,6 @@
 # Why I made this site
 
-_A personal note. I put this digital edition together. This note is new in 2026 and is not part of the 1978 book._
+_This note is new in 2026 and is not part of the 1978 book._
 
 ## Grandfather's stories
 

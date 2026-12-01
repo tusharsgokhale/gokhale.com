@@ -1,6 +1,6 @@
 # Why I made this site
 
-_A personal note. I put this digital edition together. This note is new in 2026 and is not part of the 1978 book._
+_This note is new in 2026 and is not part of the 1978 book._
 
 > **थोडक्यात.** ही वेबसाइट मी का केली: आजोबांच्या गोष्टी, आजगावहून हरिपूरला आलेले घराणे ४८, ग्रंथात सापडलेले माझे आजोबा, वडील आणि काका, २००४ मध्ये पहिल्यांदा पाहिलेला ग्रंथ, अमेरिकेत मागे पडलेले काम, २०१७ मधील स्कॅन, मिलिंद गोखले यांनी दिलेले gokhale.com, आणि AI मुळे अखेर आकाराला आलेला प्रकल्प. शेवटी अभिप्राय आणि मदतीसाठी नम्र विनंती.
 
