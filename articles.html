@@ -93,6 +93,10 @@ article.en h1{font-size:clamp(28px,4vw,40px)}article.en h2{font-size:24px}aside 
 .badge{display:inline-block;font:600 13px Mukta,"Tiro Devanagari Marathi",sans-serif;letter-spacing:.02em;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
 .badge.nw{border-color:var(--gold);background:transparent}
 .credit .by{color:var(--ink)}
+.newtag{display:inline-block;vertical-align:middle;font:700 12px/1 Mukta,"Tiro Devanagari Marathi",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px 3px;border-radius:999px;background:#c0392b;color:#fff;white-space:nowrap}
+#art h1 .newtag{font-size:14px;margin-left:12px;position:relative;top:-.3em}
+#list .newtag{margin-left:6px;font-size:11px;padding:3px 6px 2px}
+.home .card h3 .newtag{margin-left:8px}
 .home .card .badge{margin-bottom:6px}
 .menu{display:none}
 @media (max-width:900px){.wrap{grid-template-columns:1fr}.sidecol{position:static}aside{max-height:none;display:none}aside.open{display:block}
@@ -136,6 +140,7 @@ const credit=(a,short)=>{if(!a.origin)return'';const book=a.origin==='book';
   const pg=book&&a.pages?(LANG==='mr'?' · '+esc(a.pages_mr||a.pages):' · '+esc(a.pages)):'';
   const who=LANG==='mr'?a.author_mr:a.author_en;const by=who?(LANG==='mr'?(book?'लेखक: ':''):(book?'By ':''))+esc(who):'';
   return short?`<span class="badge ${book?'bk':'nw'}">${badge}</span>`:`<p class="credit"><span class="badge ${book?'bk':'nw'}">${badge}${pg}</span>${by?`<span class="by">${by}</span>`:''}</p>`};
+const NEWTAG=a=>a.origin&&a.origin!=='book'?`<span class="newtag" title="${LANG==='en'?'Not in the 1978 book: written for this digital edition':'१९७८ च्या मूळ ग्रंथात नाही: या डिजिटल आवृत्तीसाठी नवा लेख'}">${LANG==='en'?'New':LANG==='mr'?'नवीन':'नवीन · New'}</span>`:'';
 const tocOf=a=>LANG!=='mixed'&&has(a)?a['toc_'+LANG]:a.toc;
 const list=document.getElementById('list'),art=document.getElementById('art'),side=document.getElementById('side'),menu=document.getElementById('menu');
 const sw=document.getElementById('langsw');
@@ -144,14 +149,14 @@ function paintSw(){sw.querySelectorAll('button').forEach(b=>b.setAttribute('aria
 sw.onclick=e=>{const b=e.target.closest('button');if(!b||b.dataset.l===LANG)return;LANG=b.dataset.l;try{localStorage.setItem('artLang',LANG)}catch(e){}paintSw();document.documentElement.lang=LANG==='en'?'en':'mr';const c=cur;cur=null;c?show(c):home()};
 function nav(){
   const L=T[LANG];
-  list.innerHTML=`<a href="#" class="${cur?'':'on'}"><span class="t">${esc(L.all[0])}</span>${L.all[1]?`<span class="e">${esc(L.all[1])}</span>`:''}</a>`+groups().map(G=>`<h2>${gname(G.g)}</h2>`+G.items.map(a=>{const tc=tocOf(a);return `<a href="#${esc(a.slug)}" class="${cur===a.slug?'on':''}${LANG==='en'?' en':''}"><span class="t">${esc(title(a))}</span>${LANG==='mixed'?`<span class="e">${esc(a.title_en)}</span>`:''}${has(a)?'':`<span class="e soon">${LANG==='en'?'Translation coming':'अनुवाद लवकरच'}</span>`}</a>${cur===a.slug&&tc?.length?`<ol>${tc.map(t=>`<li><a href="#${esc(a.slug)}/${esc(t.id)}" data-sec="${esc(t.id)}">${esc(t.title)}</a></li>`).join('')}</ol>`:''}`}).join('')).join('');
+  list.innerHTML=`<a href="#" class="${cur?'':'on'}"><span class="t">${esc(L.all[0])}</span>${L.all[1]?`<span class="e">${esc(L.all[1])}</span>`:''}</a>`+groups().map(G=>`<h2>${gname(G.g)}</h2>`+G.items.map(a=>{const tc=tocOf(a);return `<a href="#${esc(a.slug)}" class="${cur===a.slug?'on':''}${LANG==='en'?' en':''}"><span class="t">${esc(title(a))}${NEWTAG(a)}</span>${LANG==='mixed'?`<span class="e">${esc(a.title_en)}</span>`:''}${has(a)?'':`<span class="e soon">${LANG==='en'?'Translation coming':'अनुवाद लवकरच'}</span>`}</a>${cur===a.slug&&tc?.length?`<ol>${tc.map(t=>`<li><a href="#${esc(a.slug)}/${esc(t.id)}" data-sec="${esc(t.id)}">${esc(t.title)}</a></li>`).join('')}</ol>`:''}`}).join('')).join('');
 }
 function home(){
   cur=null;nav();const L=T[LANG];document.title=(LANG==='en'?'Articles':LANG==='mr'?'लेख':'लेख · Articles')+' · Gokhale Kulavruttanta';
   art.className='home'+(LANG==='en'?' en':'');
   art.innerHTML=`<h1>${LANG==='en'?'Articles':'लेख'}</h1><p class="meta">${L.intro}</p>`+
     groups().map(G=>`<h2 class="mr">${gname(G.g)}</h2>`+G.items.map(a=>{const w=(LANG!=='mixed'&&has(a)?a['words_'+LANG]:a.words)||a.words,tc=tocOf(a);
-      return `<a class="card" href="#${esc(a.slug)}">${credit(a,1)}<h3>${esc(title(a))}</h3>${LANG==='mixed'?`<p><b>${esc(a.title_en)}</b></p>`:''}<p>${esc(LANG==='mr'&&a.summary_mr?a.summary_mr:LANG==='en'&&a.summary_en?a.summary_en:a.summary||'')}</p><p>${tc?.length?(LANG==='mr'?MRN(tc.length):tc.length)+' '+L.secs+' · ':''}${L.about} ${LANG==='mr'?MRN(Math.max(1,Math.round(w/230))):Math.max(1,Math.round(w/230))} ${L.min}${has(a)?'':` · <i>${LANG==='en'?'translation coming':'अनुवाद लवकरच'}</i>`}</p></a>`}).join('')).join('');
+      return `<a class="card" href="#${esc(a.slug)}">${credit(a,1)}<h3>${esc(title(a))}${NEWTAG(a)}</h3>${LANG==='mixed'?`<p><b>${esc(a.title_en)}</b></p>`:''}<p>${esc(LANG==='mr'&&a.summary_mr?a.summary_mr:LANG==='en'&&a.summary_en?a.summary_en:a.summary||'')}</p><p>${tc?.length?(LANG==='mr'?MRN(tc.length):tc.length)+' '+L.secs+' · ':''}${L.about} ${LANG==='mr'?MRN(Math.max(1,Math.round(w/230))):Math.max(1,Math.round(w/230))} ${L.min}${has(a)?'':` · <i>${LANG==='en'?'translation coming':'अनुवाद लवकरच'}</i>`}</p></a>`}).join('')).join('');
 }
 async function show(slug,sec){
   const i=IDX.findIndex(a=>a.slug===slug);if(i<0){home();return}
@@ -164,7 +169,7 @@ async function show(slug,sec){
     const pv=IDX[i-1],nx=IDX[i+1],how=a.langs&&a.langs[LANG];
     const note=LANG==='mixed'?'':!has(a)?`<p class="note">${L.none}</p>`:how==='auto'&&L.auto?`<p class="note">${L.auto}</p>`:'';
     const sub=LANG==='mixed'?`${esc(a.title_en)} · ${esc(a.source||'')}`:LANG==='en'?esc(a.source||''):esc(a.source_mr||a.source||'');
-    art.innerHTML=cache[path].replace(/<\/h1>/,`</h1>${credit(a)}<p class="meta">${sub}${a.family?` · <a href="tree.html#${encodeURIComponent(a.family)}">${L.tree(a.family)}</a>`:''}</p>${note}`)+
+    art.innerHTML=cache[path].replace(/<\/h1>/,`${NEWTAG(a)}</h1>${credit(a)}<p class="meta">${sub}${a.family?` · <a href="tree.html#${encodeURIComponent(a.family)}">${L.tree(a.family)}</a>`:''}</p>${note}`)+
       `<nav class="pn" aria-label="More articles">${pv?`<a href="#${esc(pv.slug)}"><small>${L.prev}</small><span class="mr">${esc(title(pv))}</span></a>`:'<span></span>'}${nx?`<a class="nx" href="#${esc(nx.slug)}"><small>${L.next}</small><span class="mr">${esc(title(nx))}</span></a>`:''}</nav>`;
     document.title=`${title(a)}${LANG==='mixed'?' · '+a.title_en:''} · Gokhale Kulavruttanta`;
     nav();
