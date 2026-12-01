@@ -42,3 +42,9 @@ entered, and at most once per 6 hours per address and form. Set `ACK = false` to
 Free Gmail accounts can send about 100 emails a day from Apps Script.
 
 Links to `correct.html` carry context: `?g=48&p=<person id>&n=<name>` from a tree, or `?page=families/48/` from a static page.
+
+## Feedback form (added Dec 2026)
+
+`feedback.html` posts to the same web app with `form=feedback`, into a new **Feedback** tab, and sends a short thank-you
+acknowledgement. To switch it on, repeat the three steps above: paste the new `Code.gs`, Run `setup` (creates the Feedback tab),
+and deploy a **New version** of the existing deployment. The URL stays the same.

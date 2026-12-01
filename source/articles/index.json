@@ -28,6 +28,20 @@
   "author_mr": "या डिजिटल आवृत्तीसाठी नव्याने लिहिलेला, २०२६"
  },
  {
+  "slug": "why-this-site",
+  "title_mr": "ही वेबसाइट मी का केली",
+  "title_en": "Why I made this site",
+  "summary": "New for the digital edition: a personal note from Tushar Gokhale on how this site came about. A book the family never had in Sangli, the first borrowed copy in 2004, almost 1,500 pages scanned in 2017, the gokhale.com domain, and how AI finally made the project possible. It ends with a request for your feedback and help.",
+  "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: ही वेबसाइट कशी तयार झाली, याबद्दल तुषार गोखले यांचे मनोगत. सांगलीत घरी कधीच नसलेला ग्रंथ, २००४ मध्ये पहिल्यांदा वाचायला मिळालेली प्रत, २०१७ मध्ये स्कॅन केलेली जवळपास १,५०० पाने, gokhale.com हे डोमेन, आणि AI मुळे अखेर आकाराला आलेला प्रकल्प. शेवटी अभिप्राय आणि मदतीसाठी विनंती.",
+  "source": "Written for the digital edition (2026)",
+  "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६)",
+  "group": "intro",
+  "orig": "en",
+  "origin": "new",
+  "author_en": "Tushar Gokhale, 2026",
+  "author_mr": "तुषार गोखले, २०२६"
+ },
+ {
   "slug": "intro-front",
   "title_mr": "ग्रंथारंभ: अर्पण, शुभेच्छा आणि कार्यकारी मंडळ",
   "title_en": "The book's opening: dedication, good wishes and the committee",

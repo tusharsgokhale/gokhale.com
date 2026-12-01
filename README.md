@@ -13,6 +13,7 @@ This is a static website: plain HTML, JavaScript and JSON files. It needs no dat
 | `source/gharane/<n>/` | **Full** transcribed data for each घराणे, with photos. This is the master copy you edit | **No** |
 | `gallery.html` | Every photo from the book in one grid, with a Restored / Original switch and a link to each person's tree. Reads `data/photos.json` | Yes |
 | `correct.html` | "Suggest a correction" form, linked from every person in the trees and every page footer. Same private Google Sheet | Yes |
+| `feedback.html` | "Share your feedback" form, linked from the article *Why I made this site* and the home page. Same private Google Sheet, Feedback tab | Yes |
 | `join.html` | "Join the team" volunteer form. Answers go to a private Google Sheet; setup in `tools/join-form/README.md` | Yes |
 | `map.html` | Map of where the families lived: a decade slider, and every place with its count of people | Yes |
 | `source/map/` | Gazetteer (`places.tsv`), each घराणे's home village (`families.tsv`) and the list of place names not yet placed (`unresolved.tsv`) | **No** |

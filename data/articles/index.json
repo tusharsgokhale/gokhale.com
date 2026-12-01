@@ -356,6 +356,106 @@
   "words_mr": 957
  },
  {
+  "slug": "why-this-site",
+  "title_mr": "ही वेबसाइट मी का केली",
+  "title_en": "Why I made this site",
+  "summary": "New for the digital edition: a personal note from Tushar Gokhale on how this site came about. A book the family never had in Sangli, the first borrowed copy in 2004, almost 1,500 pages scanned in 2017, the gokhale.com domain, and how AI finally made the project possible. It ends with a request for your feedback and help.",
+  "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: ही वेबसाइट कशी तयार झाली, याबद्दल तुषार गोखले यांचे मनोगत. सांगलीत घरी कधीच नसलेला ग्रंथ, २००४ मध्ये पहिल्यांदा वाचायला मिळालेली प्रत, २०१७ मध्ये स्कॅन केलेली जवळपास १,५०० पाने, gokhale.com हे डोमेन, आणि AI मुळे अखेर आकाराला आलेला प्रकल्प. शेवटी अभिप्राय आणि मदतीसाठी विनंती.",
+  "source": "Written for the digital edition (2026)",
+  "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६)",
+  "group": "intro",
+  "orig": "en",
+  "origin": "new",
+  "author_en": "Tushar Gokhale, 2026",
+  "author_mr": "तुषार गोखले, २०२६",
+  "toc": [
+   {
+    "id": "a-book-we-never-had-at-home",
+    "title": "A book we never had at home"
+   },
+   {
+    "id": "2004-seeing-the-book-for-the-first-time",
+    "title": "2004: seeing the book for the first time"
+   },
+   {
+    "id": "2017-almost-1-500-pages-scanned",
+    "title": "2017: almost 1,500 pages scanned"
+   },
+   {
+    "id": "gokhale-com",
+    "title": "gokhale.com"
+   },
+   {
+    "id": "then-came-ai",
+    "title": "Then came AI"
+   },
+   {
+    "id": "a-request",
+    "title": "A request"
+   }
+  ],
+  "words": 500,
+  "langs": {
+   "en": "full",
+   "mr": "full"
+  },
+  "summary_en": "New for the digital edition: a personal note from Tushar Gokhale on how this site came about. A book the family never had in Sangli, the first borrowed copy in 2004, almost 1,500 pages scanned in 2017, the gokhale.com domain, and how AI finally made the project possible. It ends with a request for your feedback and help.",
+  "toc_en": [
+   {
+    "id": "a-book-we-never-had-at-home",
+    "title": "A book we never had at home"
+   },
+   {
+    "id": "2004-seeing-the-book-for-the-first-time",
+    "title": "2004: seeing the book for the first time"
+   },
+   {
+    "id": "2017-almost-1-500-pages-scanned",
+    "title": "2017: almost 1,500 pages scanned"
+   },
+   {
+    "id": "gokhale-com",
+    "title": "gokhale.com"
+   },
+   {
+    "id": "then-came-ai",
+    "title": "Then came AI"
+   },
+   {
+    "id": "a-request",
+    "title": "A request"
+   }
+  ],
+  "words_en": 457,
+  "toc_mr": [
+   {
+    "id": "घरी-कधीच-नसलेला-ग्रंथ",
+    "title": "घरी कधीच नसलेला ग्रंथ"
+   },
+   {
+    "id": "२००४-ग्रंथ-पहिल्यांदा-पाहिला",
+    "title": "२००४: ग्रंथ पहिल्यांदा पाहिला"
+   },
+   {
+    "id": "२०१७-जवळपास-१-५००-पाने-स्कॅन",
+    "title": "२०१७: जवळपास १,५०० पाने स्कॅन"
+   },
+   {
+    "id": "gokhale-com",
+    "title": "gokhale.com"
+   },
+   {
+    "id": "मग-आले-ai",
+    "title": "मग आले AI"
+   },
+   {
+    "id": "एक-विनंती",
+    "title": "एक विनंती"
+   }
+  ],
+  "words_mr": 388
+ },
+ {
   "slug": "intro-front",
   "title_mr": "ग्रंथारंभ: अर्पण, शुभेच्छा आणि कार्यकारी मंडळ",
   "title_en": "The book's opening: dedication, good wishes and the committee",

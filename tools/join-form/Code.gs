@@ -1,8 +1,9 @@
 /**
- * Receiver for the forms on gokhale.com: join.html (volunteer interest) and correct.html (suggested corrections).
+ * Receiver for the forms on gokhale.com: join.html (volunteer interest), correct.html (suggested corrections)
+ * and feedback.html (general feedback).
  *
  * Lives inside a private Google Sheet (Extensions > Apps Script) and appends one row per
- * submission, to the Responses or Corrections tab. Nothing personal is stored in the website's repository. See README.md here.
+ * submission, to the Responses, Corrections or Feedback tab. Nothing personal is stored in the website's repository. See README.md here.
  *
  * Safeguards:
  *  - only the fields listed in FORMS are kept, each trimmed to a maximum length
@@ -70,6 +71,23 @@ const FORMS = {
       ['page_lang', 'Browser language', 40, false],
     ],
   },
+  feedback: {
+    sheet: 'Feedback',
+    label: 'feedback',
+    fields: [
+      ['name', 'Name', 120, true],
+      ['email', 'Email', 160, true],
+      ['city', 'City and country', 120, false],
+      ['useful', 'How useful', 40, false],
+      ['liked', 'Liked', 2000, false],
+      ['improve', 'Could be better / missing', 3000, false],
+      ['interest', 'Interested in', 400, false],
+      ['gharane', 'घराणे', 80, false],
+      ['message', 'Anything else', 2000, false],
+      ['consent', 'Privacy consent', 5, true],
+      ['page_lang', 'Browser language', 40, false],
+    ],
+  },
 };
 
 /**
@@ -98,7 +116,7 @@ function doGet() {
 
 function doPost(e) {
   const p = (e && e.parameter) || {};
-  const kind = p.form === 'correction' ? 'correction' : 'join';
+  const kind = (p.form === 'correction' || p.form === 'feedback') ? p.form : 'join';
   const f = FORMS[kind];
   // Bots: the hidden field is filled, or the form was sent impossibly fast. Pretend success.
   if (p.website || Number(p.elapsed || 0) < MIN_SECONDS) return json_({ ok: true });
@@ -157,7 +175,12 @@ function acknowledge_(kind, to, name, owner) {
   const first = String(name).replace(/[^\p{L}\p{M} .'-]/gu, '').trim().split(/\s+/)[0] || '';
   const hi = first ? 'Dear ' + first + ',' : 'Hello,';
   let subject, body;
-  if (kind === 'correction') {
+  if (kind === 'feedback') {
+    subject = 'Thank you for your feedback · गोखले कुलवृत्तान्त';
+    body = hi + '\n\nThank you for taking the time to share your feedback on the Gokhale Kulavruttanta site. ' +
+      'I read every response, and it helps decide what to work on next. If you asked to be kept updated or offered to help, I will be in touch.\n\n' +
+      'अभिप्रायाबद्दल मनःपूर्वक धन्यवाद. प्रत्येक अभिप्राय मी वाचतो, आणि पुढचे काम ठरवायला त्याची मदत होते.\n\n';
+  } else if (kind === 'correction') {
     subject = 'Thank you for your correction · गोखले कुलवृत्तान्त';
     body = hi + '\n\nThank you for taking the time to suggest a correction to the Gokhale Kulavruttanta site. ' +
       'We have received it and will check it against the book and any sources you mentioned before changing anything. ' +
