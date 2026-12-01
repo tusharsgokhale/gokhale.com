@@ -52,7 +52,7 @@ Printed copies of the book are hard to find now, and the book stops in 1978. Man
 
 ## Will you help?
 
-This site is a start. It is far from finished, and it rests on the work of the elders who made the 1978 book. I am grateful to them. I also want to thank my grandfather for his stories, my friend for lending me her family's copy, my second cousin for sharing the book, Amit for the copy, and Milind for the domain.
+This site is a start. It is far from finished, and it rests on the work of the elders who made the 1978 book. I am grateful to them.
 
 We now have a chance to take this further and keep this work safe. I can't do it alone, and I would be grateful for your help.
 
