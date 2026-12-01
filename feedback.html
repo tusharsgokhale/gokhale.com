@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Share your feedback · अभिप्राय · Gokhale Kulavruttanta</title>
+<meta name="description" content="Tell us what you think of the digital Gokhale Kulavruttanta, and whether you would like to help take it further.">
+<link rel="canonical" href="https://www.gokhale.com/feedback.html">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1769aa">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css">
+<style>
+/* The feedback form: one calm column on paper cards, each card a group of questions. */
+main{max-width:820px}
+.lede{color:var(--mute);margin:4px 0 22px}
+fieldset{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 22px 20px;margin:0 0 18px}
+legend{font:400 22px "Tiro Devanagari Marathi",serif;color:var(--green);padding:0 6px}
+legend small,.lbl small,.opt small{font:400 15px "Tiro Devanagari Marathi",Mukta,serif;color:var(--mute)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+@media (max-width:620px){.row{grid-template-columns:1fr}}
+.f{display:flex;flex-direction:column;gap:4px;margin:0 0 14px}
+.lbl{font-weight:600}
+.req{color:var(--gold);font-weight:700}
+.hint{font-size:14px;color:var(--mute)}
+input[type=text],input[type=email],input[type=tel],input[type=url],select,textarea{width:100%;font:17px Mukta,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:96px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px 14px;margin:6px 0 10px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;line-height:1.35}
+.opt:has(input:checked){border-color:var(--green);background:var(--soft)}
+.opt input{margin-top:4px;accent-color:var(--green);flex:none;width:18px;height:18px}
+.opt span b{display:block}
+.check{display:flex;gap:10px;align-items:flex-start;margin:10px 0;line-height:1.4}
+.check input{margin-top:4px;accent-color:var(--green);flex:none;width:18px;height:18px}
+.tel{display:flex;gap:8px}.tel select{flex:0 0 auto;width:auto;max-width:46%}.tel input{flex:1}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button{font:700 18px Mukta,sans-serif;background:var(--green);color:light-dark(#fff,#0c1622);border:0;border-radius:10px;padding:12px 22px;min-height:48px;cursor:pointer}
+button[disabled]{opacity:.6;cursor:wait}
+#msg{margin:14px 0 0;padding:12px 16px;border-radius:10px;display:none}
+#msg.ok{display:block;background:var(--soft);border-left:4px solid var(--green)}
+#msg.err{display:block;background:var(--soft);border-left:4px solid var(--gold)}
+.privacy{font-size:15px;color:var(--mute)}
+.roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px;margin:0 0 28px}
+.role{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.role h3{margin:0 0 2px;font-size:19px;color:var(--green)}.role h3 small{font:400 15px "Tiro Devanagari Marathi",serif;color:var(--mute)}
+.role ul{margin:0;padding-left:18px;font-size:16px;line-height:1.5}.role li{margin:3px 0}
+.ctx{background:var(--soft);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 14px;margin:0 0 18px;font-size:16px}
+.stars{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}.stars .opt{flex:1 1 150px}
+</style>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="index.html">Gokhale Kulavruttanta · <span lang="mr">गोखले कुलवृत्तान्त</span></a>
+<nav aria-label="Site"><a href="families/">घराणी · Families</a><a href="places/">ठिकाणे · Places</a><a href="map.html">नकाशा · Map</a><a href="articles.html">लेख · Articles</a><a href="gallery.html">छायाचित्रे · Photos</a><a href="articles.html#why-this-site">परिचय · About</a></nav></div></header>
+<main>
+<nav class="bc" aria-label="Breadcrumb"><a href="index.html">Home</a> › Feedback</nav>
+<h1><span lang="mr">अभिप्राय</span><small>Share your feedback</small></h1>
+<p class="lede">Thank you for visiting. This site is still young, and your view of it matters more than anything else right now: what works, what doesn't, what is missing, and whether you would like to be part of it. A sentence or two is plenty. <span class="mr">तुमचे मत कळवा; दोन ओळीही पुरेशा आहेत.</span> If you haven't yet, you may like to read <a href="articles.html#why-this-site">the story behind this site</a>.</p>
+
+<form id="feedback" novalidate>
+<fieldset>
+  <legend>What you think <small>· तुमचे मत</small></legend>
+  <p class="hint" style="margin:0">How useful is the site to you? <small class="mr">ही वेबसाइट तुम्हाला कितपत उपयोगी वाटली?</small></p>
+  <div class="stars">
+    <label class="opt"><input type="radio" name="useful" value="Very useful"><span><b>Very useful</b><small>खूप उपयोगी</small></span></label>
+    <label class="opt"><input type="radio" name="useful" value="Somewhat useful"><span><b>Somewhat</b><small>काही प्रमाणात</small></span></label>
+    <label class="opt"><input type="radio" name="useful" value="Not yet"><span><b>Not yet</b><small>अजून नाही</small></span></label>
+  </div>
+  <label class="f"><span class="lbl">What did you like? <small>· काय आवडले?</small></span><textarea name="liked" maxlength="2000" placeholder="Something you found, enjoyed or would show a relative"></textarea></label>
+  <label class="f"><span class="lbl">What could be better, or is missing? <small>· काय सुधारता येईल, काय हवे आहे?</small></span><textarea name="improve" maxlength="3000" placeholder="Anything that was hard to find, confusing or not there yet"></textarea></label>
+</fieldset>
+
+<fieldset>
+  <legend>Your interest <small>· तुमची आवड</small></legend>
+  <p class="hint" style="margin:0">Would any of these interest you? Choose any, or none. <small class="mr">काही आवडत असल्यास निवडा; बंधन नाही.</small></p>
+  <div class="opts">
+    <label class="opt"><input type="checkbox" name="interest" value="Keep me updated"><span><b>Keep me updated</b><small>पुढील कामाची माहिती कळवा</small></span></label>
+    <label class="opt"><input type="checkbox" name="interest" value="Help with the project"><span><b>I'd like to help</b><small>मदत करायला आवडेल</small></span></label>
+    <label class="opt"><input type="checkbox" name="interest" value="Family news since 1978"><span><b>Add my family's news since 1978</b><small>१९७८ नंतरची माहिती</small></span></label>
+    <label class="opt"><input type="checkbox" name="interest" value="Has book, photos or papers"><span><b>I have the book, photos or old papers</b><small>ग्रंथ, छायाचित्रे, कागदपत्रे</small></span></label>
+  </div>
+  <label class="f"><span class="lbl">Your घराणे, if you know it <small>· तुमचे घराणे</small></span>
+    <select name="gharane" id="gharane"><option value="">Not sure / not listed</option></select></label>
+  <label class="f"><span class="lbl">Anything else? <small>· आणखी काही?</small></span><textarea name="message" maxlength="2000"></textarea></label>
+</fieldset>
+
+<fieldset>
+  <legend>About you <small>· तुमच्याविषयी</small></legend>
+  <div class="row">
+    <label class="f"><span class="lbl">Name <small>· नाव</small> <span class="req">*</span></span><input type="text" name="name" required maxlength="120" autocomplete="name"></label>
+    <label class="f"><span class="lbl">Email <small>· ईमेल</small> <span class="req">*</span></span><input type="email" name="email" required maxlength="160" autocomplete="email"></label>
+  </div>
+  <label class="f"><span class="lbl">City and country <small>· शहर, देश</small></span><input type="text" name="city" maxlength="120" placeholder="Pune, India"></label>
+  <label class="check"><input type="checkbox" name="consent" value="Yes" required><span><b>I agree that my details are kept privately and used only to reply to me about this project. <span class="req">*</span></b> <small class="mr">माझी माहिती खाजगी ठेवली जाईल आणि फक्त या उपक्रमासंबंधी संपर्कासाठी वापरली जाईल, याला माझी संमती आहे.</small></span></label>
+  <p class="privacy">Your answers go to a private spreadsheet that only I can open. They are never published or shared. Write to me any time and I will delete them.</p>
+  <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+</fieldset>
+
+<button type="submit" id="send">Send · पाठवा</button>
+<div id="msg" role="status" aria-live="polite"></div>
+</form>
+<p class="ctx" style="margin-top:24px">Want to help more actively? <a href="join.html">Get involved →</a> Found a mistake in a family's entry? <a href="correct.html">Suggest a correction →</a></p>
+</main>
+<footer>Thank you for taking the time. <span class="mr">धन्यवाद.</span></footer>
+<script>
+{
+// Same Google Apps Script web app as join.html and correct.html (tools/join-form/Code.gs, form type "feedback").
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxG9chSrv0TM1UgRRJ5cM8mZZmzAWmzzhYClW58VEO3l7CiKGTqe3frU3cFg4EySkiYRg/exec';
+const FALLBACK = 'mailto:tushar.gokhale@gmail.com?subject=Feedback%20on%20gokhale.com';
+const form = document.getElementById('feedback'), msg = document.getElementById('msg'), send = document.getElementById('send');
+const started = Date.now();
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('data/index.json').then(r => r.json()).then(idx => {
+  document.getElementById('gharane').insertAdjacentHTML('beforeend', idx.map(g =>
+    `<option value="${esc(g.number)} ${esc(g.village_en || '')}">${esc(g.number)} · ${esc(g.village_mr || '')}${g.village_en ? ' (' + esc(g.village_en) + ')' : ''}</option>`).join(''));
+}).catch(() => {});
+function show(kind, html) { msg.className = kind; msg.innerHTML = html; }
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const interest = [...form.querySelectorAll('input[name=interest]:checked')];
+  let bad = [...form.querySelectorAll('[required]')].find(el => !el.checkValidity());
+  const said = form.useful.value || interest.length || ['liked', 'improve', 'message'].some(k => form[k].value.trim());
+  if (!bad && !said) bad = form.liked;
+  if (bad) {
+    show('err', 'Please fill in the fields marked <span class="req">*</span>, and tell us at least one thing. <span class="mr">कृपया * असलेली माहिती भरा आणि थोडा तरी अभिप्राय द्या.</span>');
+    bad.focus(); return;
+  }
+  const fd = new FormData(form);
+  const body = new URLSearchParams();
+  for (const [k, v] of fd) if (k !== 'interest') body.append(k, v);
+  body.append('interest', interest.map(r => r.value).join('; '));
+  body.append('form', 'feedback');
+  body.append('elapsed', String(Math.round((Date.now() - started) / 1000)));
+  body.append('page_lang', navigator.language || '');
+  send.disabled = true; show('ok', 'Sending… <span class="mr">पाठवत आहे…</span>');
+  try {
+    const r = await fetch(ENDPOINT, { method: 'POST', body });
+    const j = await r.json();
+    if (!j.ok) throw new Error(j.error || 'failed');
+    form.reset();
+    show('ok', '<b>Thank you for your feedback. A confirmation email is on its way.</b> <span class="mr">अभिप्रायाबद्दल मनःपूर्वक धन्यवाद!</span> If you would like to help, you can also <a href="join.html">get involved</a>.');
+    msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } catch (err) {
+    show('err', `Sorry, that did not go through. Please try again, or <a href="${FALLBACK}">write to me by email</a>.`);
+  } finally { send.disabled = false; }
+});
+}
+</script>
+</body>
+</html>

@@ -356,6 +356,106 @@
   "words_mr": 957
  },
  {
+  "slug": "why-this-site",
+  "title_mr": "या वेबसाइटमागची गोष्ट",
+  "title_en": "The story behind this site",
+  "summary": "New for the digital edition: Tushar Gokhale's personal story of how this site came about. His grandfather's stories of घराणे 48 moving from Ajgaon to Haripur, finding his grandfather, father and uncles in the book, the first borrowed copy in 2004, years on the back burner in America, the 2022 photocopy, the gokhale.com domain, and how AI finally made it possible. It ends with a request for your feedback and help.",
+  "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: ही वेबसाइट कशी तयार झाली, याबद्दल तुषार गोखले यांचे मनोगत. आजगावहून हरिपूरला आलेल्या घराणे ४८ च्या आजोबांच्या गोष्टी, कुलवृत्तान्तात सापडलेले आजोबा, वडील आणि काका, २००४ मध्ये पहिल्यांदा पाहिलेला कुलवृत्तान्त, अमेरिकेत मागे पडलेले काम, २०२२ मधील झेरॉक्स, gokhale.com हे डोमेन, आणि AI tools मुळे अखेर आकाराला आलेला प्रकल्प. शेवटी अभिप्राय आणि मदतीसाठी विनंती.",
+  "source": "Written for the digital edition (2026)",
+  "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६)",
+  "group": "intro",
+  "orig": "en",
+  "origin": "new",
+  "author_en": "Tushar Gokhale, 2026",
+  "author_mr": "तुषार गोखले, २०२६",
+  "toc": [
+   {
+    "id": "grandfather-s-stories",
+    "title": "Grandfather's stories"
+   },
+   {
+    "id": "2004-i-finally-saw-it",
+    "title": "2004: I finally saw it"
+   },
+   {
+    "id": "2022-a-fresh-start",
+    "title": "2022: a fresh start"
+   },
+   {
+    "id": "gokhale-com-and-then-ai",
+    "title": "gokhale.com, and then AI"
+   },
+   {
+    "id": "what-it-could-become",
+    "title": "What it could become"
+   },
+   {
+    "id": "what-is-next",
+    "title": "What is next?"
+   }
+  ],
+  "words": 711,
+  "langs": {
+   "en": "full",
+   "mr": "full"
+  },
+  "summary_en": "New for the digital edition: Tushar Gokhale's personal story of how this site came about. His grandfather's stories of gharane 48 moving from Ajgaon to Haripur, finding his grandfather, father and uncles in the book, the first borrowed copy in 2004, years on the back burner in America, the 2022 photocopy, the gokhale.com domain, and how AI finally made it possible. It ends with a request for your feedback and help.",
+  "toc_en": [
+   {
+    "id": "grandfather-s-stories",
+    "title": "Grandfather's stories"
+   },
+   {
+    "id": "2004-i-finally-saw-it",
+    "title": "2004: I finally saw it"
+   },
+   {
+    "id": "2022-a-fresh-start",
+    "title": "2022: a fresh start"
+   },
+   {
+    "id": "gokhale-com-and-then-ai",
+    "title": "gokhale.com, and then AI"
+   },
+   {
+    "id": "what-it-could-become",
+    "title": "What it could become"
+   },
+   {
+    "id": "what-is-next",
+    "title": "What is next?"
+   }
+  ],
+  "words_en": 661,
+  "toc_mr": [
+   {
+    "id": "आजोबांच्या-गोष्टी",
+    "title": "आजोबांच्या गोष्टी"
+   },
+   {
+    "id": "२००४-अखेर-कुलवृत्तान्त-पाहिला",
+    "title": "२००४: अखेर कुलवृत्तान्त पाहिला"
+   },
+   {
+    "id": "२०२२-नवी-सुरुवात",
+    "title": "२०२२: नवी सुरुवात"
+   },
+   {
+    "id": "gokhale-com-आणि-मग-ai",
+    "title": "gokhale.com, आणि मग AI"
+   },
+   {
+    "id": "पुढे-काय-होऊ-शकते",
+    "title": "पुढे काय होऊ शकते"
+   },
+   {
+    "id": "पुढे-काय",
+    "title": "पुढे काय?"
+   }
+  ],
+  "words_mr": 564
+ },
+ {
   "slug": "intro-front",
   "title_mr": "ग्रंथारंभ: अर्पण, शुभेच्छा आणि कार्यकारी मंडळ",
   "title_en": "The book's opening: dedication, good wishes and the committee",
