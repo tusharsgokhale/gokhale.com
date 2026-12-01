@@ -42,7 +42,7 @@ Modern digital tools can also bring this history to life. We could go back in ti
 
 Work continues on making the site editable, so families can fill the gaps, both from before 1978 and in the years since.
 
-This site is a start, far from finished, and it rests on the work of the elders who made the 1978 book. We now have a chance to take it further and keep it safe. I can't do it alone, and I would be grateful for your help.
+This site is a start, far from finished, and it rests on the work of the elders who made the 1978 book. We now have a chance to take it further and keep it safe.
 
 - **Tell me what you think.** Every comment helps: [share your feedback](feedback.html).
 - **Join me.** Be part of what comes next: [get involved](join.html).
