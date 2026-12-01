@@ -277,6 +277,7 @@ function show(p){
   if(p.customs)s+=`<h3>Family customs (कुलाचार)</h3><p class="mr" style="margin:0">${esc(p.customs)}</p>`;
   if(p.notes)s+=`<h3>Notes</h3><ul class="tidy">${p.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`;
   if(p.uncertain?.length)s+=`<h3>Reading to check</h3>${p.uncertain.map(n=>`<div class="warn">${esc(n)}</div>`).join('')}`;
+  s+=`<p style="margin-top:22px"><a href="correct.html?g=${encodeURIComponent(DATA.meta.number)}&amp;p=${encodeURIComponent(p.id)}&amp;n=${encodeURIComponent(p.full_name_en||p.name_en||p.name_mr||'')}" style="color:var(--green);font-weight:600">✎ Suggest a correction to this entry · सुधारणा सुचवा</a></p>`;
   panel.innerHTML=s;panel.classList.add('open');panel.scrollTop=0;
 }
 function about(){
@@ -286,7 +287,8 @@ function about(){
   ${(M.articles||[]).map(a=>`<p><a href="articles.html#${encodeURIComponent(a.slug)}" style="color:var(--green);font-weight:600">Read: ${esc(a.title)} →</a></p>`).join('')}
   <h3>How to read the tree</h3><ul class="tidy"><li>The tree reads top to bottom, one row per generation; the <b>→</b> button beside Spouses turns it to read left to right. Tap a name to see everything recorded about that person.</li><li>Under each name is the decade of birth. <b style="color:var(--blue)">b. 1890s</b> comes from the book (a birth date or a recorded age); <i>b. c. 1890s</i> is an estimate worked out from the generations around them.</li><li>Tap a dot to fold or unfold that branch. Gold dots are folded.</li><li><span style="color:var(--vio)">⚭ Violet names</span> are wives, husbands and in-laws. Tap one to see their own family.</li><li><b>Show ancestors</b> on any person draws their family bottom-up: parents, grandparents, and the mother's side where the book names it.</li><li><span style="color:var(--gold)">★</span> ${esc(M.legend?.living||'living when the data was collected')}.</li><li><span style="color:var(--rose)">Coral names</span> are daughters.</li><li><span style="color:var(--gold)">?</span> marks a reading worth checking.</li>${M.privacy?`<li>${esc(M.privacy)}</li>`:''}</ul>
   <h3>In numbers</h3><dl><dt>Family members</dt><dd>${all.length} (${all.filter(p=>p.gender==='M').length} sons, ${all.filter(p=>p.gender==='F').length} daughters)</dd><dt>Spouses</dt><dd>${Object.values(P).filter(p=>p.kind==='spouse'||p.kind==='husband').length}</dd><dt>Marked ★</dt><dd>${liv}</dd><dt>Generations</dt><dd>${d3.max(all,p=>p.gen)}</dd></dl>
-  ${unc.length?`<h3>Readings to check</h3>${unc.map(p=>`<div class="warn">${pl(p.id)} ${esc(p.uncertain.join(' '))}</div>`).join('')}`:''}`;
+  ${unc.length?`<h3>Readings to check</h3>${unc.map(p=>`<div class="warn">${pl(p.id)} ${esc(p.uncertain.join(' '))}</div>`).join('')}`:''}
+  <p style="margin-top:22px"><a href="correct.html?g=${encodeURIComponent(M.number)}" style="color:var(--green);font-weight:600">✎ Suggest a correction to this घराणे · सुधारणा सुचवा</a></p>`;
   panel.classList.add('open');panel.scrollTop=0;
 }
 function chips(){document.getElementById('chips').innerHTML=VSO.map(k=>`<button class="chip" data-vs="${k}" aria-pressed="${vs===k}" title="${esc(VSH[k]||'All branches')}">${esc(VSN[k])}</button>`).join('')}

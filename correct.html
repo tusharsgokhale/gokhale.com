@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suggest a correction · सुधारणा सुचवा · Gokhale Kulavruttanta</title>
+<meta name="description" content="Spotted a mistake in the Gokhale Kulavruttanta? Suggest a correction to a name, date, relationship or page.">
+<link rel="canonical" href="https://www.gokhale.com/correct.html">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1769aa">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css">
+<style>
+/* The volunteer form: one calm column on paper cards, each card a group of questions. */
+main{max-width:820px}
+.lede{color:var(--mute);margin:4px 0 22px}
+fieldset{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 22px 20px;margin:0 0 18px}
+legend{font:400 22px "Tiro Devanagari Marathi",serif;color:var(--green);padding:0 6px}
+legend small,.lbl small,.opt small{font:400 15px "Tiro Devanagari Marathi",Mukta,serif;color:var(--mute)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+@media (max-width:620px){.row{grid-template-columns:1fr}}
+.f{display:flex;flex-direction:column;gap:4px;margin:0 0 14px}
+.lbl{font-weight:600}
+.req{color:var(--gold);font-weight:700}
+.hint{font-size:14px;color:var(--mute)}
+input[type=text],input[type=email],input[type=tel],input[type=url],select,textarea{width:100%;font:17px Mukta,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:96px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px 14px;margin:6px 0 10px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;line-height:1.35}
+.opt:has(input:checked){border-color:var(--green);background:var(--soft)}
+.opt input{margin-top:4px;accent-color:var(--green);flex:none;width:18px;height:18px}
+.opt span b{display:block}
+.check{display:flex;gap:10px;align-items:flex-start;margin:10px 0;line-height:1.4}
+.check input{margin-top:4px;accent-color:var(--green);flex:none;width:18px;height:18px}
+.tel{display:flex;gap:8px}.tel select{flex:0 0 auto;width:auto;max-width:46%}.tel input{flex:1}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button{font:700 18px Mukta,sans-serif;background:var(--green);color:light-dark(#fff,#0c1622);border:0;border-radius:10px;padding:12px 22px;min-height:48px;cursor:pointer}
+button[disabled]{opacity:.6;cursor:wait}
+#msg{margin:14px 0 0;padding:12px 16px;border-radius:10px;display:none}
+#msg.ok{display:block;background:var(--soft);border-left:4px solid var(--green)}
+#msg.err{display:block;background:var(--soft);border-left:4px solid var(--gold)}
+.privacy{font-size:15px;color:var(--mute)}
+.roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px;margin:0 0 28px}
+.role{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.role h3{margin:0 0 2px;font-size:19px;color:var(--green)}.role h3 small{font:400 15px "Tiro Devanagari Marathi",serif;color:var(--mute)}
+.role ul{margin:0;padding-left:18px;font-size:16px;line-height:1.5}.role li{margin:3px 0}
+.ctx{background:var(--soft);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 14px;margin:0 0 18px;font-size:16px}
+</style>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="index.html">Gokhale Kulavruttanta · <span lang="mr">गोखले कुलवृत्तान्त</span></a>
+<nav aria-label="Site"><a href="families/">घराणी · Families</a><a href="places/">ठिकाणे · Places</a><a href="map.html">नकाशा · Map</a><a href="articles.html">लेख · Articles</a><a href="gallery.html">छायाचित्रे · Photos</a></nav></div></header>
+<main>
+<nav class="bc" aria-label="Breadcrumb"><a href="index.html">Home</a> › Suggest a correction</nav>
+<h1><span lang="mr">सुधारणा सुचवा</span><small>Suggest a correction</small></h1>
+<p class="lede">The 1978 book was set by hand and copied here by hand, so mistakes creep in: a misread name, a wrong date, a child under the wrong parent, a family news item since 1978. If you know better, please tell us. Every suggestion is checked against the book and your sources before anything changes. <span class="mr">चूक आढळल्यास कृपया कळवा; तपासून दुरुस्ती केली जाईल.</span></p>
+
+<form id="fix" novalidate>
+<div class="ctx" id="ctxbox" hidden></div>
+<fieldset>
+  <legend>The correction <small>· सुधारणा</small></legend>
+  <label class="f"><span class="lbl">What is this about? <small>· कोणाबद्दल / कोणत्या पानाबद्दल</small> <span class="req">*</span></span><textarea name="context" required maxlength="600" style="min-height:70px" placeholder="The person, घराणे or page, for example: Moreshwar Balaji Gokhale, घराणे 48 (Ajgaon)"></textarea></label>
+  <label class="f"><span class="lbl">What the site says now <small>· सध्या काय लिहिले आहे</small></span><textarea name="current" maxlength="1500" style="min-height:70px" placeholder="Optional: copy the words or date that are wrong"></textarea></label>
+  <label class="f"><span class="lbl">Your suggested change <small>· तुमची सुधारणा</small> <span class="req">*</span></span><textarea name="suggestion" required maxlength="3000" style="min-height:120px" placeholder="What it should say, in English or मराठी"></textarea></label>
+  <label class="f"><span class="lbl">How do you know? <small>· माहितीचा आधार</small></span><textarea name="source" maxlength="1000" style="min-height:70px" placeholder="Optional: family papers, a certificate, a relative's memory, another book…"></textarea></label>
+  <label class="f"><span class="lbl">Your relation to this person or family <small>· तुमचे नाते</small></span><input type="text" name="relation" maxlength="200" placeholder="Optional: e.g. grandson, niece, same घराणे"></label>
+</fieldset>
+
+<fieldset>
+  <legend>About you <small>· तुमच्याविषयी</small></legend>
+  <p class="hint" style="margin:0 0 10px">So we can ask a question if something is unclear. Never published.</p>
+  <div class="row">
+    <label class="f"><span class="lbl">Full name <small>· पूर्ण नाव</small> <span class="req">*</span></span><input type="text" name="name" required maxlength="120" autocomplete="name"></label>
+    <label class="f"><span class="lbl">Email <small>· ईमेल</small> <span class="req">*</span></span><input type="email" name="email" required maxlength="160" autocomplete="email"></label>
+  </div>
+  <label class="f"><span class="lbl">Phone, with country code <small>· फोन</small> <span class="req">*</span></span><span class="tel"><select name="cc" aria-label="Country code" autocomplete="tel-country-code"><option value="+1" selected>+1 US/CA</option><option value="+91">+91 IN</option><option value="+44">+44 UK</option><option value="+61">+61 AU</option><option value="+64">+64 NZ</option><option value="+65">+65 SG</option><option value="+971">+971 AE</option><option value="+974">+974 QA</option><option value="+966">+966 SA</option><option value="+968">+968 OM</option><option value="+973">+973 BH</option><option value="+965">+965 KW</option><option value="+49">+49 DE</option><option value="+31">+31 NL</option><option value="+33">+33 FR</option><option value="+41">+41 CH</option><option value="+46">+46 SE</option><option value="+353">+353 IE</option><option value="+27">+27 ZA</option><option value="+254">+254 KE</option><option value="+60">+60 MY</option><option value="+81">+81 JP</option><option value="+852">+852 HK</option><option value="+977">+977 NP</option></select><input type="tel" name="phone_local" required maxlength="24" autocomplete="tel-national" placeholder="xxx xxx xxxx" pattern="[0-9 ()\-]{6,24}" aria-label="Phone number"></span></label>
+  <label class="check"><input type="checkbox" name="consent" value="Yes" required><span><b>I agree that my details are kept privately and used only to follow up on this correction. <span class="req">*</span></b> <small class="mr">माझी माहिती खाजगी ठेवली जाईल आणि फक्त या सुधारणेसंबंधी संपर्कासाठी वापरली जाईल, याला माझी संमती आहे.</small></span></label>
+  <p class="privacy">Your answers go to a private spreadsheet that only the organisers can open. You will get a short email confirming we received it.</p>
+  <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+</fieldset>
+
+<button type="submit" id="send">Send · पाठवा</button>
+<div id="msg" role="status" aria-live="polite"></div>
+</form>
+<p class="note" style="margin-top:28px">Would you like to help more regularly? <a href="join.html">Get involved →</a></p>
+</main>
+<footer>Thank you for helping keep the record true. <span class="mr">धन्यवाद.</span></footer>
+<script>
+{
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxG9chSrv0TM1UgRRJ5cM8mZZmzAWmzzhYClW58VEO3l7CiKGTqe3frU3cFg4EySkiYRg/exec';
+const FALLBACK = 'mailto:tushar.gokhale@gmail.com?subject=Correction%20for%20the%20Gokhale%20Kulavruttanta';
+const form = document.getElementById('fix'), msg = document.getElementById('msg'), send = document.getElementById('send');
+const started = Date.now();
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Context passed from the page the reader came from: ?g=48&p=v1-moro&n=Name&page=families/48/
+const q = new URLSearchParams(location.search), cut = (v, n) => (v || '').slice(0, n);
+const ctx = { g: cut(q.get('g'), 20), p: cut(q.get('p'), 80), n: cut(q.get('n'), 160), page: cut(q.get('page'), 200).replace(/^\/+/, '') };
+const safePage = /^[a-z0-9_.\-\/#:%]*$/i.test(ctx.page) && !/^[a-z]+:/i.test(ctx.page) ? ctx.page : '';
+{ const m = safePage.match(/^families\/(\d+[a-z]?)\//i); if (m && !ctx.g) ctx.g = m[1]; }
+async function prefill() {
+  if (!ctx.g && !ctx.n && !safePage) return;
+  let fam = '';
+  if (ctx.g) { try { const idx = await fetch('data/index.json').then(r => r.json()); const m = idx.find(x => x.number === ctx.g); fam = m ? `घराणे ${m.number} · ${m.village_mr || ''}${m.village_en ? ' (' + m.village_en + ')' : ''}` : `घराणे ${ctx.g}`; } catch (e) { fam = `घराणे ${ctx.g}`; } }
+  const text = [ctx.n, fam].filter(Boolean).join(', ') || safePage;
+  form.context.value = text;
+  const back = ctx.g ? `tree.html#${encodeURIComponent(ctx.g)}${ctx.p ? ':' + encodeURIComponent(ctx.p) : ''}` : safePage;
+  const box = document.getElementById('ctxbox');
+  box.innerHTML = `You are suggesting a correction for <b>${esc(text)}</b>.${back ? ` <a href="${esc(back)}">Back to that page</a>` : ''}`;
+  box.hidden = false;
+}
+prefill();
+function show(kind, html) { msg.className = kind; msg.innerHTML = html; }
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const bad = [...form.querySelectorAll('[required]')].find(el => !el.checkValidity());
+  if (bad) { show('err', 'Please fill in the fields marked <span class="req">*</span>. <span class="mr">कृपया * असलेली माहिती भरा.</span>'); bad.focus(); return; }
+  const fd = new FormData(form), body = new URLSearchParams();
+  for (const [k, v] of fd) if (!['cc', 'phone_local'].includes(k)) body.append(k, v);
+  body.append('form', 'correction');
+  body.append('phone', fd.get('cc') + ' ' + String(fd.get('phone_local')).trim());
+  body.append('gharane', ctx.g); body.append('person', ctx.p); body.append('page', safePage);
+  body.append('elapsed', String(Math.round((Date.now() - started) / 1000)));
+  body.append('page_lang', navigator.language || '');
+  send.disabled = true; show('ok', 'Sending… <span class="mr">पाठवत आहे…</span>');
+  try {
+    const r = await fetch(ENDPOINT, { method: 'POST', body });
+    const j = await r.json();
+    if (!j.ok) throw new Error(j.error || 'failed');
+    ['current', 'suggestion', 'source'].forEach(k => form[k].value = '');
+    show('ok', '<b>Thank you. We have your suggestion and will check it before changing anything. A confirmation email is on its way.</b> <span class="mr">धन्यवाद! सुधारणा मिळाली; तपासून बदल करू.</span> You can send another one using the same form.');
+    msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  } catch (err) {
+    show('err', `Sorry, that did not go through. Please try again, or <a href="${FALLBACK}">send it by email</a>.`);
+  } finally { send.disabled = false; }
+});
+}
+</script>
+</body>
+</html>
