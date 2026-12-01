@@ -70,6 +70,10 @@ dialog .cap a{color:var(--green);font-weight:600}
 dialog .nav{margin-left:auto;display:flex;gap:6px}
 dialog .nav button{font:600 15px Mukta,sans-serif;min-width:44px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
 .note{color:var(--mute);font-size:14px;margin-top:14px}
+.ai{border:1px solid #d9a441;background:#fdf6e3;color:#5a4410;border-radius:8px;padding:10px 14px;font-size:14px;margin:0 0 14px}body.orig .ai{display:none}
+.ph{position:relative}.badge{position:absolute;left:6px;top:6px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:2px 6px;border-radius:4px;letter-spacing:.02em}body.orig .badge{display:none}
+#aib{flex-basis:100%;font-size:13px;color:#8a5a00}body.orig #aib{display:none}
+@media (prefers-color-scheme:dark){.ai{background:#2b2310;color:#f0d9a0;border-color:#8a6a20}#aib{color:#e0b860}}
 footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
 </style>
 </head>
@@ -83,14 +87,15 @@ footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1
   <div class="controls">
     <input type="search" id="q" placeholder="Search a name · नाव शोधा" aria-label="Search a name">
     <select id="fam" aria-label="Family"><option value="">All families · सर्व घराणी</option></select>
-    <span class="seg" role="group" aria-label="Photo version"><button data-pm="e" aria-pressed="true">Restored</button><button data-pm="o" aria-pressed="false">Original scan</button></span>
+    <span class="seg" role="group" aria-label="Photo version"><button data-pm="e" aria-pressed="true">AI recreation</button><button data-pm="o" aria-pressed="false">Original scan</button></span>
     <span class="count" id="count"></span>
   </div>
+  <p class="ai" id="ai"><b>These are AI recreations, not original photographs.</b> An AI image model redrew each printed photo from the book, so faces, clothing, colours and backgrounds are its best guess and may be wrong. Switch to <b>Original scan</b> to see each photo exactly as printed in the 1978 book. Spotted a mistake? Open a photo and choose <b>Suggest a correction</b>. <span class="mr">ही छायाचित्रे AI ने पुन्हा तयार केली आहेत; मूळ छायाचित्रे नाहीत.</span></p>
   <div class="grid" id="grid"></div>
   <button class="more" id="more" hidden>Show more</button>
-  <p class="note">Restored photos are straightened, cleaned, enlarged and coloured by computer. The colours are a guess, not a record. Switch to <b>Original scan</b> to see each photo as printed in the book.</p>
+  
 </main>
-<dialog id="dlg" aria-label="Photo"><div class="wrap"><img id="big" alt=""><div class="cap"><span class="nm mr" id="nm"></span><span id="en" class="count"></span><a id="go" href="#">Open in family tree →</a><span class="nav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button><button id="x" aria-label="Close">✕</button></span></div></div></dialog>
+<dialog id="dlg" aria-label="Photo"><div class="wrap"><img id="big" alt=""><div class="cap"><span class="nm mr" id="nm"></span><span id="en" class="count"></span><span id="aib">AI recreation, not the original photograph. Details may be wrong.</span><a id="go" href="#">Open in family tree →</a><a id="fix" href="correct.html">✎ Suggest a correction</a><span class="nav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button><button id="x" aria-label="Close">✕</button></span></div></div></dialog>
 <footer>Source: Gokhale Kulavruttanta (1978), and the families who shared their photographs for it.</footer>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -111,10 +116,11 @@ function filter(){
 function more(){
   const end=Math.min(VIEW.length,SHOWN+PAGE);let h='';
   for(let i=SHOWN;i<end;i++){const p=VIEW[i];
-    h+=`<button class="card" data-i="${i}"><span class="ph"><img data-i="${i}" src="${esc(pick(p))}" alt="${esc(p.n)}" loading="lazy"></span><span class="t"><b class="mr">${esc(label(p))}</b><span>${!p.g?esc(p.e):(p.c&&p.c!==p.n?'with '+esc(p.e):esc(p.e))+' · घराणे '+esc(p.g)}</span></span></button>`}
+    h+=`<button class="card" data-i="${i}"><span class="ph"><img data-i="${i}" src="${esc(pick(p))}" alt="${esc(p.n)}" loading="lazy">${p.r?'<span class="badge">AI</span>':''}</span><span class="t"><b class="mr">${esc(label(p))}</b><span>${!p.g?esc(p.e):(p.c&&p.c!==p.n?'with '+esc(p.e):esc(p.e))+' · घराणे '+esc(p.g)}</span></span></button>`}
   $('grid').insertAdjacentHTML('beforeend',h);SHOWN=end;$('more').hidden=SHOWN>=VIEW.length}
 function open(i){CUR=(i+VIEW.length)%VIEW.length;const p=VIEW[CUR];
   $('big').src=pick(p);$('big').alt=p.n;$('nm').textContent=p.c&&p.c!==p.n?p.c:p.n;$('en').textContent=!p.g?p.e:`${p.c&&p.c!==p.n?'In the tree under '+p.e:p.e} · घराणे ${p.g}`;
+  $('aib').hidden=!p.r;$('fix').href='correct.html?'+new URLSearchParams({g:p.g||'',p:p.id||'',n:'Photo: '+(p.c&&p.c!==p.n?p.c:p.n)+' ('+String(p.s).split('/').pop()+')',page:'gallery.html'+(p.g?'#'+p.g:'')}).toString();
   $('go').href=p.a||`tree.html#${encodeURIComponent(p.g)}:${encodeURIComponent(p.id)}`;$('go').textContent=p.al||'Open in family tree →';
   if(!$('dlg').open)$('dlg').showModal()}
 $('grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(+c.dataset.i)});
