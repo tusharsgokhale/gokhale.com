@@ -9,7 +9,7 @@ This folder is not uploaded to the site.
 1. In Google Drive, create a new Google Sheet, e.g. *Gokhale.com volunteers*. Keep it private
    (share it only with the organising team).
 2. In the sheet: **Extensions → Apps Script**. Delete the sample code, paste in all of `Code.gs`, and save.
-3. In the function menu at the top, pick `setup` and click **Run**. Google asks for permission
+3. In the function menu at the top (next to Run and Debug), pick **`setup`** and click **Run**. It creates both tabs, Responses and Corrections. Google asks for permission
    (the script edits this sheet and emails you a notice per submission); allow it. A *Responses*
    tab with headers appears.
 4. **Deploy → New deployment →** type *Web app*.

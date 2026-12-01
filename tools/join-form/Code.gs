@@ -71,18 +71,20 @@ const FORMS = {
     ],
   },
 };
-const headers = f => ['Received'].concat(f.fields.map(x => x[1])).concat(['Status', 'Notes']);
 
-/** Run once from the editor (and again after updating this script) to create the tabs. */
+/**
+ * Run this once from the editor: choose "setup" in the function menu, then Run.
+ * (Helpers end in _ so Apps Script keeps them out of that menu.)
+ * Run once from the editor (and again after updating this script) to create the tabs. */
 function setup() {
-  Object.keys(FORMS).forEach(k => sheetFor(FORMS[k]));
+  Object.keys(FORMS).forEach(k => sheetFor_(FORMS[k]));
 }
 
-function sheetFor(f) {
+function sheetFor_(f) {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   const sh = ss.getSheetByName(f.sheet) || ss.insertSheet(f.sheet);
   if (sh.getLastRow() === 0) {
-    const h = headers(f);
+    const h = ['Received'].concat(f.fields.map(x => x[1])).concat(['Status', 'Notes']);
     sh.appendRow(h);
     sh.setFrozenRows(1);
     sh.getRange(1, 1, 1, h.length).setFontWeight('bold');
@@ -91,7 +93,7 @@ function sheetFor(f) {
 }
 
 function doGet() {
-  return json({ ok: true, service: 'gokhale.com forms' });
+  return json_({ ok: true, service: 'gokhale.com forms' });
 }
 
 function doPost(e) {
@@ -99,17 +101,17 @@ function doPost(e) {
   const kind = p.form === 'correction' ? 'correction' : 'join';
   const f = FORMS[kind];
   // Bots: the hidden field is filled, or the form was sent impossibly fast. Pretend success.
-  if (p.website || Number(p.elapsed || 0) < MIN_SECONDS) return json({ ok: true });
+  if (p.website || Number(p.elapsed || 0) < MIN_SECONDS) return json_({ ok: true });
 
   const row = [new Date()];
   for (const [key, , max, required] of f.fields) {
-    const v = clean(p[key], max);
-    if (required && !v) return json({ ok: false, error: 'missing ' + key });
+    const v = clean_(p[key], max);
+    if (required && !v) return json_({ ok: false, error: 'missing ' + key });
     row.push(v);
   }
   const email = String(p.email || '').trim().toLowerCase();
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ ok: false, error: 'bad email' });
-  if (kind === 'join' && !clean(p.roles, 400) && !clean(p.role_other, 200)) return json({ ok: false, error: 'missing roles' });
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json_({ ok: false, error: 'bad email' });
+  if (kind === 'join' && !clean_(p.roles, 400) && !clean_(p.role_other, 200)) return json_({ ok: false, error: 'missing roles' });
   row.push('New', '');
 
   const cache = CacheService.getScriptCache();
@@ -119,11 +121,11 @@ function doPost(e) {
   let ackToday = 0;
   try {
     const count = Number(cache.get(day) || 0);
-    if (count >= DAILY_CAP) return json({ ok: false, error: 'busy' });
+    if (count >= DAILY_CAP) return json_({ ok: false, error: 'busy' });
     // Same person and same form within 2 minutes: treat as a double click.
     const key = kind[0] + Utilities.base64EncodeWebSafe(Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, email));
-    if (cache.get(key)) return json({ ok: true });
-    sheetFor(f).appendRow(row);
+    if (cache.get(key)) return json_({ ok: true });
+    sheetFor_(f).appendRow(row);
     cache.put(key, '1', 120);
     cache.put(day, String(count + 1), 21600);
     // At most one acknowledgement per address per 6 hours, so the form can't be used to flood someone.
@@ -135,23 +137,23 @@ function doPost(e) {
 
   const owner = Session.getEffectiveUser().getEmail();
   if (ACK && ackToday) {
-    try { acknowledge(kind, email, clean(p.name, 60), owner); } catch (err) { /* row is saved */ }
+    try { acknowledge_(kind, email, clean_(p.name, 60), owner); } catch (err) { /* row is saved */ }
   }
   if (NOTIFY) {
     try {
-      const lines = f.fields.map(([k, h]) => h + ': ' + clean(p[k], 3000)).filter(l => !/: $/.test(l));
-      MailApp.sendEmail(owner, 'New ' + f.label + ': ' + clean(p.name, 120),
+      const lines = f.fields.map(([k, h]) => h + ': ' + clean_(p[k], 3000)).filter(l => !/: $/.test(l));
+      MailApp.sendEmail(owner, 'New ' + f.label + ': ' + clean_(p.name, 120),
         lines.join('\n') + '\n\nOpen the sheet: ' + SpreadsheetApp.getActiveSpreadsheet().getUrl());
     } catch (err) { /* the row is saved; a failed notice is not fatal */ }
   }
-  return json({ ok: true });
+  return json_({ ok: true });
 }
 
 /**
  * The acknowledgement deliberately repeats none of what was typed except a short first name,
  * so nobody can use the form to send their own text to someone else's inbox.
  */
-function acknowledge(kind, to, name, owner) {
+function acknowledge_(kind, to, name, owner) {
   const first = String(name).replace(/[^\p{L}\p{M} .'-]/gu, '').trim().split(/\s+/)[0] || '';
   const hi = first ? 'Dear ' + first + ',' : 'Hello,';
   let subject, body;
@@ -174,12 +176,12 @@ function acknowledge(kind, to, name, owner) {
   MailApp.sendEmail({ to: to, subject: subject, body: body, name: 'Gokhale Kulavruttanta', replyTo: owner });
 }
 
-function clean(v, max) {
+function clean_(v, max) {
   let s = String(v == null ? '' : v).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, max);
   if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; // never let a cell run as a formula
   return s;
 }
 
-function json(o) {
+function json_(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
 }
