@@ -58,8 +58,8 @@ Work continues on making the site editable, so families can fill the gaps, both 
 
 This site is a start, and it rests on the work of the elders who made the 1978 book. Now we have a chance to take it further and keep it safe for our children.
 
-- **Tell me what you think.** Every comment helps: [share your feedback](feedback.html).
-- **Join me.** Be part of what comes next: [get involved](join.html).
+- **Share your thoughts.** Every comment helps: [share your feedback](feedback.html).
+- **Join in.** Be part of what comes next: [get involved](join.html).
 - **Fix a mistake.** Something wrong in your family's entry? [Suggest a correction](correct.html).
 
 Thank you for reading.
