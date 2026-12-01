@@ -26,7 +26,7 @@ Then I moved to America, with no access to the book, and with work and family th
 
 In 2017, a conversation with my brother-in-law Amit, who is putting the Godbole Kulavruttanta online, brought it back. By a happy coincidence, my second cousin, a friend of Amit's, had a copy. Amit photocopied the entire book, almost 1,500 pages, at his office, and I carried it back to America on one of my trips.
 
-After that, I began turning the pages into text with Google Docs, starting with the articles. But it was slow, clumsy work, and checking every line was very hard. Once again, the project slowed down.
+After that, I began turning the pages into text with Google Docs, starting with the articles. But it was slow, clumsy work, and checking every line was very hard. Rebuilding the family trees from the book's almost hand-drawn charts was even more cumbersome, and I could not get past two or three families. Once again, the project slowed down.
 
 ## gokhale.com, and then AI
 

@@ -394,7 +394,7 @@
     "title": "A humble request"
    }
   ],
-  "words": 619,
+  "words": 643,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -426,7 +426,7 @@
     "title": "A humble request"
    }
   ],
-  "words_en": 568,
+  "words_en": 592,
   "toc_mr": [
    {
     "id": "आजोबांच्या-गोष्टी",
@@ -453,7 +453,7 @@
     "title": "एक नम्र विनंती"
    }
   ],
-  "words_mr": 485
+  "words_mr": 505
  },
  {
   "slug": "intro-front",
