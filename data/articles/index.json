@@ -386,15 +386,15 @@
     "title": "gokhale.com, and then AI"
    },
    {
-    "id": "why-i-care",
-    "title": "Why I care"
+    "id": "what-it-could-become",
+    "title": "What it could become"
    },
    {
     "id": "a-humble-request",
     "title": "A humble request"
    }
   ],
-  "words": 643,
+  "words": 693,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -418,15 +418,15 @@
     "title": "gokhale.com, and then AI"
    },
    {
-    "id": "why-i-care",
-    "title": "Why I care"
+    "id": "what-it-could-become",
+    "title": "What it could become"
    },
    {
     "id": "a-humble-request",
     "title": "A humble request"
    }
   ],
-  "words_en": 592,
+  "words_en": 642,
   "toc_mr": [
    {
     "id": "आजोबांच्या-गोष्टी",
@@ -445,15 +445,15 @@
     "title": "gokhale.com, आणि मग AI"
    },
    {
-    "id": "मला-हे-का-महत्त्वाचे-वाटते",
-    "title": "मला हे का महत्त्वाचे वाटते"
+    "id": "पुढे-काय-होऊ-शकते",
+    "title": "पुढे काय होऊ शकते"
    },
    {
     "id": "एक-नम्र-विनंती",
     "title": "एक नम्र विनंती"
    }
   ],
-  "words_mr": 505
+  "words_mr": 545
  },
  {
   "slug": "intro-front",

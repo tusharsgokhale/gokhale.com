@@ -32,9 +32,11 @@ Around then, Milind Gokhale, who had owned gokhale.com for years, gave the domai
 
 Then came AI. I tried Claude, ChatGPT and Gemini, and the project finally came together, and fast. Today you can search every family in the book, explore it as a tree, and read the book's own words beside it. See [What's new in the digital edition](#digital-edition).
 
-## Why I care
+## What it could become
 
 Printed copies are hard to find, and the book stops in 1978. I want any Gokhale, anywhere, to find their family in seconds, read the stories their grandparents told, and add the generations that came after.
+
+Modern digital tools can also bring this history to life. We could go back in time and see where and how Gokhales may have lived in their day, something impossible to picture from the pages of the 1978 book. The [map](map.html), with its decade-by-decade slider, is a first step.
 
 ## A humble request
 
