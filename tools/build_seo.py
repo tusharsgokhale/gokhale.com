@@ -151,7 +151,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 </head>
 <body>
 <header><div class="in"><a class="brand" href="{up}index.html">Gokhale Kulavruttanta · <span lang="mr">गोखले कुलवृत्तान्त</span></a>
-<nav aria-label="Site"><a href="{up}families/">घराणी · Families</a><a href="{up}places/">ठिकाणे · Places</a><a href="{up}map.html">नकाशा · Map</a><a href="{up}articles.html">लेख · Articles</a><a href="{up}gallery.html">छायाचित्रे · Photos</a></nav></div></header>
+<nav aria-label="Site"><a href="{up}families/">घराणी · Families</a><a href="{up}places/">ठिकाणे · Places</a><a href="{up}map.html">नकाशा · Map</a><a href="{up}articles.html">लेख · Articles</a><a href="{up}gallery.html">छायाचित्रे · Photos</a><a href="{up}articles.html#why-this-site">परिचय · About</a></nav></div></header>
 <main>
 {body}
 </main>
