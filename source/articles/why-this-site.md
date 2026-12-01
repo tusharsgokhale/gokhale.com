@@ -6,13 +6,11 @@ _A personal note from me, Tushar Gokhale. I put this digital edition together. T
 
 ## My grandfather's stories
 
-I grew up hearing my grandfather's stories about our family. He told us how the Gokhales came to Haripur.
+I grew up hearing my grandfather's stories about our family. Our family is [घराणे 48](tree.html#48), the Gokhales of Ajgaon, a small village near Vengurle in the southern Konkan, known for its shrine of श्री वेताळ.
 
-Our family is [घराणे 48](tree.html#48), the Gokhales of Ajgaon. Ajgaon is a small village near Vengurle in the southern Konkan, known for its shrine of श्री वेताळ. The book says our family settled there about 250 years before it was written.
+My grandfather told us how his own grandfather came to Haripur in the early 1800s. Haripur sits right next to Sangli, where the Krishna and Warana rivers meet. The Patwardhan rulers of Sangli were settling the village then, and he was given a role at its vedshala, the school of Vedic learning. That is why we pray to Haripur's श्री संगमेश्वर as well as Ajgaon's वेताळ and श्री वेळणेश्वर.
 
-From Ajgaon, our ancestor कृष्णभट moved to Haripur, a village right next to Sangli where the Krishna and Warana rivers meet. He got a house and an inam there, and the family stayed. That is why we pray to Haripur's श्री संगमेश्वर as well as Ajgaon's वेताळ and श्री वेळणेश्वर.
-
-My grandfather moved to Sangli after the 1948 jalit, the burnings that followed Mahatma Gandhi's death. Haripur was close by, so we could visit our ancestral village often, and we did.
+After the 1948 jalit, the burnings that followed Mahatma Gandhi's death, my grandfather moved to Sangli, just a short way from Haripur.
 
 ## The book we never had
 
