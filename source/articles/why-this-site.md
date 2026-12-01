@@ -28,13 +28,15 @@ I knew right away that I wanted to put this book online.
 
 ## Life got busy
 
-Then I moved to America. I carried almost 1,500 pages with me. But scanning and converting them was slow with the tools of that time. With work and family, the project went to the back burner.
+Then I moved to America, and I had no access to the book. With work and family, the dream sat on the back burner.
 
 ## 2017: a fresh start
 
-In 2017 my brother-in-law Amit helped me. He is working on putting the Godbole Kulavruttanta online, so he knew what to do. Together we scanned almost 1,500 pages of the original. I still had no physical copy of my own, so these scans became my copy of the book.
+A conversation with my brother-in-law Amit brought it back. He is working on putting the Godbole Kulavruttanta online, and talking with him, I started looking for our book again.
 
-I began turning the pages into text with Google Docs, which could convert PDF pages in batches. I started with the articles. But it was clumsy work, and checking every line for mistakes was very hard. Once again, the project slowed down.
+Then a happy coincidence: my second cousin, a friend of Amit's, had a copy. Amit photocopied the entire book, almost 1,500 pages, at his office, and I carried the pages back to America on one of my trips. At last I had my own copy.
+
+I began turning the pages into text with Google Docs, which could convert PDF pages in batches. I started with the articles. But scanning and converting was slow, clumsy work, and checking every line for mistakes was very hard. Once again, the project slowed down.
 
 ## gokhale.com
 
@@ -50,7 +52,7 @@ Printed copies of the book are hard to find now, and the book stops in 1978. Man
 
 ## Will you help?
 
-This site is a start. It is far from finished, and it rests on the work of the elders who made the 1978 book. I am grateful to them. I also want to thank my grandfather for his stories, my friend for lending me her family's copy, Amit for the scans, and Milind for the domain.
+This site is a start. It is far from finished, and it rests on the work of the elders who made the 1978 book. I am grateful to them. I also want to thank my grandfather for his stories, my friend for lending me her family's copy, my second cousin for sharing the book, Amit for the copy, and Milind for the domain.
 
 We now have a chance to take this further and keep this work safe. I can't do it alone, and I would be grateful for your help.
 
