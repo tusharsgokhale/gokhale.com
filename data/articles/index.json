@@ -359,8 +359,8 @@
   "slug": "why-this-site",
   "title_mr": "ही वेबसाइट मी का केली",
   "title_en": "Why I made this site",
-  "summary": "New for the digital edition: Tushar Gokhale's personal story of how this site came about. His grandfather's stories of घराणे 48 moving from Ajgaon to Haripur, finding his grandfather, father and uncles in the book, the first borrowed copy in 2004, years on the back burner in America, the 2017 scans, the gokhale.com domain, and how AI finally made it possible. It ends with a request for your feedback and help.",
-  "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: ही वेबसाइट कशी तयार झाली, याबद्दल तुषार गोखले यांचे मनोगत. आजगावहून हरिपूरला आलेल्या घराणे ४८ च्या आजोबांच्या गोष्टी, ग्रंथात सापडलेले आजोबा, वडील आणि काका, २००४ मध्ये पहिल्यांदा पाहिलेला ग्रंथ, अमेरिकेत मागे पडलेले काम, २०१७ मधील स्कॅन, gokhale.com हे डोमेन, आणि AI मुळे अखेर आकाराला आलेला प्रकल्प. शेवटी अभिप्राय आणि मदतीसाठी विनंती.",
+  "summary": "New for the digital edition: Tushar Gokhale's personal story of how this site came about. His grandfather's stories of घराणे 48 moving from Ajgaon to Haripur, finding his grandfather, father and uncles in the book, the first borrowed copy in 2004, years on the back burner in America, the 2022 scans, the gokhale.com domain, and how AI finally made it possible. It ends with a request for your feedback and help.",
+  "summary_mr": "डिजिटल आवृत्तीसाठी नवा लेख: ही वेबसाइट कशी तयार झाली, याबद्दल तुषार गोखले यांचे मनोगत. आजगावहून हरिपूरला आलेल्या घराणे ४८ च्या आजोबांच्या गोष्टी, ग्रंथात सापडलेले आजोबा, वडील आणि काका, २००४ मध्ये पहिल्यांदा पाहिलेला ग्रंथ, अमेरिकेत मागे पडलेले काम, २०२२ मधील स्कॅन, gokhale.com हे डोमेन, आणि AI मुळे अखेर आकाराला आलेला प्रकल्प. शेवटी अभिप्राय आणि मदतीसाठी विनंती.",
   "source": "Written for the digital edition (2026)",
   "source_mr": "डिजिटल आवृत्तीसाठी नव्याने लिहिलेला (२०२६)",
   "group": "intro",
@@ -378,8 +378,8 @@
     "title": "2004: I finally saw it"
    },
    {
-    "id": "2017-a-fresh-start",
-    "title": "2017: a fresh start"
+    "id": "2022-a-fresh-start",
+    "title": "2022: a fresh start"
    },
    {
     "id": "gokhale-com-and-then-ai",
@@ -399,7 +399,7 @@
    "en": "full",
    "mr": "full"
   },
-  "summary_en": "New for the digital edition: Tushar Gokhale's personal story of how this site came about. His grandfather's stories of gharane 48 moving from Ajgaon to Haripur, finding his grandfather, father and uncles in the book, the first borrowed copy in 2004, years on the back burner in America, the 2017 scans, the gokhale.com domain, and how AI finally made it possible. It ends with a request for your feedback and help.",
+  "summary_en": "New for the digital edition: Tushar Gokhale's personal story of how this site came about. His grandfather's stories of gharane 48 moving from Ajgaon to Haripur, finding his grandfather, father and uncles in the book, the first borrowed copy in 2004, years on the back burner in America, the 2022 scans, the gokhale.com domain, and how AI finally made it possible. It ends with a request for your feedback and help.",
   "toc_en": [
    {
     "id": "grandfather-s-stories",
@@ -410,8 +410,8 @@
     "title": "2004: I finally saw it"
    },
    {
-    "id": "2017-a-fresh-start",
-    "title": "2017: a fresh start"
+    "id": "2022-a-fresh-start",
+    "title": "2022: a fresh start"
    },
    {
     "id": "gokhale-com-and-then-ai",
@@ -437,8 +437,8 @@
     "title": "२००४: अखेर कुलवृत्तान्त पाहिला"
    },
    {
-    "id": "२०१७-नवी-सुरुवात",
-    "title": "२०१७: नवी सुरुवात"
+    "id": "२०२२-नवी-सुरुवात",
+    "title": "२०२२: नवी सुरुवात"
    },
    {
     "id": "gokhale-com-आणि-मग-ai",

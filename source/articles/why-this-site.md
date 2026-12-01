@@ -2,7 +2,7 @@
 
 _This note is new in 2026 and is not part of the 1978 book._
 
-> **थोडक्यात.** ही वेबसाइट मी का केली: आजोबांच्या गोष्टी, आजगावहून हरिपूरला आलेले घराणे ४८, ग्रंथात सापडलेले माझे आजोबा, वडील आणि काका, २००४ मध्ये पहिल्यांदा पाहिलेला ग्रंथ, अमेरिकेत मागे पडलेले काम, २०१७ मधील स्कॅन, मिलिंद गोखले यांनी दिलेले gokhale.com, आणि AI मुळे अखेर आकाराला आलेला प्रकल्प. शेवटी अभिप्राय आणि मदतीसाठी नम्र विनंती.
+> **थोडक्यात.** ही वेबसाइट मी का केली: आजोबांच्या गोष्टी, आजगावहून हरिपूरला आलेले घराणे ४८, ग्रंथात सापडलेले माझे आजोबा, वडील आणि काका, २००४ मध्ये पहिल्यांदा पाहिलेला ग्रंथ, अमेरिकेत मागे पडलेले काम, २०२२ मधील स्कॅन, मिलिंद गोखले यांनी दिलेले gokhale.com, आणि AI मुळे अखेर आकाराला आलेला प्रकल्प. शेवटी अभिप्राय आणि मदतीसाठी नम्र विनंती.
 
 ## Grandfather's stories
 
@@ -22,9 +22,9 @@ Seeing their names in print, I knew I wanted to put this book online.
 
 Then I moved to America. I had no copy of the book, and with work and family, the idea sat on the back burner.
 
-## 2017: a fresh start
+## 2022: a fresh start
 
-In 2017, a conversation with my brother-in-law Amit brought it back. Amit is putting the Godbole Kulavruttanta online. By a happy coincidence, my second cousin, a friend of Amit's, had a copy. Amit photocopied the whole book, almost 1,500 pages, at his office, and I carried it back to America on one of my trips.
+In 2022, a conversation with my brother-in-law Amit brought it back. Amit is putting the Godbole Kulavruttanta online. By a happy coincidence, my second cousin, a friend of Amit's, had a copy. Amit photocopied the whole book, almost 1,500 pages, at his office, and I carried it back to America on one of my trips.
 
 I started typing the pages into text with Google Docs, beginning with the articles. It was slow work, and checking every line was hard. Rebuilding the family trees from the book's almost hand-drawn charts was even harder, and I could not get past two or three families. Once again, the project slowed down.
 
