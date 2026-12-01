@@ -6,7 +6,7 @@ _A personal note from me, Tushar Gokhale. I put this digital edition together. T
 
 I grew up hearing my grandfather's stories about our family. Our family is [घराणे 48](tree.html#48), the Gokhales of Ajgaon, a small village near Vengurle in the southern Konkan, known for its shrine of श्री वेताळ.
 
-My grandfather told us how his own grandfather came to Haripur in the early 1800s. Haripur sits right next to Sangli, where the Krishna and Warana rivers meet. The Patwardhan rulers of Sangli were settling the village then, and he was given a role at its vedshala, the school of Vedic learning. That is why we pray to Haripur's श्री संगमेश्वर as well as Ajgaon's वेताळ and श्री वेळणेश्वर.
+My grandfather told us how his own grandfather came to Haripur in the early 1800s. Haripur sits right next to Sangli, where the Krishna and Warana rivers meet. The Patwardhan rulers of Sangli were settling the village then, and he was given a role at its vedshala, the school of Vedic learning.
 
 He also told us about his own father, my great-grandfather, who left behind a musical legacy.
 
