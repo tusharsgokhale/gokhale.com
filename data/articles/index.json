@@ -390,11 +390,11 @@
     "title": "What it could become"
    },
    {
-    "id": "a-humble-request",
-    "title": "A humble request"
+    "id": "what-is-next",
+    "title": "What is next?"
    }
   ],
-  "words": 693,
+  "words": 715,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -422,11 +422,11 @@
     "title": "What it could become"
    },
    {
-    "id": "a-humble-request",
-    "title": "A humble request"
+    "id": "what-is-next",
+    "title": "What is next?"
    }
   ],
-  "words_en": 642,
+  "words_en": 664,
   "toc_mr": [
    {
     "id": "आजोबांच्या-गोष्टी",
@@ -449,11 +449,11 @@
     "title": "पुढे काय होऊ शकते"
    },
    {
-    "id": "एक-नम्र-विनंती",
-    "title": "एक नम्र विनंती"
+    "id": "पुढे-काय",
+    "title": "पुढे काय?"
    }
   ],
-  "words_mr": 545
+  "words_mr": 563
  },
  {
   "slug": "intro-front",

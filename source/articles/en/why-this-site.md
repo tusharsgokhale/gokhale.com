@@ -38,7 +38,9 @@ Printed copies are hard to find, and the book stops in 1978. I want any Gokhale,
 
 Modern digital tools can also bring this history to life. We could go back in time and see where and how Gokhales may have lived in their day, something impossible to picture from the pages of the 1978 book. The [map](map.html), with its decade-by-decade slider, is a first step.
 
-## A humble request
+## What is next?
+
+Work continues on making the site editable, so families can fill the gaps, both from before 1978 and in the years since.
 
 This site is a start, far from finished, and it rests on the work of the elders who made the 1978 book. We now have a chance to take it further and keep it safe. I can't do it alone, and I would be grateful for your help.
 
