@@ -30,11 +30,11 @@ Then I moved to America, and I had no access to the book. With work and family, 
 
 ## 2017: a fresh start
 
-A conversation with my brother-in-law Amit brought it back. He is working on putting the Godbole Kulavruttanta online, and talking with him, I started looking for our book again.
+In 2017, a conversation with my brother-in-law Amit brought it back. He is working on putting the Godbole Kulavruttanta online, and talking with him, I started looking for our book again.
 
 Then a happy coincidence: my second cousin, a friend of Amit's, had a copy. Amit photocopied the entire book, almost 1,500 pages, at his office, and I carried the pages back to America on one of my trips. At last I had my own copy.
 
-I began turning the pages into text with Google Docs, which could convert PDF pages in batches. I started with the articles. But scanning and converting was slow, clumsy work, and checking every line for mistakes was very hard. Once again, the project slowed down.
+After that, I began turning the pages into text with Google Docs, which could convert PDF pages in batches. I started with the articles. But scanning and converting was slow, clumsy work, and checking every line for mistakes was very hard. Once again, the project slowed down.
 
 ## gokhale.com
 

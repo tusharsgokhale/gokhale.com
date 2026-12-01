@@ -406,7 +406,7 @@
     "title": "Will you help?"
    }
   ],
-  "words": 805,
+  "words": 809,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -450,7 +450,7 @@
     "title": "Will you help?"
    }
   ],
-  "words_en": 754,
+  "words_en": 758,
   "toc_mr": [
    {
     "id": "आजोबांच्या-गोष्टी",
@@ -489,7 +489,7 @@
     "title": "तुम्ही मदत कराल का?"
    }
   ],
-  "words_mr": 626
+  "words_mr": 629
  },
  {
   "slug": "intro-front",
