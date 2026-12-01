@@ -2,6 +2,8 @@
 
 _This note is new in 2026 and is not part of the 1978 book._
 
+![](img/story-timeline-en.svg)
+
 ## Grandfather's stories
 
 Many of us grew up listening to our grandparents' stories. I did too. My grandfather told us about our family, the Gokhales of Ajgaon, a small village near Vengurle in the Konkan.
@@ -15,6 +17,8 @@ After the 1948 jalit, the burnings that followed Mahatma Gandhi's assassination,
 In 2004, while I was working in Pune, a friend lent me her family's copy. I turned to [घराणे 48](tree.html#48), and there was my family, just as my grandfather had described it.
 
 The book names यज्ञेश्वर, who farmed in Haripur, and his son रामचंद्र, a Vedic priest and musician with the title संगीतरत्न, who walked to Sangli every day. It names my grandfather बळवंत, a primary-school teacher in Sangli. Under him are three students: सुरेश, रमेश and सुहास, my father and my two uncles.
+
+![](img/story-family-en.svg)
 
 Seeing their names in print, I knew I wanted to put this book online.
 
