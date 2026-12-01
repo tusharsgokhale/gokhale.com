@@ -10,6 +10,8 @@ I grew up hearing my grandfather's stories about our family. Our family is [घ�
 
 My grandfather told us how his own grandfather came to Haripur in the early 1800s. Haripur sits right next to Sangli, where the Krishna and Warana rivers meet. The Patwardhan rulers of Sangli were settling the village then, and he was given a role at its vedshala, the school of Vedic learning. That is why we pray to Haripur's श्री संगमेश्वर as well as Ajgaon's वेताळ and श्री वेळणेश्वर.
 
+He also told us about his own father, who came from a musical background.
+
 After the 1948 jalit, the burnings that followed Mahatma Gandhi's death, my grandfather moved to Sangli, just a short way from Haripur.
 
 ## The book we never had
