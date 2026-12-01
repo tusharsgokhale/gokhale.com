@@ -1,4 +1,4 @@
-# Why I made this site
+# The story behind this site
 
 _This note is new in 2026 and is not part of the 1978 book._
 
