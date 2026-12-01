@@ -394,7 +394,7 @@
     "title": "What is next?"
    }
   ],
-  "words": 693,
+  "words": 699,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -426,7 +426,7 @@
     "title": "What is next?"
    }
   ],
-  "words_en": 642,
+  "words_en": 648,
   "toc_mr": [
    {
     "id": "आजोबांच्या-गोष्टी",
@@ -453,7 +453,7 @@
     "title": "पुढे काय?"
    }
   ],
-  "words_mr": 542
+  "words_mr": 556
  },
  {
   "slug": "intro-front",
