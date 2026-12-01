@@ -2,7 +2,7 @@
 
 _A personal note. I put this digital edition together. This note is new in 2026 and is not part of the 1978 book._
 
-## My grandfather's stories
+## Grandfather's stories
 
 I grew up hearing my grandfather's stories about our family, [घराणे 48](tree.html#48), the Gokhales of Ajgaon, a small village near Vengurle in the Konkan.
 

@@ -370,8 +370,8 @@
   "author_mr": "तुषार गोखले, २०२६",
   "toc": [
    {
-    "id": "my-grandfather-s-stories",
-    "title": "My grandfather's stories"
+    "id": "grandfather-s-stories",
+    "title": "Grandfather's stories"
    },
    {
     "id": "2004-i-finally-saw-it",
@@ -394,7 +394,7 @@
     "title": "A humble request"
    }
   ],
-  "words": 620,
+  "words": 619,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -402,8 +402,8 @@
   "summary_en": "New for the digital edition: Tushar Gokhale's personal story of how this site came about. His grandfather's stories of gharane 48 moving from Ajgaon to Haripur, finding his grandfather, father and uncles in the book, the first borrowed copy in 2004, years on the back burner in America, the 2017 scans, the gokhale.com domain, and how AI finally made it possible. It ends with a request for your feedback and help.",
   "toc_en": [
    {
-    "id": "my-grandfather-s-stories",
-    "title": "My grandfather's stories"
+    "id": "grandfather-s-stories",
+    "title": "Grandfather's stories"
    },
    {
     "id": "2004-i-finally-saw-it",
@@ -426,7 +426,7 @@
     "title": "A humble request"
    }
   ],
-  "words_en": 569,
+  "words_en": 568,
   "toc_mr": [
    {
     "id": "आजोबांच्या-गोष्टी",
