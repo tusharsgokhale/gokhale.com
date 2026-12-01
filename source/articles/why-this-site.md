@@ -56,7 +56,7 @@ Digital tools can also bring this history to life. We could go back in time and 
 
 Work continues on making the site editable, so families can fill the gaps, both before 1978 and in the years since.
 
-This site is a start, and it rests on the work of the elders who made the 1978 book. Now we have a chance to take it further and keep it safe for our children.
+This site is a start, and it rests on the work of the elders who made the 1978 book. Now we have a chance to take it further and preserve it for future generations to follow.
 
 - **Share your thoughts.** Every comment helps: [share your feedback](feedback.html).
 - **Join in.** Be part of what comes next: [get involved](join.html).
