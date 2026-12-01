@@ -129,6 +129,7 @@ article{max-width:760px}article figure{margin:22px 0;max-width:360px}article img
 figcaption{font-size:15px;color:var(--mute)}.restored{display:inline-block;font-size:13px;font-family:Mukta,system-ui,sans-serif}blockquote{margin:16px 0;padding:10px 18px;border-left:4px solid var(--gold);background:var(--soft);border-radius:0 8px 8px 0}
 .tw{overflow-x:auto}table{border-collapse:collapse;font-size:16px;width:100%}th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
 .note{color:var(--mute);font-size:15px}
+.newtag{display:inline-block;vertical-align:middle;font:700 14px/1 Mukta,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px 3px;border-radius:999px;background:#c0392b;color:#fff;margin-left:12px;position:relative;top:-.3em}
 ul.cols{columns:3 300px;column-gap:28px;padding-left:18px}ul.cols li{break-inside:avoid}
 footer{color:var(--mute);font-size:14px;max-width:1100px;margin:0 auto;padding:0 max(5vw,16px) 40px}"""
 
@@ -529,7 +530,11 @@ def article(a, frag, slugs, lang_v=None):
             f"<b>{names[l]}</b>" if l == lang_v else f'<a href="{up}{u}">{names[l]}</a>' for l, u in vers) + "</p>"
     if a.get("family"):
         meta += f'<p><a class="btn" href="{up}families/{E(a["family"])}/">Family {E(a["family"])} names and history →</a><a class="btn" href="{up}tree.html#{E(a["family"])}">Open the family tree →</a></p>'
-    body = re.sub(r"</h1>", "</h1>" + meta, body, count=1)
+    tag = ""
+    if a.get("origin") and a.get("origin") != "book":
+        tag = ('<span class="newtag" title="१९७८ च्या मूळ ग्रंथात नाही">नवीन</span>' if lang_v == "mr" else
+               '<span class="newtag" lang="en" title="Not in the 1978 book: written for this digital edition">New</span>')
+    body = re.sub(r"</h1>", tag + "</h1>" + meta, body, count=1)
     if "<h1" not in body:
         body = f'<h1 lang="mr">{E(a["title_mr"])}</h1>' + meta + body
     img = re.search(r'<img src="(?:\.\./)+([^"]+)"', body)
