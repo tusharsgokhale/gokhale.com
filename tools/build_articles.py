@@ -2,7 +2,7 @@
 """Render source/articles/*.md (listed in source/articles/index.json) to data/articles/.
 A small Markdown subset: [text](url) links, #/##/### headings, paragraphs, - and 1. lists, | tables |, > quotes,
 ---, ![alt](src), **bold**, *italic*, _italic_. Output: data/articles/index.json and <slug>.html fragments, plus en/ and mr/ versions (see LANGS)."""
-import html, json, re, shutil, sys
+import html, json, os, re, shutil, sys, urllib.parse
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from dates import month_year  # month and year only, never the day
@@ -87,7 +87,7 @@ def render(md, slug):
             alt = m.group(1) or ALT.get(m.group(2), "")
             enh = enhanced(m.group(2))
             if enh:  # restored copy made by tools/restore_photos.py: show it, link to the scan
-                note = "<span class=\"restored\">Restored and coloured by computer · <a href=\"" + html.escape(src) + "\">see the original scan</a></span>"
+                note = "<span class=\"restored\">Restored and coloured by computer, not the original photograph · <a href=\"" + html.escape(src) + "\">see the original scan</a> · <a href=\"/correct.html?n=" + html.escape(urllib.parse.quote("Photo: " + os.path.basename(src))) + "\">suggest a correction</a></span>"
                 cap = cap.replace("</figcaption>", "<br>" + note + "</figcaption>") if cap else f"<figcaption>{note}</figcaption>"
                 src = f"data/articles/{enh}"
             out.append(f"<figure><img src=\"{html.escape(src)}\" alt=\"{html.escape(alt)}\" loading=\"lazy\">{cap}</figure>")
