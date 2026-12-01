@@ -8,7 +8,7 @@ _This note is new in 2026 and is not part of the 1978 book._
 
 ## Grandfather's stories
 
-Many of us grew up listening to our grandparents' stories. I did too. My grandfather told us about our family, the Gokhales of Ajgaon, a small village near Vengurle in the Konkan.
+Many of us grew up listening to our grandparents' stories. I did too. My grandfather told us about our family, the Gokhales of Ajgaon, a small village near Sawantwadi in the Konkan.
 
 He told us how his own grandfather came to Haripur, next to Sangli, in the early 1800s. The Patwardhan rulers of Sangli were settling the village then, and he was given a role at its vedshala, the school of Vedic learning. He also told us about his father, my great-grandfather, who left behind a musical legacy.
 

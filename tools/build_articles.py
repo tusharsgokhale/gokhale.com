@@ -56,6 +56,7 @@ def render(md, slug):
         if buf:
             out.append("<p>" + "<br>".join(inline(x) for x in buf) + "</p>")
     buf = []
+    icon = ""
     while i < len(lines):
         ln = lines[i].rstrip()
         if not ln.strip():
@@ -70,13 +71,19 @@ def render(md, slug):
                 hid = slugify(t, used)
                 if lvl == 2:
                     toc.append({"id": hid, "title": t})
-                out.append(f"<h{lvl} id=\"{hid}\" class=\"mr\">{inline(t)}</h{lvl}>")
+                out.append(f"<h{lvl} id=\"{hid}\" class=\"mr\">{icon}{inline(t)}</h{lvl}>")
+            icon = ""
             i += 1; continue
         if ln.strip() == "---":
             flush_para(buf); buf = []; out.append("<hr>"); i += 1; continue
         m = re.match(r"^!\[(.*?)\]\((.*?)\)$", ln.strip())
         if m:
             flush_para(buf); buf = []
+            # an untitled SVG icon (file name containing "icon") right before a heading sits on the heading's line
+            nxt = next((x for x in lines[i + 1:] if x.strip()), "")
+            if not m.group(1) and "icon" in m.group(2) and m.group(2).endswith(".svg") and (SRC / m.group(2)).exists() and re.match(r"^#{2,3} ", nxt):
+                icon = (SRC / m.group(2)).read_text()
+                i += 1; continue
             if m.group(2).endswith(".svg") and (SRC / m.group(2)).exists():
                 # maps drawn by build_article_maps.py: inline them so their Marathi labels use the page's fonts
                 cap = f"<figcaption class=\"mr\">{inline(m.group(1))}</figcaption>" if m.group(1) else ""
