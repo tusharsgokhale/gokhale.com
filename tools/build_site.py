@@ -126,7 +126,7 @@ def expand(people, meta):
                    "education": s.get("education"), "died": s.get("died"), "notes": [s["note"]] if s.get("note") else None,
                    "gen": p.get("gen"), "vanshaval": p.get("vanshaval")}
             if not s["name_mr"].startswith("("):
-                rec["full_name_mr"] = f"{s['name_mr']} {first(p['name_mr'])} {sur_mr}"
+                rec["full_name_mr"] = f"{s['name_mr']} {first(p['name_mr'])} {p.get('surname_mr', sur_mr)}"
                 rec["full_name_en"] = tr(rec["full_name_mr"])
             if s.get("alias_mr"):
                 rec["alias_en"] = tr(s["alias_mr"])
