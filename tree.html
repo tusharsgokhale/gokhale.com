@@ -287,6 +287,7 @@ function show(p){
   if(ext){const ch=Object.values(P).filter(q=>q.father_id===p.id||q.mother_id===p.id);if(ch.length)s+=`<div>Children: ${ch.map(q=>pl(q.id)).join('')}</div>`}
   if(p.customs)s+=`<h3>Family customs (कुलाचार)</h3><p class="mr" style="margin:0">${esc(p.customs)}</p>`;
   if(p.notes)s+=`<h3>Notes</h3><ul class="tidy">${p.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>`;
+  if(p.sources?.length)s+=`<h3>Other sources</h3><ul class="tidy">${p.sources.filter(x=>/^https:\/\//.test(x.url)).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a></li>`).join('')}</ul>`;
   if(p.uncertain?.length)s+=`<h3>Reading to check</h3>${p.uncertain.map(n=>`<div class="warn">${esc(n)}</div>`).join('')}`;
   s+=`<p style="margin-top:22px"><a href="correct.html?g=${encodeURIComponent(DATA.meta.number)}&amp;p=${encodeURIComponent(p.id)}&amp;n=${encodeURIComponent(p.full_name_en||p.name_en||p.name_mr||'')}" style="color:var(--green);font-weight:600">✎ Suggest a correction to this entry · सुधारणा सुचवा</a></p>`;
   panel.innerHTML=s;panel.classList.add('open');panel.scrollTop=0;

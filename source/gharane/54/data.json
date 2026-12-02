@@ -3212,7 +3212,17 @@
    "address": "2122 Massachusetts Ave. N.W., Washington D.C. 20008, U.S.A.",
    "page": "723",
    "notes": [
-    "The text names him मनोहर ज्युलिअन मधुसूदन. Married."
+    "The text names him मनोहर ज्युलिअन मधुसूदन. Married.",
+    "Known in the USA as Julian Gokhale. Born in Camden, New Jersey, and died in Sun City Center, Florida, in September 2012, aged 81; his funeral care was by Groover Funeral Home at Mansion Memorial Park, Ellenton, Florida (Dignity Memorial obituary)."
+   ],
+   "alias_en": "Julian",
+   "died": "September 2012",
+   "died_age": "81",
+   "sources": [
+    {
+     "label": "Obituary: Julian Gokhale (Dignity Memorial)",
+     "url": "https://www.dignitymemorial.com/obituaries/ellenton-fl/julian-gokhale-5256867"
+    }
    ]
   },
   {
@@ -5588,7 +5598,10 @@
    "education": "M.A. (Languages)",
    "husband": "Joel Robert Cannon, Lanham, Maryland, U.S.A.",
    "page": "722",
-   "source": "text"
+   "source": "text",
+   "notes": [
+    "Known in the USA as Adrienne G. Cannon; sister of Manohar (Julian)."
+   ]
   },
   {
    "id": "g54-mahadaji9g-d1",

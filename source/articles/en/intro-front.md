@@ -278,7 +278,7 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 18 | Shri Ramchandra Mahadev | 301 |
 | 19 | Shri Mahardev Vishwanath | 250 |
 | 20 | Shri Nilkanth Sakharam | 250 |
-| 21 | Shri Narayan Ramchandra (Amerika) | 225.39 |
+| 21 | Shri Narayan Ramchandra (USA) | 225.39 |
 | 22 | Shri Balkrishna Dattatray | 202 |
 | 23 | Shri Ramchandra Vishwanath | 202 |
 | 24 | Shri Narayan Gangadharah | 202 |
@@ -289,7 +289,7 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 29 | Shri Balkrishna Govind | 186.56 |
 | 30 | Shri Gopal Urph Vasant Shankar | 176 |
 | 31 | Shri Shrikrishna Lakshman | 176 |
-| 32 | Ku. Mohak Shankar Gokhale (Amerika) | 174.67 |
+| 32 | Ku. Mohak Shankar Gokhale (USA) | 174.67 |
 | 33 | Shri Vishnu Chitaman and Shri Vinayak Moreshwar | 172 |
 | 34 | Shri Govind Narayan | 152 |
 | 35 | Shri Mahadev Vishwanath Raste | 152 |
@@ -322,7 +322,7 @@ _The list follows the order of the printed pages. Where the book gives one amoun
 | 62 | Shri Krishnaji Vishwanath | 112 |
 | 63 | Shri Manohar Vinayak | 112 |
 | 64 | Shri Pandurang Balwant (Abaji) | 105 |
-| 65 | Shri Anand Vaman (Amerika) | 104.61 |
+| 65 | Shri Anand Vaman (USA) | 104.61 |
 | 66 | Shri Shrikant Vinayak | 103 |
 | 67 | Shri Bhalavandr Bhikaji | 102 |
 | 68 | Shri Govind Hari | 102 |
