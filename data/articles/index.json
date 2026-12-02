@@ -662,7 +662,7 @@
     "title": "छायाचित्रे"
    }
   ],
-  "words": 769,
+  "words": 772,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -690,7 +690,7 @@
     "title": "Photographs"
    }
   ],
-  "words_en": 935,
+  "words_en": 941,
   "toc_mr": [
    {
     "id": "कुलातील-थोर-पुरुष",
@@ -713,7 +713,7 @@
     "title": "छायाचित्रे"
    }
   ],
-  "words_mr": 769
+  "words_mr": 772
  },
  {
   "slug": "intro-kulvruttant-bharati",
@@ -1030,7 +1030,7 @@
     "title": "ऐतिहासिक कालातील गोखले: नामावली"
    }
   ],
-  "words": 15803,
+  "words": 15866,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -1122,7 +1122,7 @@
     "title": "Gokhales of the historical period: a list of names"
    }
   ],
-  "words_en": 18579,
+  "words_en": 18642,
   "toc_mr": [
    {
     "id": "ऐतिहासिक-काळातील-गोखले",
@@ -1209,7 +1209,7 @@
     "title": "ऐतिहासिक कालातील गोखले: नामावली"
    }
   ],
-  "words_mr": 15803
+  "words_mr": 15866
  },
  {
   "slug": "intro-kul",
@@ -2162,7 +2162,7 @@
     "title": "गोपाळ कृष्ण गोखलें"
    }
   ],
-  "words": 3581,
+  "words": 3599,
   "langs": {
    "en": "full",
    "mr": "orig"
@@ -2198,7 +2198,7 @@
     "title": "Gopal Krishna Gokhale"
    }
   ],
-  "words_en": 4369,
+  "words_en": 4387,
   "toc_mr": [
    {
     "id": "गोखले-कुलाचा-विकास",
@@ -2229,7 +2229,7 @@
     "title": "गोपाळ कृष्ण गोखलें"
    }
   ],
-  "words_mr": 3581
+  "words_mr": 3599
  },
  {
   "slug": "notable-daughters",

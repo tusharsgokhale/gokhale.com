@@ -6,7 +6,7 @@ _The Velneshwar temple trust, and great Gokhales. Marathi text as printed in the
 
 ![](intro/image14.png)
 
-नरवीर बापू गोखले स्वतंत्र महाराष्ट्राचा अखेरचा सेनापती
+नरवीर बापू गोखले स्वतंत्र महाराष्ट्राचा अखेरचा सेनापती · [वंशावळीत पहा](tree.html#149:g149-narhar6c)
 
 
 

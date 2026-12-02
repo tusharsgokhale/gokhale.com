@@ -1579,7 +1579,15 @@
    "born": "about 1799",
    "died": "1818, killed in battle aged 18–19",
    "alias_mr": "गोपाळ",
-   "alias_en": "Gopal"
+   "alias_en": "Gopal",
+   "spouses": [
+    {
+     "name_mr": "मैनाबाई",
+     "alias_mr": "राधाबाई",
+     "parent_or_maiden": "father मोरेश्वर चिंतामण ओंकार",
+     "note": "Widowed at 12 or 13 when Govindrao was killed in 1818; she chose to die as a sati despite her family's and the Peshwa's efforts to dissuade her (book, \"Gokhales in history\")."
+    }
+   ]
   },
   {
    "id": "g149-krishnambhat4",

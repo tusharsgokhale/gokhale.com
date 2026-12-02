@@ -83,6 +83,8 @@ Many great men have been born in the Gokhale kul. Among them Senapati Bapu Gokha
 
 ## Naravir Bapu Gokhale
 
+_[वंशावळीत पहा · See in the family tree →](tree.html#149:g149-narhar6c)_
+
 The name of this last brave commander of the Maratha state was Narhari Ganesh. His original village was Talekhajan (taluka Rajapur, district Ratnagiri). Because his uncle Dhondopant Dada received a saranjam (a grant for maintaining troops) from the Patwardhans, Bapu often had occasion to go on campaigns.
 
 Because he distinguished himself with the sword in a campaign against Tipu Sultan, after 1790 the Peshwa made him an independent sardar and posted him towards Dharwar. He brought to order Dhondji Wagh, the Desai of Kittur, the Naik of Surapur and Ratnakarpant Rajadnya of Kolhapur. Later, when Wellesley drove Dhondji Wagh across the Tungabhadra, Dhondji began to trouble Maratha territory again. Bapu and his uncle Dhondopant marched against him. The uncle was killed in the fighting, and his command passed to Bapu. In 1806 Bapu put down the revolt of Tai Telin and was taken to Pune. In 1807 there was another revolt of the Pratinidhi. Bapu put it down, and then the Peshwa sent him to crush Chatursing Bhosale, who was angry with the Peshwa and the English over the Treaty of Bassein. Bapu put down that revolt in 1812, which pleased the English greatly.
@@ -108,6 +110,8 @@ His lectures at Chowpatty were so effective that the Christian missionaries had 
 
 _Shankar Vishnu Gokhale, Pune_
 ## Gopal Krishna Gokhale
+
+_[वंशावळीत पहा · See in the family tree →](tree.html#2:g2-gopal8k)_
 
 The Honourable Gopal Krishna has won an unshakeable place in the history of modern India. In the last years of the nineteenth century and the first of the twentieth, alongside ideas of imperial power, new ideas of the equality of all peoples arose. These two schools of thought were opposed to each other, and the conflict between them was entirely new. It was not a war of weapon against weapon. It was a war of words against weapons, and words without hatred: words that set the principles of the public good against the power of the empire and spoke for the welfare of ordinary people!
 

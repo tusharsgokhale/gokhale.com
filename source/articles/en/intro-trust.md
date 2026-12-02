@@ -6,7 +6,7 @@ _An English translation, made for the digital edition, of pages printed in Marat
 
 ![](intro/image14.png)
 
-Naravir (the hero) Bapu Gokhale, the last commander-in-chief of independent Maharashtra
+Naravir (the hero) Bapu Gokhale, the last commander-in-chief of independent Maharashtra · [See in the family tree](tree.html#149:g149-narhar6c)
 
 ![](intro/image15.png)
 

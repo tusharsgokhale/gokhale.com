@@ -22,6 +22,8 @@ The oldest mention of the Gokhale family is found in the article "The oldest Mod
 
 ## Dhondopant Gokhale
 
+_[वंशावळीत पहा · See in the family tree →](tree.html#149:g149-dhondo5b)_
+
 The history of Dhondopant and Bapu Gokhale is known from a chronicle (_bakhar_) written by Vitthalpant Punekar. Vitthalpant Punekar served in Bapu's own troop; his uncle Mahadaji Trimbak Punekar was killed in the battle against Dhondji Wagh. Vitthalpant was devoted heart and soul to Bapu, and even after Bapu's death he suffered heavy losses settling his accounts. A chronicle by Pachhapurkar Deshpande is also available. The part of these chronicles concerning the Gokhales was published by the late V. L. Bhave in "Marathi Daftar, Rumal 2". Besides these two chronicles, information about the Gokhales is found in Vasudev Shastri Khare's Aitihasik Lekh Sangraha, in the Peshwe Daftar, and in the diaries of Sawai Madhavrao and Bajirao. The two chronicles give only a very brief account of Bapu Gokhale's expedition against the Pratinidhi, and some other sources do not mention it at all. But detailed information about the expedition against the Pratinidhi and the battle of Vasota is found in Bapu Gokhale's correspondence, published in volume 25 of the Marathyanchya Itihasachi Sadhane, and in the Aitihasik Lekh Sangraha. Bapu Gokhale's correspondence also gives information about the women of the Gokhale family.
 
 The ancestors of Dhondopant Gokhale and his nephew Sardar Bapu Gokhale lived at Talekhajan in Rajapur taluka of Ratnagiri district, and later settled at Pirandavane. Dhondopant's grandfather was Mahadevbhat and his father Balbhat. He had three brothers, Moro, Laxman and Ganesh. Dhondopant and Ganeshpant's son Narhar alias Bapu won great fame in the last period of Maratha history. For his living, Dhondopant worked as _phadnis_ (accountant) under Ganu, the _mamledar_ of Vijaydurg. There he dealt boldly with the depredations of the Mangs and Ramoshis, and for this the Peshwa honoured him with a letter of praise, a robe of honour and a grant of land.
@@ -68,6 +70,8 @@ Like the Patwardhans, Dhondopant Gokhale was a devoted follower of Chidambar Dik
 
 ## Anandibai Gokhale
 
+_[वंशावळीत पहा · See in the family tree →](tree.html#149:g149-dhondo5b)_
+
 She was Dhondopant Gokhale's first wife, a daughter of Vyankatrao Bhave of the Nargund state. Dhondopant and Anandibai had no children. Her letters survive: she corresponded with Bapu Gokhale, Shri Prabhakar Dikshit and her daughter-in-law Yamunabai. In December 1806 Anandibai went from Pandharpur to live at Masur, with Yamunabai, young Baba, Sagunabai and others.
 
 Anandibai used to tell Bapu Gokhale the small details of what happened in Shri Prabhakar Dikshit's household (MIS 25, letter 83, p. 59).
@@ -88,6 +92,8 @@ After returning from the pilgrimage to Gaya and Prayag, Anandibai's health had b
 
 ## Laxmibai Gokhale
 
+_[वंशावळीत पहा · See in the family tree →](tree.html#149:g149-dhondo5b)_
+
 She was Dhondopant Gokhale's second wife. There is no information about her in Bapu Gokhale's biography or in the Kaifiyat. Four letters from Laxmibai to Bapu Gokhale survive.
 
 Around July 1811, after returning from a pilgrimage to the south, Laxmibai went to live at Gurlhosur. She then went to visit Chidambar Dikshit, and sent Bapu a detailed account of it. When she learnt that Shrimant Bajirao was at Pandharpur, Laxmibai wrote from her camp at Navalgund, telling Bapu that Shri Chidambar Dikshit wished Shrimant to dine with him, and that it did not matter even if it cost a lakh or fifty thousand.
@@ -101,6 +107,8 @@ From February to July 1813 the correspondence between Bapu and Laxmibai went on.
 This correspondence shows that the relationship between Laxmibai and Bapu was affectionate. Bapu told her all his difficulties, and Yamunabai often stayed with Laxmibai (MIS 25, letters 76, 77, 79, 80).
 
 ## Naravir Bapu Gokhale
+
+_[वंशावळीत पहा · See in the family tree →](tree.html#149:g149-narhar6c)_
 
 Whenever Dhondopant Gokhale went on campaign or hunting, he took his two nephews, Appasaheb and Bapusaheb, with him, so Bapu received a good military training from childhood. In 1784 Bapu and his brother received the robes of sardars along with Dhondopant.
 
@@ -178,6 +186,8 @@ So in the last battle between the English and the Marathas, Bapu too met his end
 
 ## Yamunabai Gokhale
 
+_[वंशावळीत पहा · See in the family tree →](tree.html#149:g149-narhar6c~s2)_
+
 Bapu Gokhale's first wife was Anandibai. While Bapu was fighting Dhondji Wagh, Anandibai died in childbirth. Their son was named Govind. After his first wife died, Bapu married Yamunabai, probably in 1804–1805 (ALS, p. 8183). Bapu Gokhale was often with Shrimant Bajirao, but because Bajirao looked on women with an evil eye, Bapu kept his wife in Karnataka. When Yamunabai was expecting a child she stayed with her husband's aunt Laxmibai, and the two were to go for _darshan_ of Chidambar Dikshit (MIS 25, letter 37).
 
 Bapu built his own wada at Kale-Haud in Pune, and brought the women of his family to Pune. But he laid down the rule that Yamunabai must not enter the Peshwa's palace; even when invited to dine at the government palace, Bapu did not take his wife with him.
@@ -214,9 +224,13 @@ Yamunabai corresponded with many people, and the letters show that she was incli
 
 ## Govindrao Gokhale
 
+_[वंशावळीत पहा · See in the family tree →](tree.html#149:g149-govind7c)_
+
 Bapu Gokhale had a son named Govindrao by his first wife. Govindrao's thread ceremony was to be held in the bright half of Chaitra or of Vaishakh, at whatever time Chidambar Dikshit chose. Bapu's mother had gone on pilgrimage to Kashi and Prayag, and wrote that she would arrive by the end of Chaitra for the young man's thread ceremony. The date was fixed for 5 May 1808, and Chidambar Dikshit had agreed to come (MIS 25, letters 194, 195, 198). Govindrao Baba fell in the battle at Koregaon. The Gokhale Kaifiyat and the biography say he died of a fever, but a letter written from Koregaon in January 1818 says that Govindrao was killed in battle, and there is no reason not to accept this (PD 41, letter 172). Govindrao was 18 or 19 when he died. The death of his only son was a terrible blow to Bapu, but in that time of war and turmoil Bapu had no chance even to grieve.
 
 ## Mainabai alias Radhabai Gokhale
+
+_[वंशावळीत पहा · See in the family tree →](tree.html#149:g149-govind7c~s1)_
 
 Govindrao's wife Radhabai was the daughter of Moreshwar Chintaman Omkar. She was beautiful, of good character and devoted to her husband. When Govindrao died she was 12 or 13 years old. After her husband's death she resolved to become _sati_, and told her mother Umabai, Bajirao and her father-in-law Bapurao of her wish. Everyone tried to stop her, but she was firm and became _sati_. At the time Manubai gave her parents' family ornaments of gold, pearls and inlaid jewels. Her grandfather, Moreshwar's father Chintaman, had Chimaji Appa as his son-in-law. An unpublished letter about her _sati_ is kept in the Omkar family:
 
