@@ -1509,16 +1509,69 @@
   {
    "id": "g149-narhar6c",
    "parent": "g149-ganesh5c",
-   "name_mr": "नरहर",
+   "name_mr": "नरहर (बापू)",
    "gen": 6,
    "vanshaval": "3",
    "gender": "M",
-   "alias_mr": "बापू",
    "page": "972",
    "notes": [
     "नरहर गणेश is Bapu Gokhale (बापू गोखले), the last senapati of the last Peshwa, known for his valour, loyalty and patriotism. The book reprints historical letters about him and his uncle धोंडोपंत from श्री आपटे's work, and an account of him by Apte; see the family introduction.",
-    "He built the श्री मल्लिकार्जुन temple at पिरंदवण, modelled on the temples of पुणे; his house at तळेखाजण is in ruins."
+    "He built the श्री मल्लिकार्जुन temple at पिरंदवण, modelled on the temples of पुणे; his house at तळेखाजण is in ruins.",
+    "Senapati Bapu Gokhale fought the East India Company in the Third Anglo-Maratha War and was killed in February 1818 at the Battle of Ashti (Mohol taluka, Solapur) while defending the Peshwa; most sources give 19 February, some 20 February (Wikipedia).",
+    "Wikipedia gives his son as Gopal, killed at Ashti; the book's history of the family (see \"Gokhales in history\") names the son of his first wife Anandibai as Govindrao, who died at the time of the battle of Koregaon. He was the great-uncle of Dwarka Gokhale, wife of Chandrashekhar Agashe (Wikipedia)."
+   ],
+   "born": "about 1777",
+   "died": "February 1818, at the Battle of Ashti",
+   "occupation": "Senapati (commander-in-chief) of the Maratha army under Peshwa Bajirao II, 1812–1818",
+   "spouses": [
+    {
+     "name_mr": "आनंदीबाई",
+     "parent_or_maiden": "First wife; died in childbirth while Bapu was fighting Dhondji Wagh (book, \"Gokhales in history\")"
+    },
+    {
+     "name_mr": "यमुनाबाई",
+     "parent_or_maiden": "Second wife, married about 1804–05; after his death she lived at Narsinhpur, Wai, Saswad and Satara, and endowed the Ram temple in Pune (book, \"Gokhales in history\")"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/narhar6c.jpg",
+     "caption": "नरवीर बापू गोखले, स्वतंत्र महाराष्ट्राचा अखेरचा सेनापती"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Article: नरवीर बापू गोखले (Gokhales in history)",
+     "url": "articles/intro-historical/#नरवीर-बापू-गोखले"
+    },
+    {
+     "label": "Wikipedia: Bapu Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Bapu_Gokhale"
+    }
    ]
+  },
+  {
+   "id": "g149-govind7c",
+   "parent": "g149-narhar6c",
+   "name_mr": "गोविंद",
+   "name_en": "Govindrao",
+   "gen": 7,
+   "vanshaval": "3",
+   "gender": "M",
+   "notes": [
+    "Son of Bapu Gokhale and his first wife Anandibai; his thread ceremony (मुंज) was set for May 1808. He died at the time of the battle of Koregaon (1818). Not in the family chart; from the book's history \"Gokhales in history\". Wikipedia names Bapu's son as Gopal, killed at Ashti."
+   ],
+   "uncertain": [
+    "Name and death: the book's history says Govindrao, died at Koregaon; Wikipedia says Gopal, killed at Ashti."
+   ],
+   "sources": [
+    {
+     "label": "Article: गोविंदराव गोखले (Gokhales in history)",
+     "url": "articles/intro-historical/#गोविंदराव-गोखले"
+    }
+   ],
+   "born": "about 1800",
+   "died": "1818"
   },
   {
    "id": "g149-krishnambhat4",
