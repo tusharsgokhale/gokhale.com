@@ -74,7 +74,7 @@ dialog .nav button{font:600 15px Mukta,sans-serif;min-width:44px;min-height:40px
 .ph{position:relative}.badge{position:absolute;left:6px;top:6px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:2px 6px;border-radius:4px;letter-spacing:.02em}body.orig .badge{display:none}
 #aib{flex-basis:100%;font-size:13px;color:#8a5a00}body.orig #aib{display:none}
 @media (prefers-color-scheme:dark){.ai{background:#2b2310;color:#f0d9a0;border-color:#8a6a20}#aib{color:#e0b860}}
-footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1240px;margin:0 auto}
+footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 40px;margin:24px auto 0;max-width:1240px}footer .fl{display:flex;flex-wrap:wrap;gap:10px 28px;padding:18px 0 12px;border-top:1px solid var(--line);margin:0}footer .fl a{color:var(--green);font-weight:600;text-decoration:none}footer .fl a:hover{text-decoration:underline}footer p{margin:0 0 6px}footer p a{color:var(--green)}
 </style>
 </head>
 <body>
@@ -96,7 +96,7 @@ footer{color:var(--mute);font-size:14px;padding:0 max(5vw,16px) 40px;max-width:1
   
 </main>
 <dialog id="dlg" aria-label="Photo"><div class="wrap"><img id="big" alt=""><div class="cap"><span class="nm mr" id="nm"></span><span id="en" class="count"></span><span id="aib">AI recreation, not the original photograph. Details may be wrong.</span><a id="go" href="#">Open in family tree →</a><a id="fix" href="correct.html">✎ Suggest a correction</a><span class="nav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button><button id="x" aria-label="Close">✕</button></span></div></div></dialog>
-<footer>Source: Gokhale Kulavruttanta (1978), and the families who shared their photographs for it.</footer>
+<footer><nav class="fl" aria-label="Site information"><a href="articles.html#why-this-site">परिचय · About</a><a href="feedback.html">अभिप्राय · Feedback</a><a href="join.html">सहभागी व्हा · Get involved</a><a href="correct.html">दुरुस्ती सुचवा · Suggest a correction</a></nav><p>Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition. Photographs courtesy of the families who shared them for the 1978 edition.</p></footer>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let ALL=[],VIEW=[],SHOWN=0,CUR=-1,PM='e';const PAGE=120;

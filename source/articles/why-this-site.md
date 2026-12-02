@@ -38,7 +38,7 @@ I started converting the pages to text with Google's OCR, beginning with the art
 
 ## gokhale.com, and then AI
 
-Around that time, Milind Gokhale, who had owned gokhale.com for years, gave the domain to me.
+Around that time, Milind Gokhale, who had held gokhale.com for years, kindly gave the domain to me, which gave this family record a home of its own. I am grateful to him.
 
 Then came AI. I tried Claude, ChatGPT and Gemini, and the project finally came together, and fast. Today you can search every family in the book, explore it as a tree, and read the book's own words beside it. See [What's new in the digital edition](#digital-edition).
 

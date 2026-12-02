@@ -131,7 +131,7 @@ figcaption{font-size:15px;color:var(--mute)}.restored{display:inline-block;font-
 .note{color:var(--mute);font-size:15px}
 .newtag{display:inline-block;vertical-align:middle;font:700 14px/1 Mukta,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px 3px;border-radius:999px;background:#c0392b;color:#fff;margin-left:12px;position:relative;top:-.3em}
 ul.cols{columns:3 300px;column-gap:28px;padding-left:18px}ul.cols li{break-inside:avoid}
-footer{color:var(--mute);font-size:14px;max-width:1100px;margin:0 auto;padding:0 max(5vw,16px) 40px}"""
+footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 40px;margin:24px auto 0;max-width:1100px}footer .fl{display:flex;flex-wrap:wrap;gap:10px 28px;padding:18px 0 12px;border-top:1px solid var(--line);margin:0}footer .fl a{color:var(--green);font-weight:600;text-decoration:none}footer .fl a:hover{text-decoration:underline}footer p{margin:0 0 6px}footer p a{color:var(--green)}"""
 
 
 def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, image=OG_IMAGE, extra="", keywords=None):
@@ -155,7 +155,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <main>
 {body}
 </main>
-<footer>Source: <i>Gokhale Kulavruttanta</i> (1978), digitized. Spotted a mistake? <a href="{up}correct.html?page={quote(path)}">Suggest a correction</a>, or <a href="{up}join.html">get involved</a>.</footer>
+<footer><nav class="fl" aria-label="Site information"><a href="{up}articles.html#why-this-site">परिचय · About</a><a href="{up}feedback.html">अभिप्राय · Feedback</a><a href="{up}join.html">सहभागी व्हा · Get involved</a><a href="{up}correct.html?page={quote(path)}">दुरुस्ती सुचवा · Suggest a correction</a></nav><p>Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition.</p></footer>
 </body>
 </html>
 """
