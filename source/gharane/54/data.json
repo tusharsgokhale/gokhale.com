@@ -3092,7 +3092,8 @@
     "Technical work: (1) 1½ years (1910–11) with Messrs. Baird and Tatlock, scientific instrument makers, Glasgow: designing, making and testing scientific instruments. (2) 1 year (1911–12) assistant to Dr. Bridgman in his important high-pressure experiments at the Jefferson Laboratory, Harvard University, Cambridge, Mass. (3) 20 years (1912–33) service and research with the General Electric Company, Schenectady, New York; though he began as a draftsman, he rose to chief magnetic engineer and finally consultant and head of the research department.",
     "Scientific work: even after retiring from General Electric, high-level magnetic research was entrusted to him…",
     "(Book page 721.) …notably a special electromagnet for Dr. Gehrman of Colorado University, a 'noiseless fan' for Dr. Upson of Washington University, and some special processes for the Behr-Manning Corporation.",
-    "Research and instruments: (1) Potentiometer, built for Baird and Tatlock, Glasgow, making measurement faster and more accurate. (2) Zero-setting inductor, for an extremely low-current galvanometer (U.S. patent 1,490,382). (3) The law of magnetisation known as the 'Gokhale law' (Journal A.I.E.E., September 1926): where Frolich's law had long been cited, Prof. Gokhale showed that B − H = S(1 − b e^(−aH)); the new law fits the facts much better near saturation, and agrees with Weber's molecular theory. (4) Discussion of the 'Gokhale' law at a meeting of experts (Journal A.I.E.E., September 1926). (5) Saturation permeameter, for measuring intrinsic magnetic density in very strong fields accurately (Journal A.I.E.E., February 1928); it finds when a magnetic substance reaches saturation, more efficiently than any instrument before it (U.S. patent 1,551,383). (6) Precision permeameter, for measuring the magnetisation of iron bars quickly and accurately (U.S. patent 1,559,085). (7) Magnetic shielding (Journal A.I.E.E., June 1929), a very important paper with a detailed, fundamental discussion of how to protect laboratory instruments from stray magnetic fields, including the theory, experimental results and practical guidance. (8) Magnetic testing apparatus (U.S. patent 1,742,990); in his application through G.E.C. he showed that the new instrument was more effective and efficient than any in use. (9) Astatic wound coils of second degree, used especially for testing turbine wheels (U.S. patent 1,742,918)."
+    "Research and instruments: (1) Potentiometer, built for Baird and Tatlock, Glasgow, making measurement faster and more accurate. (2) Zero-setting inductor, for an extremely low-current galvanometer (U.S. patent 1,490,382). (3) The law of magnetisation known as the 'Gokhale law' (Journal A.I.E.E., September 1926): where Frolich's law had long been cited, Prof. Gokhale showed that B − H = S(1 − b e^(−aH)); the new law fits the facts much better near saturation, and agrees with Weber's molecular theory. (4) Discussion of the 'Gokhale' law at a meeting of experts (Journal A.I.E.E., September 1926). (5) Saturation permeameter, for measuring intrinsic magnetic density in very strong fields accurately (Journal A.I.E.E., February 1928); it finds when a magnetic substance reaches saturation, more efficiently than any instrument before it (U.S. patent 1,551,383). (6) Precision permeameter, for measuring the magnetisation of iron bars quickly and accurately (U.S. patent 1,559,085). (7) Magnetic shielding (Journal A.I.E.E., June 1929), a very important paper with a detailed, fundamental discussion of how to protect laboratory instruments from stray magnetic fields, including the theory, experimental results and practical guidance. (8) Magnetic testing apparatus (U.S. patent 1,742,990); in his application through G.E.C. he showed that the new instrument was more effective and efficient than any in use. (9) Astatic wound coils of second degree, used especially for testing turbine wheels (U.S. patent 1,742,918).",
+    "His daughter Neera's obituary names his children as Madhukar and Sharayu (born in India), and Mohak, Neera and her twin Sudhakar (born in Schenectady, New York). His wife was Uma (Mrs. Uma Bam Gokhale). The daughters were named after rivers."
    ],
    "spouses": [
     {
@@ -3107,6 +3108,12 @@
     {
      "src": "photos/shankar8f.jpg",
      "caption": "शंकर लक्ष्मण : दिगंत कीर्तीचे वैज्ञानिक संशोधक, थोर प्रज्ञावंत लेखक"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Obituary: Neera P. Barve (Pumphrey Funeral Home)",
+     "url": "https://www.pumphreyfuneralhome.com/obituaries/Neera-P-Barve?obId=4467391"
     }
    ]
   },
@@ -3195,6 +3202,9 @@
      "src": "photos/madhusudan9f-group.jpg",
      "caption": "मधुसूदन शंकर, पं. रघुनाथशास्त्री पटवर्धन, दामोदर रामचंद्र"
     }
+   ],
+   "uncertain": [
+    "His sister Neera P. Barve's obituary names an older brother born in India as \"Madukar\"; this is probably Madhusudan."
    ]
   },
   {
@@ -5570,19 +5580,20 @@
   {
    "id": "g54-shankar8f-d1",
    "parent": "g54-shankar8f",
-   "name_mr": "शरयू",
+   "name_mr": "नीरा",
    "gen": 9,
    "vanshaval": "5",
    "gender": "F",
-   "alias_mr": "नीरा",
    "living": true,
    "born": "September 1926",
-   "husband": "प्रभाकर बर्वे, Silver Spring, Maryland",
+   "husband": "प्रभाकर बर्वे (Prabhakar R. \"Balu\" Barve), Silver Spring, Maryland",
    "page": "720",
    "source": "text",
    "notes": [
-    "Known in the USA as Neera P. Barve (née Gokhale). Mother of Kumar P. Barve (born September 1958, Schenectady, New York), Maryland state delegate 1991–2023 and House Majority Leader, the first Indian-American elected to a US state legislature, later Chair of the Maryland Public Service Commission (Wikipedia).",
-    "The book (page 720) gives her birth as July 1906; her obituary gives September 1926, which fits her son's birth in 1958, so the obituary date is shown here."
+    "Neera P. Barve (née Gokhale). Born in Schenectady, New York, a twin of Sudhakar; she died in her sleep in May 2019, aged 92 (her obituary, written by her son).",
+    "The book (page 720) has one daughter \"शरयू (नीरा)\", born July 1906, married to प्रभाकर बर्वे. Her obituary shows these were two sisters: Sharayu, born in India, and Neera, born 1926, who married Prabhakar Barve. This entry is Neera; Sharayu is shown separately.",
+    "Married Prabhakar Barve in April 1957 at her childhood home in Schenectady; her father performed the Hindu ceremony. They lived first in London, then Reading (Pennsylvania), Washington D.C. and Silver Spring, Maryland.",
+    "Mother of Kumar P. Barve (born September 1958, Schenectady), Maryland state delegate 1991–2023 and House Majority Leader, the first Indian-American elected to a US state legislature, later Chair of the Maryland Public Service Commission. His wife is Maureen."
    ],
    "sources": [
     {
@@ -5595,7 +5606,10 @@
     }
    ],
    "died": "May 2019",
-   "died_age": "92"
+   "died_age": "92",
+   "name_en": "Neera",
+   "education": "B.A. (Sociology), Russell Sage College, 1948",
+   "occupation": "Administrative assistant, India Supply Mission, Washington D.C.; later a secretary, and a tutor at the Lab School of D.C."
   },
   {
    "id": "g54-shankar8f-d2",
@@ -5609,9 +5623,59 @@
    "education": "M.A.",
    "page": "720",
    "notes": [
-    "Listed among the daughters (कन्या)."
+    "Listed among the daughters (कन्या).",
+    "Born in the United States; the older sister of Neera, who called her \"the smart child\" (Neera's obituary)."
    ],
-   "source": "text"
+   "source": "text",
+   "sources": [
+    {
+     "label": "Obituary: Neera P. Barve (Pumphrey Funeral Home)",
+     "url": "https://www.pumphreyfuneralhome.com/obituaries/Neera-P-Barve?obId=4467391"
+    }
+   ]
+  },
+  {
+   "id": "g54-shankar8f-d3",
+   "name_mr": "शरयू",
+   "name_en": "Sharayu",
+   "gender": "F",
+   "source": "text",
+   "parent": "g54-shankar8f",
+   "gen": 9,
+   "vanshaval": "5",
+   "page": "720 (and her sister Neera's obituary)",
+   "notes": [
+    "Born in India. Named in her sister Neera's obituary; the book had merged the two sisters into one entry (page 720)."
+   ],
+   "uncertain": [
+    "The book's birth date for the merged entry, July 1906, probably belongs to Sharayu, but this is not confirmed."
+   ],
+   "sources": [
+    {
+     "label": "Obituary: Neera P. Barve (Pumphrey Funeral Home)",
+     "url": "https://www.pumphreyfuneralhome.com/obituaries/Neera-P-Barve?obId=4467391"
+    }
+   ]
+  },
+  {
+   "id": "g54-sudhakar9f",
+   "name_mr": "सुधाकर",
+   "name_en": "Sudhakar",
+   "gender": "M",
+   "born": "September 1926",
+   "parent": "g54-shankar8f",
+   "gen": 9,
+   "vanshaval": "5",
+   "page": "720 (and her sister Neera's obituary)",
+   "notes": [
+    "Called Sudha. Born in the United States, twin brother of Neera. Not in the book; added from his sister Neera's obituary."
+   ],
+   "sources": [
+    {
+     "label": "Obituary: Neera P. Barve (Pumphrey Funeral Home)",
+     "url": "https://www.pumphreyfuneralhome.com/obituaries/Neera-P-Barve?obId=4467391"
+    }
+   ]
   },
   {
    "id": "g54-madhusudan9f-d1",
