@@ -5591,7 +5591,7 @@
     "Neera P. Barve (née Gokhale). Born in Schenectady, New York, a twin of Sudhakar; she died in her sleep in May 2019, aged 92 (her obituary, written by her son).",
     "The book (page 720) has one daughter \"शरयू (नीरा)\", born July 1906, married to प्रभाकर बर्वे. Her obituary shows these were two sisters: Sharayu, born in India, and Neera, born 1926, who married Prabhakar Barve. This entry is Neera; Sharayu is shown separately.",
     "Married Prabhakar Barve in April 1957 at her childhood home in Schenectady; her father performed the Hindu ceremony. They lived first in London, then Reading (Pennsylvania), Washington D.C. and Silver Spring, Maryland.",
-    "Mother of Kumar P. Barve (born September 1958, Schenectady), Maryland state delegate 1991–2023 and House Majority Leader, the first Indian-American elected to a US state legislature, later Chair of the Maryland Public Service Commission. His wife is Maureen."
+    "Mother of Kumar P. Barve (shown below her in the tree). His wife is Maureen."
    ],
    "sources": [
     {
@@ -5612,6 +5612,40 @@
     {
      "src": "photos/neera-shankar8f.jpg",
      "caption": "नीरा (Neera P. Barve) · from her obituary page, Pumphrey Funeral Home"
+    }
+   ]
+  },
+  {
+   "id": "g54-kumar10-barve",
+   "parent": "g54-shankar8f-d1",
+   "name_mr": "कुमार",
+   "name_en": "Kumar",
+   "father_name_mr": "प्रभाकर",
+   "surname_mr": "बर्वे",
+   "gen": 10,
+   "vanshaval": "5",
+   "gender": "M",
+   "living": true,
+   "born": "September 1958",
+   "education": "B.S. (Accounting), Georgetown University, 1980",
+   "occupation": "Member of the Maryland House of Delegates, 1991–2023 (Majority Leader, then Chair of the Environment and Transportation Committee); Chair of the Maryland Public Service Commission",
+   "spouses": [
+    {
+     "name_mr": "Maureen",
+     "parent_or_maiden": "Maureen Quinn (Wikipedia)"
+    }
+   ],
+   "notes": [
+    "Kumar Prabhakar Barve, son of Neera (née Gokhale) and Prabhakar R. \"Balu\" Barve, a daughter's son of this family. Born in Schenectady, New York, at his grandparents' home. The first Indian-American elected to a US state legislature (1990). Not in the book; added from his mother Neera's obituary and Wikipedia."
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Kumar Barve",
+     "url": "https://en.wikipedia.org/wiki/Kumar_Barve"
+    },
+    {
+     "label": "Obituary: Neera P. Barve (Pumphrey Funeral Home)",
+     "url": "https://www.pumphreyfuneralhome.com/obituaries/Neera-P-Barve?obId=4467391"
     }
    ]
   },

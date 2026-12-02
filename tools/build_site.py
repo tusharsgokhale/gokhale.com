@@ -102,12 +102,13 @@ def expand(people, meta):
             p.setdefault("alias_en", tr(p["alias_mr"]))
         par = by.get(p.get("parent"))
         if p["gender"] in ("M", "F"):
-            fn = first(par["name_mr"]) if par and par["gender"] != "X" else None
+            via_mother = bool(par) and par["gender"] == "F"  # a daughter's child: father and surname come from her husband
+            fn = p.get("father_name_mr") or (first(par["name_mr"]) if par and par["gender"] != "X" and not via_mother else None)
             own = p["name_mr"].replace(" नाईक", "")
             p["father_mr"] = fn
-            p["full_name_mr"] = " ".join(x for x in [own, fn, sur_mr] if x)
+            p["full_name_mr"] = " ".join(x for x in [own, fn, p.get("surname_mr", sur_mr)] if x)
             p["full_name_en"] = tr(p["full_name_mr"])
-            if par and par["gender"] != "X":
+            if par and par["gender"] != "X" and not via_mother:
                 p["father_id"] = par["id"]
         if p.get("photo"):  # legacy single-photo fields (घराणे 48)
             p.setdefault("photos", []).append({"src": p.pop("photo"), "caption": p.get("full_name_mr", "")})
@@ -162,6 +163,11 @@ def expand(people, meta):
 
     for p in people:  # mothers
         par = by.get(p.get("parent"))
+        if par and par["gender"] == "F" and p["gender"] in ("M", "F"):  # a daughter's child
+            p["mother_id"] = par["id"]
+            if par.get("spouse_ids"):
+                p["father_id"] = par["spouse_ids"][0]
+            continue
         if p["gender"] not in ("M", "F") or not par or par["gender"] != "M":
             continue
         wives = [by[s] for s in par.get("spouse_ids", [])]
