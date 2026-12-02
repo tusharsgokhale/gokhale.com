@@ -332,7 +332,7 @@
    "living": true,
    "alias_mr": "लालजी",
    "born": "January 1919, at जंजिरा",
-   "occupation": "Tabla player; staff artist, All India Radio",
+   "occupation": "Tabla maestro (Hindustani classical); musician with Prabhat Film Company; staff artist, All India Radio",
    "residence": "पुणे",
    "page": "187-188",
    "spouses": [
@@ -346,15 +346,25 @@
     "As a child, बाबूराव पेंटर took him into the Maharashtra Film Company; he played Krishna in the silent film मुरलीवाला at 8 or 9 (व्ही. शांताराम and बाळ गजबर also acted in it).",
     "Loved the tabla from childhood. Around 1929, at the urus of बंदेअली खाँ's dargah in पुणे, he heard तबलानवाज थिरकवा and was captivated; through his father's and uncle रामभाऊ's friendships (with बालगंधर्व and Khansaheb थिरकवा) and the help of others he became Thirakwa's disciple (गंडा बांधला).",
     "In 1936 he went to दिल्ली as accompanist to तारबाई गदगकर and was appointed staff artist at Delhi radio, then the only Marathi artist there. In 1942 he came to पुणे; worked at नवयुग and then प्रभात until 1952; joined पुणे radio when it opened in 1953; in दिल्ली 1954–1963, then मुंबई and पुणे.",
-    "A celebrated tabla player who accompanied many great musicians, among them उस्ताद अमीरखाँ, रोशन आरा बेगम, वहीदखाँ, सवाई गंधर्व, बालगंधर्व, फैयाजखाँ, हिराबाई बडोदेकर, गंगूबाई हनगल, भीमसेन जोशी, मोगूबाई कुर्डीकर, किशोरी आमोणकर, बेगम अख्तर, बडे गुलाम अली खाँ, रविशंकर, कुमार गंधर्व and पन्नालाल घोष. पं. जगन्नाथबुवा पुरोहित was his guru-brother."
+    "A celebrated tabla player who accompanied many great musicians, among them उस्ताद अमीरखाँ, रोशन आरा बेगम, वहीदखाँ, सवाई गंधर्व, बालगंधर्व, फैयाजखाँ, हिराबाई बडोदेकर, गंगूबाई हनगल, भीमसेन जोशी, मोगूबाई कुर्डीकर, किशोरी आमोणकर, बेगम अख्तर, बडे गुलाम अली खाँ, रविशंकर, कुमार गंधर्व and पन्नालाल घोष. पं. जगन्नाथबुवा पुरोहित was his guru-brother.",
+    "Known as Pandit Lalji Gokhale. A गंडाबंद disciple of Ustad Ahmed Jan Thirakwa, he played in a style drawing on the Farrukhabad, Ajrada and Delhi gharanas, and was known for his command of rhythm and many rare compositions, as soloist and accompanist. Awarded the Sangeet Natak Akademi Award. He died in November 2002, aged 83. His younger brother सूर्यकांत was also a tabla player, and the actor Vikram Gokhale, son of his brother चंद्रकांत, is his nephew (profile supplied by Tushar Gokhale, from Indian music archives; the Kamlabai Gokhale Wikipedia article names Lalji and Suryakant as acclaimed tabla players)."
    ],
    "uncertain": [
-    "Name of the singer he accompanied to दिल्ली in 1936 printed \"तारबाई गदग-कर\"; reading unsure."
+    "Name of the singer he accompanied to दिल्ली in 1936 printed \"तारबाई गदग-कर\"; reading unsure.",
+    "Some later accounts give his birthplace as Ratnagiri; the book (page 187) says जंजिरा."
    ],
    "photos": [
     {
      "src": "photos/madhusudan6.jpg",
      "caption": "मधुसूदन रघुनाथ (लालजी)"
+    }
+   ],
+   "died": "November 2002",
+   "died_age": "83",
+   "sources": [
+    {
+     "label": "Wikipedia: Kamlabai Gokhale (his mother)",
+     "url": "https://en.wikipedia.org/wiki/Kamlabai_Gokhale"
     }
    ]
   },
