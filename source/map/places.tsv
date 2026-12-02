@@ -368,7 +368,7 @@ pilani	Pilani	पिलानी	india	28.370	75.600	h
 mount-abu	Mount Abu	माउंट अबू	india	24.590	72.710	h
 lalru	Lalru	लालरू	india	30.480	76.800	m
 # --- Abroad (shown at country or city level) ---
-usa	U.S.A.	अमेरिका	abroad	39.500	-98.350	m	U.S.A|America|both now in America
+usa	USA	अमेरिका	abroad	39.500	-98.350	m	U.S.A.|U.S.A|America|Amerika|both now in America
 new-york	New York	न्यूयॉर्क	abroad	40.713	-74.006	h	New York
 new-jersey	New Jersey	न्यूजर्सी	abroad	40.817	-74.210	m	न्यूजर्सी (माँटक्लेअर)|New Jersey
 canada	Canada	कॅनडा	abroad	45.420	-75.690	m	Canada
