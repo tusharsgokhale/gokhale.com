@@ -5,7 +5,7 @@ _Where the Gokhale name comes from, told in plain language. This is a new articl
 
 ## In one paragraph
 
-Gokhale is one of the sixty oldest surnames of the Chitpavan, or Konkanastha, Brahmins of the Konkan coast of Maharashtra. Gokhales belong to the Kashyapa gotra, and their first family deity is the Shiva temple of Shri Velneshwar on the sea near Guhagar in Ratnagiri district. Nobody knows for certain what the word "Gokhale" first meant. The 1978 book offers several explanations and does not pretend to settle the question. The oldest mention it reports is a letter of 1488. Over the next five centuries the family spread from a handful of Konkan villages to Pune, Mumbai, the old Maratha courts, Karnataka, central India and, by now, much of the world.
+Gokhale is one of the sixty oldest surnames of the Chitpavan, or Konkanastha, Brahmins of the Konkan coast of Maharashtra. Gokhales belong to the Kashyapa gotra, and their first family deity is the Shiva temple of Shri Velneshwar on the sea near Guhagar in Ratnagiri district. In English it is also spelled Gokhle or Gokhlay, and some Gokhale families are better known as Raste, Palkar or Bade. Nobody knows for certain what the word "Gokhale" first meant. The 1978 book offers several explanations and does not pretend to settle the question. The oldest mention it reports is a letter of 1488. Over the next five centuries the family spread from a handful of Konkan villages to Pune, Mumbai, the old Maratha courts, Karnataka, central India and, by now, much of the world.
 
 ## A surname is younger than the family
 
@@ -56,13 +56,21 @@ The book collects these early references. None of them has a document reproduced
 
 The book argues from these that the sixty original names may be as much as 2,000 years old. That is a hopeful estimate, not evidence.
 
+## One name, several spellings
+
+In Marathi the name is always written गोखले. In English letters it has no single fixed spelling. **Gokhale** is the most common, but you will also find **Gokhle** and **Gokhlay**, especially in passports, school records and among families abroad. Gokhlay tries to show how the last syllable is said. All three are the same name.
+
+Older documents spell it differently again. The Modi letters of 1488, printed in the chapter [Gokhales in history](#intro-historical), write it गोखला and गोखुला, and the editors who printed them added "गोखले" in brackets.
+
 ## Gokhales by other names
 
 Some Gokhales do not carry the name at all. The history of family 1 lists the epithets used for Gokhale families in the Konkan: Mahajan, Chougule, Khot, Kulkarni, Bari, Kolhe, Vehelkar, Naik, Raste, Cholkar, Bhute and Palkar. Most families keep both, as in Bhute Gokhale or Subhedar Gokhale. Three dropped "Gokhale" and kept only the epithet:
 
-- **Raste.** The most famous, the great Raste family of the Peshwa era, are Gokhales by origin. One family paper says they traded at Satara at fair (rast) prices. Another links the name to rasad, the supplies they brought. An old school textbook told a story of honesty about a returned deposit. The 1978 editors were not convinced by any one of these stories.
-- **Palkar.** One man came back from the fair at Pali near Satara and was greeted as "Palikar", and the name stuck.
-- **Bade.** Found at Indore and Solapur. Why they are called Bade is not known.
+- **Raste.** The most famous are the great Raste family of the Peshwa era, Gokhales of Velneshwar by origin. The book's own history of the family says that under the Adilshahi of Bijapur these Gokhales were charged with sending the Velneshwar province's supplies (rasad) to Bijapur, and were called Gokhale-Rasade, then Raste. Another family paper says they traded at Satara at fair (rast) prices, and an old school textbook told a story of honesty about a returned deposit. The 1978 editors were not convinced by any one of these stories. Around 1710 the brothers Bhikaji and Sadashiv Raste came from Velneshwar to Satara. Bhikaji's daughter Gopikabai married Nanasaheb Peshwa, and the Rastes became sardars with large jagirs in the Karnatak, built the Lakshmaneshwar temple in Pune and founded Raste Peth there in 1778. Their tree is [family 1, Gokhale-Raste of Velneshwar](tree.html#1), the first family in the book, and the name Raste appears in more than twenty of the book's family trees.
+- **Palkar.** One man came back from the fair at Pali near Satara and was greeted as "Palikar", and the name stuck. The book says Palkars live in only two or three places. Their tree is [family 33, Palkar-Gokhale](tree.html#33), settled at Golap near Ratnagiri for about 225 years, with branches at Pawas, Talekhajan and Ichalkaranji.
+- **Bade.** The book places them at Indore and Solapur. Why they are called Bade is not known. Their tree is [family 42, Bade-Gokhale](tree.html#42), from Harne-Murud and Kolthare near Dapoli, with branches at Indore, Sendhwa, Nagpur, Mumbai and abroad.
+
+So when you meet a Raste, a Palkar or a Bade, you may well be meeting a Gokhale.
 
 ## The wider Chitpavan story
 
