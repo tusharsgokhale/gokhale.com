@@ -4681,20 +4681,20 @@
    "gender": "M",
    "alias_mr": "नामदार गोखले",
    "born": "May 1866",
-   "died": "February 1915",
-   "education": "B.A. (1884, mathematics)",
-   "occupation": "Professor of English, Fergusson College; public leader",
+   "died": "February 1915, at Bombay",
+   "education": "Rajaram College, Kolhapur; B.A. (1884, mathematics), Elphinstone College, Bombay",
+   "occupation": "Professor at Fergusson College; leader of the Indian National Congress (president 1905); founder of the Servants of India Society",
    "page": "60, 105, 59-63",
    "spouses": [
     {
-     "name_mr": "(name not given)",
+     "name_mr": "सावित्रीबाई",
      "parent_or_maiden": "daughter of the भागवत family of विरन्हाळ",
-     "note": "First wife; she was ailing, and at the family's insistence he married again in 1887"
+     "note": "First wife (married 1880, per Wikipedia); she was ailing, and at the family's insistence he married again in 1887"
     },
     {
      "name_mr": "राधाबाई",
      "parent_or_maiden": "from the पेंडसे family",
-     "note": "Second wife, married 1887. Their son died at 15 days old."
+     "note": "Second wife, married 1887. The book names her राधाबाई of the पेंडसे family; Wikipedia calls her Rishibama and says she died in 1899 after the birth of two daughters. The book says a son died at 15 days old."
     }
    ],
    "notes": [
@@ -4705,12 +4705,20 @@
     "His elder daughter काशीताई had studied to B.A.; when the Resident of a princely state asked for her hand for the ruler, Gokhale replied: 'My daughter is educated; she is free to choose her husband as she wishes.' (told by श्री श्रीराम भिकाजी गोखले).",
     "The family introduction (book pp. 59–63) includes a longer essay on his life: his part in Agarkar's reformist सुधारक (editor of its English columns), secretary of the 1895 पुणे Congress, and his 1897 testimony in England on the plague-control excesses, followed by the apology controversy on his return.",
     "After his death in 1915 the taluka board named the road from गणेशखिंड to ताम्हनमळा, which local Gokhales had first built, 'Gokhale Road' (1916), and raised a memorial pillar at its start; it runs past the house of his cousin भिकाजीपंत, 10 miles 3 furlongs from the खिंड.",
-    "His daughter काशीताई (आनंदीबाई) married ढवळे, I.C.S. (p. 63)."
+    "His daughter काशीताई (आनंदीबाई) married ढवळे, I.C.S. (p. 63).",
+    "From Wikipedia: born at Kotluk, Guhagar taluka, the family house being at Tamhanmala near Chiplun. A protégé of M. G. Ranade, he joined the Congress in 1889 and was its joint secretary with Tilak in 1895. Elected to the Imperial Legislative Council in 1901 and again in 1903. His deposition before the Welby Commission (Royal Commission on Indian Finance) won praise. A leading moderate and Tilak's chief rival; at the Surat split of 1907 he stood by Tilak when Tilak was attacked. He campaigned against indentured labour, carrying a 1910 resolution that helped end indenture migration to Natal, and visited South Africa in 1912 at Gandhi's invitation. Gandhi called him his political guru. He died in Bombay on 19 February 1915, aged 48; Tilak wrote a tribute to him in Kesari."
    ],
    "photos": [
     {
      "src": "photos/gopal-krishna-gokhale.jpg",
      "caption": "ना. गोपाळ कृष्ण गोखले, in England"
+    }
+   ],
+   "died_age": "48",
+   "sources": [
+    {
+     "label": "Wikipedia: Gopal Krishna Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale"
     }
    ]
   },
@@ -9256,7 +9264,16 @@
    "education": "B.A.",
    "husband": "न्यायमूर्ति शंकर बलवंत ढवळे, I.C.S., पुणे (married 1919)",
    "page": "105",
-   "source": "text"
+   "source": "text",
+   "notes": [
+    "When the Resident of a princely state proposed her for its ruler, her father replied that she was educated and free to choose her own husband (book p. 63). Wikipedia notes that descendants still live in the ancestral house in Pune."
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Gopal Krishna Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale"
+    }
+   ]
   },
   {
    "id": "g2-gopal8k-d2",
