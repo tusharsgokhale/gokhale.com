@@ -239,6 +239,11 @@ def main():
                 enh = Path(f["src"]).parent / "enhanced" / Path(f["src"]).name
                 if (src / enh).is_file():
                     f["enhanced"] = enh.as_posix()
+        if meta.get("intro"):  # reading-language versions of the family history beside the tree
+            from build_articles import auto_en
+            meta = dict(meta, intro_en=[auto_en(t) for t in meta["intro"]])
+            if meta.get("intro_mr") and len(meta["intro_mr"]) != len(meta["intro"]):
+                sys.exit(f"{num}: intro_mr has {len(meta['intro_mr'])} paragraphs, intro has {len(meta['intro'])}")
         dst = out / "gharane" / num
         dst.mkdir()
         (dst / "data.json").write_text(json.dumps({"meta": meta, "people": people}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

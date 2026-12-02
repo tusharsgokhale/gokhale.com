@@ -115,6 +115,12 @@ dt{color:var(--mute);font-size:14px}dd{margin:0}
 .photos figcaption{font-size:13px;color:var(--mute)}
 .photos img[data-e]{filter:none}.photos img[data-e].o{filter:sepia(.15)}
 .photos figure{position:relative}.sw{position:absolute;left:4px;top:4px;font:600 12px Mukta,sans-serif;padding:4px 8px;border-radius:5px;border:0;background:rgba(0,0,0,.7);color:#fff;cursor:pointer}.sw:hover{background:rgba(0,0,0,.9)}.tp{display:none}@media (hover:hover){.photos figure:hover .tp{display:inline}}
+.langsw{display:flex;margin:4px 0 12px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper)}
+.langsw button{flex:1;font:600 15px Mukta,"Tiro Devanagari Marathi",sans-serif;padding:8px 6px;min-height:44px;border:0;border-right:1px solid var(--line);border-radius:0;background:transparent;color:var(--mute);cursor:pointer}
+.langsw button:last-child{border-right:0}.langsw button:hover{background:var(--soft);color:var(--ink)}
+.langsw button[aria-pressed="true"]{background:var(--blue);color:var(--paper)}
+.lnote{font-size:13px;color:var(--mute);font-style:italic}
+p.mr{font-size:17px}
 .pm{font-size:12px;color:var(--mute);margin:-4px 0 10px}.pm button{font:inherit;border:1px solid var(--line,#ccc);background:none;color:inherit;padding:2px 8px;cursor:pointer}.pm button:first-child{border-radius:6px 0 0 6px}.pm button:nth-child(2){border-radius:0 6px 6px 0;margin-right:6px}.pm button.on{background:var(--ink);color:var(--bg,#fff)}
 .close{display:none}
 ul.tidy{padding-left:18px;margin:6px 0}ul.tidy li{margin:3px 0}
@@ -288,7 +294,10 @@ function show(p){
 function about(){
   const M=DATA.meta,all=Object.values(P).filter(p=>(p.gender==='M'||p.gender==='F')&&isMember(p)),liv=all.filter(p=>p.living).length,unc=all.filter(p=>p.uncertain?.length);
   panel.innerHTML=`<button class="close" data-close>Close</button><h2>${esc(M.title_mr||M.village_mr)}</h2><p class="sub">Gokhale family no. ${esc(M.number)} (${esc(M.village_en)}) · ${esc(M.source)}</p>
-  ${(M.intro||[]).map(t=>`<p>${esc(t)}</p>`).join('')}
+  ${M.intro?.length?`<div class="langsw" role="group" aria-label="Reading language · वाचनाची भाषा">${[['mixed','Mixed · मिश्र'],['en','English'],['mr','मराठी']].map(([l,t])=>`<button type="button" data-il="${l}" aria-pressed="${IL===l}"${l==='mr'?' lang="mr"':''}>${t}</button>`).join('')}</div>`:''}
+  ${IL==='en'&&M.intro_en?`<p class="lnote">Names here are written in English letters automatically, so a few may be spelled oddly. Switch to Mixed to see them in Marathi.</p>`:IL==='mr'&&!M.intro_mr?`<p class="lnote" lang="mr">या घराण्याचा मराठी मजकूर लवकरच. तोपर्यंत मिश्र आवृत्ती:</p>`:''}
+  ${(IL==='en'&&M.intro_en?M.intro_en:IL==='mr'&&M.intro_mr?M.intro_mr:M.intro||[]).map(t=>IL==='mr'&&M.intro_mr?`<p class="mr" lang="mr">${esc(t)}</p>`:`<p>${esc(t)}</p>`).join('')}
+  ${IL==='mr'&&M.intro_mr?`<p class="lnote" lang="mr">हा मजकूर १९७८ च्या ग्रंथावरून या आवृत्तीसाठी लिहिलेल्या सारांशाचा मराठी अनुवाद आहे; ग्रंथातील मूळ शब्द वेगळे असू शकतात.</p>`:''}
   ${(M.articles||[]).map(a=>`<p><a href="articles.html#${encodeURIComponent(a.slug)}" style="color:var(--green);font-weight:600">Read: ${esc(a.title)} →</a></p>`).join('')}
   <h3>How to read the tree</h3><ul class="tidy"><li>The tree reads top to bottom, one row per generation; the <b>→</b> button beside Spouses turns it to read left to right. Tap a name to see everything recorded about that person.</li><li>Under each name is the decade of birth. <b style="color:var(--blue)">b. 1890s</b> comes from the book (a birth date or a recorded age); <i>b. c. 1890s</i> is an estimate worked out from the generations around them.</li><li>Tap a dot to fold or unfold that branch. Gold dots are folded.</li><li><span style="color:var(--vio)">⚭ Violet names</span> are wives, husbands and in-laws. Tap one to see their own family.</li><li><b>Show ancestors</b> on any person draws their family bottom-up: parents, grandparents, and the mother's side where the book names it.</li><li><span style="color:var(--gold)">★</span> ${esc(M.legend?.living||'living when the data was collected')}.</li><li><span style="color:var(--rose)">Coral names</span> are daughters.</li><li><span style="color:var(--gold)">?</span> marks a reading worth checking.</li>${M.privacy?`<li>${esc(M.privacy)}</li>`:''}</ul>
   <h3>In numbers</h3><dl><dt>Family members</dt><dd>${all.length} (${all.filter(p=>p.gender==='M').length} sons, ${all.filter(p=>p.gender==='F').length} daughters)</dd><dt>Spouses</dt><dd>${Object.values(P).filter(p=>p.kind==='spouse'||p.kind==='husband').length}</dd><dt>Marked ★</dt><dd>${liv}</dd><dt>Generations</dt><dd>${d3.max(all,p=>p.gen)}</dd></dl>
@@ -301,8 +310,11 @@ function setMode(m,id){mode=m;pedRoot=id||null;document.getElementById('mode').s
   if(m==='ped')document.getElementById('modeName').textContent=P[id].full_name_mr||P[id].name_mr;
   draw();if(m==='ped'){const r=layout,H=svg.node().clientHeight,W=svg.node().clientWidth,b=g.node().getBBox();svg.interrupt();const kf=Math.min(.85,(W-40)/(b.width+40),(H-60)/(b.height+60));if(kf>=.45){svg.call(zoom.transform,d3.zoomIdentity.translate(W/2-(b.x+b.width/2)*kf,(H-b.height*kf)/2-b.y*kf).scale(kf))}else{const k=.7;svg.call(zoom.transform,horiz?d3.zoomIdentity.translate(W-260-r.x*k,H/2-r.y*k).scale(k):d3.zoomIdentity.translate(W/2-r.x*k,H-110).scale(k))}}else{const t=sel&&isMember(P[sel])?sel:null;t?center(t):home()}}
 let PM='e';try{PM=localStorage.getItem('photoMode')||'e'}catch(_){}
+// Reading language of the family history (mixed, en or mr); shared with the articles page.
+let IL='mixed';try{const v=localStorage.getItem('artLang');if(['mixed','en','mr'].includes(v))IL=v}catch(_){}
 document.addEventListener('click',e=>{
   const sw=e.target.closest('.sw');if(sw){const i=sw.previousElementSibling,o=!i.classList.contains('o');i.classList.toggle('o',o);i.src=o?i.dataset.o:i.dataset.e;sw.innerHTML=o?'Original<span class="tp"> · tap for AI</span>':'AI<span class="tp"> · tap for original</span>';return}
+  const il=e.target.closest('[data-il]');if(il){if(il.dataset.il===IL)return;IL=il.dataset.il;try{localStorage.setItem('artLang',IL)}catch(_){}const y=panel.scrollTop;about();panel.scrollTop=y;return}
   const pm=e.target.closest('[data-pm]');if(pm){PM=pm.dataset.pm;try{localStorage.setItem('photoMode',PM)}catch(_){}
     document.querySelectorAll('img[data-e]').forEach(i=>{i.src=PM==='o'?i.dataset.o:i.dataset.e;i.classList.toggle('o',PM==='o')});
     document.querySelectorAll('.sw').forEach(b=>b.innerHTML=PM==='o'?'Original<span class="tp"> · tap for AI</span>':'AI<span class="tp"> · tap for original</span>');
