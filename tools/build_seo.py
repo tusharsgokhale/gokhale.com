@@ -291,6 +291,8 @@ def family(g, d, up, places=None):
                                 + (" ⌂" if n is None else f" ({n})") for P, n in fp) + "</p>")
     if meta.get("intro"):
         body.append("<h2>History · इतिहास</h2>" + "".join(f"<p>{E(x)}</p>" for x in meta["intro"]))
+    if meta.get("intro_mr"):
+        body.append('<h2 lang="mr">इतिहास (मराठी)</h2>' + "".join(f'<p lang="mr">{E(x)}</p>' for x in meta["intro_mr"]))
     if g.get("articles"):
         body.append("<p>Read more: " + ", ".join(f'<a href="{up}articles/{E(a["slug"])}/">{mr(a["title"])}</a>' for a in g["articles"]) + "</p>")
     photos = []
