@@ -252,7 +252,7 @@ def main():
                 continue
             b = round(b)
             dy = year(p.get("died"))
-            living = bool(p.get("living")) or (not has_living_marks and b > 1915 and not dy) or (b > END_YEAR and not dy)
+            living = bool(p.get("living")) or (not has_living_marks and b > 1915 and not dy) or (b > END_YEAR and not dy) or (p.get("after_book") and not dy)
             if dy and dy >= b:
                 death = dy
             elif living:

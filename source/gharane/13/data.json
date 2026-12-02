@@ -418,20 +418,79 @@
    "living": true,
    "born": "October 1945",
    "education": "S.S.C. (1963); भावे स्कूल and वेलणकर हायस्कूल; M.E.S. College",
-   "occupation": "Stage and film actor; farmer at नाणेगाव",
+   "occupation": "Actor in Marathi theatre, Hindi and Marathi film and television; film director; farmer at नाणेगाव",
    "residence": "पुणे",
    "page": "189-190",
    "notes": [
     "Eldest son of चंद्रकांत; has carried the family's artistic tradition forward. Lived in दिल्ली for a time after the 1961 flood. Loves exercise, swimming and hunting.",
     "Drama secretary at M.E.S. College; won the वाळवेकर and पुरुषोत्तम करंडक, and first prize in an open competition for वेड्याचे घर उन्हात. Tried becoming a mechanic and did a poultry management course; bought land at नाणेगाव and farms it himself.",
-    "Entered the professional stage through बाळ कोल्हटकर: Avinash in वाहतो ही दुर्वांची जुडी; known for जास्वंदी; now in सारे प्रवासी तिमिराचे. Films: first role as young Amrut in शेवग्याच्या शेंगा; hero in अनोळखी and कार्तिकी; Hindi परवाना and now असंभव. Plays the mandolin."
+    "Entered the professional stage through बाळ कोल्हटकर: Avinash in वाहतो ही दुर्वांची जुडी; known for जास्वंदी; now in सारे प्रवासी तिमिराचे. Films: first role as young Amrut in शेवग्याच्या शेंगा; hero in अनोळखी and कार्तिकी; Hindi परवाना and now असंभव. Plays the mandolin.",
+    "Born in Pune. Hindi films include \"Agneepath\" (1990), \"Khuda Gawah\" (1992), \"Hum Dil De Chuke Sanam\" (1999), \"Hey Ram\" (2000), \"Bhool Bhulaiyaa\" (2007) and \"Mission Mangal\" (2019); Marathi films include \"Bhingri\" (1977), \"Vazir\" (1994), \"Aaghaat\" (2010, also his debut as director), \"Anumati\" (2013) and \"Natsamrat\" (2015). Television includes \"Udaan\", \"Sanjivani\", \"Ya Sukhanno Ya\" and \"Agnihotra\". He retired from the stage in 2016 because of a throat ailment but kept acting in films.",
+    "Awards: National Film Award for Best Actor for \"Anumati\" (60th awards, 2013); Sangeet Natak Akademi Award for theatre acting (2011); Filmfare Marathi awards for \"Bhingri\", \"Vazir\" and \"Natsamrat\"; Maharashtra State Film Award for \"Kalat Nakalat\" (1989); V. Shantaram Lifetime Achievement Award (2017).",
+    "He died in Pune in November 2022, aged 77. Grandson of कमलाबाई and great-grandson of दुर्गाबाई कामत, pioneers of Indian cinema (Wikipedia)."
    ],
    "photos": [
+    {
+     "src": "photos/vikram7-portrait.jpg",
+     "caption": "विक्रम चंद्रकांत गोखले · Vikram Gokhale (photo courtesy Wikipedia)"
+    },
     {
      "src": "photos/vikram7.jpg",
      "caption": "विक्रम चंद्रकांत"
     }
+   ],
+   "died": "November 2022",
+   "died_age": "77",
+   "spouses": [
+    {
+     "name_mr": "वृषाली",
+     "parent_or_maiden": "Vrushali Gokhale, actress; married 1975 (Wikipedia)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Vikram Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Vikram_Gokhale"
+    }
    ]
+  },
+  {
+   "id": "g13-vikram7-d1",
+   "parent": "g13-vikram7",
+   "name_mr": "आसावरी",
+   "name_en": "Aasavari",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "notes": [
+    "Daughter of Vikram and Vrushali Gokhale. Not in the book; added from Wikipedia."
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Vikram Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Vikram_Gokhale"
+    }
+   ],
+   "after_book": true
+  },
+  {
+   "id": "g13-vikram7-d2",
+   "parent": "g13-vikram7",
+   "name_mr": "नेहा",
+   "name_en": "Neha",
+   "gen": 8,
+   "vanshaval": "1",
+   "gender": "F",
+   "notes": [
+    "Daughter of Vikram and Vrushali Gokhale. Not in the book; added from Wikipedia."
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Vikram Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Vikram_Gokhale"
+    }
+   ],
+   "after_book": true
   },
   {
    "id": "g13-bhishma7",
