@@ -5607,7 +5607,13 @@
    "died_age": "92",
    "name_en": "Neera",
    "education": "B.A. (Sociology), Russell Sage College, 1948",
-   "occupation": "Administrative assistant, India Supply Mission, Washington D.C.; later a secretary, and a tutor at the Lab School of D.C."
+   "occupation": "Administrative assistant, India Supply Mission, Washington D.C.; later a secretary, and a tutor at the Lab School of D.C.",
+   "photos": [
+    {
+     "src": "photos/neera-shankar8f.jpg",
+     "caption": "नीरा (Neera P. Barve) · from her obituary page, Pumphrey Funeral Home"
+    }
+   ]
   },
   {
    "id": "g54-shankar8f-d2",
@@ -5698,6 +5704,12 @@
     {
      "label": "Author page: Adrienne G. Cannon (Luminare Press)",
      "url": "https://www.luminarepress.com/authors/adrienne-g-cannon/"
+    }
+   ],
+   "photos": [
+    {
+     "src": "photos/adrienne-madhusudan9f.jpg",
+     "caption": "अनसूया (Adrienne G. Cannon) · author photo, Luminare Press"
     }
    ]
   },
