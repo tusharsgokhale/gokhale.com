@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.gokhale.com/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.gokhale.com/families/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.gokhale.com/</loc><lastmod>2026-12-02</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.gokhale.com/families/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.gokhale.com/families/1/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/families/2/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/families/3/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
@@ -20,7 +20,7 @@
   <url><loc>https://www.gokhale.com/families/16/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/families/17/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/families/18/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.gokhale.com/families/19/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.gokhale.com/families/19/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/families/20/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/families/21/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/families/22/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
@@ -541,9 +541,9 @@
   <url><loc>https://www.gokhale.com/articles/digital-edition/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/articles/digital-edition/en/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/articles/digital-edition/mr/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.gokhale.com/articles/why-this-site/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.gokhale.com/articles/why-this-site/en/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.gokhale.com/articles/why-this-site/mr/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.gokhale.com/articles/why-this-site/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.gokhale.com/articles/why-this-site/en/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.gokhale.com/articles/why-this-site/mr/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/articles/intro-front/</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/articles/intro-front/en/</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/articles/intro-trust/</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
@@ -568,6 +568,6 @@
   <url><loc>https://www.gokhale.com/articles/g1-history/</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/articles/g1-history/en/</loc><priority>0.6</priority></url>
   <url><loc>https://www.gokhale.com/articles.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.gokhale.com/map.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.gokhale.com/gallery.html</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.gokhale.com/map.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.gokhale.com/gallery.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 </urlset>
