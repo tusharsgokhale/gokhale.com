@@ -177,7 +177,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <main>
 {body}
 </main>
-<footer><nav class="fl" aria-label="Site information"><a href="{up}articles.html#why-this-site">परिचय · About</a><a href="{up}feedback.html">अभिप्राय · Feedback</a><a href="{up}join.html">सहभागी व्हा · Get involved</a><a href="{up}correct.html?page={quote(path)}">दुरुस्ती सुचवा · Suggest a correction</a></nav><p>Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition.</p></footer>
+<footer><nav class="fl" aria-label="Site information"><a href="{up}articles.html#why-this-site">परिचय · About</a><a href="{up}feedback.html">अभिप्राय · Feedback</a><a href="{up}join.html">सहभागी व्हा · Get involved</a><a href="{up}correct.html?page={quote(path)}">दुरुस्ती सुचवा · Suggest a correction</a></nav><p>Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition.</p><p id="upd" hidden>शेवटचे अद्यतन · Last updated: <time></time></p><script src="{up}assets/updated.js" defer></script></footer>
 </body>
 </html>
 """

@@ -20,6 +20,7 @@ This is a static website: plain HTML, JavaScript and JSON files. It needs no dat
 | `tools/restore_photos.py` | Makes the restored copy of every photo in `source/gharane/<n>/photos/enhanced/` (straighten, descreen, enlarge, face cleanup, colour). Originals are never changed | **No** |
 | `families/`, `articles/` | **Generated** plain HTML for search engines: one page per घराणे (`families/48/`) and per article (`articles/gokhale-name/`) | Yes |
 | `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest`, `assets/favicon.svg`, `assets/*icon*.png` | Site icon (गो in marigold on the site blue). `assets/favicon.svg` is the master; after editing it run `python3 tools/build_icons.py` to remake the PNG and ICO files | Yes |
+| `assets/updated.js` | Fills the "शेवटचे अद्यतन · Last updated" line in every footer from the date GitHub Pages last deployed the page, so it never needs editing by hand | Yes |
 | `sitemap.xml`, `robots.txt` | **Generated** list of every page for Google and Bing, and crawler rules | Yes |
 | `tools/build_site.py` | Turns `source/` into `data/` (and runs `build_map.py` for `data/map.json` and `build_seo.py` for the search-engine pages) | **No** |
 
