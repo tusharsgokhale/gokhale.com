@@ -65,6 +65,8 @@ label.ck input{width:20px;height:20px}
 .slabel{background:none;border:0;box-shadow:none;font:italic 13px Mukta,sans-serif;color:light-dark(#4f5f75,#9fb2c8);letter-spacing:.08em;text-transform:uppercase}.slabel::before{display:none}
 .abroad{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:13px;max-width:200px;line-height:1.4}
 .leaflet-container{font:15px Mukta,system-ui,sans-serif}
+.lowz .slabel{display:none}
+.viewctl a{width:auto!important;padding:0 8px;font:600 13px Mukta,sans-serif;line-height:30px!important}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;font-size:15px;color:var(--mute)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 .legend .dash{border:2px dashed var(--ink);background:none;width:14px;height:14px}.legend .ln{border-radius:0;height:3px;width:18px;vertical-align:3px}
@@ -142,18 +144,26 @@ let D,PL,PE,mode='time',layer,sel=null,timer=null;
 const CENT={1400:'#8c510a',1500:'#b35806',1600:'#7b3294',1700:'#1b7837',1800:'#d95f02',1900:'#1769aa'};
 const cent=y=>Math.max(1400,Math.min(1900,Math.floor(y/100)*100));
 const cname=c=>({1400:'1400s',1500:'1500s',1600:'1600s',1700:'1700s',1800:'1800s',1900:'1900s'})[c];
-const inIndia=pl=>pl.lon>66&&pl.lon<98&&pl.lat>6&&pl.lat<37;
-const map=L.map('map',{zoomSnap:.5,preferCanvas:true,minZoom:4,maxZoom:13}).setView([18.6,75.6],6);
+const inIndia=pl=>pl.region!=='abroad';
+const map=L.map('map',{zoomSnap:.5,preferCanvas:true,minZoom:2,maxZoom:13,worldCopyJump:false,maxBounds:[[-70,-200],[85,220]]}).setView([18.6,75.6],6);
 map.createPane('base');map.getPane('base').style.zIndex=250;
 const street=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:14,opacity:.55,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
-fetch('data/india.geojson').then(r=>r.json()).then(g=>{
+// The rest of the world goes underneath; India is always drawn from its own official outline (all of Jammu & Kashmir and Ladakh).
+Promise.all([fetch('data/world.geojson').then(r=>r.json()).catch(()=>null),fetch('data/india.geojson').then(r=>r.json())]).then(([w,g])=>{
+  if(w)L.geoJSON(w,{pane:'base',interactive:false,style:{color:'#aab3bf',weight:.6,fillColor:'#ece8de',fillOpacity:1}}).addTo(map);
   L.geoJSON(g,{pane:'base',interactive:false,style:f=>f.properties.kind==='country'?{color:'#55657a',weight:1.6,fillColor:'#f7f3e8',fillOpacity:1}:{color:'#9aa6b5',weight:.8,fill:false}}).addTo(map);
   const SL={'Maharashtra':[19.6,76.4],'Karnataka':[15.0,76.2],'Madhya Pradesh':[23.6,78.2],'Gujarat':[22.6,71.6],'Goa':[15.35,74.15],'Telangana':[17.9,79.0],'Andhra Pradesh':[15.6,79.4],'Rajasthan':[26.6,73.6],'Uttar Pradesh':[27.0,80.5],'Chhattisgarh':[21.4,82.0],'Odisha':[20.5,84.5]};
   Object.entries(SL).forEach(([n,ll])=>L.tooltip({permanent:true,direction:'center',className:'slabel',interactive:false}).setLatLng(ll).setContent(n).addTo(map));
 });
 const lineLayer=L.layerGroup().addTo(map);layer=L.layerGroup().addTo(map);const labelLayer=L.layerGroup().addTo(map);
 const abroadBox=L.control({position:'bottomleft'});abroadBox.onAdd=()=>{const d=L.DomUtil.create('div','abroad');d.id='abroad';d.style.display='none';return d};abroadBox.addTo(map);
-map.on('zoomend',()=>draw());
+map.on('zoomend',()=>{map.getContainer().classList.toggle('lowz',map.getZoom()<5);draw()});
+// World / India view switch, under the zoom buttons
+function world(){map.fitBounds([[-38,-125],[58,152]])}
+const viewCtl=L.control({position:'topleft'});viewCtl.onAdd=()=>{const d=L.DomUtil.create('div','leaflet-bar viewctl');
+  d.innerHTML='<a href="#" role="button" title="Show the whole world" aria-label="World view">World</a><a href="#" role="button" title="Back to India" aria-label="India view">India</a>';
+  L.DomEvent.disableClickPropagation(d);const [w,i]=d.querySelectorAll('a');w.onclick=e=>{e.preventDefault();world()};i.onclick=e=>{e.preventDefault();map.setView([18.6,75.6],6)};return d};
+viewCtl.addTo(map);
 function legend(){$('legend').innerHTML=(mode==='time'?'<span>Colour shows the century: </span>':'<span>Colour shows the century the place first appears: </span>')+[1500,1600,1700,1800,1900].map(c=>`<span><i style="background:${CENT[c]}"></i>${cname(c)}</span>`).join('')+'<span><i class="ln" style="background:#555"></i>A move from the father’s place</span><span><i class="dash"></i>Position still to confirm</span>'}
 
 fetch('data/map.json').then(r=>r.json()).then(d=>{
@@ -190,7 +200,7 @@ function draw(){
   const max=Math.max(1,...[...g.values()].map(a=>a.length));
   let tot=0,lab=0;
   for(const [i,a] of [...g.entries()].sort((x,y)=>y[1].length-x[1].length)){
-    const pl=PL[i];tot+=a.length;if(!inIndia(pl))continue;
+    const pl=PL[i];tot+=a.length;
     const col=mode==='time'?CENT[cent(+$('dec').value)]:CENT[cent(Math.min(...a.map(p=>p.born)))];
     const r=4+22*Math.sqrt(a.length/max);
     const m=L.circleMarker([pl.lat,pl.lon],{radius:r,color:pl.conf==='l'?'#222':'#fff',weight:pl.conf==='l'?2:1,dashArray:pl.conf==='l'?'4 3':null,fillColor:col,fillOpacity:.75});
@@ -198,12 +208,13 @@ function draw(){
     m.bindTooltip(`<b>${esc(pl.en)}</b> <span class="mr">${esc(pl.mr)}</span><br>${a.length} ${a.length===1?'person':'people'}${a.length-stated?` (${stated} from the book, ${a.length-stated} worked out)`:''}`);
     m.on('click',()=>{sel=i;showPanel(i,a)});m.addTo(layer);
     const z=map.getZoom(),rank=lab++;
-    if(rank<(z<6.5?12:z<7?22:z<8?50:z<9?120:9999))L.tooltip({permanent:true,direction:'right',offset:[r,0],className:'plabel',interactive:false}).setLatLng([pl.lat,pl.lon]).setContent(esc(pl.en)).addTo(labelLayer);
+    if(!(z<4.5&&inIndia(pl))&&rank<(z<6.5?12:z<7?22:z<8?50:z<9?120:9999))L.tooltip({permanent:true,direction:'right',offset:[r,0],className:'plabel',interactive:false}).setLatLng([pl.lat,pl.lon]).setContent(esc(pl.en)).addTo(labelLayer);
   }
   const ab=[...g.entries()].filter(([i])=>!inIndia(PL[i]));
   $('abroad').style.display=ab.length?'block':'none';
-  $('abroad').innerHTML='<b>Abroad</b><br>'+ab.map(([i,a])=>`<a href="#" data-i="${i}">${esc(PL[i].en)}</a>: ${a.length}`).join('<br>');
-  $('abroad').querySelectorAll('a').forEach(x=>x.onclick=e=>{e.preventDefault();const i=+x.dataset.i;sel=i;showPanel(i,g.get(i))});
+  $('abroad').innerHTML='<b>Outside India</b> <a href="#" data-world="1">see all</a><br>'+ab.map(([i,a])=>`<a href="#" data-i="${i}">${esc(PL[i].en)}</a>: ${a.length}`).join('<br>');
+  $('abroad').querySelectorAll('a[data-i]').forEach(x=>x.onclick=e=>{e.preventDefault();const i=+x.dataset.i;sel=i;map.setView([PL[i].lat,PL[i].lon],Math.max(map.getZoom(),5));showPanel(i,g.get(i))});
+  $('abroad').querySelector('a[data-world]').onclick=e=>{e.preventDefault();world()};
   if(mode==='time'){const dec=+$('dec').value;$('decLabel').textContent=dec+'s';
     $('tlSub').textContent=`${tot.toLocaleString('en-IN')} people on the map in the ${dec}s, in ${g.size} places.`}
   if(sel!=null&&g.has(sel))showPanel(sel,g.get(sel));else if(mode==='all')showTable(g);else resetPanel();

@@ -203,7 +203,7 @@ def main():
     ap.add_argument("--mode", choices=["public", "full"], default="full")
     a = ap.parse_args()
     out = ROOT / "data"
-    keep = {n: (out / n).read_bytes() for n in ("india.geojson",) if (out / n).exists()}  # hand-made files, not built here
+    keep = {n: (out / n).read_bytes() for n in ("india.geojson", "world.geojson") if (out / n).exists()}  # hand-made files, not built here
     if out.exists():
         shutil.rmtree(out)
     (out / "gharane").mkdir(parents=True)
