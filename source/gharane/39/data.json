@@ -504,10 +504,10 @@
    "gen": 7,
    "vanshaval": "1",
    "gender": "M",
-   "living": true,
+   "living": false,
    "born": "January 1924",
    "education": "M.A.",
-   "occupation": "Joint editor, लोकसत्ता, Express Towers, Nariman Point, मुंबई 20",
+   "occupation": "Editor, लोकसत्ता; playwright; Member of Parliament (Lok Sabha, 1989–1991)",
    "address": "516 पारिजात, मकरंद सहनिवास, सेनापती बापट मार्ग, दादर, मुंबई 28",
    "page": "525, 526",
    "spouses": [
@@ -536,7 +536,17 @@
     "Entered journalism: first at 'नव भारत', then soon at लोकसत्ता, where he is joint editor and mainly edits the Sunday edition; well known for his writing.",
     "One of the leading playwrights of the Maharashtra stage; his success as a writer of musical plays is unmatched, and after the late Natyacharya खाडिलकर it was he who revived the musical stage. Celebrated musical plays: पंडितराज जगन्नाथ, सुवर्णतुला, मंदारमाला, मदनाची मंजिरी, जय जय गौरी शंकर, मेघमल्हार, चमकला ध्रुवाचा तारा, स्वरसम्राज्ञी. Prose plays: साक्षीदार, अमृत झाले जहराचे, जावयाचे बंड. A ballet-style musical, प्रणय चतुर बायका; the books कविकथा and मर्दानी झाशीवाली; and many radio features and one-act plays.",
     "Besides Marathi poetry he loves Urdu poetry and has studied many Urdu poets closely; Mirza Ghalib is his favourite, and he has written a life of Ghalib. Deeply read in Sanskrit poetry and drama, in English poets and in Marathi literature; holds the playwrights किर्लोस्कर, देवल and खाडिलकर in special regard.",
-    "Guide to many theatre bodies, including the Marathi Natya Parishad, the producers' association, Sahakari Manoranjan and Rangasharada, working for them selflessly; always striving for classical Marathi theatre, with a large share in its revival."
+    "Guide to many theatre bodies, including the Marathi Natya Parishad, the producers' association, Sahakari Manoranjan and Rangasharada, working for them selflessly; always striving for classical Marathi theatre, with a large share in its revival.",
+    "Later life (from Wikipedia): born at अमरावती on 4 January 1924 and came to मुंबई in 1944; postgraduate in Marathi and Sanskrit. Rose to be editor of लोकसत्ता. Wrote about 60 musical plays and many stage songs between 1960 and 1983 and is credited with reviving the Sangeet Natak; founded रंगशारदा to stage plays; also wrote the novel झंझावात.",
+    "Elected to the 9th Lok Sabha (1989–1991) from Mumbai North Central as a Shiv Sena candidate, and presided over the Marathi Sahitya Sammelan at सातारा in 1993. Died at Lucknow on 26 September 1996, aged 72."
+   ],
+   "died": "September 1996",
+   "died_age": 72,
+   "sources": [
+    {
+     "label": "Vidyadhar Gokhale – Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vidyadhar_Gokhale"
+    }
    ]
   },
   {
