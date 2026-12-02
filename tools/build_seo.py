@@ -28,7 +28,7 @@ NAMES = "all"
 SITE = "https://www.gokhale.com/"
 SITE_NAME = "Gokhale Kulavruttanta · गोखले कुलवृत्तान्त"
 OG_IMAGE = SITE + "assets/og-image.jpg"
-GA_ID = ""  # Google Analytics 4 measurement ID (G-XXXXXXXXXX); empty leaves analytics off
+GA_ID = "G-BJ6V1P2M3V"  # Google Analytics 4 measurement ID (G-XXXXXXXXXX); empty leaves analytics off
 
 
 def ga():
