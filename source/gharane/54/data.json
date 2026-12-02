@@ -5567,7 +5567,19 @@
    "born": "July 1906",
    "husband": "प्रभाकर बर्वे, Silver Spring, Maryland",
    "page": "720",
-   "source": "text"
+   "source": "text",
+   "notes": [
+    "Known in the USA as Neera P. Barve (née Gokhale). Mother of Kumar P. Barve (born September 1958, Schenectady, New York), Maryland state delegate 1991–2023 and House Majority Leader, the first Indian-American elected to a US state legislature, later Chair of the Maryland Public Service Commission (Wikipedia)."
+   ],
+   "uncertain": [
+    "The book gives her birth as July 1906, but her son Kumar was born in 1958. One of the two dates may be misread; check page 720."
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Kumar Barve (her son)",
+     "url": "https://en.wikipedia.org/wiki/Kumar_Barve"
+    }
+   ]
   },
   {
    "id": "g54-shankar8f-d2",
