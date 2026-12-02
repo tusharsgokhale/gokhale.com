@@ -55,7 +55,7 @@ input[type=search]{flex:1 1 220px}
 .card:hover,.card:focus-visible{border-color:var(--green);outline:none;box-shadow:0 0 0 2px var(--green)}
 .card .ph{aspect-ratio:4/5;background:light-dark(#e9eef4,#0f1c2a);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .card img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
-.orig .card img,.orig dialog img{filter:sepia(.15)}
+img.o{filter:sepia(.15)}
 .card .t{padding:8px 10px 10px;font-size:15px;line-height:1.3}
 .card .t b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:400}
 .card .t span{color:var(--mute);font-size:13px}
@@ -71,8 +71,9 @@ dialog .nav{margin-left:auto;display:flex;gap:6px}
 dialog .nav button{font:600 15px Mukta,sans-serif;min-width:44px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
 .note{color:var(--mute);font-size:14px;margin-top:14px}
 .ai{border:1px solid #d9a441;background:#fdf6e3;color:#5a4410;border-radius:8px;padding:10px 14px;font-size:14px;margin:0 0 14px}body.orig .ai{display:none}
-.ph{position:relative}.badge{position:absolute;left:6px;top:6px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:2px 6px;border-radius:4px;letter-spacing:.02em}body.orig .badge{display:none}
-#aib{flex-basis:100%;font-size:13px;color:#8a5a00}body.orig #aib{display:none}
+.ph{position:relative}.badge{position:absolute;left:6px;top:6px;background:rgba(0,0,0,.7);color:#fff;font-size:12px;padding:4px 8px;border-radius:5px;letter-spacing:.02em;cursor:pointer}.badge:hover{background:rgba(0,0,0,.9)}
+#aib{flex-basis:100%;font-size:13px;color:#8a5a00}
+.one{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}.one button{font:600 14px Mukta,sans-serif;min-height:36px;padding:0 12px;border:0;background:var(--paper);color:var(--ink);cursor:pointer}.one button[aria-pressed=true]{background:var(--green);color:light-dark(#fff,#0c1622)}
 @media (prefers-color-scheme:dark){.ai{background:#2b2310;color:#f0d9a0;border-color:#8a6a20}#aib{color:#e0b860}}
 footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 40px;margin:24px auto 0;max-width:1240px}footer .fl{display:flex;flex-wrap:wrap;gap:10px 28px;padding:18px 0 12px;border-top:1px solid var(--line);margin:0}footer .fl a{color:var(--green);font-weight:600;text-decoration:none}footer .fl a:hover{text-decoration:underline}footer p{margin:0 0 6px}footer p a{color:var(--green)}
 </style>
@@ -95,19 +96,23 @@ footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 
   <button class="more" id="more" hidden>Show more</button>
   
 </main>
-<dialog id="dlg" aria-label="Photo"><div class="wrap"><img id="big" alt=""><div class="cap"><span class="nm mr" id="nm"></span><span id="en" class="count"></span><span id="aib">AI recreation, not the original photograph. Details may be wrong.</span><a id="go" href="#">Open in family tree →</a><a id="fix" href="correct.html">✎ Suggest a correction</a><span class="nav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button><button id="x" aria-label="Close">✕</button></span></div></div></dialog>
+<dialog id="dlg" aria-label="Photo"><div class="wrap"><img id="big" alt=""><div class="cap"><span class="nm mr" id="nm"></span><span id="en" class="count"></span><span class="one" id="one" role="group" aria-label="This photo"><button data-one="e">AI recreation</button><button data-one="o">Original scan</button></span><span id="aib">AI recreation, not the original photograph. Details may be wrong.</span><a id="go" href="#">Open in family tree →</a><a id="fix" href="correct.html">✎ Suggest a correction</a><span class="nav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button><button id="x" aria-label="Close">✕</button></span></div></div></dialog>
 <footer><nav class="fl" aria-label="Site information"><a href="articles.html#why-this-site">परिचय · About</a><a href="feedback.html">अभिप्राय · Feedback</a><a href="join.html">सहभागी व्हा · Get involved</a><a href="correct.html">दुरुस्ती सुचवा · Suggest a correction</a></nav><p>Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition. Photographs courtesy of the families who shared them for the 1978 edition.</p></footer>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let ALL=[],VIEW=[],SHOWN=0,CUR=-1,PM='e';const PAGE=120;
 try{PM=localStorage.getItem('photoMode')||'e'}catch(_){}
 const label=p=>(p.c||p.n).replace(/\s*\((book )?p\. ?[\d–-]+\)\s*$/,'').replace(/;\s*book p\. ?[\d–-]+\)/,')');
-const pick=p=>PM==='o'||!p.r?p.s:p.r;
+const eff=p=>p.r?(p._m||PM):'o',pick=p=>eff(p)==='o'?p.s:p.r;
+const chip=p=>eff(p)==='o'?'Original · tap for AI':'AI · tap for original';
+function paint(i){const p=VIEW[i],im=document.querySelector(`#grid img[data-i="${i}"]`);if(im){im.src=pick(p);im.classList.toggle('o',eff(p)==='o');const b=im.nextElementSibling;if(b)b.textContent=chip(p)}
+  if(i===CUR){$('big').src=pick(p);$('big').classList.toggle('o',eff(p)==='o');$('aib').hidden=eff(p)==='o';document.querySelectorAll('[data-one]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.one===eff(p)))}}
 function setPM(m){PM=m;try{localStorage.setItem('photoMode',m)}catch(_){}
   document.body.classList.toggle('orig',m==='o');
   document.querySelectorAll('[data-pm]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pm===m));
-  document.querySelectorAll('#grid img').forEach(i=>i.src=pick(VIEW[+i.dataset.i]));
-  if(CUR>=0)$('big').src=pick(VIEW[CUR])}
+  ALL.forEach(p=>delete p._m);
+  document.querySelectorAll('#grid img').forEach(i=>paint(+i.dataset.i));
+  if(CUR>=0)paint(CUR)}
 function filter(){
   const q=$('q').value.trim().toLowerCase(),g=$('fam').value;
   VIEW=ALL.filter(p=>(!g||p.g===g)&&(!q||(p.n+' '+p.e+' '+p.c).toLowerCase().includes(q)));
@@ -116,16 +121,18 @@ function filter(){
 function more(){
   const end=Math.min(VIEW.length,SHOWN+PAGE);let h='';
   for(let i=SHOWN;i<end;i++){const p=VIEW[i];
-    h+=`<button class="card" data-i="${i}"><span class="ph"><img data-i="${i}" src="${esc(pick(p))}" alt="${esc(p.n)}" loading="lazy">${p.r?'<span class="badge">AI</span>':''}</span><span class="t"><b class="mr">${esc(label(p))}</b><span>${!p.g?esc(p.e):(p.c&&p.c!==p.n?'with '+esc(p.e):esc(p.e))+' · घराणे '+esc(p.g)}</span></span></button>`}
+    h+=`<button class="card" data-i="${i}"><span class="ph"><img data-i="${i}" src="${esc(pick(p))}" class="${eff(p)==='o'?'o':''}" alt="${esc(p.n)}" loading="lazy">${p.r?`<span class="badge" data-sw="${i}" title="Switch this photo between AI recreation and original scan">${chip(p)}</span>`:''}</span><span class="t"><b class="mr">${esc(label(p))}</b><span>${!p.g?esc(p.e):(p.c&&p.c!==p.n?'with '+esc(p.e):esc(p.e))+' · घराणे '+esc(p.g)}</span></span></button>`}
   $('grid').insertAdjacentHTML('beforeend',h);SHOWN=end;$('more').hidden=SHOWN>=VIEW.length}
 function open(i){CUR=(i+VIEW.length)%VIEW.length;const p=VIEW[CUR];
   $('big').src=pick(p);$('big').alt=p.n;$('nm').textContent=p.c&&p.c!==p.n?p.c:p.n;$('en').textContent=!p.g?p.e:`${p.c&&p.c!==p.n?'In the tree under '+p.e:p.e} · घराणे ${p.g}`;
-  $('aib').hidden=!p.r;$('fix').href='correct.html?'+new URLSearchParams({g:p.g||'',p:p.id||'',n:'Photo: '+(p.c&&p.c!==p.n?p.c:p.n)+' ('+String(p.s).split('/').pop()+')',page:'gallery.html'+(p.g?'#'+p.g:'')}).toString();
+  $('one').hidden=!p.r;$('fix').href='correct.html?'+new URLSearchParams({g:p.g||'',p:p.id||'',n:'Photo: '+(p.c&&p.c!==p.n?p.c:p.n)+' ('+String(p.s).split('/').pop()+')',page:'gallery.html'+(p.g?'#'+p.g:'')}).toString();
   $('go').href=p.a||`tree.html#${encodeURIComponent(p.g)}:${encodeURIComponent(p.id)}`;$('go').textContent=p.al||'Open in family tree →';
-  if(!$('dlg').open)$('dlg').showModal()}
-$('grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(+c.dataset.i)});
+  paint(CUR);if(!$('dlg').open)$('dlg').showModal()}
+$('grid').addEventListener('click',e=>{const sw=e.target.closest('[data-sw]');if(sw){e.stopPropagation();const i=+sw.dataset.sw,p=VIEW[i];p._m=eff(p)==='o'?'e':'o';paint(i);return}
+  const c=e.target.closest('.card');if(c)open(+c.dataset.i)});
 $('more').onclick=more;$('q').oninput=filter;$('fam').onchange=()=>{history.replaceState(null,'',$('fam').value?'#'+$('fam').value:location.pathname);filter()};
 document.querySelectorAll('[data-pm]').forEach(b=>b.onclick=()=>setPM(b.dataset.pm));
+document.querySelectorAll('[data-one]').forEach(b=>b.onclick=()=>{const p=VIEW[CUR];if(!p)return;p._m=b.dataset.one;paint(CUR)});
 $('prev').onclick=()=>open(CUR-1);$('next').onclick=()=>open(CUR+1);$('x').onclick=()=>$('dlg').close();
 $('dlg').addEventListener('close',()=>CUR=-1);
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});

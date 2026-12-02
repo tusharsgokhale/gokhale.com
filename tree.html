@@ -109,7 +109,8 @@ dt{color:var(--mute);font-size:14px}dd{margin:0}
 .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:10px 0}
 .photos figure{margin:0}.photos img{width:100%;border-radius:6px;filter:sepia(.15)}
 .photos figcaption{font-size:13px;color:var(--mute)}
-.photos img[data-e]{filter:none}.photos.orig img[data-e]{filter:sepia(.15)}
+.photos img[data-e]{filter:none}.photos img[data-e].o{filter:sepia(.15)}
+.photos figure{position:relative}.sw{position:absolute;left:4px;top:4px;font:600 12px Mukta,sans-serif;padding:4px 8px;border-radius:5px;border:0;background:rgba(0,0,0,.7);color:#fff;cursor:pointer}.sw:hover{background:rgba(0,0,0,.9)}
 .pm{font-size:12px;color:var(--mute);margin:-4px 0 10px}.pm button{font:inherit;border:1px solid var(--line,#ccc);background:none;color:inherit;padding:2px 8px;cursor:pointer}.pm button:first-child{border-radius:6px 0 0 6px}.pm button:nth-child(2){border-radius:0 6px 6px 0;margin-right:6px}.pm button.on{background:var(--ink);color:var(--bg,#fff)}
 .close{display:none}
 ul.tidy{padding-left:18px;margin:6px 0}ul.tidy li{margin:3px 0}
@@ -262,7 +263,7 @@ function show(p){
   if(ext)s+=`<p>${relLine(p)}</p>`;
   s+=`<button class="act" data-ped="${esc(p.id)}">Show ancestors (bottom-up chart)</button>`;
   if(p.photos){const enh=p.photos.some(f=>f.enhanced);
-    s+=`<div class="photos${enh&&PM==='o'?' orig':''}">${p.photos.map(f=>`<figure><img src="${esc(BASE+(f.enhanced&&PM!=='o'?f.enhanced:f.src))}"${f.enhanced?` data-o="${esc(BASE+f.src)}" data-e="${esc(BASE+f.enhanced)}"`:''} alt="${esc(f.caption)}" loading="lazy"><figcaption class="mr">${esc(f.caption)}</figcaption></figure>`).join('')}</div>`;
+    s+=`<div class="photos${enh&&PM==='o'?' orig':''}">${p.photos.map(f=>`<figure><img src="${esc(BASE+(f.enhanced&&PM!=='o'?f.enhanced:f.src))}"${f.enhanced?` data-o="${esc(BASE+f.src)}" data-e="${esc(BASE+f.enhanced)}" class="${PM==='o'?'o':''}"`:''} alt="${esc(f.caption)}" loading="lazy">${f.enhanced?`<button class="sw" title="Switch this photo between AI recreation and original scan">${PM==='o'?'Original · tap for AI':'AI · tap for original'}</button>`:''}<figcaption class="mr">${esc(f.caption)}</figcaption></figure>`).join('')}</div>`;
     if(enh)s+=`<p class="pm"><button data-pm="e" class="${PM!=='o'?'on':''}">AI recreation</button><button data-pm="o" class="${PM==='o'?'on':''}">Original scan</button> <span><b>AI recreations, not original photographs.</b> An AI image model redrew these from the printed book, so faces, clothing and colours may be wrong. Choose <b>Original scan</b> to see them as printed. Spotted a mistake? Use <b>Suggest a correction</b> below.</span></p>`}
   const life=row('Born',p.born)+(p.life&&p.life[0]!=null?`<dt>Decade</dt><dd>${p.life[2]?'born in the '+decade(p.life[0]):'born about the '+decade(p.life[0])+' (estimated from the generations around them)'}${p.life[1]&&!p.died?`, died about the ${decade(p.life[1])} (estimated)`:''}</dd>`:'')+row('Died',p.died)+row('Age at death',p.died_age)+row('Age (as recorded)',p.age)+row('Education',p.education)+row('Occupation',p.occupation)+row('Address',p.address)+(p.tree_place?`<dt>Place on chart (1978)</dt><dd><span class="mr">${esc(p.tree_place)}</span> · ${esc(p.tree_place_en||'')}</dd>`:'')+row('Lived in',p.residence)+(p.maiden_family_mr?`<dt>Parents' family</dt><dd class="mr">${esc(p.maiden_family_mr)}</dd>`:'')+(p.family_note?`<dt>Family</dt><dd class="mr">${esc(p.family_note)}</dd>`:'')+(p.page?row('Source',`Book page ${p.page}`):'');
   if(life)s+=`<h3>Life</h3><dl>${life}</dl>`;
@@ -297,8 +298,10 @@ function setMode(m,id){mode=m;pedRoot=id||null;document.getElementById('mode').s
   draw();if(m==='ped'){const r=layout,H=svg.node().clientHeight,W=svg.node().clientWidth,b=g.node().getBBox();svg.interrupt();const kf=Math.min(.85,(W-40)/(b.width+40),(H-60)/(b.height+60));if(kf>=.45){svg.call(zoom.transform,d3.zoomIdentity.translate(W/2-(b.x+b.width/2)*kf,(H-b.height*kf)/2-b.y*kf).scale(kf))}else{const k=.7;svg.call(zoom.transform,horiz?d3.zoomIdentity.translate(W-260-r.x*k,H/2-r.y*k).scale(k):d3.zoomIdentity.translate(W/2-r.x*k,H-110).scale(k))}}else{const t=sel&&isMember(P[sel])?sel:null;t?center(t):home()}}
 let PM='e';try{PM=localStorage.getItem('photoMode')||'e'}catch(_){}
 document.addEventListener('click',e=>{
+  const sw=e.target.closest('.sw');if(sw){const i=sw.previousElementSibling,o=!i.classList.contains('o');i.classList.toggle('o',o);i.src=o?i.dataset.o:i.dataset.e;sw.textContent=o?'Original · tap for AI':'AI · tap for original';return}
   const pm=e.target.closest('[data-pm]');if(pm){PM=pm.dataset.pm;try{localStorage.setItem('photoMode',PM)}catch(_){}
-    document.querySelectorAll('img[data-e]').forEach(i=>i.src=PM==='o'?i.dataset.o:i.dataset.e);
+    document.querySelectorAll('img[data-e]').forEach(i=>{i.src=PM==='o'?i.dataset.o:i.dataset.e;i.classList.toggle('o',PM==='o')});
+    document.querySelectorAll('.sw').forEach(b=>b.textContent=PM==='o'?'Original · tap for AI':'AI · tap for original');
     document.querySelectorAll('.photos').forEach(d=>d.classList.toggle('orig',PM==='o'));
     document.querySelectorAll('[data-pm]').forEach(b=>b.classList.toggle('on',b.dataset.pm===PM));return}
   const ped=e.target.closest('[data-ped]');if(ped){setMode('ped',ped.dataset.ped);if(innerWidth<=900)panel.classList.remove('open');return}
