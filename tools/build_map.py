@@ -180,7 +180,7 @@ def main():
                 y = year(p["died"]) - num(p["died_age"])
             if y is None and year(p.get("died")) and re.search(r"aged\s*(\d+)", str(p.get("died"))):
                 y = year(p["died"]) - int(re.search(r"aged\s*(\d+)", str(p["died"])).group(1))
-            if y and 1500 < y <= END_YEAR:
+            if y and 1500 < y <= 2100:  # people added after the book (born after END_YEAR) keep their real year
                 hard[p["id"]] = y
         kids = defaultdict(list)
         for p in people:
@@ -252,7 +252,7 @@ def main():
                 continue
             b = round(b)
             dy = year(p.get("died"))
-            living = bool(p.get("living")) or (not has_living_marks and b > 1915 and not dy)
+            living = bool(p.get("living")) or (not has_living_marks and b > 1915 and not dy) or (b > END_YEAR and not dy)
             if dy and dy >= b:
                 death = dy
             elif living:

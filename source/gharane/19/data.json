@@ -3087,12 +3087,53 @@
    "education": "T.Y.B.A.",
    "page": "255",
    "notes": [
-    "A bright student and a gifted actor and debater with many prizes. In the 11th class he was on the college team that won the Belgaum Vangmaya Charcha Mandal shield and the inter-collegiate Purushottam Karandak, with prizes for best acting and best direction. Best-actor prize in the State drama competition; best direction of \"Beej\" for Theatre Academy; roles in radio plays and one-act plays on TV Yuvadarshan."
+    "A bright student and a gifted actor and debater with many prizes. In the 11th class he was on the college team that won the Belgaum Vangmaya Charcha Mandal shield and the inter-collegiate Purushottam Karandak, with prizes for best acting and best direction. Best-actor prize in the State drama competition; best direction of \"Beej\" for Theatre Academy; roles in radio plays and one-act plays on TV Yuvadarshan.",
+    "Born in Belgaum. Founded the Theatre Academy, Pune, and directed Nana Patekar's first Marathi play, \"Bhau Murarrao\" (by Vijay Tendulkar). Best known on television for the lead in \"Mr. Yogi\" (1989); also \"Bharat Ek Khoj\" (1988), \"Aahat\" and \"CID\". Films include \"Sparsh\" (1980), \"Mohan Joshi Hazir Ho!\" (1984), \"Mirch Masala\" (1985), \"Mississippi Masala\" (1991) and \"Dr. Babasaheb Ambedkar\" (2000, as Gandhi). He died in his sleep of a heart attack in Chennai in April 1999, aged 45, while working on \"Hey Ram\" (Wikipedia)."
    ],
    "photos": [
     {
      "src": "photos/mohan12v.jpg",
      "caption": "मोहन वसंत receiving a prize from श्री वसंत देसाई"
+    }
+   ],
+   "died": "April 1999",
+   "died_age": "45",
+   "occupation": "Actor and director in Marathi and Hindi theatre, television and film",
+   "spouses": [
+    {
+     "name_mr": "शुभांगी",
+     "parent_or_maiden": "Shubhangi Gokhale, born Shubhangi Sangwai (June 1968, Khamgaon, Buldhana); married 1989. Marathi and Hindi actress, known for \"Shriyut Gangadhar Tipre\" and \"Lapataganj\"."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Mohan Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Mohan_Gokhale"
+    },
+    {
+     "label": "Wikipedia: Shubhangi Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Shubhangi_Gokhale"
+    }
+   ]
+  },
+  {
+   "id": "g19-mohan12v-d1",
+   "parent": "g19-mohan12v",
+   "name_mr": "सखी",
+   "gen": 13,
+   "vanshaval": "7",
+   "gender": "F",
+   "born": "July 1993",
+   "education": "B.A., Ruparel College; photography, Bharati Vidyapeeth, Pune; Royal College of Art, London (art curation)",
+   "occupation": "Actor and photographer",
+   "husband": "सुव्रत जोशी",
+   "notes": [
+    "Born in Pune. Actor in Marathi and Hindi television, film and theatre: \"Rangrezz\" (2013), \"Dil Dosti Duniyadari\" (2015–16), \"Dil Dosti Dobara\" (2017), \"Amar Photo Studio\" (stage), \"Godavari\" (2021). Married her co-star Suvrat Joshi in April 2019. Not in the book; added from Wikipedia."
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia: Sakhi Gokhale",
+     "url": "https://en.wikipedia.org/wiki/Sakhi_Gokhale"
     }
    ]
   },
