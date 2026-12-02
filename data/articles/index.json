@@ -38,6 +38,10 @@
     "title": "The oldest mentions"
    },
    {
+    "id": "one-name-several-spellings",
+    "title": "One name, several spellings"
+   },
+   {
     "id": "gokhales-by-other-names",
     "title": "Gokhales by other names"
    },
@@ -58,7 +62,7 @@
     "title": "Sources"
    }
   ],
-  "words": 2119,
+  "words": 2426,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -90,6 +94,10 @@
     "title": "The oldest mentions"
    },
    {
+    "id": "one-name-several-spellings",
+    "title": "One name, several spellings"
+   },
+   {
     "id": "gokhales-by-other-names",
     "title": "Gokhales by other names"
    },
@@ -110,7 +118,7 @@
     "title": "Sources"
    }
   ],
-  "words_en": 2077,
+  "words_en": 2363,
   "toc_mr": [
    {
     "id": "थोडक्यात",
@@ -137,6 +145,10 @@
     "title": "सर्वांत जुने उल्लेख"
    },
    {
+    "id": "एक-नाव-अनेक-स्पेलिंग",
+    "title": "एक नाव, अनेक स्पेलिंग"
+   },
+   {
     "id": "इतर-नावांनी-ओळखले-जाणारे-गोखले",
     "title": "इतर नावांनी ओळखले जाणारे गोखले"
    },
@@ -157,7 +169,7 @@
     "title": "स्रोत"
    }
   ],
-  "words_mr": 1660
+  "words_mr": 1920
  },
  {
   "slug": "digital-edition",
