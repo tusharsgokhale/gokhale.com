@@ -75,7 +75,7 @@ dialog .nav{margin-left:auto;display:flex;gap:6px}
 dialog .nav button{font:600 15px Mukta,sans-serif;min-width:44px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
 .note{color:var(--mute);font-size:14px;margin-top:14px}
 .ai{border:1px solid #d9a441;background:#fdf6e3;color:#5a4410;border-radius:8px;padding:10px 14px;font-size:14px;margin:0 0 14px}body.orig .ai{display:none}
-.ph{position:relative}.badge{position:absolute;left:6px;top:6px;background:rgba(0,0,0,.7);color:#fff;font-size:12px;padding:4px 8px;border-radius:5px;letter-spacing:.02em;cursor:pointer}.badge:hover{background:rgba(0,0,0,.9)}
+.ph{position:relative}.badge{position:absolute;left:6px;top:6px;background:rgba(0,0,0,.7);color:#fff;font-size:12px;padding:4px 8px;border-radius:5px;letter-spacing:.02em;cursor:pointer}.badge:hover{background:rgba(0,0,0,.9)}.tp{display:none}@media (hover:hover){.card:hover .tp{display:inline}}
 #aib{flex-basis:100%;font-size:13px;color:#8a5a00}
 .one{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}.one button{font:600 14px Mukta,sans-serif;min-height:36px;padding:0 12px;border:0;background:var(--paper);color:var(--ink);cursor:pointer}.one button[aria-pressed=true]{background:var(--green);color:light-dark(#fff,#0c1622)}
 @media (prefers-color-scheme:dark){.ai{background:#2b2310;color:#f0d9a0;border-color:#8a6a20}#aib{color:#e0b860}}
@@ -108,8 +108,8 @@ let ALL=[],VIEW=[],SHOWN=0,CUR=-1,PM='e';const PAGE=120;
 try{PM=localStorage.getItem('photoMode')||'e'}catch(_){}
 const label=p=>(p.c||p.n).replace(/\s*\((book )?p\. ?[\d–-]+\)\s*$/,'').replace(/;\s*book p\. ?[\d–-]+\)/,')');
 const eff=p=>p.r?(p._m||PM):'o',pick=p=>eff(p)==='o'?p.s:p.r;
-const chip=p=>eff(p)==='o'?'Original · tap for AI':'AI · tap for original';
-function paint(i){const p=VIEW[i],im=document.querySelector(`#grid img[data-i="${i}"]`);if(im){im.src=pick(p);im.classList.toggle('o',eff(p)==='o');const b=im.nextElementSibling;if(b)b.textContent=chip(p)}
+const chip=p=>eff(p)==='o'?'Original<span class="tp"> · tap for AI</span>':'AI<span class="tp"> · tap for original</span>';
+function paint(i){const p=VIEW[i],im=document.querySelector(`#grid img[data-i="${i}"]`);if(im){im.src=pick(p);im.classList.toggle('o',eff(p)==='o');const b=im.nextElementSibling;if(b)b.innerHTML=chip(p)}
   if(i===CUR){$('big').src=pick(p);$('big').classList.toggle('o',eff(p)==='o');$('aib').hidden=eff(p)==='o';document.querySelectorAll('[data-one]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.one===eff(p)))}}
 function setPM(m){PM=m;try{localStorage.setItem('photoMode',m)}catch(_){}
   document.body.classList.toggle('orig',m==='o');
