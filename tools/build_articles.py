@@ -12,6 +12,7 @@ SRC, DST = ROOT / "source" / "articles", ROOT / "data" / "articles"
 
 ESC = {"*": "&#42;", "_": "&#95;", "#": "#", "-": "-", ".": ".", "!": "!", "|": "|", "[": "[", "]": "]", "(": "(", ")": ")", "+": "+", "\\": "\\", "`": "`"}
 
+PERSON = re.compile(r"tree\.html#[^:/]+:[^/]+$")
 LINK = re.compile(r"\[([^\]]+)\]\(((?:https?://|#|[\w.-]+\.html)[^)\s]*)\)")
 
 def inline(s):
@@ -25,6 +26,8 @@ def inline(s):
     def put(m):
         t, u = links[int(m.group(1))]
         ext = ' target="_blank" rel="noopener"' if u.startswith("http") else ""
+        if PERSON.match(u):  # a person's profile in the family tree (added by link_people)
+            ext = ' class="pl" title="Open in the family tree · वंशावळीत पाहा"'
         return f'<a href="{html.escape(u)}"{ext}>{_inline(t)}</a>'
     return re.sub(r"\x00(\d+)\x00", put, s)
 
@@ -43,6 +46,39 @@ def slugify(t, used):
         s, i = f"{base}-{i}", i + 1
     used.add(s)
     return s
+
+PEOPLE = {}  # source/articles/people.json: per article, the way a person is named in it -> "<family>:<person id>"
+_LETTER = r"[\w\u0900-\u097F]"
+
+def link_people(md, slug):
+    """Link people named in an article to their profiles in the family tree (tree.html#<family>:<id>).
+    Names come from source/articles/people.json. Each person is linked once per ## section, at the first mention;
+    headings, images and existing links are left alone."""
+    names = PEOPLE.get(slug)
+    if not names:
+        return md
+    order = sorted(names, key=len, reverse=True)
+    pats = {n: re.compile(r"(?<!" + _LETTER + r")" + re.escape(n) + r"(?!" + _LETTER + r")") for n in order}
+    done, out = set(), []
+    for ln in md.split("\n"):
+        if ln.startswith("## "):
+            done = set()
+        if not ln.strip() or ln.startswith("#") or ln.lstrip().startswith("![") or ln.startswith("{{"):
+            out.append(ln); continue
+        keep = []
+        def hold(t):
+            keep.append(t)
+            return f"\x01{len(keep) - 1}\x01"
+        ln = re.sub(r"\[[^\]]*\]\([^)]*\)", lambda m: hold(m.group(0)), ln)
+        for n in order:
+            ref = names[n]
+            m = None if ref in done else pats[n].search(ln)
+            if m:
+                ln = ln[:m.start()] + hold(f"[{n}](tree.html#{ref})") + ln[m.end():]
+                done.add(ref)
+        ln = re.sub(r"\x01(\d+)\x01", lambda m: keep[int(m.group(1))], ln)
+        out.append(ln)
+    return "\n".join(out)
 
 ALT = {}  # source/articles/alt.json: alt text for uncaptioned images, loaded in main()
 
@@ -174,8 +210,10 @@ def main():
     idx = json.loads((SRC / "index.json").read_text())
     if (SRC / "alt.json").exists():
         ALT.update(json.loads((SRC / "alt.json").read_text()))
+    if (SRC / "people.json").exists():
+        PEOPLE.update({k: v for k, v in json.loads((SRC / "people.json").read_text()).items() if not k.startswith("_")})
     for a in idx:
-        md = month_year((SRC / f"{a['slug']}.md").read_text())
+        md = link_people(month_year((SRC / f"{a['slug']}.md").read_text()), a["slug"])
         body, toc = render(md, a["slug"])
         (DST / f"{a['slug']}.html").write_text(body)
         a["toc"] = toc
@@ -187,7 +225,7 @@ def main():
         for l in LANGS:
             f = SRC / l / f"{a['slug']}.md"
             if f.exists():
-                lmd, how = month_year(f.read_text()), "full"
+                lmd, how = link_people(month_year(f.read_text()), a["slug"]), "full"
             elif l == "en" and a.get("orig") == "en":
                 lmd, how = auto_en(md, a.get("title_en")), "auto"
             elif a.get("orig") == l:

@@ -50,6 +50,8 @@ When you add or correct a घराणे, run the build again and re-upload `da
 - `sitemap.xml` and `robots.txt` (which keeps `source/` and `tools/` out of search results).
 - In `index.html`, `tree.html`, `map.html`, `articles.html` and `gallery.html`: the block between `<!-- seo:` and `<!-- /seo -->` (canonical URL, share card, structured data). Edit the page's `<title>` and `<meta name="description">` by hand; the build copies them into the block. Don't edit inside the block.
 
+People named in an article link to their profile in the family tree (`tree.html#<family>:<id>`). The names and the profile each one points to are in `source/articles/people.json`, one list per article, covering every language version; the build links each person at their first mention in each section. To add or fix a link, edit that file and run the build.
+
 Images in articles that have no caption get their alt text from `source/articles/alt.json`. The share image is `assets/og-image.jpg` (1200×630).
 
 After the first deploy, add `https://www.gokhale.com/` in [Google Search Console](https://search.google.com/search-console) and [Bing Webmaster Tools](https://www.bing.com/webmasters) and submit `sitemap.xml`.
