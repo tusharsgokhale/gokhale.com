@@ -121,10 +121,10 @@ CSS = """:root{color-scheme:light dark;--bg:light-dark(#f6faff,#0c1622);--paper:
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Mukta,system-ui,sans-serif;overflow-x:clip}
 [lang=mr],.mr{font-family:"Tiro Devanagari Marathi",Mukta,serif}
 header{background:var(--band);color:#fff;padding:16px max(5vw,16px)}
-header .in{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;justify-content:space-between}
+header .in{max-width:none;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;justify-content:space-between}
 header a{color:#d6e8fa;text-decoration:none;font-weight:600}header .brand{color:#fff;font:400 22px "Tiro Devanagari Marathi",serif}
 header nav a{margin-left:18px}@media (max-width:640px){header nav a{margin:0 14px 0 0}}
-main{max-width:1100px;margin:0 auto;padding:28px max(5vw,16px) 56px}
+main{max-width:1240px;margin:0 auto;padding:28px max(5vw,16px) 56px}
 nav.bc{font-size:15px;color:var(--mute);margin-bottom:10px}nav.bc a{color:var(--green)}
 h1{font:400 clamp(30px,4.6vw,46px)/1.15 "Tiro Devanagari Marathi",serif;color:var(--green);margin:0 0 6px;text-wrap:balance}
 h1 small{display:block;font:600 clamp(17px,2vw,21px)/1.3 Mukta,sans-serif;color:var(--ink);margin-top:6px}
@@ -147,13 +147,13 @@ a{color:var(--green)}a:focus-visible{outline:3px solid var(--gold);outline-offse
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px;padding:0;list-style:none}
 .grid a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:inherit;height:100%}
 .grid a:hover{border-color:var(--green)}.grid b{display:block;font:400 22px "Tiro Devanagari Marathi",serif;color:var(--green)}.grid span{color:var(--mute);font-size:15px}
-article{max-width:760px}article figure{margin:22px 0;max-width:360px}article img{max-width:100%;border-radius:8px;display:block}
+article{max-width:840px}article figure{margin:22px 0;max-width:360px}article img{max-width:100%;border-radius:8px;display:block}
 figcaption{font-size:15px;color:var(--mute)}.restored{display:inline-block;font-size:13px;font-family:Mukta,system-ui,sans-serif}blockquote{margin:16px 0;padding:10px 18px;border-left:4px solid var(--gold);background:var(--soft);border-radius:0 8px 8px 0}
 .tw{overflow-x:auto}table{border-collapse:collapse;font-size:16px;width:100%}th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
 .note{color:var(--mute);font-size:15px}
 .newtag{display:inline-block;vertical-align:middle;font:700 14px/1 Mukta,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px 3px;border-radius:999px;background:#c0392b;color:#fff;margin-left:12px;position:relative;top:-.3em}
 ul.cols{columns:3 300px;column-gap:28px;padding-left:18px}ul.cols li{break-inside:avoid}
-footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 40px;margin:24px auto 0;max-width:1100px}footer .fl{display:flex;flex-wrap:wrap;gap:10px 28px;padding:18px 0 12px;border-top:1px solid var(--line);margin:0}footer .fl a{color:var(--green);font-weight:600;text-decoration:none}footer .fl a:hover{text-decoration:underline}footer p{margin:0 0 6px}footer p a{color:var(--green)}"""
+footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 40px;margin:24px auto 0;max-width:1240px}footer .fl{display:flex;flex-wrap:wrap;gap:10px 28px;padding:18px 0 12px;border-top:1px solid var(--line);margin:0}footer .fl a{color:var(--green);font-weight:600;text-decoration:none}footer .fl a:hover{text-decoration:underline}footer p{margin:0 0 6px}footer p a{color:var(--green)}"""
 
 
 def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, image=OG_IMAGE, extra="", keywords=None):
