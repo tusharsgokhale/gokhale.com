@@ -24,13 +24,13 @@ The book names यज्ञेश्वर, who farmed in Haripur, and his son �
 
 Seeing their names in print, I knew I wanted to put this book online.
 
-Then I moved to America. I had no copy of the book, and with work and family, the idea sat on the back burner.
+Then I moved to the United States. I had no copy of the book, and with work and family, the idea sat on the back burner.
 
 ![](img/story-icon-pages.svg)
 
 ## 2022: a fresh start
 
-In 2022, a conversation with my brother-in-law Amit brought it back. Amit is putting the Godbole Kulavruttanta online. By a happy coincidence, my second cousin, a friend of Amit's, had a copy. Amit photocopied the whole book, almost 1,500 pages, at his office, and I carried it back to America on one of my trips.
+In 2022, a conversation with my brother-in-law Amit brought it back. Amit is putting the Godbole Kulavruttanta online. By a happy coincidence, my second cousin, a friend of Amit's, had a copy. Amit photocopied the whole book, almost 1,500 pages, at his office, and I carried it back to the United States on one of my trips.
 
 I started converting the pages to text with Google's OCR, beginning with the articles. It was a slow process: running a small batch at a time, then correcting by hand whatever it had misread. Rebuilding the family trees from the book's almost hand-drawn charts was even harder, and I could not get past two or three families. Once again, the project slowed down.
 
