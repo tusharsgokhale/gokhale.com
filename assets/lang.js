@@ -7,6 +7,7 @@
 // Anything without data-sl shows in every language.
 // Attributes (placeholder, title, aria-label, alt): list them in data-sl-attr and give each language's
 // value as data-sl-en-<attr> and data-sl-mr-<attr>; the attribute as written is the mixed value.
+// "text" in data-sl-attr does the same for the element's text (an <option> keeps its value attribute).
 //   <input placeholder="नाव शोधा · Search" data-sl-attr="placeholder" data-sl-en-placeholder="Search" data-sl-mr-placeholder="नाव शोधा">
 //
 // In scripts: SL.lang, SL.set(l), SL.on(fn), SL.t(mr, en), SL.n(number),
@@ -70,8 +71,11 @@
     var els=document.querySelectorAll('[data-sl-attr]');
     for(var i=0;i<els.length;i++){var el=els[i],names=el.getAttribute('data-sl-attr').split(/\s+/);
       for(var j=0;j<names.length;j++){var a=names[j];if(!a)continue;var k='data-sl-mixed-'+a;
-        if(!el.hasAttribute(k))el.setAttribute(k,el.getAttribute(a)||'');
-        var v=el.getAttribute('data-sl-'+lang+'-'+a);el.setAttribute(a,v==null?el.getAttribute(k):v)}}
+        // "text" stands for the element's own text, for <option>s, which cannot hold marked-up spans.
+        var cur=a==='text'?el.textContent:el.getAttribute(a);
+        if(!el.hasAttribute(k))el.setAttribute(k,cur||'');
+        var v=el.getAttribute('data-sl-'+lang+'-'+a);if(v==null)v=el.getAttribute(k);
+        if(a==='text')el.textContent=v;else el.setAttribute(a,v)}}
   }
   SL.attrs=attrs;
   function paint(){
