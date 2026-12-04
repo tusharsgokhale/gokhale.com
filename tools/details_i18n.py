@@ -285,6 +285,68 @@ def residence_en(v):
     return ", ".join(out)
 
 
+# ---------- English: a घराणे's region, family deities and places (home page cards, family pages) ----------
+
+PHRASE_EN = {"मूळ गाव": "home village", "ता.": "taluka", "जि.": "district", "जिल्हा": "district", "ग्रामदेव": "village deity",
+             "मुख्य शाखा": "main branch", "शाखा": "branch", "वंशावळ": "Vanshaval", "दक्षिण कॅनरा": "South Canara",
+             "कुलाबा": "Kulaba", "कोकण": "Konkan", "गणपती": "Ganpati", "श्रीराम": "Shri Ram", "तुळजापूर": "Tuljapur",
+             "खानदेश": "Khandesh", "काशी": "Kashi",
+             # Places the gazetteer reads differently in addresses (गोरेगाव there is the Mumbai suburb).
+             "गोरेगाव": "Goregaon", "आयनी": "Ayani", "श्रीधूतपापेश्वर": "Shri Dhutpapeshwar", "घराणे": "family", "near": "near", "line": "line"}
+GEN = re.compile(r"^(\S+?)(चा|ची|चे|च्या) (.+)$")  # जेजुरीचा श्री खंडेराय -> Shri Khanderay of Jejuri
+
+
+def _place_en(w):
+    """Gazetteer English for a place, also from the oblique form the genitive takes (पुळ्याचा -> पुळे)."""
+    for c in (w, w[:-2] + "े" if w.endswith("्या") else None, w[:-1] + "े" if w.endswith("ा") else None):
+        e = c and places().get(c)
+        if e:
+            return re.sub(r" \(.*\)$", "", e)  # "Aundh (Satara)" -> "Aundh"; the region usually follows anyway
+    return None
+
+
+def _word_en(w):
+    from translit import tr
+    e = PHRASE_EN.get(w) or _place_en(w)
+    if e:
+        return e
+    e = tr(w)
+    e = re.sub(r"shvar", "shwar", e)
+    e = re.sub(r"nb", "mb", e)
+    return e[:1].upper() + e[1:]
+
+
+def text_en(v):
+    """Marathi words in a short label -> English; Latin text, digits and punctuation are kept.
+    Known places use the gazetteer's spelling, set phrases are translated, the rest is transliterated."""
+    if not v or not DEVA.search(v):
+        return v
+    v = v.translate(str.maketrans("०१२३४५६७८९", "0123456789"))
+    for k in sorted(PHRASE_EN, key=len, reverse=True):
+        if " " in k or "." in k:
+            v = v.replace(k, PHRASE_EN[k])
+
+    def part(m):
+        t = m.group(0)
+        g = GEN.match(t)
+        if g and not _place_en(t):
+            return f"{text_en(g.group(3))} of {_word_en(g.group(1))}"
+        return " ".join(_word_en(w) if DEVA.search(w) else w for w in t.split(" "))
+    # A run of Devanagari words (with the spaces between them) is translated as one piece.
+    return re.sub(r"[ऀ-ॿ][ऀ-ॿ.]*(?: [ऀ-ॿ][ऀ-ॿ.]*)*", part, v)
+
+
+def meta_en(meta):
+    """English versions of the descriptive fields of a घराणे, to sit beside the Marathi ones."""
+    out = {}
+    if meta.get("region"):
+        out["region_en"] = text_en(meta["region"])
+    for k in ("kuldev", "kuldevi", "places", "branches"):
+        if meta.get(k) and all(isinstance(x, str) for x in meta[k]):
+            out[k + "_en"] = [text_en(x) for x in meta[k]]
+    return out
+
+
 RULES = {("education", "mr"): education_mr, ("occupation", "mr"): occupation_mr, ("residence", "en"): residence_en}
 
 

@@ -267,7 +267,7 @@ def main():
                                 "c": f.get("caption", ""), "s": f"data/gharane/{num}/{f['src']}"} | ({"r": f"data/gharane/{num}/{f['enhanced']}"} if f.get("enhanced") else {}))
         members = [p for p in people if p["gender"] in ("M", "F") and "kind" not in p]
         index.append({k: meta.get(k) for k in ("number", "number_mr", "village_mr", "village_en", "title_mr", "region", "source", "branches", "kuldev", "kuldevi", "places", "articles")}
-                     | {"people": len(members), "spouses": sum(1 for p in people if p.get("kind") in ("spouse", "husband")),
+                     | details_i18n.meta_en(meta) | {"people": len(members), "spouses": sum(1 for p in people if p.get("kind") in ("spouse", "husband")),
                         "generations": max(p.get("gen", 0) for p in members)})
         for p in people:
             if p["gender"] in ("REF", "X") or p.get("derived"):
