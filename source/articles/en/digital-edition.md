@@ -28,7 +28,11 @@ The book's photographs were printed small and have faded over almost fifty years
 
 ## Readable in English, and in Marathi
 
-The book was written in Marathi, and many younger Gokhales, especially those who grew up outside Maharashtra, cannot read it comfortably. The articles here can be read in three ways: as printed, in English, or in Marathi. Every name is also given in English letters, so that a grandchild in another country can find their family and read about it.
+The book was written in Marathi. Many younger Gokhales, especially those born or raised outside India, read Marathi slowly or not at all. So the whole site, not only the articles, can be read in English as well as in Marathi: the family trees, each person's education, work and notes, the family and place pages, the map, the photographs and every article. A switch at the top of every page shows English, Marathi, or both side by side, and the site remembers your choice. Every name is also given in English letters.
+
+Having everything in English also makes it easy to find. A grandchild in another country who searches online for a great-grandfather's name or a home village can land on the right family.
+
+The translations were made for this edition, some by hand and many with the help of machine translation. They are marked "translated", and the book's own words are always one click away under Mixed. If you spot a wrong translation, please [suggest a correction](correct.html).
 
 ## New articles
 
