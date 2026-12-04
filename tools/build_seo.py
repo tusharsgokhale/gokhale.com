@@ -156,6 +156,18 @@ ul.cols{columns:3 300px;column-gap:28px;padding-left:18px}ul.cols li{break-insid
 footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 40px;margin:24px auto 0;max-width:1240px}footer .fl{display:flex;flex-wrap:wrap;gap:10px 28px;padding:18px 0 12px;border-top:1px solid var(--line);margin:0}footer .fl a{color:var(--green);font-weight:600;text-decoration:none}footer .fl a:hover{text-decoration:underline}footer p{margin:0 0 6px}footer p a{color:var(--green)}"""
 
 
+def bi(mr_text, en_text, sep=" · "):
+    """Text in both languages; assets/lang.js shows Marathi, English or both (mixed), as the reader chose.
+    Both arguments are HTML."""
+    return (f'<span data-sl="mixed mr" lang="mr">{mr_text}</span><span data-sl="mixed">{sep}</span>'
+            f'<span data-sl="mixed en" lang="en">{en_text}</span>')
+
+
+def tr(mr_text, en_text, tag="span"):
+    """Running text: English in English and mixed mode (as the site was first written), Marathi in Marathi mode."""
+    return f'<{tag} data-sl="mixed en" lang="en">{en_text}</{tag}><{tag} data-sl="mr" lang="mr">{mr_text}</{tag}>'
+
+
 def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, image=OG_IMAGE, extra="", keywords=None):
     up = "../" * path.count("/")
     return f"""<!DOCTYPE html>
@@ -163,6 +175,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <head>
 <meta charset="utf-8">{chr(10) + ga() if GA_ID else ""}
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="{up}assets/lang.js"></script>
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="keywords" content="{E(", ".join(keywords or BASE_KEYWORDS))}">
@@ -172,12 +185,12 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <link rel="stylesheet" href="{up}assets/pages.css">
 </head>
 <body>
-<header><div class="in"><a class="brand" href="{up}index.html">Gokhale Kulavruttanta · <span lang="mr">गोखले कुलवृत्तान्त</span></a>
-<nav aria-label="Site"><a href="{up}families/">घराणी · Families</a><a href="{up}places/">ठिकाणे · Places</a><a href="{up}map.html">नकाशा · Map</a><a href="{up}articles.html">लेख · Articles</a><a href="{up}gallery.html">छायाचित्रे · Photos</a><a href="{up}articles.html#why-this-site">परिचय · About</a></nav></div></header>
+<header><div class="in"><a class="brand" href="{up}index.html"><span data-sl="mixed en" lang="en">Gokhale Kulavruttanta</span><span data-sl="mixed"> · </span><span data-sl="mixed mr" lang="mr">गोखले कुलवृत्तान्त</span></a>
+<nav aria-label="Site"><a href="{up}families/">{bi("घराणी", "Families")}</a><a href="{up}places/">{bi("ठिकाणे", "Places")}</a><a href="{up}map.html">{bi("नकाशा", "Map")}</a><a href="{up}articles.html">{bi("लेख", "Articles")}</a><a href="{up}gallery.html">{bi("छायाचित्रे", "Photos")}</a><a href="{up}articles.html#why-this-site">{bi("परिचय", "About")}</a><span data-sl-slot></span></nav></div></header>
 <main>
 {body}
 </main>
-<footer><nav class="fl" aria-label="Site information"><a href="{up}articles.html#why-this-site">परिचय · About</a><a href="{up}feedback.html">अभिप्राय · Feedback</a><a href="{up}join.html">सहभागी व्हा · Get involved</a><a href="{up}correct.html?page={quote(path)}">दुरुस्ती सुचवा · Suggest a correction</a></nav><p>Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition.</p><p id="upd" hidden>शेवटचे अद्यतन · Last updated: <time></time></p><script src="{up}assets/updated.js" defer></script></footer>
+<footer><nav class="fl" aria-label="Site information"><a href="{up}articles.html#why-this-site">{bi("परिचय", "About")}</a><a href="{up}feedback.html">{bi("अभिप्राय", "Feedback")}</a><a href="{up}join.html">{bi("सहभागी व्हा", "Get involved")}</a><a href="{up}correct.html?page={quote(path)}">{bi("दुरुस्ती सुचवा", "Suggest a correction")}</a></nav><p>{tr("स्रोत: <i>गोखले कुलवृत्तान्त</i> (१९७८), डिजिटल आवृत्ती.", "Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition.")}</p><p id="upd" hidden>{bi("शेवटचे अद्यतन", "Last updated")}: <time></time></p><script src="{up}assets/updated.js" defer></script></footer>
 </body>
 </html>
 """
