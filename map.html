@@ -64,6 +64,7 @@ label.ck input{width:20px;height:20px}
 .plabel{background:none;border:0;box-shadow:none;padding:0;font:600 12px Mukta,sans-serif;color:light-dark(#14213d,#e6eef8);text-shadow:0 0 3px light-dark(#fff,#000),0 0 3px light-dark(#fff,#000)}.plabel::before{display:none}
 .leaflet-popup-content a,.abroad a{color:var(--green)}
 .slabel{background:none;border:0;box-shadow:none;font:italic 13px Mukta,sans-serif;color:light-dark(#4f5f75,#9fb2c8);letter-spacing:.08em;text-transform:uppercase}.slabel::before{display:none}
+.slabel [lang=mr]{font-style:normal;letter-spacing:0;font-family:"Tiro Devanagari Marathi",Mukta,serif}
 .abroad{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:13px;max-width:200px;line-height:1.4}
 .leaflet-container{font:15px Mukta,system-ui,sans-serif}
 .lowz .slabel{display:none}
@@ -161,8 +162,12 @@ const street=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZo
 Promise.all([fetch('data/world.geojson').then(r=>r.json()).catch(()=>null),fetch('data/india.geojson').then(r=>r.json())]).then(([w,g])=>{
   if(w)L.geoJSON(w,{pane:'base',interactive:false,style:{color:'#aab3bf',weight:.6,fillColor:'#ece8de',fillOpacity:1}}).addTo(map);
   L.geoJSON(g,{pane:'base',interactive:false,style:f=>f.properties.kind==='country'?{color:'#55657a',weight:1.6,fillColor:'#f7f3e8',fillOpacity:1}:{color:'#9aa6b5',weight:.8,fill:false}}).addTo(map);
-  const SL={'Maharashtra':[19.6,76.4],'Karnataka':[15.0,76.2],'Madhya Pradesh':[23.6,78.2],'Gujarat':[22.6,71.6],'Goa':[15.35,74.15],'Telangana':[17.9,79.0],'Andhra Pradesh':[15.6,79.4],'Rajasthan':[26.6,73.6],'Uttar Pradesh':[27.0,80.5],'Chhattisgarh':[21.4,82.0],'Odisha':[20.5,84.5]};
-  Object.entries(SL).forEach(([n,ll])=>L.tooltip({permanent:true,direction:'center',className:'slabel',interactive:false}).setLatLng(ll).setContent(n).addTo(map));
+  const STL={'Maharashtra':[19.6,76.4],'Karnataka':[15.0,76.2],'Madhya Pradesh':[23.6,78.2],'Gujarat':[22.6,71.6],'Goa':[15.35,74.15],'Telangana':[17.9,79.0],'Andhra Pradesh':[15.6,79.4],'Rajasthan':[26.6,73.6],'Uttar Pradesh':[27.0,80.5],'Chhattisgarh':[21.4,82.0],'Odisha':[20.5,84.5]};
+  // State names: English in English and mixed mode (as first drawn), Marathi in Marathi mode.
+  const STMR={'Maharashtra':'महाराष्ट्र','Karnataka':'कर्नाटक','Madhya Pradesh':'मध्य प्रदेश','Gujarat':'गुजरात','Goa':'गोवा','Telangana':'तेलंगणा','Andhra Pradesh':'आंध्र प्रदेश','Rajasthan':'राजस्थान','Uttar Pradesh':'उत्तर प्रदेश','Chhattisgarh':'छत्तीसगड','Odisha':'ओडिशा'};
+  const stl=Object.entries(STL).map(([n,ll])=>[n,L.tooltip({permanent:true,direction:'center',className:'slabel',interactive:false}).setLatLng(ll).addTo(map)]);
+  const stName=()=>stl.forEach(([n,t])=>t.setContent(window.SL.lang==='mr'?`<span lang="mr">${STMR[n]}</span>`:n));
+  stName();window.SL.on(stName);
 });
 const lineLayer=L.layerGroup().addTo(map);layer=L.layerGroup().addTo(map);const labelLayer=L.layerGroup().addTo(map);
 const abroadBox=L.control({position:'bottomleft'});abroadBox.onAdd=()=>{const d=L.DomUtil.create('div','abroad');d.id='abroad';d.style.display='none';return d};abroadBox.addTo(map);
