@@ -97,19 +97,19 @@ footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 
 <body>
 <nav class="topnav" aria-label="Site"><a class="brand" href="index.html"><span data-sl="mixed en" lang="en">Gokhale Kulavruttanta</span><span data-sl="mixed"> · </span><span data-sl="mixed mr" lang="mr">गोखले कुलवृत्तान्त</span></a><span><a href="index.html#families"><span data-sl="mixed mr" lang="mr">घराणी</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Family trees</span></a><a href="gallery.html"><span data-sl="mixed mr" lang="mr">छायाचित्रे</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Photos</span></a><a href="map.html" aria-current="page"><span data-sl="mixed mr" lang="mr">नकाशा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Map</span></a><a href="articles.html"><span data-sl="mixed mr" lang="mr">लेख</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Articles</span></a><a href="articles.html#why-this-site"><span data-sl="mixed mr" lang="mr">परिचय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">About</span></a></span><span data-sl-slot></span></nav>
 <header>
-  <h1>नकाशा · Where the families lived</h1>
-  <p class="lede">Every family member in the book, placed on the map. Move the slider to see where the Gokhales were living in each decade, or open “All places” for every town and village the book names, with how many people are linked to it.</p>
+  <h1><span data-sl="mixed">नकाशा · Where the families lived</span><span data-sl="en" lang="en">Where the families lived</span><span data-sl="mr" lang="mr">नकाशा: कुटुंबे कुठे राहिली</span></h1>
+  <p class="lede"><span data-sl="mixed en">Every family member in the book, placed on the map. Move the slider to see where the Gokhales were living in each decade, or open “All places” for every town and village the book names, with how many people are linked to it.</span><span data-sl="mr" lang="mr">ग्रंथातील कुटुंबातील प्रत्येक व्यक्ती नकाशावर. प्रत्येक दशकात गोखले कुठे राहत होते ते पाहण्यासाठी पट्टी सरकवा, किंवा ग्रंथात नाव आलेले प्रत्येक गाव आणि शहर, त्याच्याशी जोडलेल्या व्यक्तींच्या संख्येसह, पाहण्यासाठी “सर्व ठिकाणे” उघडा.</span></p>
 </header>
 <main>
   <div class="tabs" role="tablist">
-    <button role="tab" id="tabTime" aria-selected="true">दशक · Through the decades</button>
-    <button role="tab" id="tabAll" aria-selected="false">सर्व ठिकाणे · All places</button>
+    <button role="tab" id="tabTime" aria-selected="true"><span data-sl="mixed">दशक · Through the decades</span><span data-sl="en" lang="en">Through the decades</span><span data-sl="mr" lang="mr">दशकानुसार</span></button>
+    <button role="tab" id="tabAll" aria-selected="false"><span data-sl="mixed">सर्व ठिकाणे · All places</span><span data-sl="en" lang="en">All places</span><span data-sl="mr" lang="mr">सर्व ठिकाणे</span></button>
   </div>
   <div class="controls">
-    <select id="fam" aria-label="Choose a घराणे"><option value="">सर्व घराणी · All families</option></select>
-    <label class="ck"><input type="checkbox" id="inf" checked> Include places worked out from the father’s place</label>
-    <label class="ck"><input type="checkbox" id="lines" checked> Draw moves (lines from father’s place to own place)</label>
-    <label class="ck"><input type="checkbox" id="street"> Street detail</label>
+    <select id="fam" aria-label="Choose a घराणे · घराणे निवडा"><option value="" id="allfam">सर्व घराणी · All families</option></select>
+    <label class="ck"><input type="checkbox" id="inf" checked> <span data-sl="mixed en">Include places worked out from the father’s place</span><span data-sl="mr" lang="mr">वडिलांच्या ठिकाणावरून ठरवलेली ठिकाणेही दाखवा</span></label>
+    <label class="ck"><input type="checkbox" id="lines" checked> <span data-sl="mixed en">Draw moves (lines from father’s place to own place)</span><span data-sl="mr" lang="mr">स्थलांतर दाखवा (वडिलांच्या ठिकाणापासून स्वतःच्या ठिकाणापर्यंत रेषा)</span></label>
+    <label class="ck"><input type="checkbox" id="street"> <span data-sl="mixed en">Street detail</span><span data-sl="mr" lang="mr">रस्त्यांचा तपशील</span></label>
   </div>
   <div class="timeline" id="timeline">
     <button id="play" type="button">▶ Play</button>
@@ -119,32 +119,40 @@ footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 
   </div>
   <div id="map" role="region" aria-label="Map"></div>
   <div class="legend" id="legend"></div>
-  <section class="panel" id="panel"><h2>Click a circle</h2><p class="sub">Click any circle on the map to list the people there.</p></section>
+  <section class="panel" id="panel"></section>
   <details class="how">
-    <summary>How the decades and places are worked out</summary>
+    <summary><span data-sl="mixed en">How the decades and places are worked out</span><span data-sl="mr" lang="mr">दशके आणि ठिकाणे कशी ठरवली</span></summary>
     <ul>
-      <li><b>Years are estimates.</b> About six in ten people have a birth year in the book (from a date, or from their age when the book was compiled in the early 1970s). Everyone else is given a year that fits the tree: about 30 years after their father and before their children. The 1978 book’s living members anchor the youngest generation.</li>
-      <li><b>Lifetimes.</b> A death year is the book’s when it gives one. People starred as living in the book are shown up to the 1970s. Others are shown for about 62 years.</li>
-      <li><b>Places from the book.</b> A person’s own place is the town printed under their line on the 1978 chart, else their address, else where the text says they lived or came to. A married daughter is shown at her husband’s town when the book names it.</li>
-      <li><b>Places worked out.</b> When the book gives no place, a person is shown at their father’s place, and the founder of a घराणे at the family’s home village. Untick the box above to hide these.</li>
-      <li><b>Moving.</b> Someone with a place of their own is shown at their father’s place until about age 20, and at their own place after.</li>
-      <li><b>Dashed circles</b> are villages whose exact position we still need to confirm. Towns and cities are exact; villages are within a few kilometres.</li>
-      <li><b>Colours</b> mark the century: in the decade view every circle takes the colour of the century on the slider; in “All places” a circle takes the colour of the century its first person appears there.</li>
-      <li><b>Lines</b> join a person’s father’s place to the place they moved to, drawn from about age 20. Choose one घराणे and press Play to watch it spread from its home village. Bright lines are moves in the last ten years.</li>
-      <li>Only family members born Gokhale are counted; wives and husbands are not, so each person is counted once.</li>
+      <li><span data-sl="mixed en"><b>Years are estimates.</b> About six in ten people have a birth year in the book (from a date, or from their age when the book was compiled in the early 1970s). Everyone else is given a year that fits the tree: about 30 years after their father and before their children. The 1978 book’s living members anchor the youngest generation.</span><span data-sl="mr" lang="mr"><b>वर्षे अंदाजे आहेत.</b> साधारण दहापैकी सहा व्यक्तींचे जन्मवर्ष ग्रंथात आहे (तारखेवरून, किंवा १९७० च्या दशकाच्या सुरुवातीला ग्रंथ संकलित होताना असलेल्या वयावरून). इतरांना वंशावळीत बसेल असे वर्ष दिले आहे: वडिलांनंतर सुमारे ३० वर्षांनी आणि मुलांच्या आधी. १९७८ च्या ग्रंथातील हयात व्यक्तींवरून सर्वात तरुण पिढी निश्चित होते.</span></li>
+      <li><span data-sl="mixed en"><b>Lifetimes.</b> A death year is the book’s when it gives one. People starred as living in the book are shown up to the 1970s. Others are shown for about 62 years.</span><span data-sl="mr" lang="mr"><b>आयुष्यमान.</b> ग्रंथात मृत्यूवर्ष दिले असल्यास तेच वापरले आहे. ग्रंथात हयात म्हणून ★ असलेल्या व्यक्ती १९७० च्या दशकापर्यंत दाखवल्या आहेत. इतर व्यक्ती सुमारे ६२ वर्षे दाखवल्या आहेत.</span></li>
+      <li><span data-sl="mixed en"><b>Places from the book.</b> A person’s own place is the town printed under their line on the 1978 chart, else their address, else where the text says they lived or came to. A married daughter is shown at her husband’s town when the book names it.</span><span data-sl="mr" lang="mr"><b>ग्रंथातील ठिकाणे.</b> व्यक्तीचे स्वतःचे ठिकाण म्हणजे १९७८ च्या तक्त्यात तिच्या नावाखाली छापलेले गाव; ते नसल्यास तिचा पत्ता; तोही नसल्यास मजकुरात ती जिथे राहिली किंवा आली असे म्हटले आहे ते ठिकाण. विवाहित मुलगी, ग्रंथात नाव असल्यास, तिच्या पतीच्या गावी दाखवली आहे.</span></li>
+      <li><span data-sl="mixed"><b>Places worked out.</b> When the book gives no place, a person is shown at their father’s place, and the founder of a घराणे at the family’s home village. Untick the box above to hide these.</span><span data-sl="en" lang="en"><b>Places worked out.</b> When the book gives no place, a person is shown at their father’s place, and the founder of a family at the family’s home village. Untick the box above to hide these.</span><span data-sl="mr" lang="mr"><b>ठरवलेली ठिकाणे.</b> ग्रंथात ठिकाण दिले नसल्यास व्यक्ती तिच्या वडिलांच्या ठिकाणी दाखवली आहे, आणि घराण्याचा मूळपुरुष घराण्याच्या मूळ गावी. ही ठिकाणे लपवण्यासाठी वरील चौकटीतील खूण काढा.</span></li>
+      <li><span data-sl="mixed en"><b>Moving.</b> Someone with a place of their own is shown at their father’s place until about age 20, and at their own place after.</span><span data-sl="mr" lang="mr"><b>स्थलांतर.</b> ज्या व्यक्तीचे स्वतःचे ठिकाण आहे ती सुमारे २० वर्षांची होईपर्यंत वडिलांच्या ठिकाणी आणि नंतर स्वतःच्या ठिकाणी दाखवली आहे.</span></li>
+      <li><span data-sl="mixed en"><b>Dashed circles</b> are villages whose exact position we still need to confirm. Towns and cities are exact; villages are within a few kilometres.</span><span data-sl="mr" lang="mr"><b>तुटक रेषेची वर्तुळे</b> म्हणजे अशी गावे ज्यांचे नेमके स्थान अजून निश्चित करायचे आहे. शहरे अचूक आहेत; गावे काही किलोमीटरच्या आत आहेत.</span></li>
+      <li><span data-sl="mixed en"><b>Colours</b> mark the century: in the decade view every circle takes the colour of the century on the slider; in “All places” a circle takes the colour of the century its first person appears there.</span><span data-sl="mr" lang="mr"><b>रंग</b> शतक दाखवतात: दशकाच्या दृश्यात प्रत्येक वर्तुळाला पट्टीवरील शतकाचा रंग असतो; “सर्व ठिकाणे” मध्ये, त्या ठिकाणी पहिली व्यक्ती ज्या शतकात दिसते त्या शतकाचा रंग असतो.</span></li>
+      <li><span data-sl="mixed"><b>Lines</b> join a person’s father’s place to the place they moved to, drawn from about age 20. Choose one घराणे and press Play to watch it spread from its home village. Bright lines are moves in the last ten years.</span><span data-sl="en" lang="en"><b>Lines</b> join a person’s father’s place to the place they moved to, drawn from about age 20. Choose one family and press Play to watch it spread from its home village. Bright lines are moves in the last ten years.</span><span data-sl="mr" lang="mr"><b>रेषा</b> व्यक्तीच्या वडिलांचे ठिकाण आणि ती जिथे गेली ते ठिकाण जोडतात; त्या सुमारे वयाच्या २० व्या वर्षापासून काढल्या आहेत. एक घराणे निवडा आणि ते मूळ गावापासून कसे पसरले ते पाहण्यासाठी ▶ दाबा. ठळक रेषा म्हणजे मागील दहा वर्षांतील स्थलांतर.</span></li>
+      <li><span data-sl="mixed en">Only family members born Gokhale are counted; wives and husbands are not, so each person is counted once.</span><span data-sl="mr" lang="mr">फक्त जन्माने गोखले असलेल्या व्यक्ती मोजल्या आहेत; पत्नी व पती मोजलेले नाहीत, त्यामुळे प्रत्येक व्यक्ती एकदाच मोजली जाते.</span></li>
     </ul>
   </details>
 </main>
-<footer><nav class="fl" aria-label="Site information"><a href="articles.html#why-this-site"><span data-sl="mixed mr" lang="mr">परिचय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">About</span></a><a href="feedback.html"><span data-sl="mixed mr" lang="mr">अभिप्राय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Feedback</span></a><a href="join.html"><span data-sl="mixed mr" lang="mr">सहभागी व्हा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Get involved</span></a><a href="correct.html"><span data-sl="mixed mr" lang="mr">दुरुस्ती सुचवा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Suggest a correction</span></a></nav><p>Places and years are derived from the <i>Gokhale Kulavruttanta</i> (1978). India boundaries: <a href="https://github.com/datameet/maps">DataMeet India community</a> (CC BY 4.0), following the Survey of India outline. Street detail, when enabled, © OpenStreetMap contributors (its boundaries are not the official ones).</p><p id="upd" hidden><span data-sl="mixed mr" lang="mr">शेवटचे अद्यतन</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Last updated</span>: <time></time></p><script src="assets/updated.js" defer></script></footer>
+<footer><nav class="fl" aria-label="Site information"><a href="articles.html#why-this-site"><span data-sl="mixed mr" lang="mr">परिचय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">About</span></a><a href="feedback.html"><span data-sl="mixed mr" lang="mr">अभिप्राय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Feedback</span></a><a href="join.html"><span data-sl="mixed mr" lang="mr">सहभागी व्हा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Get involved</span></a><a href="correct.html"><span data-sl="mixed mr" lang="mr">दुरुस्ती सुचवा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Suggest a correction</span></a></nav><p><span data-sl="mixed en">Places and years are derived from the <i>Gokhale Kulavruttanta</i> (1978). India boundaries: <a href="https://github.com/datameet/maps">DataMeet India community</a> (CC BY 4.0), following the Survey of India outline. Street detail, when enabled, © OpenStreetMap contributors (its boundaries are not the official ones).</span><span data-sl="mr" lang="mr">ठिकाणे आणि वर्षे <i>गोखले कुलवृत्तान्ता</i>वरून (१९७८) काढली आहेत. भारताच्या सीमा: <a href="https://github.com/datameet/maps">DataMeet India community</a> (CC BY 4.0), सर्व्हे ऑफ इंडियाच्या रेखाटनानुसार. रस्त्यांचा तपशील, निवडल्यास, © OpenStreetMap contributors (त्यातील सीमा अधिकृत नाहीत).</span></p><p id="upd" hidden><span data-sl="mixed mr" lang="mr">शेवटचे अद्यतन</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Last updated</span>: <time></time></p><script src="assets/updated.js" defer></script></footer>
 <script src="assets/leaflet/leaflet.js"></script>
 <script>
-const REGION={konkan:'Konkan and Goa',west:'Western Maharashtra',mumbai:'Mumbai and Thane',mh:'Rest of Maharashtra',karnataka:'North Karnataka',mp:'Madhya Pradesh',gujarat:'Gujarat',india:'Elsewhere in India',abroad:'Abroad'};
+// Text in the reader's language (assets/lang.js): mixed (as first written), en or mr.
+const X=(mixed,en,mr)=>SL.lang==='en'?en:SL.lang==='mr'?mr:mixed,Xe=(en,mr)=>X(en,en,mr),N=n=>SL.n(n);
+const REGION_EN={konkan:'Konkan and Goa',west:'Western Maharashtra',mumbai:'Mumbai and Thane',mh:'Rest of Maharashtra',karnataka:'North Karnataka',mp:'Madhya Pradesh',gujarat:'Gujarat',india:'Elsewhere in India',abroad:'Abroad'};
+const REGION_MR={konkan:'कोकण व गोवा',west:'पश्चिम महाराष्ट्र',mumbai:'मुंबई व ठाणे',mh:'उर्वरित महाराष्ट्र',karnataka:'उत्तर कर्नाटक',mp:'मध्य प्रदेश',gujarat:'गुजरात',india:'भारतात इतरत्र',abroad:'परदेश'};
+const REGION=new Proxy({},{get:(_,k)=>SL.lang==='mr'?REGION_MR[k]:REGION_EN[k]});
+// A place's name, Marathi first in Marathi mode.
+const pname=pl=>SL.lang==='mr'?`<span class="mr">${esc(pl.mr)}</span> ${esc(pl.en)}`:SL.lang==='en'?`${esc(pl.en)}`:`${esc(pl.en)} <span class="mr">${esc(pl.mr)}</span>`;
+const ppl=n=>X(`${n} ${n===1?'person':'people'}`,`${n} ${n===1?'person':'people'}`,`${N(n)} व्यक्ती`);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let D,PL,PE,mode='time',layer,sel=null,timer=null;
 const CENT={1400:'#8c510a',1500:'#b35806',1600:'#7b3294',1700:'#1b7837',1800:'#d95f02',1900:'#1769aa'};
 const cent=y=>Math.max(1400,Math.min(1900,Math.floor(y/100)*100));
-const cname=c=>({1400:'1400s',1500:'1500s',1600:'1600s',1700:'1700s',1800:'1800s',1900:'1900s'})[c];
+const cname=c=>Xe(c+'s',N(c)+' चे शतक');
+const dname=d=>Xe(d+'s',N(d)+' चे दशक');
 const inIndia=pl=>pl.region!=='abroad';
 const map=L.map('map',{zoomSnap:.5,preferCanvas:true,minZoom:2,maxZoom:13,worldCopyJump:false,maxBounds:[[-70,-200],[85,220]]}).setView([18.6,75.6],6);
 map.createPane('base');map.getPane('base').style.zIndex=250;
@@ -162,16 +170,16 @@ map.on('zoomend',()=>{map.getContainer().classList.toggle('lowz',map.getZoom()<5
 // World / India view switch, under the zoom buttons
 function world(){map.fitBounds([[-38,-125],[58,152]])}
 const viewCtl=L.control({position:'topleft'});viewCtl.onAdd=()=>{const d=L.DomUtil.create('div','leaflet-bar viewctl');
-  d.innerHTML='<a href="#" role="button" title="Show the whole world" aria-label="World view">World</a><a href="#" role="button" title="Back to India" aria-label="India view">India</a>';
+  d.innerHTML=`<a href="#" role="button" title="${Xe('Show the whole world','संपूर्ण जग दाखवा')}" aria-label="World view">${Xe('World','जग')}</a><a href="#" role="button" title="${Xe('Back to India','भारताकडे परत')}" aria-label="India view">${Xe('India','भारत')}</a>`;
   L.DomEvent.disableClickPropagation(d);const [w,i]=d.querySelectorAll('a');w.onclick=e=>{e.preventDefault();world()};i.onclick=e=>{e.preventDefault();map.setView([18.6,75.6],6)};return d};
 viewCtl.addTo(map);
-function legend(){$('legend').innerHTML=(mode==='time'?'<span>Colour shows the century: </span>':'<span>Colour shows the century the place first appears: </span>')+[1500,1600,1700,1800,1900].map(c=>`<span><i style="background:${CENT[c]}"></i>${cname(c)}</span>`).join('')+'<span><i class="ln" style="background:#555"></i>A move from the father’s place</span><span><i class="dash"></i>Position still to confirm</span>'}
+function legend(){$('legend').innerHTML=(mode==='time'?`<span>${Xe('Colour shows the century:','रंग शतक दाखवतो:')} </span>`:`<span>${Xe('Colour shows the century the place first appears:','ठिकाण प्रथम ज्या शतकात दिसते ते रंग दाखवतो:')} </span>`)+[1500,1600,1700,1800,1900].map(c=>`<span><i style="background:${CENT[c]}"></i>${cname(c)}</span>`).join('')+`<span><i class="ln" style="background:#555"></i>${Xe('A move from the father’s place','वडिलांच्या ठिकाणाहून स्थलांतर')}</span><span><i class="dash"></i>${Xe('Position still to confirm','स्थान अजून निश्चित करायचे')}</span>`}
 
 fetch('data/map.json').then(r=>r.json()).then(d=>{
   D=d;const pc=d.place_columns;PL=d.places.map(a=>Object.fromEntries(pc.map((k,i)=>[k,a[i]])));
   const c=d.people_columns;PE=d.people.map(a=>Object.fromEntries(c.map((k,i)=>[k,a[i]])));
   const fams=Object.entries(d.families).sort((a,b)=>+a[0]-+b[0]);
-  $('fam').insertAdjacentHTML('beforeend',fams.map(([n,[en,mr]])=>`<option value="${n}">${n}. ${esc(mr)} · ${esc(en)}</option>`).join(''));
+  $('fam').insertAdjacentHTML('beforeend',fams.map(([n,[en,mr]])=>`<option value="${n}">${n}. ${esc(mr)} · ${esc(en)}</option>`).join(''));famLabel();
   const minB=Math.min(...PE.map(p=>p.born));$('dec').min=Math.max(1550,Math.floor(minB/10)*10);
   readHash();draw();
 });
@@ -206,18 +214,18 @@ function draw(){
     const r=4+22*Math.sqrt(a.length/max);
     const m=L.circleMarker([pl.lat,pl.lon],{radius:r,color:pl.conf==='l'?'#222':'#fff',weight:pl.conf==='l'?2:1,dashArray:pl.conf==='l'?'4 3':null,fillColor:col,fillOpacity:.75});
     const stated=a.filter(p=>p.how<2).length;
-    m.bindTooltip(`<b>${esc(pl.en)}</b> <span class="mr">${esc(pl.mr)}</span><br>${a.length} ${a.length===1?'person':'people'}${a.length-stated?` (${stated} from the book, ${a.length-stated} worked out)`:''}`);
+    m.bindTooltip(`<b>${pname(pl)}</b><br>${ppl(a.length)}${a.length-stated?Xe(` (${stated} from the book, ${a.length-stated} worked out)`,` (ग्रंथातून ${N(stated)}, ठरवलेल्या ${N(a.length-stated)})`):''}`);
     m.on('click',()=>{sel=i;showPanel(i,a)});m.addTo(layer);
     const z=map.getZoom(),rank=lab++;
-    if(!(z<4.5&&inIndia(pl))&&rank<(z<6.5?12:z<7?22:z<8?50:z<9?120:9999))L.tooltip({permanent:true,direction:'right',offset:[r,0],className:'plabel',interactive:false}).setLatLng([pl.lat,pl.lon]).setContent(esc(pl.en)).addTo(labelLayer);
+    if(!(z<4.5&&inIndia(pl))&&rank<(z<6.5?12:z<7?22:z<8?50:z<9?120:9999))L.tooltip({permanent:true,direction:'right',offset:[r,0],className:'plabel',interactive:false}).setLatLng([pl.lat,pl.lon]).setContent(SL.lang==='mr'?`<span class="mr">${esc(pl.mr)}</span>`:esc(pl.en)).addTo(labelLayer);
   }
   const ab=[...g.entries()].filter(([i])=>!inIndia(PL[i]));
   $('abroad').style.display=ab.length?'block':'none';
-  $('abroad').innerHTML='<b>Outside India</b> <a href="#" data-world="1">see all</a><br>'+ab.map(([i,a])=>`<a href="#" data-i="${i}">${esc(PL[i].en)}</a>: ${a.length}`).join('<br>');
+  $('abroad').innerHTML=`<b>${Xe('Outside India','भारताबाहेर')}</b> <a href="#" data-world="1">${Xe('see all','सर्व पाहा')}</a><br>`+ab.map(([i,a])=>`<a href="#" data-i="${i}">${SL.lang==='mr'?esc(PL[i].mr):esc(PL[i].en)}</a>: ${N(a.length)}`).join('<br>');
   $('abroad').querySelectorAll('a[data-i]').forEach(x=>x.onclick=e=>{e.preventDefault();const i=+x.dataset.i;sel=i;map.setView([PL[i].lat,PL[i].lon],Math.max(map.getZoom(),5));showPanel(i,g.get(i))});
   $('abroad').querySelector('a[data-world]').onclick=e=>{e.preventDefault();world()};
-  if(mode==='time'){const dec=+$('dec').value;$('decLabel').textContent=dec+'s';
-    $('tlSub').textContent=`${tot.toLocaleString('en-IN')} people on the map in the ${dec}s, in ${g.size} places.`}
+  if(mode==='time'){const dec=+$('dec').value;$('decLabel').textContent=SL.lang==='mr'?N(dec):dec+'s';
+    $('tlSub').textContent=Xe(`${tot.toLocaleString('en-IN')} people on the map in the ${dec}s, in ${g.size} places.`,`${N(dec)} च्या दशकात नकाशावर ${N(tot.toLocaleString('en-IN'))} व्यक्ती, ${N(g.size)} ठिकाणी.`)}
   if(sel!=null&&g.has(sel))showPanel(sel,g.get(sel));else if(mode==='all')showTable(g);else resetPanel();
   writeHash();
 }
@@ -236,39 +244,43 @@ function drawLines(){
     const mx=(e.a.lat+e.b.lat)/2+(e.b.lon-e.a.lon)*.12,my=(e.a.lon+e.b.lon)/2-(e.b.lat-e.a.lat)*.12;
     const pts=[];for(let t=0;t<=1.0001;t+=.1){const u=1-t;pts.push([u*u*e.a.lat+2*u*t*mx+t*t*e.b.lat,u*u*e.a.lon+2*u*t*my+t*t*e.b.lon])}
     L.polyline(pts,{color:CENT[cent(fresh?now:e.y)],weight:fresh&&f?w+1.5:w,opacity:op,interactive:!many})
-      .bindTooltip(`${esc(e.a.en)} → ${esc(e.b.en)}: ${e.n} ${e.n===1?'person':'people'}, first about ${Math.round(e.y/10)*10}s`).addTo(lineLayer)}
+      .bindTooltip(SL.lang==='mr'?`${esc(e.a.mr)} → ${esc(e.b.mr)}: ${N(e.n)} व्यक्ती, प्रथम सुमारे ${N(Math.round(e.y/10)*10)} च्या दशकात`:`${esc(e.a.en)} → ${esc(e.b.en)}: ${e.n} ${e.n===1?'person':'people'}, first about ${Math.round(e.y/10)*10}s`).addTo(lineLayer)}
 }
 $('street').onchange=()=>{$('street').checked?street.addTo(map):street.remove()};
 $('lines').onchange=draw;
-function resetPanel(){$('panel').innerHTML='<h2>Click a circle</h2><p class="sub">Click any circle on the map to list the people there.</p>'}
+function resetPanel(){$('panel').innerHTML=`<h2>${Xe('Click a circle','एखाद्या वर्तुळावर टॅप करा')}</h2><p class="sub">${Xe('Click any circle on the map to list the people there.','तिथल्या व्यक्तींची यादी पाहण्यासाठी नकाशावरील कोणत्याही वर्तुळावर टॅप करा.')}</p>`}
 function showPanel(i,a){
-  const pl=PL[i];const title=mode==='time'?`in the ${$('dec').value}s`:'at any time';
+  const pl=PL[i];const title=mode==='time'?Xe(`in the ${$('dec').value}s`,`${N($('dec').value)} च्या दशकात`):Xe('at any time','कोणत्याही काळात');
   const lim=400,rows=[...a].sort((x,y)=>x.born-y.born).slice(0,lim);
-  $('panel').innerHTML=`<h2>${esc(pl.en)} <span class="mr">${esc(pl.mr)}</span></h2>
-  <p class="sub">${a.length} ${a.length===1?'person':'people'} ${title} · ${REGION[pl.region]}${pl.conf==='l'?' · position still to confirm':''}. <i>Grey italics</i>: place worked out from the father’s place. Years with “c.” are estimates.</p>
-  <ul class="people">${rows.map(p=>`<li class="${p.how>=2?'inf':''}"><a href="tree.html#${encodeURIComponent(p.family)}:${encodeURIComponent(p.id)}">${esc(p.name_en)}</a> <span class="mr">${esc(p.name_mr)}</span> <small>· ${p.family} · ${p.born_from_book?'':'c. '}${p.born}${p.living?'–living 1978':'–'+(p.died??'')}</small></li>`).join('')}</ul>
-  ${a.length>lim?`<p class="sub">Showing the first ${lim} by birth year.</p>`:''}
-  ${mode==='all'?'<p><button class="btnlink" id="back">← All places</button></p>':''}`;
+  const mr=SL.lang==='mr';
+  $('panel').innerHTML=`<h2>${pname(pl)}</h2>
+  <p class="sub">${mr?`${title} ${N(a.length)} व्यक्ती · ${REGION[pl.region]}${pl.conf==='l'?' · स्थान अजून निश्चित करायचे':''}. <i>करड्या तिरप्या अक्षरांत</i>: वडिलांच्या ठिकाणावरून ठरवलेले ठिकाण. “c.” असलेली वर्षे अंदाजे.`:`${ppl(a.length)} ${title} · ${REGION[pl.region]}${pl.conf==='l'?' · position still to confirm':''}. <i>Grey italics</i>: place worked out from the father’s place. Years with “c.” are estimates.`}</p>
+  <ul class="people">${rows.map(p=>`<li class="${p.how>=2?'inf':''}"><a href="tree.html#${encodeURIComponent(p.family)}:${encodeURIComponent(p.id)}">${mr?`<span class="mr">${esc(p.name_mr)}</span>`:esc(p.name_en)}</a> ${mr?esc(p.name_en):SL.lang==='en'?'':`<span class="mr">${esc(p.name_mr)}</span>`} <small>· ${mr?N(p.family):p.family} · ${p.born_from_book?'':'c. '}${mr?N(p.born):p.born}${p.living?Xe('–living 1978','–१९७८ मध्ये हयात'):'–'+(p.died==null?'':mr?N(p.died):p.died)}</small></li>`).join('')}</ul>
+  ${a.length>lim?`<p class="sub">${Xe(`Showing the first ${lim} by birth year.`,`जन्मवर्षानुसार पहिल्या ${N(lim)} दाखवल्या आहेत.`)}</p>`:''}
+  ${mode==='all'?`<p><button class="btnlink" id="back">${Xe('← All places','← सर्व ठिकाणे')}</button></p>`:''}`;
   if($('back'))$('back').onclick=()=>{sel=null;draw()};
 }
 function showTable(g){
   const rows=[...g.entries()].sort((x,y)=>y[1].length-x[1].length);
-  $('panel').innerHTML=`<h2>All places</h2><p class="sub">${rows.length} places. Click a row to see the people there.</p>
-  <div class="tablewrap"><table><thead><tr><th>Place</th><th>Region</th><th class="n">People</th><th class="n">From the book</th><th>घराणी</th></tr></thead><tbody>
+  $('panel').innerHTML=`<h2>${Xe('All places','सर्व ठिकाणे')}</h2><p class="sub">${Xe(`${rows.length} places. Click a row to see the people there.`,`${N(rows.length)} ठिकाणे. तिथल्या व्यक्ती पाहण्यासाठी ओळीवर टॅप करा.`)}</p>
+  <div class="tablewrap"><table><thead><tr><th>${Xe('Place','ठिकाण')}</th><th>${Xe('Region','प्रदेश')}</th><th class="n">${Xe('People','व्यक्ती')}</th><th class="n">${Xe('From the book','ग्रंथातून')}</th><th>${X('घराणी','Families','घराणी')}</th></tr></thead><tbody>
   ${rows.map(([i,a])=>{const pl=PL[i];const f=[...new Set(a.map(p=>p.family))].sort((x,y)=>x-y);
-    return `<tr data-i="${i}"><td><b>${esc(pl.en)}</b> <span class="mr">${esc(pl.mr)}</span>${pl.conf==='l'?' <small class="inf">(to confirm)</small>':''}</td><td>${REGION[pl.region]}</td><td class="n">${a.length}</td><td class="n">${a.filter(p=>p.how<2).length}</td><td>${f.slice(0,12).join(', ')}${f.length>12?' …':''}</td></tr>`}).join('')}
+    return `<tr data-i="${i}"><td><b>${pname(pl)}</b>${pl.conf==='l'?` <small class="inf">${Xe('(to confirm)','(निश्चित करायचे)')}</small>`:''}</td><td>${REGION[pl.region]}</td><td class="n">${N(a.length)}</td><td class="n">${N(a.filter(p=>p.how<2).length)}</td><td>${f.slice(0,12).join(', ')}${f.length>12?' …':''}</td></tr>`}).join('')}
   </tbody></table></div>`;
   $('panel').querySelectorAll('tbody tr').forEach(tr=>tr.onclick=()=>{const i=+tr.dataset.i;sel=i;map.setView([PL[i].lat,PL[i].lon],Math.max(map.getZoom(),9));showPanel(i,g.get(i))});
 }
 function setMode(m,silent){mode=m;sel=null;$('tabTime').setAttribute('aria-selected',m==='time');$('tabAll').setAttribute('aria-selected',m==='all');
   $('timeline').hidden=m!=='time';stop();if(!silent)draw();}
-function stop(){if(timer){clearInterval(timer);timer=null;$('play').textContent='▶ Play'}}
+const playLabel=()=>{$('play').textContent=timer?Xe('❚❚ Pause','❚❚ थांबा'):Xe('▶ Play','▶ चालू करा')};
+function stop(){if(timer){clearInterval(timer);timer=null;playLabel()}}
+const famLabel=()=>{$('allfam').textContent=X('सर्व घराणी · All families','All families','सर्व घराणी')};
+SL.on(()=>{famLabel();playLabel();draw()});playLabel();resetPanel();
 $('tabTime').onclick=()=>setMode('time');$('tabAll').onclick=()=>setMode('all');
 $('dec').oninput=()=>{draw()};
 $('fam').onchange=()=>{sel=null;draw();fitFamily()};$('inf').onchange=draw;
 $('play').onclick=()=>{if(timer){stop();return}
-  const s=$('dec');if(+s.value>=+s.max)s.value=s.min;$('play').textContent='❚❚ Pause';
-  timer=setInterval(()=>{if(+s.value>=+s.max){stop();return}s.value=+s.value+10;draw()},900)};
+  const s=$('dec');if(+s.value>=+s.max)s.value=s.min;
+  timer=setInterval(()=>{if(+s.value>=+s.max){stop();return}s.value=+s.value+10;draw()},900);playLabel()};
 function fitFamily(){const f=$('fam').value;const ps=people();const ids=new Set();ps.forEach(p=>{if(p.adult_place>=0)ids.add(p.adult_place);if(p.child_place>=0)ids.add(p.child_place)});
   const pts=[...ids].map(i=>[PL[i].lat,PL[i].lon]).filter(([la,lo])=>lo>60&&lo<95);
   if(f&&pts.length)map.fitBounds(pts,{padding:[30,30],maxZoom:9});else if(!f)map.setView([18.6,75.2],6)}

@@ -86,30 +86,35 @@ footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 
 <body>
 <nav class="topnav" aria-label="Site"><a class="brand" href="index.html"><span data-sl="mixed en" lang="en">Gokhale Kulavruttanta</span><span data-sl="mixed"> · </span><span data-sl="mixed mr" lang="mr">गोखले कुलवृत्तान्त</span></a><span><a href="index.html#families"><span data-sl="mixed mr" lang="mr">घराणी</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Family trees</span></a><a href="gallery.html" aria-current="page"><span data-sl="mixed mr" lang="mr">छायाचित्रे</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Photos</span></a><a href="map.html"><span data-sl="mixed mr" lang="mr">नकाशा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Map</span></a><a href="articles.html"><span data-sl="mixed mr" lang="mr">लेख</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Articles</span></a><a href="articles.html#why-this-site"><span data-sl="mixed mr" lang="mr">परिचय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">About</span></a></span><span data-sl-slot></span></nav>
 <header>
-  <h1>छायाचित्रे · Photos</h1>
-  <p class="lede">Every photograph printed in the 1978 <i>Kulavruttanta</i>, with pictures of the Velneshwar temple first. Choose a photo to see it larger and to open that person in their family tree.</p>
+  <h1><span data-sl="mixed mr" lang="mr">छायाचित्रे</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Photos</span></h1>
+  <p class="lede"><span data-sl="mixed en">Every photograph printed in the 1978 <i>Kulavruttanta</i>, with pictures of the Velneshwar temple first. Choose a photo to see it larger and to open that person in their family tree.</span><span data-sl="mr" lang="mr">१९७८ च्या <i>कुलवृत्तान्ता</i>त छापलेले प्रत्येक छायाचित्र; सुरुवातीला वेळणेश्वर मंदिराची चित्रे. छायाचित्र मोठे पाहण्यासाठी आणि ती व्यक्ती तिच्या वंशावळीत उघडण्यासाठी त्यावर टॅप करा.</span></p>
 </header>
 <main id="main">
   <div class="controls">
-    <input type="search" id="q" placeholder="Search a name · नाव शोधा" aria-label="Search a name">
-    <select id="fam" aria-label="Family"><option value="">All families · सर्व घराणी</option></select>
-    <span class="seg" role="group" aria-label="Photo version"><button data-pm="e" aria-pressed="true">AI recreation</button><button data-pm="o" aria-pressed="false">Original scan</button></span>
+    <input type="search" id="q" placeholder="Search a name · नाव शोधा" data-sl-attr="placeholder" data-sl-en-placeholder="Search a name" data-sl-mr-placeholder="नाव शोधा" aria-label="Search a name · नाव शोधा">
+    <select id="fam" aria-label="Family"><option value="" id="allfam">All families · सर्व घराणी</option></select>
+    <span class="seg" role="group" aria-label="Photo version"><button data-pm="e" aria-pressed="true"><span data-sl="mixed en">AI recreation</span><span data-sl="mr" lang="mr">AI पुनर्निर्मिती</span></button><button data-pm="o" aria-pressed="false"><span data-sl="mixed en">Original scan</span><span data-sl="mr" lang="mr">मूळ स्कॅन</span></button></span>
     <span class="count" id="count"></span>
   </div>
-  <p class="ai" id="ai"><b>These are AI recreations, not original photographs.</b> An AI image model redrew each printed photo from the book, so faces, clothing, colours and backgrounds are its best guess and may be wrong. Switch to <b>Original scan</b> to see each photo exactly as printed in the 1978 book. Spotted a mistake? Open a photo and choose <b>Suggest a correction</b>. <span class="mr">ही छायाचित्रे AI ने पुन्हा तयार केली आहेत; मूळ छायाचित्रे नाहीत.</span></p>
+  <p class="ai" id="ai"><span data-sl="mixed"><b>These are AI recreations, not original photographs.</b> An AI image model redrew each printed photo from the book, so faces, clothing, colours and backgrounds are its best guess and may be wrong. Switch to <b>Original scan</b> to see each photo exactly as printed in the 1978 book. Spotted a mistake? Open a photo and choose <b>Suggest a correction</b>. <span class="mr">ही छायाचित्रे AI ने पुन्हा तयार केली आहेत; मूळ छायाचित्रे नाहीत.</span></span><span data-sl="en" lang="en"><b>These are AI recreations, not original photographs.</b> An AI image model redrew each printed photo from the book, so faces, clothing, colours and backgrounds are its best guess and may be wrong. Switch to <b>Original scan</b> to see each photo exactly as printed in the 1978 book. Spotted a mistake? Open a photo and choose <b>Suggest a correction</b>.</span><span data-sl="mr" lang="mr"><b>ही छायाचित्रे AI ने पुन्हा तयार केली आहेत; मूळ छायाचित्रे नाहीत.</b> ग्रंथातील प्रत्येक छापील छायाचित्र एका AI प्रतिमा-मॉडेलने पुन्हा रेखाटले आहे, त्यामुळे चेहरे, कपडे, रंग आणि पार्श्वभूमी हा त्याचा अंदाज आहे आणि तो चुकीचा असू शकतो. प्रत्येक छायाचित्र १९७८ च्या ग्रंथात छापल्याप्रमाणे पाहण्यासाठी <b>मूळ स्कॅन</b> निवडा. चूक आढळली? छायाचित्र उघडा आणि <b>दुरुस्ती सुचवा</b> निवडा.</span></p>
   <div class="grid" id="grid"></div>
-  <button class="more" id="more" hidden>Show more</button>
+  <button class="more" id="more" hidden><span data-sl="mixed en">Show more</span><span data-sl="mr" lang="mr">आणखी दाखवा</span></button>
   
 </main>
-<dialog id="dlg" aria-label="Photo"><div class="wrap"><img id="big" alt=""><div class="cap"><span class="nm mr" id="nm"></span><span id="en" class="count"></span><span class="one" id="one" role="group" aria-label="This photo"><button data-one="e">AI recreation</button><button data-one="o">Original scan</button></span><span id="aib">AI recreation, not the original photograph. Details may be wrong.</span><a id="go" href="#">Open in family tree →</a><a id="fix" href="correct.html">✎ Suggest a correction</a><span class="nav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button><button id="x" aria-label="Close">✕</button></span></div></div></dialog>
-<footer><nav class="fl" aria-label="Site information"><a href="articles.html#why-this-site"><span data-sl="mixed mr" lang="mr">परिचय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">About</span></a><a href="feedback.html"><span data-sl="mixed mr" lang="mr">अभिप्राय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Feedback</span></a><a href="join.html"><span data-sl="mixed mr" lang="mr">सहभागी व्हा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Get involved</span></a><a href="correct.html"><span data-sl="mixed mr" lang="mr">दुरुस्ती सुचवा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Suggest a correction</span></a></nav><p>Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition. Photographs courtesy of the families who shared them for the 1978 edition.</p><p id="upd" hidden><span data-sl="mixed mr" lang="mr">शेवटचे अद्यतन</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Last updated</span>: <time></time></p><script src="assets/updated.js" defer></script></footer>
+<dialog id="dlg" aria-label="Photo"><div class="wrap"><img id="big" alt=""><div class="cap"><span class="nm mr" id="nm"></span><span id="en" class="count"></span><span class="one" id="one" role="group" aria-label="This photo"><button data-one="e"><span data-sl="mixed en">AI recreation</span><span data-sl="mr" lang="mr">AI पुनर्निर्मिती</span></button><button data-one="o"><span data-sl="mixed en">Original scan</span><span data-sl="mr" lang="mr">मूळ स्कॅन</span></button></span><span id="aib"><span data-sl="mixed en">AI recreation, not the original photograph. Details may be wrong.</span><span data-sl="mr" lang="mr">AI पुनर्निर्मिती, मूळ छायाचित्र नव्हे. तपशील चुकीचे असू शकतात.</span></span><a id="go" href="#">Open in family tree →</a><a id="fix" href="correct.html">✎ <span data-sl="mixed en">Suggest a correction</span><span data-sl="mr" lang="mr">दुरुस्ती सुचवा</span></a><span class="nav"><button id="prev" aria-label="Previous photo">‹</button><button id="next" aria-label="Next photo">›</button><button id="x" aria-label="Close">✕</button></span></div></div></dialog>
+<footer><nav class="fl" aria-label="Site information"><a href="articles.html#why-this-site"><span data-sl="mixed mr" lang="mr">परिचय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">About</span></a><a href="feedback.html"><span data-sl="mixed mr" lang="mr">अभिप्राय</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Feedback</span></a><a href="join.html"><span data-sl="mixed mr" lang="mr">सहभागी व्हा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Get involved</span></a><a href="correct.html"><span data-sl="mixed mr" lang="mr">दुरुस्ती सुचवा</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Suggest a correction</span></a></nav><p><span data-sl="mixed en">Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition. Photographs courtesy of the families who shared them for the 1978 edition.</span><span data-sl="mr" lang="mr">स्रोत: <i>गोखले कुलवृत्तान्त</i> (१९७८), डिजिटल आवृत्ती. छायाचित्रे १९७८ च्या आवृत्तीसाठी ती देणाऱ्या कुटुंबांच्या सौजन्याने.</span></p><p id="upd" hidden><span data-sl="mixed mr" lang="mr">शेवटचे अद्यतन</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">Last updated</span>: <time></time></p><script src="assets/updated.js" defer></script></footer>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let ALL=[],VIEW=[],SHOWN=0,CUR=-1,PM='e';const PAGE=120;
 try{PM=localStorage.getItem('photoMode')||'e'}catch(_){}
 const label=p=>(p.c||p.n).replace(/\s*\((book )?p\. ?[\d–-]+\)\s*$/,'').replace(/;\s*book p\. ?[\d–-]+\)/,')');
 const eff=p=>p.r?(p._m||PM):'o',pick=p=>eff(p)==='o'?p.s:p.r;
-const chip=p=>eff(p)==='o'?'Original<span class="tp"> · tap for AI</span>':'AI<span class="tp"> · tap for original</span>';
+const X=(mixed,en,mr)=>SL.lang==='en'?en:SL.lang==='mr'?mr:mixed,MRN=n=>String(n).replace(/\d/g,d=>'०१२३४५६७८९'[d]);
+const chip=p=>eff(p)==='o'?X('Original<span class="tp"> · tap for AI</span>','Original<span class="tp"> · tap for AI</span>','मूळ<span class="tp"> · AI साठी टॅप करा</span>'):X('AI<span class="tp"> · tap for original</span>','AI<span class="tp"> · tap for original</span>','AI<span class="tp"> · मूळसाठी टॅप करा</span>');
+// The name as the reader's language shows it: English letters in English mode.
+const nm=p=>SL.lang==='en'&&p.e?p.e:label(p);
+const sub=p=>{const fam=SL.lang==='en'?' · family '+esc(p.g):' · घराणे '+esc(SL.lang==='mr'?MRN(p.g):p.g);if(!p.g)return SL.lang==='mr'?'':esc(p.e);
+  if(SL.lang==='en')return (p.c&&p.c!==p.n?'with '+esc(p.e):'')+fam;if(SL.lang==='mr')return fam.slice(3);return (p.c&&p.c!==p.n?'with '+esc(p.e):esc(p.e))+fam};
 function paint(i){const p=VIEW[i],im=document.querySelector(`#grid img[data-i="${i}"]`);if(im){im.src=pick(p);im.classList.toggle('o',eff(p)==='o');const b=im.nextElementSibling;if(b)b.innerHTML=chip(p)}
   if(i===CUR){$('big').src=pick(p);$('big').classList.toggle('o',eff(p)==='o');$('aib').hidden=eff(p)==='o';document.querySelectorAll('[data-one]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.one===eff(p)))}}
 function setPM(m){PM=m;try{localStorage.setItem('photoMode',m)}catch(_){}
@@ -122,16 +127,16 @@ function filter(){
   const q=$('q').value.trim().toLowerCase(),g=$('fam').value;
   VIEW=ALL.filter(p=>(!g||p.g===g)&&(!q||(p.n+' '+p.e+' '+p.c).toLowerCase().includes(q)));
   $('grid').innerHTML='';SHOWN=0;more();
-  $('count').textContent=`${VIEW.length} photo${VIEW.length===1?'':'s'}`}
+  $('count').textContent=X(`${VIEW.length} photo${VIEW.length===1?'':'s'}`,`${VIEW.length} photo${VIEW.length===1?'':'s'}`,`${MRN(VIEW.length)} छायाचित्रे`)}
 function more(){
   const end=Math.min(VIEW.length,SHOWN+PAGE);let h='';
   for(let i=SHOWN;i<end;i++){const p=VIEW[i];
-    h+=`<button class="card" data-i="${i}"><span class="ph"><img data-i="${i}" src="${esc(pick(p))}" class="${eff(p)==='o'?'o':''}" alt="${esc(p.n)}" loading="lazy">${p.r?`<span class="badge" data-sw="${i}" title="Switch this photo between AI recreation and original scan">${chip(p)}</span>`:''}</span><span class="t"><b class="mr">${esc(label(p))}</b><span>${!p.g?esc(p.e):(p.c&&p.c!==p.n?'with '+esc(p.e):esc(p.e))+' · घराणे '+esc(p.g)}</span></span></button>`}
+    h+=`<button class="card" data-i="${i}"><span class="ph"><img data-i="${i}" src="${esc(pick(p))}" class="${eff(p)==='o'?'o':''}" alt="${esc(p.n)}" loading="lazy">${p.r?`<span class="badge" data-sw="${i}" title="Switch this photo between AI recreation and original scan">${chip(p)}</span>`:''}</span><span class="t"><b class="${SL.lang==='en'&&p.e?'':'mr'}">${esc(nm(p))}</b><span>${sub(p)}</span></span></button>`}
   $('grid').insertAdjacentHTML('beforeend',h);SHOWN=end;$('more').hidden=SHOWN>=VIEW.length}
 function open(i){CUR=(i+VIEW.length)%VIEW.length;const p=VIEW[CUR];
-  $('big').src=pick(p);$('big').alt=p.n;$('nm').textContent=p.c&&p.c!==p.n?p.c:p.n;$('en').textContent=!p.g?p.e:`${p.c&&p.c!==p.n?'In the tree under '+p.e:p.e} · घराणे ${p.g}`;
+  $('big').src=pick(p);$('big').alt=p.n;$('nm').textContent=p.c&&p.c!==p.n?p.c:p.n;$('en').textContent=!p.g?(SL.lang==='mr'?'':p.e):SL.lang==='mr'?`घराणे ${MRN(p.g)}`:`${p.c&&p.c!==p.n?'In the tree under '+p.e:p.e} · ${SL.lang==='en'?'family':'घराणे'} ${p.g}`;
   $('one').hidden=!p.r;$('fix').href='correct.html?'+new URLSearchParams({g:p.g||'',p:p.id||'',n:'Photo: '+(p.c&&p.c!==p.n?p.c:p.n)+' ('+String(p.s).split('/').pop()+')',page:'gallery.html'+(p.g?'#'+p.g:'')}).toString();
-  $('go').href=p.a||`tree.html#${encodeURIComponent(p.g)}:${encodeURIComponent(p.id)}`;$('go').textContent=p.al||'Open in family tree →';
+  $('go').href=p.a||`tree.html#${encodeURIComponent(p.g)}:${encodeURIComponent(p.id)}`;$('go').textContent=p.al||X('Open in family tree →','Open in family tree →','वंशावळीत उघडा →');
   paint(CUR);if(!$('dlg').open)$('dlg').showModal()}
 $('grid').addEventListener('click',e=>{const sw=e.target.closest('[data-sw]');if(sw){e.stopPropagation();const i=+sw.dataset.sw,p=VIEW[i];p._m=eff(p)==='o'?'e':'o';paint(i);return}
   const c=e.target.closest('.card');if(c)open(+c.dataset.i)});
@@ -146,7 +151,9 @@ Promise.all([fetch('data/photos.json').then(r=>r.json()),fetch('data/index.json'
   ALL=ph;const n={};ph.forEach(p=>n[p.g]=(n[p.g]||0)+1);
   $('fam').insertAdjacentHTML('beforeend',idx.filter(g=>n[g.number]).map(g=>`<option value="${esc(g.number)}">${esc(g.number_mr||g.number)} · ${esc(g.village_mr||'')} ${esc(g.village_en?'('+g.village_en+')':'')} · ${n[g.number]}</option>`).join(''));
   const h=decodeURIComponent(location.hash.slice(1));if(h&&n[h])$('fam').value=h;
-  setPM(PM);filter()}).catch(()=>{$('grid').innerHTML='<p>Could not load the photos.</p>'});
+  setPM(PM);filter()}).catch(()=>{$('grid').innerHTML='<p>'+X('Could not load the photos.','Could not load the photos.','छायाचित्रे उघडता आली नाहीत.')+'</p>'});
+const famLabel=()=>{$('allfam').textContent=X('All families · सर्व घराणी','All families','सर्व घराणी')};famLabel();
+SL.on(()=>{famLabel();if(ALL.length){const n=SHOWN;filter();while(SHOWN<n&&SHOWN<VIEW.length)more();if(CUR>=0)open(CUR)}});
 </script>
 </body>
 </html>
