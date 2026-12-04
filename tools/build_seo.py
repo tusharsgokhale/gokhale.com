@@ -337,12 +337,13 @@ def family(g, d, up, places=None):
              (tri("Village · गाव", "Village", "गाव"), tri(f"{mr(meta.get('village_mr', ''))}{' · ' + E(village_en) if village_en else ''}",
                                                           E(village_en) or mr(meta.get('village_mr', '')), mr(meta.get('village_mr', ''))))]
     en_meta = details_i18n.meta_en(meta)
-    if meta.get("region"): facts.append((tri("Region", "Region", "प्रदेश"), tri(mr(meta["region"]), E(en_meta.get("region_en", "")) or mr(meta["region"]), mr(meta["region"]))))
+    if meta.get("region"): facts.append((tri("Region", "Region", "प्रदेश"), tri(mr(meta["region"]), E(en_meta.get("region_en", "")) or mr(meta["region"]), mr(en_meta.get("region_mr") or meta["region"]))))
     for k, lab in (("kuldev", ("कुलदेव", "Family deity (kuldev)", "कुलदेव")), ("kuldevi", ("कुलदेवी", "Family goddess (kuldevi)", "कुलदेवी")),
                    ("branches", ("Branches · शाखा", "Branches", "शाखा")), ("places", ("Places · ठिकाणे", "Places", "ठिकाणे"))):
         if meta.get(k):
             val = mr(", ".join(x if isinstance(x, str) else " ".join(v for v in (x.get("label_mr"), x.get("label_en")) if v) for x in meta[k]))
-            facts.append((tri(*lab), tri(val, E(", ".join(en_meta[k + "_en"])), val) if en_meta.get(k + "_en") else val))
+            val_mr = mr(", ".join(en_meta[k + "_mr"])) if en_meta.get(k + "_mr") else val
+            facts.append((tri(*lab), tri(val, E(", ".join(en_meta[k + "_en"])), val_mr) if en_meta.get(k + "_en") else val))
     ppl_en = f"{len(members)} in {g['generations']} generations" + (f", plus {g['spouses']} spouses" if g.get("spouses") else "")
     facts.append((tri("People", "People", "व्यक्ती"), tri(ppl_en, ppl_en, f"{MRN(g['generations'])} पिढ्यांमध्ये {MRN(len(members))} व्यक्ती"
                                                           + (f", शिवाय {MRN(g['spouses'])} जोडीदार" if g.get("spouses") else ""))))

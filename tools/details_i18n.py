@@ -336,14 +336,39 @@ def text_en(v):
     return re.sub(r"[ऀ-ॿ][ऀ-ॿ.]*(?: [ऀ-ॿ][ऀ-ॿ.]*)*", part, v)
 
 
+# English words the transcription kept inside Marathi labels, for Marathi mode.
+WORDS_MR_META = {"some houses": "काही घरे", "and": "व", "now": "आता", "near": "जवळ", "line": "शाखा", "district border": "जिल्ह्याच्या सीमेवर",
+                 "Gujarat": "गुजरात", "Konkan": "कोकण", "America": "अमेरिका", "U.S.A.": "अमेरिका", "British Columbia": "ब्रिटिश कोलंबिया",
+                 "Australia": "ऑस्ट्रेलिया", "Kenya": "केनिया", "Singapore": "सिंगापूर", "London": "लंडन", "New Jersey": "न्यू जर्सी",
+                 "Kilosa": "किलोसा", "East Africa": "पूर्व आफ्रिका", "Glasgow": "ग्लासगो", "Schenectady": "स्केनेक्टडी",
+                 "New York": "न्यू यॉर्क", "Washington D.C.": "वॉशिंग्टन डी.सी.", "California": "कॅलिफोर्निया", "Kulswamini": "कुलस्वामिनी"}
+
+
+def text_mr(v):
+    """A Marathi label with the English words it carries put into Marathi (digits too); None if some English is left."""
+    if not v:
+        return v
+    for k in sorted(WORDS_MR_META, key=len, reverse=True):
+        v = re.sub(r"(?<![A-Za-z])" + re.escape(k) + r"(?![A-Za-z])", WORDS_MR_META[k], v)
+    v = MRN(v)
+    return None if re.search(r"[A-Za-z]", v) else v
+
+
 def meta_en(meta):
-    """English versions of the descriptive fields of a घराणे, to sit beside the Marathi ones."""
+    """English versions of the descriptive fields of a घराणे, and Marathi ones free of English words, beside the originals."""
     out = {}
     if meta.get("region"):
         out["region_en"] = text_en(meta["region"])
+        if text_mr(meta["region"]) and text_mr(meta["region"]) != meta["region"]:
+            out["region_mr"] = text_mr(meta["region"])
+    if meta.get("title_mr"):
+        out["title_en"] = text_en(meta["title_mr"])
     for k in ("kuldev", "kuldevi", "places", "branches"):
         if meta.get(k) and all(isinstance(x, str) for x in meta[k]):
             out[k + "_en"] = [text_en(x) for x in meta[k]]
+            m = [text_mr(x) or x for x in meta[k]]
+            if m != meta[k]:
+                out[k + "_mr"] = m
     return out
 
 

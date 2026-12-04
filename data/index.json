@@ -44,6 +44,7 @@
    }
   ],
   "region_en": "Guhagar, Ratnagiri; Wai, Pune, Jamkhandi",
+  "title_en": "Velneshwar : Gokhale-Raste",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Khanderay of Jejuri (Malhari Martand)"
@@ -69,6 +70,24 @@
    "Mumbai",
    "Thane",
    "London"
+  ],
+  "places_mr": [
+   "वेळणेश्वर",
+   "सातारा",
+   "वाई",
+   "पुणे",
+   "जमखंडी",
+   "अनंतपूर",
+   "तालीकोट",
+   "सांगली",
+   "कोल्हापूर",
+   "औरंगाबाद",
+   "चाकण",
+   "चिंचवड",
+   "डोंबिवली",
+   "मुंबई",
+   "ठाणे",
+   "लंडन"
   ],
   "branches_en": [
    "Vanshaval 1–3 (main branch)",
@@ -122,6 +141,7 @@
   ],
   "articles": null,
   "region_en": "Chiplun, Ratnagiri; Velneshwar (Guhagar)",
+  "title_en": "Tamhanmala : Chaugule-Gokhale",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -148,6 +168,26 @@
    "Vadgaon Maval (Maval)",
    "Panvel",
    "U.S.A."
+  ],
+  "places_mr": [
+   "वेळणेश्वर",
+   "ताम्हनमळा",
+   "चिपळूण",
+   "गुहागर",
+   "पुणे",
+   "मुंबई",
+   "ठाणे",
+   "डोंबिवली",
+   "अमरावती",
+   "अकोला",
+   "खामगाव",
+   "नागपूर",
+   "कोल्हापूर",
+   "नाशिक",
+   "ग्वाल्हेर",
+   "वडगाव (मावळ)",
+   "पनवेल",
+   "अमेरिका"
   ],
   "branches_en": [
    "branch 1: Ganesh Balaji (Vanshaval 1–4)",
@@ -192,6 +232,7 @@
   ],
   "articles": null,
   "region_en": "Malvan, Ratnagiri; Mahagaon (Satara), Chinchwad, Pune",
+  "title_en": "Kandal",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Moraya Ganpati of Chinchwad",
@@ -248,6 +289,7 @@
   ],
   "articles": null,
   "region_en": "Pune (Shevade Bol); home village Velneshwar",
+  "title_en": "Pune : Nalavale Gokhale",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -263,6 +305,16 @@
    "Uruli Kanchan",
    "Jorahat",
    "U.S.A."
+  ],
+  "places_mr": [
+   "वेळणेश्वर",
+   "पुणे",
+   "मुंबई",
+   "अमरावती",
+   "पुसद",
+   "उरुळी कांचन",
+   "जोरहाट",
+   "अमेरिका"
   ],
   "branches_en": [
    "branch 1: Govind Yashwant (Vanshaval 1)",
@@ -299,9 +351,14 @@
   ],
   "articles": null,
   "region_en": "Pune, Bhor; home village Velneshwar",
+  "title_en": "Pune : Gulakandavale Gokhale",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Ganpati (some houses)"
+  ],
+  "kuldev_mr": [
+   "श्री वेळणेश्वर",
+   "श्री गणपती (काही घरे)"
   ],
   "kuldevi_en": [
    "Shri Ambabai of Kolhapur"
@@ -345,6 +402,8 @@
   ],
   "articles": null,
   "region_en": "Vengurle, Ratnagiri (now Sindhudurg)",
+  "region_mr": "वेंगुर्ले, रत्नागिरी (आता सिंधुदुर्ग)",
+  "title_en": "Vengurle",
   "kuldev_en": [
    "Shri Narayan of Asoli"
   ],
@@ -399,6 +458,8 @@
   ],
   "articles": null,
   "region_en": "Pune and Aundh (Satara)",
+  "region_mr": "पुणे व औंध (सातारा)",
+  "title_en": "Aundh-Pune",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Ram of Aundh"
@@ -463,6 +524,7 @@
   ],
   "articles": null,
   "region_en": "Sangola (Solapur); Wai",
+  "title_en": "Amber-Sangola",
   "kuldev_en": [
    "Shri Velneshwar",
    "Ganpati of Pulya"
@@ -486,6 +548,10 @@
   "branches_en": [
    "branch 1: Bhaskar Ramchandra (Sangola)",
    "branch 2: Krishna Ramchandra (Wai)"
+  ],
+  "branches_mr": [
+   "शाखा १: भास्कर रामचंद्र (सांगोले)",
+   "शाखा २: कृष्ण रामचंद्र (वाई)"
   ],
   "people": 148,
   "spouses": 77,
@@ -528,6 +594,7 @@
   ],
   "articles": null,
   "region_en": "Nadhavade (Bavada); Pune, Dharwad, Khandesh",
+  "title_en": "Nadhavade-Pune",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Dattatreya"
@@ -555,6 +622,13 @@
    "A: Vishnu → Anant (Nadhavade-Kolen)",
    "Ba: Krishna → Hari (Nadhavade)"
   ],
+  "branches_mr": [
+   "शाखा १: रघुनाथ बाजी",
+   "शाखा २: दिनकर बाजी",
+   "शाखा ३: विठ्ठल बाजी",
+   "अ: विष्णु → अनंत (नाधवडे-कोळें)",
+   "ब: कृष्ण → हरि (नाधवडे)"
+  ],
   "people": 150,
   "spouses": 83,
   "generations": 11
@@ -581,6 +655,7 @@
   ],
   "articles": null,
   "region_en": "Kalyan (Thane); Pune",
+  "title_en": "Kalyan-Pune",
   "places_en": [
    "Velneshwar",
    "Kalyan",
@@ -621,6 +696,7 @@
   ],
   "articles": null,
   "region_en": "Kalyan (Thane); Pune",
+  "title_en": "Kalyan, Pune",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -673,6 +749,7 @@
   ],
   "articles": null,
   "region_en": "Palshet (taluka Guhagar); Kalyan; Pune",
+  "title_en": "Palshet-Kalyan",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -723,6 +800,7 @@
   ],
   "articles": null,
   "region_en": "Kalyan; Kagwad (Belgaum); Miraj; Pune; Kolhapur",
+  "title_en": "Kalyan, Kagwad",
   "places_en": [
    "Velneshwar",
    "Kalyan",
@@ -767,6 +845,7 @@
   ],
   "articles": null,
   "region_en": "Kelye-Majgaon-Kelye-Majgaon (Ratnagiri); Ambernath; Mumbai",
+  "title_en": "Kelye-Majgaon-Kelye-Majgaon",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -822,12 +901,17 @@
   ],
   "articles": null,
   "region_en": "Juvathi (taluka Rajapur, Ratnagiri); Mumbai; Thane; Pune",
+  "title_en": "Dongar-Juvathi",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
   "kuldevi_en": [
    "Shri Mahalakshmi of Kolhapur",
    "Adivare Yethil Shri Mahakali (some houses)"
+  ],
+  "kuldevi_mr": [
+   "कोल्हापूरची श्री महालक्ष्मी",
+   "आडिवरे येथील श्री महाकाली (काही घरे)"
   ],
   "places_en": [
    "Velneshwar",
@@ -884,6 +968,7 @@
   ],
   "articles": null,
   "region_en": "Miraj; Sangli; Shahapur (Belgaum); Shirhatti; Pune",
+  "title_en": "Miraj-Shirhatti",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Vyankateshwar of Tirupati"
@@ -950,9 +1035,14 @@
   ],
   "articles": null,
   "region_en": "Mutat, Vijaydurg, Devgad, Rajapur (Ratnagiri); Mumbai; Pune",
+  "title_en": "Manche-Mutat",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Malavir of Mutat / Shri Sthaneshwar (some houses)"
+  ],
+  "kuldev_mr": [
+   "श्री वेळणेश्वर",
+   "मुटाटचा श्री मालवीर / श्री स्थानेश्वर (काही घरे)"
   ],
   "kuldevi_en": [
    "Shri Ambabai of Kolhapur (Mahalakshmi)"
@@ -1007,6 +1097,7 @@
   ],
   "articles": null,
   "region_en": "Kelye-Majgaon-Kelye-Majgaon (Ratnagiri); Junnar; Pune",
+  "title_en": "Kelye-Majgaon-Kelye-Majgaon, Junnar",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -1064,6 +1155,7 @@
   ],
   "articles": null,
   "region_en": "Someshwar (Ratnagiri); Satara; Garade; Pune",
+  "title_en": "Someshwar",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Sthaneshwar (Pombhurle)"
@@ -1124,6 +1216,7 @@
   ],
   "articles": null,
   "region_en": "Someshwar, Pawas (Ratnagiri); Delhi; Gwalior",
+  "title_en": "Someshwar : Pawas",
   "kuldev_en": [
    "Shri Someshwar",
    "Shri Velneshwar"
@@ -1174,6 +1267,7 @@
   ],
   "articles": null,
   "region_en": "Mohopada (Karjat, Kulaba); Thane; Kalyan",
+  "title_en": "Mohopada",
   "kuldevi_en": [
    "Shri Mahalakshmi (Kolhapur)"
   ],
@@ -1224,6 +1318,7 @@
   ],
   "articles": null,
   "region_en": "Borwadi (Mangaon, Kulaba); Mumbai; Roha; Pen",
+  "title_en": "Borwadi",
   "kuldevi_en": [
    "Mahakali / Mahalakshmi (Adivare)"
   ],
@@ -1277,6 +1372,7 @@
   ],
   "articles": null,
   "region_en": "Dahivali; Murbad (Thane); Pune; Dombivli",
+  "title_en": "Dahivali",
   "kuldevi_en": [
    "Akadevi, Navaladevi (Kulaba)",
    "Shri Ambabai (Kolhapur)",
@@ -1337,6 +1433,8 @@
   ],
   "articles": null,
   "region_en": "Oni (Rajapur); Pune; Mumbai; Baroda (Gujarat)",
+  "region_mr": "ओणी (राजापूर); पुणे; मुंबई; बडोदे (गुजरात)",
+  "title_en": "Oni Oni (1, 2, 3)",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Vimaleshwar (Oni)"
@@ -1412,6 +1510,8 @@
   ],
   "articles": null,
   "region_en": "Dabholi and Vetore (Vengurle, Ratnagiri); Mumbai; Dahanu",
+  "region_mr": "दाभोली व वेतोरे (वेंगुर्ले, रत्नागिरी); मुंबई; डहाणू",
+  "title_en": "Dabholi",
   "kuldev_en": [
    "Shri Someshwar",
    "Shri Velneshwar",
@@ -1441,10 +1541,33 @@
    "London",
    "New Jersey"
   ],
+  "places_mr": [
+   "दाभोली",
+   "वेंगुर्ले",
+   "वेतोरे",
+   "धाउलवल्ली",
+   "मुधोळ",
+   "डहाणू",
+   "नरपड",
+   "मुंबई",
+   "पुणे",
+   "नागपूर",
+   "आचरे",
+   "अष्टे",
+   "माधवपूर-वडगाव",
+   "नवी दिल्ली",
+   "लंडन",
+   "न्यू जर्सी"
+  ],
   "branches_en": [
    "branch 1: Anant Mahadev (Vanshaval 1–4)",
    "branch 2: Trimbakeshwar Mahadev (Vanshaval 5–6)",
    "branch 3: Gopal Mahadev, Vetore (Vanshaval 7)"
+  ],
+  "branches_mr": [
+   "शाखा १: अनंत महादेव (वंशावळ १–४)",
+   "शाखा २: त्र्यंबक महादेव (वंशावळ ५–६)",
+   "शाखा ३: गोपाळ महादेव, वेतोरे (वंशावळ ७)"
   ],
   "people": 226,
   "spouses": 102,
@@ -1496,6 +1619,8 @@
   ],
   "articles": null,
   "region_en": "Dongar (Rajapur), Golap and Pawas (Ratnagiri); Jamkhandi; Belgaum; Pune; Mumbai",
+  "region_mr": "डोंगर (राजापूर), गोळप व पावस (रत्नागिरी); जमखिंडी; बेळगाव; पुणे; मुंबई",
+  "title_en": "Dongar, Golap",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Dhutpapeshwar",
@@ -1531,6 +1656,10 @@
   "branches_en": [
    "branch 1: Mahadev Balambhat (Vanshaval 1–4)",
    "branch 2: Sadashiv Balambhat (Vanshaval 5–6)"
+  ],
+  "branches_mr": [
+   "शाखा १: महादेव बाळंभट (वंशावळ १–४)",
+   "शाखा २: सदाशिव बाळंभट (वंशावळ ५–६)"
   ],
   "people": 371,
   "spouses": 185,
@@ -1612,6 +1741,7 @@
   ],
   "articles": null,
   "region_en": "Adivare (Rajapur, Ratnagiri); Limb (Satara); Vidarbh; Pune; Mumbai; Thane; Kanpur; Jamkhandi",
+  "title_en": "Adivare (1, 2)",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shrisatyeshwar",
@@ -1678,6 +1808,14 @@
    "Unattached lines from Shri Apte's book (Vanshaval 10–11)",
    "Adivare (3) to (8): six more families who wrote that they were from Adivare (Vanshaval 12–17)"
   ],
+  "branches_mr": [
+   "आडिवरे (१), शाखा १: नारायण गणेश (वंशावळ १–३)",
+   "आडिवरे (१), शाखा २: रघुनाथ गणेश (वंशावळ ४–६)",
+   "आडिवरे (२), शाखा १: राम हरि (वंशावळ ७–८)",
+   "आडिवरे (२), शाखा २: नारायण हरि (वंशावळ ९)",
+   "Unattached lines from श्री आपटे's book (वंशावळ 10–11)",
+   "आडिवरे (3) to (8): six more families who wrote that they were from आडिवरे (वंशावळ 12–17)"
+  ],
   "people": 514,
   "spouses": 255,
   "generations": 12
@@ -1725,6 +1863,8 @@
   ],
   "articles": null,
   "region_en": "Nevare (Ratnagiri); Pune; Wai and Pachwad (Satara); Nagpur; Nashik; Mumbai",
+  "region_mr": "नेवरे (रत्नागिरी); पुणे; वाई व पाचवड (सातारा); नागपूर; नाशिक; मुंबई",
+  "title_en": "Nevare",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Ganpati (Pule)"
@@ -1754,9 +1894,35 @@
    "Changadevanagar",
    "Kilosa (East Africa)"
   ],
+  "places_mr": [
+   "नेवरे",
+   "रत्नागिरी",
+   "पुणे",
+   "काशी",
+   "वाई",
+   "पाचवड",
+   "नागपूर",
+   "पुलगाव",
+   "नाशिक",
+   "मुंबई",
+   "गोरेगाव",
+   "कल्याण",
+   "मोहने",
+   "कलकत्ता",
+   "हैद्राबाद",
+   "अन्नामलाई",
+   "रावेर",
+   "ओझर",
+   "चांगदेवनगर",
+   "किलोसा (पूर्व आफ्रिका)"
+  ],
   "branches_en": [
    "branch 1: Naropant Ganpati (Vanshaval 1–3)",
    "branch 2: Govind Ganpati (Vanshaval 4–5)"
+  ],
+  "branches_mr": [
+   "शाखा १: नारोपंत गणपती (वंशावळ १–३)",
+   "शाखा २: गोविंद गणपती (वंशावळ ४–५)"
   ],
   "people": 190,
   "spouses": 100,
@@ -1796,6 +1962,7 @@
   ],
   "articles": null,
   "region_en": "Nevare; Birwadi (Mahad, Kulaba); Pune; Mumbai; Thane; Nagpur",
+  "title_en": "Birwadi–Mahad",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -1819,6 +1986,10 @@
   "branches_en": [
    "branch 1: Moreshwar Raghunath (Vanshaval 1)",
    "branch 2: Pandurang Raghunath (Vanshaval 2)"
+  ],
+  "branches_mr": [
+   "शाखा १: मोरेश्वर रघुनाथ (वंशावळ १)",
+   "शाखा २: पांडुरंग रघुनाथ (वंशावळ २)"
   ],
   "people": 104,
   "spouses": 55,
@@ -1872,6 +2043,8 @@
   ],
   "articles": null,
   "region_en": "Golap and Pawas (Ratnagiri); Padumbre (Satara); Bijapur; Pune; Mumbai; Nagpur; Ujjain",
+  "region_mr": "गोळप व पावस (रत्नागिरी); पडुंब्रे (सातारा); विजापूर; पुणे; मुंबई; नागपूर; उज्जैन",
+  "title_en": "Golap; Golap-Pawas (1, 2)",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Ganpati (Pule)"
@@ -1909,6 +2082,12 @@
    "Golap: Anant Narsinha (Vanshaval 1–3)",
    "Golap-Pawas (1) (Vanshaval 4)",
    "Golap-Pawas (2) (Vanshaval 5)"
+  ],
+  "branches_mr": [
+   "गोळप: धुंडिराज नरसिंह (वंशावळ १)",
+   "गोळप: अनंत नरसिंह (वंशावळ १–३)",
+   "गोळप-पावस (१) (वंशावळ ४)",
+   "गोळप-पावस (२) (वंशावळ ५)"
   ],
   "people": 164,
   "spouses": 85,
@@ -1955,6 +2134,8 @@
   ],
   "articles": null,
   "region_en": "Golap and Pawas (Ratnagiri); Pen (Kulaba); Mumbai; Ahmednagar; Satara; Dombivli; Thane",
+  "region_mr": "गोळप व पावस (रत्नागिरी); पेण (कुलाबा); मुंबई; अहमदनगर; सातारा; डोंबिवली; ठाणे",
+  "title_en": "Golap-Pen",
   "kuldev_en": [
    "Shri Velneshwar",
    "Aditanath (Devarukhe)",
@@ -1986,6 +2167,10 @@
    "Vanshaval 1: Ballal and Vishnu Sadashiv",
    "Vanshaval 2: Ramchandra and Vaman Sadashiv"
   ],
+  "branches_mr": [
+   "वंशावळ १: बल्लाळ व विष्णु सदाशिव",
+   "वंशावळ २: रामचंद्र व वामन सदाशिव"
+  ],
   "people": 70,
   "spouses": 40,
   "generations": 8
@@ -2013,6 +2198,7 @@
   ],
   "articles": null,
   "region_en": "Velandul (Guhagar); Panvel (Kulaba); Mumbai; Nashik",
+  "title_en": "Veladul-Panvel",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -2080,6 +2266,7 @@
   ],
   "articles": null,
   "region_en": "Golap, Pawas, Ratnagiri; Pombhurle; Ichalkaranji, Kolhapur, Sangli; Talekhajan; Pune; Mumbai; Nagpur; Amravati; Nashik; Bhusawal",
+  "title_en": "Palakar-Gokhale : Golap, Ichalkaranji, Talekhajan, Pawas",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -2121,6 +2308,13 @@
    "Ichalkaranji : Ramchandra, Dattatreya Krishna (Vanshaval 3)",
    "Talekhajan (Vanshaval 4)",
    "Pawas (Vanshaval 5)"
+  ],
+  "branches_mr": [
+   "गोळप (वंशावळ १)",
+   "इचलकरंजी : बाळंभट, महादेव, नारायण कृष्ण (वंशावळ २)",
+   "इचलकरंजी : रामचंद्र, दत्तात्रेय कृष्ण (वंशावळ ३)",
+   "तळेखाजण (वंशावळ ४)",
+   "पावस (वंशावळ ५)"
   ],
   "people": 159,
   "spouses": 79,
@@ -2168,6 +2362,8 @@
   ],
   "articles": null,
   "region_en": "Kolen (Konkan); Shirol, Ogalewadi, Karad; Pune; Mumbai; Sangli; Goa",
+  "region_mr": "कोळें (कोकण); शिरोळ, ओगलेवाडी, कराड; पुणे; मुंबई; सांगली; गोवा",
+  "title_en": "Kolen (1, 2)",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Brahmadev (Vijaydurg)",
@@ -2199,6 +2395,10 @@
   "branches_en": [
    "Kolen (1) (Vanshaval 1)",
    "Kolen (2), Shirol (Vanshaval 2)"
+  ],
+  "branches_mr": [
+   "कोळें (१) (वंशावळ १)",
+   "कोळें (२), शिरोळ (वंशावळ २)"
   ],
   "people": 100,
   "spouses": 52,
@@ -2236,6 +2436,8 @@
   ],
   "articles": null,
   "region_en": "Mavlange (Kolambe); Gurlhosur; Hubli, Dharwad; Bijapur; Belgaum; Pune; Mumbai; America",
+  "region_mr": "मावळंगे (कोळंबे); गुर्लहोसूर; हुबळी, धारवाड; विजापूर; बेळगाव; पुणे; मुंबई; अमेरिका",
+  "title_en": "Mavlange [Kolambe] – Hubli",
   "places_en": [
    "Velneshwar",
    "Goval",
@@ -2292,6 +2494,8 @@
   ],
   "articles": null,
   "region_en": "Pawas (Ratnagiri); Tasgaon, Sangli; Pune; Mumbai; Thane; British Columbia",
+  "region_mr": "पावस (रत्नागिरी); तासगाव, सांगली; पुणे; मुंबई; ठाणे; ब्रिटिश कोलंबिया",
+  "title_en": "Pawas-Tasgaon",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -2309,6 +2513,17 @@
    "Thane",
    "Bhandup",
    "British Columbia"
+  ],
+  "places_mr": [
+   "पावस",
+   "तासगाव",
+   "सांगली",
+   "पुणे",
+   "मुंबई",
+   "माहीम",
+   "ठाणे",
+   "भांडुप",
+   "ब्रिटिश कोलंबिया"
   ],
   "branches_en": [
    "Anant Moreshwar",
@@ -2351,6 +2566,7 @@
   ],
   "articles": null,
   "region_en": "Gimhavane, Murud (Harne), Dapoli (Ratnagiri); Pune; Thane; Mumbai; Ratnagiri",
+  "title_en": "Gimhavane",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -2373,6 +2589,10 @@
   "branches_en": [
    "Balambhat Pandurang (Vanshaval 1)",
    "Lakshman Pandurang (Vanshaval 2)"
+  ],
+  "branches_mr": [
+   "बाळंभट पांडुरंग (वंशावळ १)",
+   "लक्ष्मण पांडुरंग (वंशावळ २)"
   ],
   "people": 77,
   "spouses": 28,
@@ -2421,6 +2641,7 @@
   ],
   "articles": null,
   "region_en": "Pombhurle; Wai; Kagal, Kolhapur; Sangli; Chikodi (Belgaum); Ichalkaranji; Pune; Mumbai; Panvel",
+  "title_en": "Pombhurle-Wai",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Hateshwar"
@@ -2452,6 +2673,12 @@
    "Lakshman Narayan; Vasudev Narayan (Vanshaval 2)",
    "Pombhurle-Ashta (Vanshaval 3)",
    "Pombhurle-Ichalkaranji (Vanshaval 4)"
+  ],
+  "branches_mr": [
+   "बाळंभट रामचंद्र; रामचंद्र नारायण (वंशावळ १)",
+   "लक्ष्मण नारायण; वासुदेव नारायण (वंशावळ २)",
+   "पोंबुर्ले-अष्टे (वंशावळ ३)",
+   "पोंबुर्ले-इचलकरंजी (वंशावळ ४)"
   ],
   "people": 166,
   "spouses": 87,
@@ -2491,6 +2718,7 @@
   ],
   "articles": null,
   "region_en": "Ketaki-Bivali-Bivali (Chiplun); Amravati; Nagpur; Mumbai; Dombivli; Kalyan; Jalgaon",
+  "title_en": "Ketaki-Bivali-Bivali",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -2548,6 +2776,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli, Wada-Marvel-Maravel (Rajapur); Kolhapur; Walchandnagar; Baroda; Karad",
+  "title_en": "Wada-Marvel-Maravel",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -2607,6 +2836,7 @@
   ],
   "articles": null,
   "region_en": "Wai (Satara); Mumbai; Pune; Thane",
+  "title_en": "Wai",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Umamaheshwar (Wai)",
@@ -2699,6 +2929,8 @@
   ],
   "articles": null,
   "region_en": "Harne-Murud, Kolthare, Dapoli (Ratnagiri); Indore, Sendhwa; Nagpur, Amravati, Yavatmal, Akola; Mumbai, Thane; Kolhapur; Australia",
+  "region_mr": "हर्णे-मुरुड, कोळथरे, दापोली (रत्नागिरी); इंदूर, सेंधवा; नागपूर, अमरावती, यवतमाळ, अकोला; मुंबई, ठाणे; कोल्हापूर; ऑस्ट्रेलिया",
+  "title_en": "Bade-Gokhale",
   "kuldev_en": [
    "Shri Vadeshwar"
   ],
@@ -2744,6 +2976,44 @@
    "Mumbai",
    "Ulhasnagar"
   ],
+  "places_mr": [
+   "हर्णे",
+   "मुरुड",
+   "कोळथरे",
+   "दापोली",
+   "खेड",
+   "इंदूर",
+   "सेंधवा",
+   "नागपूर",
+   "अमरावती",
+   "यवतमाळ",
+   "दर्यापूर",
+   "अकोला",
+   "धुळे",
+   "गडचिरोली",
+   "औरंगाबाद",
+   "कलकत्ता",
+   "पंतनगर",
+   "मुंबई",
+   "दादर",
+   "कुर्ला",
+   "ठाणे",
+   "डोंबिवली",
+   "कवाड",
+   "पनवेल",
+   "मुंढवा",
+   "कोल्हापूर",
+   "खारेपाटण",
+   "ऑस्ट्रेलिया",
+   "रत्नागिरी",
+   "मालाड",
+   "अहमदाबाद",
+   "नासिक",
+   "भोपाळ",
+   "सोलापूर",
+   "विलेपार्ले",
+   "उल्हासनगर"
+  ],
   "branches_en": [
    "branch 1, Keshav Bapuji: Ramchandra Ganesh (Vanshaval 1)",
    "branch 1: Krishnaji Ganesh (Vanshaval 2)",
@@ -2751,6 +3021,14 @@
    "branch 2, Chintaman Bapuji, and branch 3, Ballal Bapuji (Vanshaval 4)",
    "Kolthare (1), (2), (3) (Vanshaval 5–7)",
    "Murud (Vanshaval 8)"
+  ],
+  "branches_mr": [
+   "शाखा १, केशव बापूजी: रामचंद्र गणेश (वंशावळ १)",
+   "शाखा १: कृष्णाजी गणेश (वंशावळ २)",
+   "शाखा १: दिवाकर, प्रभाकर, कमलाकर, मोरेश्वर, जनार्दन गणेश (वंशावळ ३)",
+   "शाखा २, चिंतामण बापूजी, व शाखा ३, बल्लाळ बापूजी (वंशावळ ४)",
+   "कोळथरे (१), (२), (३) (वंशावळ ५–७)",
+   "मुरुड (वंशावळ ८)"
   ],
   "people": 307,
   "spouses": 174,
@@ -2785,6 +3063,7 @@
   ],
   "articles": null,
   "region_en": "Nargund, Jalihal (Dharwad); Pune; Nashik; Solapur",
+  "title_en": "Jalihal",
   "kuldev_en": [
    "Shri Vyankoba (Giri)"
   ],
@@ -2840,6 +3119,7 @@
   ],
   "articles": null,
   "region_en": "Aade-Padle-Aade-Padle (Ratnagiri); Yavatmal; Nagpur; Bhilai; Mumbai; Pune; Nashik; Thane",
+  "title_en": "Aade-Padle-Aade-Padle",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -2894,6 +3174,7 @@
   ],
   "articles": null,
   "region_en": "Goval; Tasgaon (Sangli); Pune; Mumbai; Thane; Belgaum; Surat",
+  "title_en": "Goval-Tasgaon",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -2960,10 +3241,16 @@
   ],
   "articles": null,
   "region_en": "Goval (Rajapur, Ratnagiri); Baparde; Mumbai; Pune; Thane; Dombivli; Sangli; Nagpur; Amravati; Khandwa; Gwalior",
+  "title_en": "Goval (1), (2), (3)",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Maheshwar (Goval)",
    "Brahmadev (Vanshaval 5)"
+  ],
+  "kuldev_mr": [
+   "श्री वेळणेश्वर",
+   "श्री महेश्वर (गोवळ)",
+   "ब्रह्मदेव (वंशावळ ५)"
   ],
   "kuldevi_en": [
    "Shri Mahalakshmi (Kolhapur)",
@@ -3025,6 +3312,8 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Ansure; Murud; Mumbai; Dombivli; Atul (Gujarat); Kenya; Singapore",
+  "region_mr": "धाऊलवल्ली; अणसुरे; मुरुड; मुंबई; डोंबिवली; अतुल (गुजरात); केनिया; सिंगापूर",
+  "title_en": "Ansure",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -3039,6 +3328,18 @@
    "Pen",
    "Kenya",
    "Singapore"
+  ],
+  "places_mr": [
+   "धाऊलवल्ली",
+   "अणसुरे",
+   "मुरुड",
+   "वणी",
+   "डोंबिवली",
+   "मुंबई",
+   "अतुल",
+   "पेण",
+   "केनिया",
+   "सिंगापूर"
   ],
   "people": 20,
   "spouses": 9,
@@ -3080,6 +3381,7 @@
   ],
   "articles": null,
   "region_en": "Vengurle, Sindhudurg",
+  "title_en": "Ajgaon",
   "kuldev_en": [
    "Shri Vetal / Vetoba (Ajgaon)",
    "Shri Velneshwar",
@@ -3144,6 +3446,7 @@
   ],
   "articles": null,
   "region_en": "Holi; Dale (Jaitapur, Ratnagiri); Mumbai; Pune; Bangalore",
+  "title_en": "Holi-Dale",
   "kuldev_en": [
    "Shri Velneshwar",
    "Anjaneshwar (Mithagavane)",
@@ -3210,6 +3513,7 @@
   ],
   "articles": null,
   "region_en": "Holi; Wai; Miraj; Alibag; Mumbai; Pune",
+  "title_en": "Holi, Miraj, Alibag",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -3280,6 +3584,7 @@
   ],
   "articles": null,
   "region_en": "Pombhurle, Devgad; Holi; Mumbai; Thane; Pune",
+  "title_en": "Pombhurle (Bhute Gokhale)",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Sthaneshwar (Thaneshwar)",
@@ -3352,6 +3657,7 @@
   ],
   "articles": null,
   "region_en": "Ansure; Apte; Alibag; Pune; Mumbai; Indore",
+  "title_en": "Ansure, Apte",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Parshuram"
@@ -3441,6 +3747,7 @@
   ],
   "articles": null,
   "region_en": "Holi; Kuveshi; Gire; Miraj; Kolhapur; Malava; Nagpur; Jamkhandi; Pune; Mumbai",
+  "title_en": "Holi, Kuveshi, Gire",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -3540,6 +3847,8 @@
   ],
   "articles": null,
   "region_en": "Holi; Dale; Kalyan; Kolhapur; Nagpur; Bhandara; Mumbai; Pune; U.S.A.",
+  "region_mr": "होळी; दळे; कल्याण; कोल्हापूर; नागपूर; भंडारा; मुंबई; पुणे; अमेरिका",
+  "title_en": "Holi, Dale",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Anjaneshwar (Mithagavane)",
@@ -3575,6 +3884,31 @@
    "New York",
    "New Jersey",
    "Washington D.C."
+  ],
+  "places_mr": [
+   "होळी",
+   "दळे",
+   "जैतापूर",
+   "धाउलवल्ली",
+   "कल्याण",
+   "कोल्हापूर",
+   "भंडारा",
+   "नागपूर",
+   "अकोला",
+   "वर्धा",
+   "डोंबिवली",
+   "ठाणे",
+   "मुंबई",
+   "पुणे",
+   "सांगली",
+   "धुळे",
+   "नाटे",
+   "दिल्ली",
+   "ग्लासगो",
+   "स्केनेक्टडी",
+   "न्यू यॉर्क",
+   "न्यू जर्सी",
+   "वॉशिंग्टन डी.सी."
   ],
   "people": 353,
   "spouses": 189,
@@ -3614,6 +3948,7 @@
   ],
   "articles": null,
   "region_en": "Holi; Dale; Dongar; Bhayandar; Gimhavane; Mumbai; Pune",
+  "title_en": "Holi, Bhayandar, Gimhavane, Dale",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -3683,6 +4018,7 @@
   ],
   "articles": null,
   "region_en": "Holi; Manche; Mutat; Nate; Pune; Mumbai; Dombivli; Thane",
+  "title_en": "Holi, Manche, Mutat, Pune",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Vyaghreshwar (Manche)"
@@ -3742,6 +4078,7 @@
   ],
   "articles": null,
   "region_en": "Chinchani (taluka Tasgaon, district Sangli); Mumbai; Kalyan; Pune; Sangli",
+  "title_en": "Chinchani",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -3796,6 +4133,7 @@
   ],
   "articles": null,
   "region_en": "Holi-Kuveshi; Vambori; Rahuri; Akola; Jabalpur; Pune",
+  "title_en": "Jabalpur",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Anjaneshwar"
@@ -3867,6 +4205,7 @@
   ],
   "articles": null,
   "region_en": "Talekhajan; Upalavi; Miraj; Sangli; Pune; Mumbai",
+  "title_en": "Talekhajan, Upalavi, Sangli",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Shidoba (Upalavi)",
@@ -3934,6 +4273,7 @@
   ],
   "articles": null,
   "region_en": "Talekhajan; Wai; Kelavade; Pune; Mumbai",
+  "title_en": "Talekhajan, Kelavade",
   "kuldev_en": [
    "Vishnu Panchayatan",
    "Mallikarjun",
@@ -3987,6 +4327,7 @@
   ],
   "articles": null,
   "region_en": "Taral; Pune; Dombivli",
+  "title_en": "Taral, Pune",
   "places_en": [
    "Taral",
    "Talekhajan",
@@ -4033,6 +4374,7 @@
   ],
   "articles": null,
   "region_en": "Taral; Kurundwad; Sangli; Pune",
+  "title_en": "Taral, Kurundwad",
   "kuldev_en": [
    "Shri Ganpati (Tarale / Mutat)"
   ],
@@ -4098,6 +4440,7 @@
   ],
   "articles": null,
   "region_en": "Talekhajan; Sangli; Tadalbagi; Jamkhandi; Mangalvedha; Pandharpur; Nagpur; Pune; Mumbai",
+  "title_en": "Talekhajan, Jamkhandi",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Brahmadev"
@@ -4174,6 +4517,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Atdhar; Shrinagar (Banda); Gwalior; Jhansi; Allahabad",
+  "title_en": "Dhaulvalli, Atdhar",
   "kuldevi_en": [
    "Shri Mahalakshmi (Kolhapur)",
    "Shri Lakshmi (Tuljapur)"
@@ -4250,6 +4594,7 @@
   ],
   "articles": null,
   "region_en": "Ambere; Sangvi; Bhor; Pune; Mumbai; Dombivli",
+  "title_en": "Sangvi, Bhor",
   "kuldev_en": [
    "Shri Someshwar",
    "Shri Velneshwar",
@@ -4322,6 +4667,7 @@
   ],
   "articles": null,
   "region_en": "Avalas; Pune; Mumbai; Nagpur",
+  "title_en": "Avalas",
   "kuldev_en": [
    "Ravalanath",
    "Someshwar"
@@ -4381,6 +4727,7 @@
   ],
   "articles": null,
   "region_en": "Velneshwar; Karchunde; Mumbai; Thane; Pune",
+  "title_en": "Karchunde",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -4434,6 +4781,7 @@
   ],
   "articles": null,
   "region_en": "Anjarle; Nagpur; Dombivli; Mumbai",
+  "title_en": "Anjarle",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -4485,6 +4833,7 @@
   ],
   "articles": null,
   "region_en": "Akshi; Nagaon; Bhayandar; Thane",
+  "title_en": "Akshi, Nagaon, Bhayandar",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -4539,6 +4888,7 @@
   ],
   "articles": null,
   "region_en": "Khol; Umbargothan; Agashi; Mumbai",
+  "title_en": "Khol, Umbargothan",
   "kuldev_en": [
    "Shri Velneshwar",
    "Ganpati of Pulya"
@@ -4589,6 +4939,7 @@
   ],
   "articles": null,
   "region_en": "Agashi; Mumbai; Nagpur",
+  "title_en": "Agashi",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -4638,6 +4989,7 @@
   ],
   "articles": null,
   "region_en": "Taral; Kolhapur; Pune; Daund",
+  "title_en": "Taral, Kolhapur",
   "kuldev_en": [
    "Shri Siddheshwar (Kolhapur)"
   ],
@@ -4696,6 +5048,7 @@
   ],
   "articles": null,
   "region_en": "Khol; Pen; Dhule; Amalner; Malegaon; Manmad; Mumbai",
+  "title_en": "Amalner, Malegaon",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Koteshwar",
@@ -4753,6 +5106,7 @@
   ],
   "articles": null,
   "region_en": "Malshiras; Natepute; Solapur; Kalyan; Pune; Dombivli; Dapoli",
+  "title_en": "Malshiras",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -4806,6 +5160,7 @@
   ],
   "articles": null,
   "region_en": "Taral; Sakadi (Mahad); Borwadi; Pune; Dombivli",
+  "title_en": "Sakadi",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -4860,6 +5215,7 @@
   ],
   "articles": null,
   "region_en": "Karanje; Saswad; Pune; Jabalpur; Thane",
+  "title_en": "Karanje",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -4915,6 +5271,7 @@
   ],
   "articles": null,
   "region_en": "Achare; Baroda; Godhra; Ahmedabad; Dhuvaran",
+  "title_en": "Achare",
   "kuldev_en": [
    "Shri Velneshwar",
    "Brahman Dev",
@@ -4970,6 +5327,7 @@
   ],
   "articles": null,
   "region_en": "Adivare; Rajapur; Badlapur; Kalyan",
+  "title_en": "Rajapur",
   "kuldevi_en": [
    "Shri Mahalakshmi"
   ],
@@ -5015,6 +5373,7 @@
   ],
   "articles": null,
   "region_en": "Vaduth; Satara; Pune; Dombivli; Mumbai; Delhi",
+  "title_en": "Satara",
   "kuldevi_en": [
    "Shri Mahalakshmi"
   ],
@@ -5060,6 +5419,7 @@
   ],
   "articles": null,
   "region_en": "Devache Gothane; Nate; Alibag; Dombivli; Pune",
+  "title_en": "Devache Gothane",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -5107,6 +5467,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Rajapur; Bhiwandi; Ner; Nagpur; Jamshedpur",
+  "title_en": "Ner",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -5147,6 +5508,7 @@
   ],
   "articles": null,
   "region_en": "Vasai; Mumbai; Mumbai",
+  "title_en": "Vasai",
   "places_en": [
    "Vasai",
    "Mumbai",
@@ -5155,6 +5517,15 @@
    "Mahuli",
    "Phanasavane",
    "California"
+  ],
+  "places_mr": [
+   "वसई",
+   "मुंबई",
+   "मालाड",
+   "मनमाड",
+   "माहुली",
+   "फणसवणे",
+   "कॅलिफोर्निया"
   ],
   "people": 22,
   "spouses": 7,
@@ -5190,6 +5561,7 @@
   ],
   "articles": null,
   "region_en": "Tala; Girne; Palghar; Mumbai",
+  "title_en": "Tala Ghosale",
   "kuldev_en": [
    "Shri Ganpati (Tala Ghosale)"
   ],
@@ -5241,6 +5613,7 @@
   ],
   "articles": null,
   "region_en": "Dongar (Rajapur); Dodwad; Honwad; Bijapur; Sangli",
+  "title_en": "Dodwad",
   "kuldev_en": [
    "Shri Maruti"
   ],
@@ -5283,6 +5656,7 @@
   ],
   "articles": null,
   "region_en": "Baroda; Pilani",
+  "title_en": "Baroda",
   "places_en": [
    "Baroda",
    "Pilani",
@@ -5320,6 +5694,7 @@
   ],
   "articles": null,
   "region_en": "Bijapur; Amravati; Akola; Seloo",
+  "title_en": "Bijapur",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -5369,6 +5744,7 @@
   ],
   "articles": null,
   "region_en": "Partur; Nashik; Mumbai",
+  "title_en": "Nashik",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -5420,6 +5796,7 @@
   ],
   "articles": null,
   "region_en": "Mithekhar; Korlai; Murud",
+  "title_en": "Mithekhar",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -5477,6 +5854,7 @@
   ],
   "articles": null,
   "region_en": "Devache Gothane; Mhasla; Mumbai; Pune",
+  "title_en": "Mhasla",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -5532,6 +5910,7 @@
   ],
   "articles": null,
   "region_en": "Goregaon; Mumbai; Pune",
+  "title_en": "Goregaon",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -5580,6 +5959,7 @@
   ],
   "articles": null,
   "region_en": "Mahad; Mumbai; Thane; Roha",
+  "title_en": "Mahad",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -5626,6 +6006,7 @@
   ],
   "articles": null,
   "region_en": "Mhashele; Goregaon; Pune; Mumbai",
+  "title_en": "Mhashele, Goregaon",
   "kuldevi_en": [
    "Shri Mahalakshmi"
   ],
@@ -5665,6 +6046,7 @@
   ],
   "articles": null,
   "region_en": "Goregaon; Thane",
+  "title_en": "Goregaon",
   "places_en": [
    "Goregaon",
    "Thane",
@@ -5710,6 +6092,7 @@
   ],
   "articles": null,
   "region_en": "Sangli; Pune; Khargone; Dombivli; Chennai",
+  "title_en": "Sangli",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -5755,6 +6138,7 @@
   ],
   "articles": null,
   "region_en": "Kolhapur; Sangli",
+  "title_en": "Kolhapur",
   "places_en": [
    "Kolhapur",
    "Sangli",
@@ -5791,6 +6175,7 @@
   ],
   "articles": null,
   "region_en": "Palaspe; Panvel",
+  "title_en": "Palaspe",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -5831,6 +6216,7 @@
   ],
   "articles": null,
   "region_en": "Panvel",
+  "title_en": "Panvel",
   "places_en": [
    "Panvel",
    "Jambhulpada",
@@ -5879,6 +6265,7 @@
   ],
   "articles": null,
   "region_en": "Varsai; Kanhur; Dahanu; Pune; Thane; Nashik",
+  "title_en": "Varsai",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Khandoba (Jejuri)"
@@ -5935,6 +6322,7 @@
   ],
   "articles": null,
   "region_en": "Roha; Mumbai; Karjat",
+  "title_en": "Roha",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -5986,6 +6374,7 @@
   ],
   "articles": null,
   "region_en": "Kaladgi; Jamkhandi; Yavatmal; Parabhani; Darwha; Karanje",
+  "title_en": "Yavatmal",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)",
    "Shri Mahalakshmi (Kolhapur)"
@@ -6029,6 +6418,7 @@
   ],
   "articles": null,
   "region_en": "Kelve-Mahim Mumbai; Taloja; Mumbai; Palghar",
+  "title_en": "Kelve-Mahim, Mumbai",
   "places_en": [
    "Kelve-Mahim",
    "Mumbai",
@@ -6066,6 +6456,7 @@
   ],
   "articles": null,
   "region_en": "Wada-Marvel Padel; Kolhapur; Ichalkaranji; Dombivli",
+  "title_en": "Ichalkaranji",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -6110,6 +6501,7 @@
   ],
   "articles": null,
   "region_en": "Pune; Ujjain; Indore; Shivpuri",
+  "title_en": "Ujjain",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -6152,6 +6544,7 @@
   ],
   "articles": null,
   "region_en": "Satara; Wai; Pune; Mumbai",
+  "title_en": "Satara",
   "places_en": [
    "Satara",
    "Wai",
@@ -6188,6 +6581,7 @@
   ],
   "articles": null,
   "region_en": "Nagaon; Mumbai",
+  "title_en": "Nagaon",
   "places_en": [
    "Nagaon",
    "Mumbai",
@@ -6227,6 +6621,7 @@
   ],
   "articles": null,
   "region_en": "Mangalvedha; Solapur; Sangli; Kolhapur",
+  "title_en": "Mangalvedha",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)",
    "Shri Mahalakshmi (Kolhapur)"
@@ -6268,6 +6663,7 @@
   ],
   "articles": null,
   "region_en": "Omali; Gwalior",
+  "title_en": "Gwalior",
   "kuldevi_en": [
    "Shri Mahalakshmi"
   ],
@@ -6305,6 +6701,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Mumbai; Kolhapur",
+  "title_en": "Dhaulvalli",
   "places_en": [
    "Dhaulvalli",
    "Mumbai",
@@ -6348,6 +6745,7 @@
   ],
   "articles": null,
   "region_en": "Holi; Pen; Mumbai; Pune",
+  "title_en": "Holi",
   "kuldev_en": [
    "Shri Mahavishnu Panchayatan",
    "Shri Anjaneshwar Maharudr"
@@ -6398,6 +6796,7 @@
   ],
   "articles": null,
   "region_en": "Dale; Nate; Rajapur",
+  "title_en": "Dale",
   "kuldev_en": [
    "Anjaneshwar (Mithgavane)"
   ],
@@ -6445,6 +6844,7 @@
   ],
   "articles": null,
   "region_en": "Miraj; Kolhapur; Mumbai; Pune; Bid",
+  "title_en": "Miraj",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -6490,6 +6890,7 @@
   ],
   "articles": null,
   "region_en": "Pune",
+  "title_en": "Pune",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -6534,6 +6935,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Pen; Khopoli",
+  "title_en": "Dhaulvalli",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Anjaneshwar"
@@ -6588,6 +6990,7 @@
   ],
   "articles": null,
   "region_en": "Wada-Marvel Khol; Vijaydurg; Kalyan; Mumbai; Thane",
+  "title_en": "Wada-Marvel, Khol",
   "places_en": [
    "Wada-Marvel",
    "Khol",
@@ -6639,6 +7042,7 @@
   ],
   "articles": null,
   "region_en": "Gimavane; Malvan; Sawantwadi",
+  "title_en": "Gimavane",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -6687,6 +7091,7 @@
   ],
   "articles": null,
   "region_en": "Soni; Chinchani; Tasgaon; Sangli; Mumbai",
+  "title_en": "Soni",
   "kuldev_en": [
    "Shri Vitthal (Pandharpur)"
   ],
@@ -6750,9 +7155,14 @@
   ],
   "articles": null,
   "region_en": "Talekhajan; Miraj; Pune; Khamgaon; Akola; Mumbai",
+  "title_en": "Talekhajan",
   "kuldev_en": [
    "Shri Mallikarjun (Talekhajan), line 2",
    "Shri Velneshwar, line 3"
+  ],
+  "kuldev_mr": [
+   "श्री मल्लिकार्जुन (तळेखाजण), शाखा २",
+   "श्री वेळणेश्वर, शाखा ३"
   ],
   "places_en": [
    "Talekhajan",
@@ -6812,11 +7222,18 @@
   ],
   "articles": null,
   "region_en": "Holi Dale; Agashi; Mumbai; Pune",
+  "title_en": "Holi Dale",
   "kuldev_en": [
    "Shri Velneshwar, line 1"
   ],
+  "kuldev_mr": [
+   "श्री वेळणेश्वर, शाखा १"
+  ],
   "kuldevi_en": [
    "Shri Bharadidevi, line 1"
+  ],
+  "kuldevi_mr": [
+   "श्री भराडीदेवी, शाखा १"
   ],
   "places_en": [
    "Holi",
@@ -6858,6 +7275,7 @@
   ],
   "articles": null,
   "region_en": "Wai; Pune; Solapur",
+  "title_en": "Wai",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -6899,6 +7317,7 @@
   ],
   "articles": null,
   "region_en": "Pirandavane; Mumbai",
+  "title_en": "Pirandavane",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -6946,8 +7365,12 @@
   ],
   "articles": null,
   "region_en": "Wai; Goa; Mumbai; Nagpur; Kohali",
+  "title_en": "Wai",
   "kuldev_en": [
    "Shri Kedareshwar (near Pachagani)"
+  ],
+  "kuldev_mr": [
+   "श्री केदारेश्वर (जवळ पाचगणी)"
   ],
   "places_en": [
    "Wai",
@@ -6992,6 +7415,7 @@
   ],
   "articles": null,
   "region_en": "Nainpur; Pune",
+  "title_en": "Nainpur",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -7030,6 +7454,7 @@
   ],
   "articles": null,
   "region_en": "Kelshi; Anjarle; Mumbai",
+  "title_en": "Kelshi Anjarle",
   "places_en": [
    "Kelshi",
    "Anjarle",
@@ -7064,6 +7489,7 @@
   ],
   "articles": null,
   "region_en": "Anjarle; Pavara; Baroda",
+  "title_en": "Anjarle",
   "places_en": [
    "Anjarle",
    "Pavara",
@@ -7094,6 +7520,7 @@
   ],
   "articles": null,
   "region_en": "Karjat",
+  "title_en": "Karjat",
   "places_en": [
    "Karjat",
    "Khed",
@@ -7123,6 +7550,7 @@
   ],
   "articles": null,
   "region_en": "Tala; Karjat; Pune",
+  "title_en": "Tala",
   "places_en": [
    "Tala",
    "Karjat",
@@ -7159,6 +7587,7 @@
   ],
   "articles": null,
   "region_en": "Ayani; Medha; Amravati; Pune",
+  "title_en": "Ayani, Medha",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -7202,6 +7631,7 @@
   ],
   "articles": null,
   "region_en": "Ravtale; Pune; Sangli",
+  "title_en": "Ravtale",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -7245,6 +7675,7 @@
   ],
   "articles": null,
   "region_en": "Oni; Kolhapur; Pune; Sangli",
+  "title_en": "Oni",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -7286,6 +7717,7 @@
   ],
   "articles": null,
   "region_en": "Miraj; Alibag; Nashik; Hyderabad",
+  "title_en": "Miraj, Alibag",
   "places_en": [
    "Miraj",
    "Alibag",
@@ -7323,6 +7755,7 @@
   ],
   "articles": null,
   "region_en": "Vita; Nashik; Shripur; Satana",
+  "title_en": "Vita",
   "places_en": [
    "Vita",
    "Nashik",
@@ -7370,6 +7803,7 @@
   ],
   "articles": null,
   "region_en": "Holi; Kuveshi; Mahad; Mumbai; Ratlam",
+  "title_en": "Holi, Kuveshi",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -7431,6 +7865,7 @@
   ],
   "articles": null,
   "region_en": "Velneshwar; Parshuram; Kalyan; Bisanagar; Baroda; Patan",
+  "title_en": "Parshuram",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -7491,6 +7926,7 @@
   ],
   "articles": null,
   "region_en": "Bramhavart; Bhander; Gwalior; Bhopal; Pune; Jamanagar; Allahabad; Varanasi",
+  "title_en": "Bhander",
   "places_en": [
    "Bramhavart",
    "Bhander",
@@ -7553,6 +7989,7 @@
   ],
   "articles": null,
   "region_en": "Velneshwar; Jalalpur; Nashik; Mumbai; Dombivli",
+  "title_en": "Jalalpur",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -7615,6 +8052,7 @@
   ],
   "articles": null,
   "region_en": "Velneshwar; Mahadadal; Sulabett; Mundaje; Mallikatte (South Canara); Gondia",
+  "title_en": "Sulabett",
   "places_en": [
    "Velneshwar",
    "Mahadadal",
@@ -7664,6 +8102,7 @@
   ],
   "articles": null,
   "region_en": "Velneshwar; Karkala; Durgagram; Mumbai; Dombivli",
+  "title_en": "Karkala",
   "places_en": [
    "Velneshwar",
    "Karkala",
@@ -7706,6 +8145,7 @@
   ],
   "articles": null,
   "region_en": "Balikebaidu; Mundaje (South Canara)",
+  "title_en": "Mundaje",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -7749,6 +8189,7 @@
   ],
   "articles": null,
   "region_en": "Shibaje; Shishila (South Canara)",
+  "title_en": "Shibaje",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -7798,6 +8239,7 @@
   ],
   "articles": null,
   "region_en": "Valake Vayalu; Kakkeri; Mundaje (South Canara)",
+  "title_en": "Valake Vayalu",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -7844,6 +8286,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Chandwad; Nashik; Pune",
+  "title_en": "Chandwad",
   "places_en": [
    "Dhaulvalli",
    "Chandwad",
@@ -7886,11 +8329,15 @@
   ],
   "articles": null,
   "region_en": "Velneshwar; Sasavane (Alibag)",
+  "title_en": "Sasavane",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
   "kuldevi_en": [
    "Shri Jogeshwari (Kulswamini)"
+  ],
+  "kuldevi_mr": [
+   "श्री जोगेश्वरी (कुलस्वामिनी)"
   ],
   "places_en": [
    "Velneshwar",
@@ -7935,6 +8382,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Chaul; Mumbai",
+  "title_en": "Dhaulvalli",
   "places_en": [
    "Dhaulvalli",
    "Chaul",
@@ -7982,6 +8430,7 @@
   ],
   "articles": null,
   "region_en": "Ajgaon (Kudal); Haripur; Soni; Sangli; Miraj; Thane",
+  "title_en": "Haripur, Soni",
   "places_en": [
    "Ajgaon",
    "Kudal",
@@ -8035,6 +8484,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Pune; Wai; Dombivli",
+  "title_en": "Dhaulvalli",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -8102,12 +8552,17 @@
   ],
   "articles": null,
   "region_en": "Timarni (Harda); Chhindagav; Ratlam; Dewas; Nagpur; Jalgaon",
+  "title_en": "Timarni",
   "kuldev_en": [
    "Shri Balaji (Giri)"
   ],
   "kuldevi_en": [
    "Shri Mahalakshmi (Kolhapur)",
    "Vyaghrambari Devi (Kolhapur), Kulswamini"
+  ],
+  "kuldevi_mr": [
+   "श्री महालक्ष्मी (कोल्हापूर)",
+   "व्याघ्राम्बरी देवी (कोल्हापूर), कुलस्वामिनी"
   ],
   "places_en": [
    "Timarni",
@@ -8171,6 +8626,7 @@
   ],
   "articles": null,
   "region_en": "Vakarul (Pen); Pen; Pune",
+  "title_en": "Vakarul",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
   ],
@@ -8254,6 +8710,7 @@
   ],
   "articles": null,
   "region_en": "Talekhajan; Pirandavane; Karad; Nargund; Dharwad; Saundale; Sangli; Pune; Mumbai",
+  "title_en": "Pirandavane Vadi, Talekhajan",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Mallikarjun (Talekhajan)",
@@ -8336,6 +8793,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Gothane; Haripur; Kolhapur; Pune",
+  "title_en": "Dhaulvalli, Gothane",
   "kuldev_en": [
    "Shri Velneshwar",
    "Shri Vyankatesh"
@@ -8396,11 +8854,15 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Pune; Kolhapur; Akola; Yavatmal",
+  "title_en": "Dhaulvalli, Kolhapur",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur), Kulswamini"
+  ],
+  "kuldevi_mr": [
+   "श्री अंबाबाई (कोल्हापूर), कुलस्वामिनी"
   ],
   "places_en": [
    "Dhaulvalli",
@@ -8444,6 +8906,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli; Mahad; Baroda",
+  "title_en": "Dhaulvalli",
   "places_en": [
    "Dhaulvalli",
    "Mahad",
@@ -8496,6 +8959,7 @@
   ],
   "articles": null,
   "region_en": "Dhaulvalli (Rajapur); Khandwa; Harda; Nagpur; Pune; Saswad; Thane; Mumbai",
+  "title_en": "Dhaulvalli",
   "kuldev_en": [
    "Shri Velneshwar (Velneshwar)",
    "Shri Navadurga (Navalai), Dhaulvalli",
@@ -8548,6 +9012,8 @@
   ],
   "articles": null,
   "region_en": "Nadhavade (Kolhapur district border)",
+  "region_mr": "नाधवडे (कोल्हापूर जिल्ह्याच्या सीमेवर)",
+  "title_en": "Nadhavade",
   "places_en": [
    "Nadhavade",
    "Pombhurle",
@@ -8581,6 +9047,7 @@
   ],
   "articles": null,
   "region_en": "Kudali (Roha); Palghar; Pune",
+  "title_en": "Borwadi",
   "kuldevi_en": [
    "Shri Mahakali, Adivare"
   ],
@@ -8618,6 +9085,7 @@
   ],
   "articles": null,
   "region_en": "Kolhapur; Pune; Sangli",
+  "title_en": "Oni",
   "kuldev_en": [
    "Shri Velneshwar"
   ],
@@ -8654,6 +9122,7 @@
   ],
   "articles": null,
   "region_en": "Kakadatale",
+  "title_en": "Kakadatale",
   "places_en": [
    "Kakadatale",
    "Dahibav",
@@ -8686,6 +9155,7 @@
   ],
   "articles": null,
   "region_en": "Borwadi; Baroda; Wai",
+  "title_en": "Tamhanmala",
   "places_en": [
    "Tamhanmala",
    "Borwadi",
