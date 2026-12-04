@@ -114,8 +114,8 @@ footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 
   </div>
   <div class="timeline" id="timeline">
     <button id="play" type="button">▶ Play</button>
-    <div id="decLabel">1900s</div>
-    <input type="range" id="dec" min="1600" max="1970" step="10" value="1900" aria-label="Decade">
+    <div id="decLabel">1800s</div>
+    <input type="range" id="dec" min="1600" max="1970" step="10" value="1800" aria-label="Decade">
     <div class="tl-sub" id="tlSub"></div>
   </div>
   <div id="map" role="region" aria-label="Map"></div>
@@ -186,12 +186,16 @@ fetch('data/map.json').then(r=>r.json()).then(d=>{
   const fams=Object.entries(d.families).sort((a,b)=>+a[0]-+b[0]);
   $('fam').insertAdjacentHTML('beforeend',fams.map(([n,[en,mr]])=>`<option value="${n}">${n}. ${esc(mr)} · ${esc(en)}</option>`).join(''));famLabel();
   const minB=Math.min(...PE.map(p=>p.born));$('dec').min=Math.max(1550,Math.floor(minB/10)*10);
-  readHash();draw();
+  readHash();draw();if($('fam').value)fitFamily();
 });
 
 function readHash(){const h=new URLSearchParams(location.hash.slice(1));
-  if(h.get('fam'))$('fam').value=h.get('fam');if(h.get('dec'))$('dec').value=h.get('dec');
+  if(h.get('fam'))$('fam').value=h.get('fam');if(h.get('dec'))$('dec').value=h.get('dec');else famDecade();
   if(h.get('view')==='all')setMode('all',true);}
+// The map opens on the 1800s. A family whose first person is born later than the decade on the slider
+// would show an empty map, so move the slider forward to that family's first decade.
+function famDecade(){const f=$('fam').value;if(!f)return;const b=Math.min(...PE.filter(p=>p.family===f).map(p=>p.born));
+  if(isFinite(b)&&b>+$('dec').value+9)$('dec').value=Math.floor(b/10)*10}
 function writeHash(){const h=new URLSearchParams();if(mode==='all')h.set('view','all');else h.set('dec',$('dec').value);if($('fam').value)h.set('fam',$('fam').value);history.replaceState(null,'','#'+h)}
 
 function placeAt(p,dec){ // where person p is during decade dec, or -1
@@ -282,7 +286,7 @@ const famLabel=()=>{$('allfam').textContent=X('सर्व घराणी · A
 SL.on(()=>{famLabel();playLabel();draw()});playLabel();resetPanel();
 $('tabTime').onclick=()=>setMode('time');$('tabAll').onclick=()=>setMode('all');
 $('dec').oninput=()=>{draw()};
-$('fam').onchange=()=>{sel=null;draw();fitFamily()};$('inf').onchange=draw;
+$('fam').onchange=()=>{sel=null;famDecade();draw();fitFamily()};$('inf').onchange=draw;
 $('play').onclick=()=>{if(timer){stop();return}
   const s=$('dec');if(+s.value>=+s.max)s.value=s.min;
   timer=setInterval(()=>{if(+s.value>=+s.max){stop();return}s.value=+s.value+10;draw()},900);playLabel()};
