@@ -105,12 +105,10 @@ main{padding:44px max(5vw,16px) 60px;max-width:1680px;margin:0 auto}
 .card p{margin:0;font-size:15px;color:var(--mute)}
 .card .n{color:var(--ink);font-weight:600}
 /* What the digital edition adds beyond the printed book */
-/* Set apart from the book's own sections below: a full-width tinted band with a faint dot grid, a gold-to-blue
-   top edge and a "not in the 1978 book" label, so it reads as new work rather than part of the printed text. */
-.adds{position:relative;margin:44px 0 0;padding:clamp(30px,5vw,56px) max(5vw,16px) clamp(32px,5vw,60px);
+/* Set apart from the book's own sections below: a full-width tinted band with a faint dot grid and a "not in the 1978 book" label, so it reads as new work rather than part of the printed text. */
+.adds{margin:44px 0 0;border-top:1px solid var(--line);padding:clamp(30px,5vw,56px) max(5vw,16px) clamp(32px,5vw,60px);
 background:radial-gradient(circle at 1px 1px,light-dark(#1769aa1f,#6cb8ff24) 1.2px,transparent 1.6px) 0 0/18px 18px,linear-gradient(180deg,light-dark(#e7f1fc,#10263c),light-dark(#f1f7fe,#0d1d2e));
 border-bottom:1px solid var(--line)}
-.adds::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--gold),var(--green))}
 .adds>.in{max-width:1680px;margin:0 auto}
 .dtag{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 14px 5px;border-radius:999px;background:var(--green);color:light-dark(#fff,#0c1622);font:700 13px/1.35 Mukta,sans-serif;letter-spacing:.05em}
 .dtag::before{content:"✦";font-size:14px;color:light-dark(#f5c451,#7a4b00)}
@@ -119,7 +117,7 @@ border-bottom:1px solid var(--line)}
 .adds h2 small{display:block;font:600 15px Mukta,sans-serif;color:var(--mute);letter-spacing:.04em;margin-top:4px}
 .adds .intro{margin:10px 0 18px}
 .addgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}@media (min-width:900px){.addgrid{grid-template-columns:repeat(3,1fr)}}
-.add{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:18px 20px}
+.add{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
 .add h3{margin:0 0 6px;font-size:19px;line-height:1.3}.add h3 .mr{display:block;font-weight:400;font-size:22px;color:var(--green)}
 .newtag{display:inline-block;vertical-align:middle;font:700 12px/1 Mukta,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px 3px;border-radius:999px;background:#c0392b;color:#fff;margin-left:6px;position:relative;top:-.15em}
 .add p{margin:0 0 10px;color:var(--ink)}.add a{color:var(--green);font-weight:700}
