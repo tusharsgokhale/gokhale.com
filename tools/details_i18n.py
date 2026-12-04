@@ -290,7 +290,7 @@ def residence_en(v):
 PHRASE_EN = {"मूळ गाव": "home village", "ता.": "taluka", "जि.": "district", "जिल्हा": "district", "ग्रामदेव": "village deity",
              "मुख्य शाखा": "main branch", "शाखा": "branch", "वंशावळ": "Vanshaval", "दक्षिण कॅनरा": "South Canara",
              "कुलाबा": "Kulaba", "कोकण": "Konkan", "गणपती": "Ganpati", "श्रीराम": "Shri Ram", "तुळजापूर": "Tuljapur",
-             "खानदेश": "Khandesh", "काशी": "Kashi",
+             "खानदेश": "Khandesh", "काशी": "Kashi", "व": "and", "आता": "now", "जवळ": "near",
              # Places the gazetteer reads differently in addresses (गोरेगाव there is the Mumbai suburb).
              "गोरेगाव": "Goregaon", "आयनी": "Ayani", "श्रीधूतपापेश्वर": "Shri Dhutpapeshwar", "घराणे": "family", "near": "near", "line": "line"}
 GEN = re.compile(r"^(\S+?)(चा|ची|चे|च्या) (.+)$")  # जेजुरीचा श्री खंडेराय -> Shri Khanderay of Jejuri

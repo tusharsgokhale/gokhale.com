@@ -5,7 +5,7 @@
   "village_mr": "वेळणेश्वर",
   "village_en": "Velneshwar",
   "title_mr": "वेळणेश्वर : गोखले-रास्ते",
-  "region": "गुहागर, रत्नागिरी; वाई, पुणे, जमखंडी",
+  "region": "गुहागर (रत्नागिरी); वाई; पुणे; जमखंडी",
   "source": "Gokhale Kulavruttanta (1978), pages 30–57",
   "branches": [
    "वंशावळ १–३ (मुख्य शाखा)",
@@ -43,7 +43,7 @@
     "title": "घराणे १ चा इतिहास · History of the Raste family (book pp. 1–29)"
    }
   ],
-  "region_en": "Guhagar, Ratnagiri; Wai, Pune, Jamkhandi",
+  "region_en": "Guhagar (Ratnagiri); Wai; Pune; Jamkhandi",
   "title_en": "Velneshwar : Gokhale-Raste",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -103,7 +103,7 @@
   "village_mr": "ताम्हनमळा",
   "village_en": "Tamhanmala",
   "title_mr": "ताम्हनमळा : चौगुले-गोखले",
-  "region": "चिपळूण, रत्नागिरी; वेळणेश्वर (गुहागर)",
+  "region": "चिपळूण (रत्नागिरी); वेळणेश्वर (गुहागर)",
   "source": "Gokhale Kulavruttanta (1978), pages 58–112",
   "branches": [
    "शाखा १: गणेश बाळाजी (वंशावळ १–४)",
@@ -140,7 +140,7 @@
    "U.S.A."
   ],
   "articles": null,
-  "region_en": "Chiplun, Ratnagiri; Velneshwar (Guhagar)",
+  "region_en": "Chiplun (Ratnagiri); Velneshwar (Guhagar)",
   "title_en": "Tamhanmala : Chaugule-Gokhale",
   "kuldev_en": [
    "Shri Velneshwar"
@@ -206,7 +206,7 @@
   "village_mr": "कांदळ",
   "village_en": "Kandal",
   "title_mr": "कांदळ",
-  "region": "मालवण, रत्नागिरी; महागाव (सातारा), चिंचवड, पुणे",
+  "region": "मालवण (रत्नागिरी); महागाव (सातारा); चिंचवड; पुणे",
   "source": "Gokhale Kulavruttanta (1978), pages 115–122 (the tree diagram on pp. 113–114 is missing from the scan; tree rebuilt from the text)",
   "branches": [
    "वंशावळ १: लक्ष्मण बाळंभट (महागाव, सातारा)",
@@ -231,7 +231,7 @@
    "मद्रास"
   ],
   "articles": null,
-  "region_en": "Malvan, Ratnagiri; Mahagaon (Satara), Chinchwad, Pune",
+  "region_en": "Malvan (Ratnagiri); Mahagaon (Satara); Chinchwad; Pune",
   "title_en": "Kandal",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -330,7 +330,7 @@
   "village_mr": "पुणे",
   "village_en": "Pune",
   "title_mr": "पुणे : गुलकंदवाले गोखले",
-  "region": "पुणे, भोर; मूळ गाव वेळणेश्वर",
+  "region": "पुणे; भोर; मूळ गाव वेळणेश्वर",
   "source": "Gokhale Kulavruttanta (1978), pages 129–133",
   "branches": [
    "गोपाळ विनायक → गणेश → विनायक गणेश"
@@ -350,7 +350,7 @@
    "सोलापूर"
   ],
   "articles": null,
-  "region_en": "Pune, Bhor; home village Velneshwar",
+  "region_en": "Pune; Bhor; home village Velneshwar",
   "title_en": "Pune : Gulakandavale Gokhale",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -383,7 +383,7 @@
   "village_mr": "वेंगुर्ले",
   "village_en": "Vengurle",
   "title_mr": "वेंगुर्ले",
-  "region": "वेंगुर्ले, रत्नागिरी (now सिंधुदुर्ग)",
+  "region": "वेंगुर्ले (रत्नागिरी, आता सिंधुदुर्ग)",
   "source": "Gokhale Kulavruttanta (1978), pages 134–136",
   "branches": [
    "दामोदर (असोली) → वेंगुर्ले",
@@ -401,8 +401,7 @@
    "दादर"
   ],
   "articles": null,
-  "region_en": "Vengurle, Ratnagiri (now Sindhudurg)",
-  "region_mr": "वेंगुर्ले, रत्नागिरी (आता सिंधुदुर्ग)",
+  "region_en": "Vengurle (Ratnagiri, now Sindhudurg)",
   "title_en": "Vengurle",
   "kuldev_en": [
    "Shri Narayan of Asoli"
@@ -428,7 +427,7 @@
   "village_mr": "औंध-पुणे",
   "village_en": "Aundh-Pune",
   "title_mr": "औंध-पुणे",
-  "region": "पुणे and औंध (सातारा)",
+  "region": "पुणे व औंध (सातारा)",
   "source": "Gokhale Kulavruttanta (1978), pages 137–151",
   "branches": [
    "गंगाधर विश्वनाथ (पुणे, औंध, सातारा)",
@@ -458,7 +457,6 @@
   ],
   "articles": null,
   "region_en": "Pune and Aundh (Satara)",
-  "region_mr": "पुणे व औंध (सातारा)",
   "title_en": "Aundh-Pune",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -563,7 +561,7 @@
   "village_mr": "नाधवडे",
   "village_en": "Nadhawade-Pune",
   "title_mr": "नाधवडे-पुणे",
-  "region": "नाधवडे (बावडा); पुणे, धारवाड, खानदेश",
+  "region": "नाधवडे (बावडा); पुणे; धारवाड; खानदेश",
   "source": "Gokhale Kulavruttanta (1978), pages 163–173",
   "branches": [
    "शाखा 1: रघुनाथ बाजी",
@@ -593,7 +591,7 @@
    "मालाड"
   ],
   "articles": null,
-  "region_en": "Nadhavade (Bavada); Pune, Dharwad, Khandesh",
+  "region_en": "Nadhavade (Bavada); Pune; Dharwad; Khandesh",
   "title_en": "Nadhavade-Pune",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -723,7 +721,7 @@
   "village_mr": "पालशेत-कल्याण",
   "village_en": "Palshet-Kalyan",
   "title_mr": "पालशेत-कल्याण",
-  "region": "पालशेत (ता. गुहागर); कल्याण; पुणे",
+  "region": "पालशेत (गुहागर); कल्याण; पुणे",
   "source": "Gokhale Kulavruttanta (1978), pages 177–182",
   "branches": [
    "नारायण → रघुनाथ → गंगाधर → प्रभाकर → काशीनाथ",
@@ -748,7 +746,7 @@
    "ठाणे"
   ],
   "articles": null,
-  "region_en": "Palshet (taluka Guhagar); Kalyan; Pune",
+  "region_en": "Palshet (Guhagar); Kalyan; Pune",
   "title_en": "Palshet-Kalyan",
   "kuldev_en": [
    "Shri Velneshwar"
@@ -874,7 +872,7 @@
   "village_mr": "डोंगर-जुवाठी",
   "village_en": "Dongar-Juvathi",
   "title_mr": "डोंगर-जुवाठी",
-  "region": "जुवाठी (ता. राजापूर, रत्नागिरी); मुंबई; ठाणे; पुणे",
+  "region": "जुवाठी (राजापूर, रत्नागिरी); मुंबई; ठाणे; पुणे",
   "source": "Gokhale Kulavruttanta (1978), pages 194–201",
   "branches": [
    "महादेव → नारायण → हरभट → धुंडिराज → हरि / महादेव"
@@ -900,7 +898,7 @@
    "जळगाव"
   ],
   "articles": null,
-  "region_en": "Juvathi (taluka Rajapur, Ratnagiri); Mumbai; Thane; Pune",
+  "region_en": "Juvathi (Rajapur, Ratnagiri); Mumbai; Thane; Pune",
   "title_en": "Dongar-Juvathi",
   "kuldev_en": [
    "Shri Velneshwar"
@@ -1004,7 +1002,7 @@
   "village_mr": "मणचे-मुटाट",
   "village_en": "Manche-Mutat",
   "title_mr": "मणचे-मुटाट",
-  "region": "मुटाट, विजयदुर्ग, देवगड, राजापूर (रत्नागिरी); मुंबई; पुणे",
+  "region": "मुटाट; विजयदुर्ग; देवगड; राजापूर (रत्नागिरी); मुंबई; पुणे",
   "source": "Gokhale Kulavruttanta (1978), pages 209–220",
   "branches": [
    "गोविंद → कृष्णंभट → केशव → गोविंद / हरभट",
@@ -1034,7 +1032,7 @@
    "हवनूर"
   ],
   "articles": null,
-  "region_en": "Mutat, Vijaydurg, Devgad, Rajapur (Ratnagiri); Mumbai; Pune",
+  "region_en": "Mutat; Vijaydurg; Devgad; Rajapur (Ratnagiri); Mumbai; Pune",
   "title_en": "Manche-Mutat",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -1193,7 +1191,7 @@
   "village_mr": "सोमेश्वर-पावस",
   "village_en": "Someshwar-Pawas",
   "title_mr": "सोमेश्वर : पावस",
-  "region": "सोमेश्वर, पावस (रत्नागिरी); दिल्ली; ग्वाल्हेर",
+  "region": "सोमेश्वर व पावस (रत्नागिरी); दिल्ली; ग्वाल्हेर",
   "source": "Gokhale Kulavruttanta (1978), pages 329–331",
   "branches": [
    "कृष्णंभट गोविंद (दिल्ली)",
@@ -1215,7 +1213,7 @@
    "मथुरा"
   ],
   "articles": null,
-  "region_en": "Someshwar, Pawas (Ratnagiri); Delhi; Gwalior",
+  "region_en": "Someshwar and Pawas (Ratnagiri); Delhi; Gwalior",
   "title_en": "Someshwar : Pawas",
   "kuldev_en": [
    "Shri Someshwar",
@@ -1472,7 +1470,7 @@
   "village_mr": "दाभोली",
   "village_en": "Dabholi",
   "title_mr": "दाभोली",
-  "region": "दाभोली and वेतोरे (वेंगुर्ले, रत्नागिरी); मुंबई; डहाणू",
+  "region": "दाभोली व वेतोरे (वेंगुर्ले, रत्नागिरी); मुंबई; डहाणू",
   "source": "Gokhale Kulavruttanta (1978), pages 347–363",
   "branches": [
    "शाखा 1: अनंत महादेव (वंशावळ 1–4)",
@@ -1510,7 +1508,6 @@
   ],
   "articles": null,
   "region_en": "Dabholi and Vetore (Vengurle, Ratnagiri); Mumbai; Dahanu",
-  "region_mr": "दाभोली व वेतोरे (वेंगुर्ले, रत्नागिरी); मुंबई; डहाणू",
   "title_en": "Dabholi",
   "kuldev_en": [
    "Shri Someshwar",
@@ -1579,7 +1576,7 @@
   "village_mr": "डोंगर, गोळप",
   "village_en": "Dongar, Golap",
   "title_mr": "डोंगर, गोळप",
-  "region": "डोंगर (राजापूर), गोळप and पावस (रत्नागिरी); जमखिंडी; बेळगाव; पुणे; मुंबई",
+  "region": "डोंगर (राजापूर); गोळप व पावस (रत्नागिरी); जमखिंडी; बेळगाव; पुणे; मुंबई",
   "source": "Gokhale Kulavruttanta (1978), pages 364–389",
   "branches": [
    "शाखा 1: महादेव बाळंभट (वंशावळ 1–4)",
@@ -1618,8 +1615,7 @@
    "कानपूर"
   ],
   "articles": null,
-  "region_en": "Dongar (Rajapur), Golap and Pawas (Ratnagiri); Jamkhandi; Belgaum; Pune; Mumbai",
-  "region_mr": "डोंगर (राजापूर), गोळप व पावस (रत्नागिरी); जमखिंडी; बेळगाव; पुणे; मुंबई",
+  "region_en": "Dongar (Rajapur); Golap and Pawas (Ratnagiri); Jamkhandi; Belgaum; Pune; Mumbai",
   "title_en": "Dongar, Golap",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -1826,7 +1822,7 @@
   "village_mr": "नेवरे",
   "village_en": "Nevare",
   "title_mr": "नेवरे",
-  "region": "नेवरे (रत्नागिरी); पुणे; वाई and पाचवड (सातारा); नागपूर; नाशिक; मुंबई",
+  "region": "नेवरे (रत्नागिरी); पुणे; वाई व पाचवड (सातारा); नागपूर; नाशिक; मुंबई",
   "source": "Gokhale Kulavruttanta (1978), pages 432–446",
   "branches": [
    "शाखा 1: नारोपंत गणपती (वंशावळ 1–3)",
@@ -1863,7 +1859,6 @@
   ],
   "articles": null,
   "region_en": "Nevare (Ratnagiri); Pune; Wai and Pachwad (Satara); Nagpur; Nashik; Mumbai",
-  "region_mr": "नेवरे (रत्नागिरी); पुणे; वाई व पाचवड (सातारा); नागपूर; नाशिक; मुंबई",
   "title_en": "Nevare",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -2001,7 +1996,7 @@
   "village_mr": "गोळप",
   "village_en": "Golap",
   "title_mr": "गोळप; गोळप-पावस (१, २)",
-  "region": "गोळप and पावस (रत्नागिरी); पडुंब्रे (सातारा); विजापूर; पुणे; मुंबई; नागपूर; उज्जैन",
+  "region": "गोळप व पावस (रत्नागिरी); पडुंब्रे (सातारा); विजापूर; पुणे; मुंबई; नागपूर; उज्जैन",
   "source": "Gokhale Kulavruttanta (1978), pages 452–463",
   "branches": [
    "गोळप: धुंडिराज नरसिंह (वंशावळ 1)",
@@ -2043,7 +2038,6 @@
   ],
   "articles": null,
   "region_en": "Golap and Pawas (Ratnagiri); Padumbre (Satara); Bijapur; Pune; Mumbai; Nagpur; Ujjain",
-  "region_mr": "गोळप व पावस (रत्नागिरी); पडुंब्रे (सातारा); विजापूर; पुणे; मुंबई; नागपूर; उज्जैन",
   "title_en": "Golap; Golap-Pawas (1, 2)",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -2099,7 +2093,7 @@
   "village_mr": "गोळप-पेण",
   "village_en": "Golap-Pen",
   "title_mr": "गोळप-पेण",
-  "region": "गोळप and पावस (रत्नागिरी); पेण (कुलाबा); मुंबई; अहमदनगर; सातारा; डोंबिवली; ठाणे",
+  "region": "गोळप व पावस (रत्नागिरी); पेण (कुलाबा); मुंबई; अहमदनगर; सातारा; डोंबिवली; ठाणे",
   "source": "Gokhale Kulavruttanta (1978), pages 464–469",
   "branches": [
    "वंशावळ 1: बल्लाळ and विष्णु सदाशिव",
@@ -2134,7 +2128,6 @@
   ],
   "articles": null,
   "region_en": "Golap and Pawas (Ratnagiri); Pen (Kulaba); Mumbai; Ahmednagar; Satara; Dombivli; Thane",
-  "region_mr": "गोळप व पावस (रत्नागिरी); पेण (कुलाबा); मुंबई; अहमदनगर; सातारा; डोंबिवली; ठाणे",
   "title_en": "Golap-Pen",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -2220,7 +2213,7 @@
   "village_mr": "पालकर-गोखले",
   "village_en": "Palkar-Gokhale",
   "title_mr": "पालकर-गोखले : गोळप, इचलकरंजी, तळेखाजण, पावस",
-  "region": "गोळप, पावस, रत्नागिरी; पोंबुर्ले; इचलकरंजी, कोल्हापूर, सांगली; तळेखाजण; पुणे; मुंबई; नागपूर; अमरावती; नाशिक; भुसावळ",
+  "region": "गोळप व पावस (रत्नागिरी); पोंबुर्ले; इचलकरंजी; कोल्हापूर; सांगली; तळेखाजण; पुणे; मुंबई; नागपूर; अमरावती; नाशिक; भुसावळ",
   "source": "Gokhale Kulavruttanta (1978), pages 472–483",
   "branches": [
    "गोळप (वंशावळ 1)",
@@ -2265,7 +2258,7 @@
    "अमरावती"
   ],
   "articles": null,
-  "region_en": "Golap, Pawas, Ratnagiri; Pombhurle; Ichalkaranji, Kolhapur, Sangli; Talekhajan; Pune; Mumbai; Nagpur; Amravati; Nashik; Bhusawal",
+  "region_en": "Golap and Pawas (Ratnagiri); Pombhurle; Ichalkaranji; Kolhapur; Sangli; Talekhajan; Pune; Mumbai; Nagpur; Amravati; Nashik; Bhusawal",
   "title_en": "Palakar-Gokhale : Golap, Ichalkaranji, Talekhajan, Pawas",
   "kuldev_en": [
    "Shri Velneshwar"
@@ -2326,7 +2319,7 @@
   "village_mr": "कोळें",
   "village_en": "Kole",
   "title_mr": "कोळें (१, २)",
-  "region": "कोळें (Konkan); शिरोळ, ओगलेवाडी, कराड; पुणे; मुंबई; सांगली; गोवा",
+  "region": "कोळें (कोकण); शिरोळ; ओगलेवाडी; कराड; पुणे; मुंबई; सांगली; गोवा",
   "source": "Gokhale Kulavruttanta (1978), pages 484–491",
   "branches": [
    "कोळें (1) (वंशावळ 1)",
@@ -2361,8 +2354,7 @@
    "आबू"
   ],
   "articles": null,
-  "region_en": "Kolen (Konkan); Shirol, Ogalewadi, Karad; Pune; Mumbai; Sangli; Goa",
-  "region_mr": "कोळें (कोकण); शिरोळ, ओगलेवाडी, कराड; पुणे; मुंबई; सांगली; गोवा",
+  "region_en": "Kolen (Konkan); Shirol; Ogalewadi; Karad; Pune; Mumbai; Sangli; Goa",
   "title_en": "Kolen (1, 2)",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -2410,7 +2402,7 @@
   "village_mr": "मावळंगे-हुबळी",
   "village_en": "Mavalange-Hubli",
   "title_mr": "मावळंगे [कोळंबे] – हुबळी",
-  "region": "मावळंगे (कोळंबे); गुर्लहोसूर; हुबळी, धारवाड; विजापूर; बेळगाव; पुणे; मुंबई; America",
+  "region": "मावळंगे (कोळंबे); गुर्लहोसूर; हुबळी; धारवाड; विजापूर; बेळगाव; पुणे; मुंबई; America",
   "source": "Gokhale Kulavruttanta (1978), pages 492–494",
   "branches": [
    "त्र्यंबक सदाशिव (हुबळी, पुणे)",
@@ -2435,8 +2427,8 @@
    "अमेरिका"
   ],
   "articles": null,
-  "region_en": "Mavlange (Kolambe); Gurlhosur; Hubli, Dharwad; Bijapur; Belgaum; Pune; Mumbai; America",
-  "region_mr": "मावळंगे (कोळंबे); गुर्लहोसूर; हुबळी, धारवाड; विजापूर; बेळगाव; पुणे; मुंबई; अमेरिका",
+  "region_en": "Mavlange (Kolambe); Gurlhosur; Hubli; Dharwad; Bijapur; Belgaum; Pune; Mumbai; America",
+  "region_mr": "मावळंगे (कोळंबे); गुर्लहोसूर; हुबळी; धारवाड; विजापूर; बेळगाव; पुणे; मुंबई; अमेरिका",
   "title_en": "Mavlange [Kolambe] – Hubli",
   "places_en": [
    "Velneshwar",
@@ -2468,7 +2460,7 @@
   "village_mr": "पावस-तासगाव",
   "village_en": "Pawas-Tasgaon",
   "title_mr": "पावस-तासगाव",
-  "region": "पावस (रत्नागिरी); तासगाव, सांगली; पुणे; मुंबई; ठाणे; British Columbia",
+  "region": "पावस (रत्नागिरी); तासगाव (सांगली); पुणे; मुंबई; ठाणे; British Columbia",
   "source": "Gokhale Kulavruttanta (1978), pages 495–499",
   "branches": [
    "अनंत मोरेश्वर",
@@ -2493,8 +2485,8 @@
    "British Columbia"
   ],
   "articles": null,
-  "region_en": "Pawas (Ratnagiri); Tasgaon, Sangli; Pune; Mumbai; Thane; British Columbia",
-  "region_mr": "पावस (रत्नागिरी); तासगाव, सांगली; पुणे; मुंबई; ठाणे; ब्रिटिश कोलंबिया",
+  "region_en": "Pawas (Ratnagiri); Tasgaon (Sangli); Pune; Mumbai; Thane; British Columbia",
+  "region_mr": "पावस (रत्नागिरी); तासगाव (सांगली); पुणे; मुंबई; ठाणे; ब्रिटिश कोलंबिया",
   "title_en": "Pawas-Tasgaon",
   "kuldev_en": [
    "Shri Velneshwar"
@@ -2539,7 +2531,7 @@
   "village_mr": "गिम्हवणे",
   "village_en": "Gimhavane",
   "title_mr": "गिम्हवणे",
-  "region": "गिम्हवणे, मुरुड (हर्णे), दापोली (रत्नागिरी); पुणे; ठाणे; मुंबई; रत्नागिरी",
+  "region": "गिम्हवणे; मुरुड (हर्णे); दापोली (रत्नागिरी); पुणे; ठाणे; मुंबई; रत्नागिरी",
   "source": "Gokhale Kulavruttanta (1978), pages 500–505",
   "branches": [
    "बाळंभट पांडुरंग (वंशावळ 1)",
@@ -2565,7 +2557,7 @@
    "रत्नागिरी"
   ],
   "articles": null,
-  "region_en": "Gimhavane, Murud (Harne), Dapoli (Ratnagiri); Pune; Thane; Mumbai; Ratnagiri",
+  "region_en": "Gimhavane; Murud (Harne); Dapoli (Ratnagiri); Pune; Thane; Mumbai; Ratnagiri",
   "title_en": "Gimhavane",
   "kuldev_en": [
    "Shri Velneshwar"
@@ -2604,7 +2596,7 @@
   "village_mr": "पोंभुर्ले-वाई",
   "village_en": "Pombhurle-Wai",
   "title_mr": "पोंभुर्ले-वाई",
-  "region": "पोंभुर्ले; वाई; कागल, कोल्हापूर; सांगली; चिकोडी (बेळगाव); इचलकरंजी; पुणे; मुंबई; पनवेल",
+  "region": "पोंभुर्ले; वाई; कागल (कोल्हापूर); सांगली; चिकोडी (बेळगाव); इचलकरंजी; पुणे; मुंबई; पनवेल",
   "source": "Gokhale Kulavruttanta (1978), pages 506–521",
   "branches": [
    "बाळंभट रामचंद्र; रामचंद्र नारायण (वंशावळ 1)",
@@ -2640,7 +2632,7 @@
    "बांद्रा"
   ],
   "articles": null,
-  "region_en": "Pombhurle; Wai; Kagal, Kolhapur; Sangli; Chikodi (Belgaum); Ichalkaranji; Pune; Mumbai; Panvel",
+  "region_en": "Pombhurle; Wai; Kagal (Kolhapur); Sangli; Chikodi (Belgaum); Ichalkaranji; Pune; Mumbai; Panvel",
   "title_en": "Pombhurle-Wai",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -2752,7 +2744,7 @@
   "village_mr": "वाडा-मारवेल",
   "village_en": "Wada-Marvel",
   "title_mr": "वाडा-मारवेल",
-  "region": "धाऊलवल्ली, वाडा-मारवेल (राजापूर); कोल्हापूर; वालचंदनगर; बडोदे; कराड",
+  "region": "धाऊलवल्ली; वाडा-मारवेल (राजापूर); कोल्हापूर; वालचंदनगर; बडोदे; कराड",
   "source": "Gokhale Kulavruttanta (1978), pages 527–531",
   "branches": [],
   "kuldev": [
@@ -2775,7 +2767,7 @@
    "तासगाव"
   ],
   "articles": null,
-  "region_en": "Dhaulvalli, Wada-Marvel-Maravel (Rajapur); Kolhapur; Walchandnagar; Baroda; Karad",
+  "region_en": "Dhaulvalli; Wada-Marvel-Maravel (Rajapur); Kolhapur; Walchandnagar; Baroda; Karad",
   "title_en": "Wada-Marvel-Maravel",
   "kuldev_en": [
    "Shri Velneshwar"
@@ -2872,7 +2864,7 @@
   "village_mr": "बडे-गोखले",
   "village_en": "Bade-Gokhale",
   "title_mr": "बडे-गोखले",
-  "region": "हर्णे-मुरुड, कोळथरे, दापोली (रत्नागिरी); इंदूर, सेंधवा; नागपूर, अमरावती, यवतमाळ, अकोला; मुंबई, ठाणे; कोल्हापूर; Australia",
+  "region": "हर्णे-मुरुड; कोळथरे; दापोली (रत्नागिरी); इंदूर; सेंधवा; नागपूर; अमरावती; यवतमाळ; अकोला; मुंबई; ठाणे; कोल्हापूर; Australia",
   "source": "Gokhale Kulavruttanta (1978), pages 534–551",
   "branches": [
    "शाखा 1, केशव बापूजी: रामचंद्र गणेश (वंशावळ 1)",
@@ -2928,8 +2920,8 @@
    "उल्हासनगर"
   ],
   "articles": null,
-  "region_en": "Harne-Murud, Kolthare, Dapoli (Ratnagiri); Indore, Sendhwa; Nagpur, Amravati, Yavatmal, Akola; Mumbai, Thane; Kolhapur; Australia",
-  "region_mr": "हर्णे-मुरुड, कोळथरे, दापोली (रत्नागिरी); इंदूर, सेंधवा; नागपूर, अमरावती, यवतमाळ, अकोला; मुंबई, ठाणे; कोल्हापूर; ऑस्ट्रेलिया",
+  "region_en": "Harne-Murud; Kolthare; Dapoli (Ratnagiri); Indore; Sendhwa; Nagpur; Amravati; Yavatmal; Akola; Mumbai; Thane; Kolhapur; Australia",
+  "region_mr": "हर्णे-मुरुड; कोळथरे; दापोली (रत्नागिरी); इंदूर; सेंधवा; नागपूर; अमरावती; यवतमाळ; अकोला; मुंबई; ठाणे; कोल्हापूर; ऑस्ट्रेलिया",
   "title_en": "Bade-Gokhale",
   "kuldev_en": [
    "Shri Vadeshwar"
@@ -3040,7 +3032,7 @@
   "village_mr": "जालिहाल",
   "village_en": "Jalihal",
   "title_mr": "जालिहाल",
-  "region": "नरगुंद, जालिहाल (धारवाड); पुणे; नाशिक; सोलापूर",
+  "region": "नरगुंद; जालिहाल (धारवाड); पुणे; नाशिक; सोलापूर",
   "source": "Gokhale Kulavruttanta (1978), pages 552–556",
   "branches": [],
   "kuldev": [
@@ -3062,7 +3054,7 @@
    "सातारा"
   ],
   "articles": null,
-  "region_en": "Nargund, Jalihal (Dharwad); Pune; Nashik; Solapur",
+  "region_en": "Nargund; Jalihal (Dharwad); Pune; Nashik; Solapur",
   "title_en": "Jalihal",
   "kuldev_en": [
    "Shri Vyankoba (Giri)"
@@ -3351,7 +3343,7 @@
   "village_mr": "आजगाव",
   "village_en": "Ajgaon",
   "title_mr": "आजगाव",
-  "region": "वेंगुर्ले, सिंधुदुर्ग",
+  "region": "वेंगुर्ले (सिंधुदुर्ग)",
   "source": "Gokhale Kulavruttanta (1978), pages 623–636",
   "branches": [
    "शाखा १ कृष्णभट",
@@ -3380,7 +3372,7 @@
    "जबलपूर"
   ],
   "articles": null,
-  "region_en": "Vengurle, Sindhudurg",
+  "region_en": "Vengurle (Sindhudurg)",
   "title_en": "Ajgaon",
   "kuldev_en": [
    "Shri Vetal / Vetoba (Ajgaon)",
@@ -3552,7 +3544,7 @@
   "village_mr": "पोंभुर्ले (भुते गोखले)",
   "village_en": "Pombhurle (Bhute Gokhale)",
   "title_mr": "पोंभुर्ले (भुते गोखले)",
-  "region": "पोंभुर्ले, देवगड; होळी; मुंबई; ठाणे; पुणे",
+  "region": "पोंभुर्ले (देवगड); होळी; मुंबई; ठाणे; पुणे",
   "source": "Gokhale Kulavruttanta (1978), pages 654–670",
   "branches": [],
   "kuldev": [
@@ -3583,7 +3575,7 @@
    "खामगाव"
   ],
   "articles": null,
-  "region_en": "Pombhurle, Devgad; Holi; Mumbai; Thane; Pune",
+  "region_en": "Pombhurle (Devgad); Holi; Mumbai; Thane; Pune",
   "title_en": "Pombhurle (Bhute Gokhale)",
   "kuldev_en": [
    "Shri Velneshwar",
@@ -4060,7 +4052,7 @@
   "village_mr": "चिंचणी",
   "village_en": "Chinchani",
   "title_mr": "चिंचणी",
-  "region": "चिंचणी (ता. तासगाव, जि. सांगली); मुंबई; कल्याण; पुणे; सांगली",
+  "region": "चिंचणी (तासगाव, सांगली); मुंबई; कल्याण; पुणे; सांगली",
   "source": "Gokhale Kulavruttanta (1978), pages 756–758",
   "branches": [],
   "kuldev": [],
@@ -4077,7 +4069,7 @@
    "संगमनेर"
   ],
   "articles": null,
-  "region_en": "Chinchani (taluka Tasgaon, district Sangli); Mumbai; Kalyan; Pune; Sangli",
+  "region_en": "Chinchani (Tasgaon, Sangli); Mumbai; Kalyan; Pune; Sangli",
   "title_en": "Chinchani",
   "kuldevi_en": [
    "Shri Ambabai (Kolhapur)"
