@@ -5,6 +5,9 @@
 //   <span data-sl="mixed mr" lang="mr">लेख</span><span data-sl="mixed"> · </span><span data-sl="mixed en">Articles</span>
 //   <p data-sl="mixed en">English text</p><p data-sl="mr" lang="mr">मराठी मजकूर</p>
 // Anything without data-sl shows in every language.
+// Attributes (placeholder, title, aria-label, alt): list them in data-sl-attr and give each language's
+// value as data-sl-en-<attr> and data-sl-mr-<attr>; the attribute as written is the mixed value.
+//   <input placeholder="नाव शोधा · Search" data-sl-attr="placeholder" data-sl-en-placeholder="Search" data-sl-mr-placeholder="नाव शोधा">
 //
 // In scripts: SL.lang, SL.set(l), SL.on(fn), SL.t(mr, en), SL.n(number),
 // and per-item overrides (one article or one family history): SL.local(key), SL.setLocal(key, l).
@@ -63,7 +66,16 @@
 
   var LABELS=[['mixed','मिश्र','<span class="w"> · Mixed</span>','Marathi and English together · मराठी व इंग्रजी एकत्र'],
               ['en','<span class="s">EN</span>','<span class="w">English</span>','English'],['mr','मराठी','','Marathi · मराठी']];
+  function attrs(){
+    var els=document.querySelectorAll('[data-sl-attr]');
+    for(var i=0;i<els.length;i++){var el=els[i],names=el.getAttribute('data-sl-attr').split(/\s+/);
+      for(var j=0;j<names.length;j++){var a=names[j];if(!a)continue;var k='data-sl-mixed-'+a;
+        if(!el.hasAttribute(k))el.setAttribute(k,el.getAttribute(a)||'');
+        var v=el.getAttribute('data-sl-'+lang+'-'+a);el.setAttribute(a,v==null?el.getAttribute(k):v)}}
+  }
+  SL.attrs=attrs;
   function paint(){
+    attrs();
     var bs=document.querySelectorAll('.sls button');
     for(var i=0;i<bs.length;i++)bs[i].setAttribute('aria-pressed',bs[i].getAttribute('data-set')===lang?'true':'false');
   }
