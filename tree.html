@@ -275,7 +275,10 @@ const row=(k,v)=>v?`<dt>${k}</dt><dd>${esc(v)}</dd>`:'';
 // A row for a recorded detail, marked when the reader sees a translation rather than the book's own words.
 const rowf=(k,p,f)=>p[f]?`<dt>${k}</dt><dd>${esc(fv(p,f))}${tr(p,f)?` <span class="trn" title="${Xe('Translated for this edition; the book has: ','या आवृत्तीसाठी अनुवादित; ग्रंथात: ')}${esc(p[f])}">${Xe('translated','अनुवादित')}</span>`:''}</dd>`:'';
 function spCard(id){const s=P[id],f=s.father_id&&P[s.father_id];
-  return `<button class="sp" data-go="${esc(id)}"><span class="mr" style="font-size:18px;color:var(--vio)">${esc(s.name_mr)}${s.alias_mr?` (${esc(s.alias_mr)})`:''}</span>${s.living?' ★':''} · ${esc(s.name_en)}${s.alias_en?` (${esc(s.alias_en)})`:''}<br><small>${[s.notes?.[0],f?'father '+f.name_mr+(f.residence?', '+f.residence:''):(s.maiden_family_mr?'from '+s.maiden_family_mr:s.family_note||s.residence),s.age&&'age '+s.age,s.education,s.died&&'died '+s.died].filter(Boolean).map(esc).join(' · ')}</small></button>`}
+  const nm=EN()?`<span style="font-size:18px;color:var(--vio)">${esc(s.name_en||s.name_mr)}${s.alias_en?` (${esc(s.alias_en)})`:''}</span>${s.living?' ★':''} · <span class="mr">${esc(s.name_mr)}</span>`
+    :`<span class="mr" style="font-size:18px;color:var(--vio)">${esc(s.name_mr)}${s.alias_mr?` (${esc(s.alias_mr)})`:''}</span>${s.living?' ★':''}${MR()?'':` · ${esc(s.name_en)}${s.alias_en?` (${esc(s.alias_en)})`:''}`}`;
+  const fr=f?Xe('father ','वडील ')+(EN()?f.name_en||f.name_mr:f.name_mr)+(f.residence?', '+fv(f,'residence'):''):(s.maiden_family_mr?Xe('from ','माहेर: ')+(EN()&&s.maiden_family_en||s.maiden_family_mr):s.family_note||(s.residence&&fv(s,'residence')));
+  return `<button class="sp" data-go="${esc(id)}">${nm}<br><small>${[s.notes&&fv(s,'notes')[0],fr,s.age&&Xe('age ','वय ')+(MR()?N(s.age):s.age),s.education&&fv(s,'education'),s.died&&Xe('died ','मृत्यू ')+s.died].filter(Boolean).map(esc).join(' · ')}</small></button>`}
 function relLine(p){
   if(MR()){
     if(p.kind==='spouse')return `${pl(p.spouse_of)} यांच्या ${p.gender==='F'?'पत्नी':'पती'}`;

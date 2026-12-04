@@ -115,10 +115,11 @@ Every page has a switch in the top bar: **मिश्र · Mixed** (the defaul
 
 ### Translating person details
 
-`tools/details_i18n.py` runs inside `build_site.py` and adds `education_mr`, `occupation_mr`, `notes_mr` and `residence_en` to each person. The viewer shows them with a small "अनुवादित · translated" mark. It looks, in order, at:
+`tools/details_i18n.py` runs inside `build_site.py` and adds translations beside each person's education, occupation, residence and notes (`education_mr`, `occupation_en`, `notes_mr`, `notes_en` and so on). The viewer shows them with a small "अनुवादित · translated" mark. It looks, in order, at:
 
 1. `source/translations/people/<n>.json`: hand-checked translations for घराणे `<n>`, `{"person id": {"occupation_mr": "...", "notes_mr": ["..."]}}`. These always win.
 2. `source/translations/glossary.json`: exact values used across many people (for example a degree or a job title), and note lines.
 3. Rules in the script: degrees and common job words for education and occupation, and the place gazetteer `source/map/places.tsv` for residence.
+4. `source/translations/machine/<field>_<lang>.json`: machine translations of everything the three above leave out, made by `python3 tools/machine_translate.py` (run it after a build; it only adds values that are new). These are not checked by hand. To correct one, add the right translation to the glossary or to `people/<n>.json`, which win; don't edit the machine files.
 
-The build prints how many fields it filled. To improve coverage, add common values to the glossary, or check a whole घराणे by hand into `people/<n>.json` (घराणे 48 is done).
+The build prints how many fields it filled. After adding people, run the build, then `tools/machine_translate.py`, then the build again. To improve quality, add common values to the glossary, or check a whole घराणे by hand into `people/<n>.json` (घराणे 48 is done).

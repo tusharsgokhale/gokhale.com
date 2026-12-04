@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TR = ROOT / "source" / "translations"
 DEVA = re.compile(r"[ऀ-ॿ]")
 MRN = lambda s: str(s).translate(str.maketrans("0123456789", "०१२३४५६७८९"))
-FIELDS = ("education", "occupation", "residence")
+FIELDS = ("education", "occupation", "residence", "address")
 
 # ---------- Marathi: education ----------
 
@@ -356,6 +356,25 @@ def load_json(f):
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
 
 
+_MACHINE = {}
+
+
+def machine(field, lang):
+    """source/translations/machine/<field>_<lang>.json, made by tools/machine_translate.py; used last."""
+    if (field, lang) not in _MACHINE:
+        _MACHINE[(field, lang)] = load_json(TR / "machine" / f"{field}_{lang}.json")
+    return _MACHINE[(field, lang)]
+
+
+def line_tr(x, lang, glossary):
+    """One line of notes in lang: the glossary's, else the machine's, else the line itself when it is already in lang."""
+    t = glossary.get("notes", {}).get(x, {}).get(lang) or machine("notes", lang).get(x)
+    if t:
+        return t
+    deva = len(DEVA.findall(x)) / max(len(x), 1)
+    return x if (lang == "en" and deva < .05) or (lang == "mr" and deva >= .5) else None
+
+
 def apply(num, people, stats=None):
     """Add <field>_en / <field>_mr to each person of घराणे num, in place. Returns the number of values translated."""
     glossary = load_json(TR / "glossary.json")
@@ -363,6 +382,8 @@ def apply(num, people, stats=None):
     n = 0
     for p in people:
         own = by_person.get(p.get("id"), {})
+        if p.get("maiden_family_mr"):
+            p["maiden_family_en"] = text_en(p["maiden_family_mr"])
         for f in FIELDS:
             v = p.get(f)
             if not v or not isinstance(v, str):
@@ -372,10 +393,13 @@ def apply(num, people, stats=None):
                 t = own.get(key) or glossary.get(f, {}).get(v, {}).get(lang)
                 if not t and (f, lang) in RULES:
                     t = RULES[(f, lang)](v)
+                if not t:
+                    t = machine(f, lang).get(v)
                 if t and t != v:
                     p[key] = t
                     n += 1
-                if stats is not None:
+                deva = len(DEVA.findall(v)) / len(v)
+                if stats is not None and ((lang == "en" and deva) or (lang == "mr" and deva < .5)):  # count only values that need it
                     stats.setdefault(key, [0, 0])
                     stats[key][1] += 1
                     stats[key][0] += bool(t)
@@ -385,13 +409,13 @@ def apply(num, people, stats=None):
             if notes and own.get(key) and len(own[key]) == len(notes):
                 p[key] = own[key]
                 n += 1
-            elif notes and all(glossary.get("notes", {}).get(x, {}).get(lang) for x in notes):
-                # every line of the notes is a stock sentence the glossary has
-                t = [glossary["notes"][x][lang] for x in notes]
+            elif notes and all(line_tr(x, lang, glossary) for x in notes):
+                # every line has a translation (glossary, then machine) or is already in that language
+                t = [line_tr(x, lang, glossary) for x in notes]
                 if t != notes:
                     p[key] = t
                     n += 1
-            if stats is not None and p.get("notes"):
+            if stats is not None and p.get("notes") and not all(line_tr(x, lang, {}) == x and not machine("notes", lang).get(x) for x in p["notes"]):
                 stats.setdefault(key, [0, 0])
                 stats[key][1] += 1
                 stats[key][0] += bool(p.get(key))

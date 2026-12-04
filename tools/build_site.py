@@ -238,6 +238,7 @@ def main():
                 byid[i]["tree_place"] = pl
                 byid[i]["tree_place_en"] = tr(pl)
         people = expand([dict(p) for p in d["people"]], meta)
+        tr_count += details_i18n.apply(num, [p for p in people if p.get("kind")], tr_stats)  # spouses and in-laws made by expand()
         validate(num, people)
         if a.mode == "public":
             people = [redact(p) for p in people]
