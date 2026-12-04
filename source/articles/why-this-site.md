@@ -46,7 +46,7 @@ Then came AI. I tried Claude, ChatGPT and Gemini, and the project finally came t
 
 ## What it could become
 
-Printed copies are hard to find, and the book stops in 1978. I want any Gokhale, anywhere, to find their family in seconds, read the stories their grandparents told, and add the generations that came after.
+Printed copies are hard to find, and the book stops in 1978. I want any Gokhale, anywhere, to find their family in seconds, read the stories their grandparents told, and add the generations that came after. Many of the next generation are growing up outside India and read Marathi less easily, so every page and article here is also in English. That keeps the book open to them, and makes it easy to find through an ordinary web search.
 
 Digital tools can also bring this history to life. We could go back in time and see where and how Gokhales may have lived, something you cannot picture from the pages of a 1978 book. The [map](map.html), with its decade-by-decade slider, is a first step.
 

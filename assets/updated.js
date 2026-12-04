@@ -12,6 +12,7 @@
   var mrn=function(n){return String(n).replace(/\d/g,function(d){return '०१२३४५६७८९'[d]})};
   var tm=el.querySelector('time');
   tm.dateTime=p.year+'-'+String(p.month).padStart(2,'0')+'-'+String(p.day).padStart(2,'0');
-  tm.innerHTML='<span lang="mr">'+mrn(p.day)+' '+MR[p.month-1]+' '+mrn(p.year)+'</span> · '+p.day+' '+EN[p.month-1]+' '+p.year;
+  // Both dates are written; assets/lang.js shows the one (or both) the reader chose.
+  tm.innerHTML='<span data-sl="mixed mr" lang="mr">'+mrn(p.day)+' '+MR[p.month-1]+' '+mrn(p.year)+'</span><span data-sl="mixed"> · </span><span data-sl="mixed en" lang="en">'+p.day+' '+EN[p.month-1]+' '+p.year+'</span>';
   el.hidden=false;
 })();

@@ -23,6 +23,9 @@ from urllib.parse import quote
 import html, json, re, shutil, subprocess
 from datetime import date
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import details_i18n  # noqa: E402
 
 NAMES = "all"
 SITE = "https://www.gokhale.com/"
@@ -153,7 +156,63 @@ figcaption{font-size:15px;color:var(--mute)}.restored{display:inline-block;font-
 .note{color:var(--mute);font-size:15px}
 .newtag{display:inline-block;vertical-align:middle;font:700 14px/1 Mukta,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px 3px;border-radius:999px;background:#c0392b;color:#fff;margin-left:12px;position:relative;top:-.3em}
 ul.cols{columns:3 300px;column-gap:28px;padding-left:18px}ul.cols li{break-inside:avoid}
-footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 40px;margin:24px auto 0;max-width:1240px}footer .fl{display:flex;flex-wrap:wrap;gap:10px 28px;padding:18px 0 12px;border-top:1px solid var(--line);margin:0}footer .fl a{color:var(--green);font-weight:600;text-decoration:none}footer .fl a:hover{text-decoration:underline}footer p{margin:0 0 6px}footer p a{color:var(--green)}"""
+footer{color:var(--mute);font-size:14px;line-height:1.6;padding:0 max(5vw,16px) 40px;margin:24px auto 0;max-width:1240px}footer .fl{display:flex;flex-wrap:wrap;gap:10px 28px;padding:18px 0 12px;border-top:1px solid var(--line);margin:0}footer .fl a{color:var(--green);font-weight:600;text-decoration:none}footer .fl a:hover{text-decoration:underline}footer p{margin:0 0 6px}footer p a{color:var(--green)}
+/* Marathi mode: the Marathi gloss that sits small beside English becomes the main text */
+html[data-lang=mr] .hint small,html[data-lang=mr] .check small{font-size:inherit;color:inherit}"""
+
+
+def bi(mr_text, en_text, sep=" · "):
+    """Text in both languages; assets/lang.js shows Marathi, English or both (mixed), as the reader chose.
+    Both arguments are HTML."""
+    return (f'<span data-sl="mixed mr" lang="mr">{mr_text}</span><span data-sl="mixed">{sep}</span>'
+            f'<span data-sl="mixed en" lang="en">{en_text}</span>')
+
+
+def tr(mr_text, en_text, tag="span"):
+    """Running text: English in English and mixed mode (as the site was first written), Marathi in Marathi mode."""
+    return f'<{tag} data-sl="mixed en" lang="en">{en_text}</{tag}><{tag} data-sl="mr" lang="mr">{mr_text}</{tag}>'
+
+
+def tri(mixed, en, mr_text, tag="span"):
+    """Three versions of a bit of HTML: mixed (as first written), English, Marathi. Equal ones are merged."""
+    if mixed == en:
+        out = f'<{tag} data-sl="mixed en">{en}</{tag}>'
+    else:
+        out = f'<{tag} data-sl="mixed">{mixed}</{tag}><{tag} data-sl="en" lang="en">{en}</{tag}>'
+    return out + f'<{tag} data-sl="mr" lang="mr">{mr_text}</{tag}>'
+
+
+def hsm(mr_text, en_text):
+    """A heading written as Marathi with a small English line under it (mixed); one language otherwise."""
+    return (f'<span lang="mr" data-sl="mixed mr">{mr_text}</span><span data-sl="en" lang="en">{en_text}</span>'
+            f'<small data-sl="mixed">{en_text}</small>')
+
+
+def pname(P, up=""):
+    """A place's name: English and Marathi in mixed mode, one of them otherwise."""
+    return (f'<span data-sl="mixed en">{E(P["en"])}</span><span data-sl="mixed"> </span>'
+            f'<span lang="mr" data-sl="mixed mr">{E(P["mr"])}</span>')
+
+
+AREA_MR = {"Western Maharashtra": "पश्चिम महाराष्ट्र", "Ratnagiri district, Konkan": "रत्नागिरी जिल्हा, कोकण",
+           "Rest of Maharashtra": "उर्वरित महाराष्ट्र", "Raigad (Kulaba) district, Konkan": "रायगड (कुलाबा) जिल्हा, कोकण",
+           "North Karnataka": "उत्तर कर्नाटक", "Madhya Pradesh and Chhattisgarh": "मध्य प्रदेश व छत्तीसगड",
+           "Sindhudurg district, Konkan": "सिंधुदुर्ग जिल्हा, कोकण", "Mumbai and Thane": "मुंबई व ठाणे",
+           "Elsewhere in India": "भारतात इतरत्र", "Gujarat": "गुजरात", "Konkan": "कोकण", "Karnataka": "कर्नाटक", "Goa": "गोवा",
+           "Abroad": "परदेश", "Abroad (shown at country or city level)": "परदेश (देश किंवा शहराच्या पातळीवर)", "Other": "इतर"}
+
+
+def area_mr(a):
+    """Marathi for a district or region name (and ", India"); English where no Marathi is known yet."""
+    tail = ", India" if a.endswith(", India") else ""
+    core = a[: -len(tail)] if tail else a
+    return AREA_MR.get(core, core) + (", भारत" if tail else "")
+
+
+def source_mr(t):
+    """The book reference in Marathi: "Gokhale Kulavruttanta (1978), pages 623–636" -> "गोखले कुलवृत्तान्त (१९७८), पाने ६२३–६३६"."""
+    t = t.replace("Gokhale Kulavruttanta", "गोखले कुलवृत्तान्त").replace("pages", "पाने").replace("page", "पान")
+    return MRN(t)
 
 
 def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, image=OG_IMAGE, extra="", keywords=None):
@@ -163,6 +222,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <head>
 <meta charset="utf-8">{chr(10) + ga() if GA_ID else ""}
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="{up}assets/lang.js"></script>
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="keywords" content="{E(", ".join(keywords or BASE_KEYWORDS))}">
@@ -172,12 +232,12 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <link rel="stylesheet" href="{up}assets/pages.css">
 </head>
 <body>
-<header><div class="in"><a class="brand" href="{up}index.html">Gokhale Kulavruttanta · <span lang="mr">गोखले कुलवृत्तान्त</span></a>
-<nav aria-label="Site"><a href="{up}families/">घराणी · Families</a><a href="{up}places/">ठिकाणे · Places</a><a href="{up}map.html">नकाशा · Map</a><a href="{up}articles.html">लेख · Articles</a><a href="{up}gallery.html">छायाचित्रे · Photos</a><a href="{up}articles.html#why-this-site">परिचय · About</a></nav></div></header>
+<header><div class="in"><a class="brand" href="{up}index.html"><span data-sl="mixed" lang="en">Gokhale Kulavruttanta</span><span data-sl="en" lang="en">Gokhale Genealogy</span><span data-sl="mixed"> · </span><span data-sl="mixed mr" lang="mr">गोखले कुलवृत्तान्त</span></a>
+<nav aria-label="Site"><a href="{up}families/">{bi("घराणी", "Families")}</a><a href="{up}places/">{bi("ठिकाणे", "Places")}</a><a href="{up}map.html">{bi("नकाशा", "Map")}</a><a href="{up}articles.html">{bi("लेख", "Articles")}</a><a href="{up}gallery.html">{bi("छायाचित्रे", "Photos")}</a><a href="{up}articles.html#why-this-site">{bi("परिचय", "About")}</a><span data-sl-slot></span></nav></div></header>
 <main>
 {body}
 </main>
-<footer><nav class="fl" aria-label="Site information"><a href="{up}articles.html#why-this-site">परिचय · About</a><a href="{up}feedback.html">अभिप्राय · Feedback</a><a href="{up}join.html">सहभागी व्हा · Get involved</a><a href="{up}correct.html?page={quote(path)}">दुरुस्ती सुचवा · Suggest a correction</a></nav><p>Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition.</p><p id="upd" hidden>शेवटचे अद्यतन · Last updated: <time></time></p><script src="{up}assets/updated.js" defer></script></footer>
+<footer><nav class="fl" aria-label="Site information"><a href="{up}articles.html#why-this-site">{bi("परिचय", "About")}</a><a href="{up}feedback.html">{bi("अभिप्राय", "Feedback")}</a><a href="{up}join.html">{bi("सहभागी व्हा", "Get involved")}</a><a href="{up}correct.html?page={quote(path)}">{bi("दुरुस्ती सुचवा", "Suggest a correction")}</a></nav><p>{tr("स्रोत: <i>गोखले कुलवृत्तान्त</i> (१९७८), डिजिटल आवृत्ती.", "Source: <i>Gokhale Kulavruttanta</i> (1978), digital edition.")}</p><p id="upd" hidden>{bi("शेवटचे अद्यतन", "Last updated")}: <time></time></p><script src="{up}assets/updated.js" defer></script></footer>
 </body>
 </html>
 """
@@ -232,7 +292,7 @@ def family(g, d, up, places=None):
         en = p.get("full_name_en") or p.get("name_en", "")
         s = f'<a href="{tree_url}:{E(p["id"])}" lang="mr">{E(nm)}</a>'
         if en:
-            s += f" · {E(en)}"
+            s += f'<span data-sl="mixed en"> · {E(en)}</span>'
         if p.get("alias_mr"):
             s += f' (<span lang="mr">{E(p["alias_mr"])}</span>{" · " + E(p["alias_en"]) if p.get("alias_en") else ""})'
         y = years(p)
@@ -240,7 +300,7 @@ def family(g, d, up, places=None):
             s += f' <span class="y">{y}</span>'
         sp = spouses.get(p["id"], [])
         if sp:
-            s += ' <span class="sp">· ' + ("married " if p["gender"] == "M" else "husband ") + ", ".join(
+            s += ' <span class="sp">· ' + (tri("married ", "married ", "पत्नी: ") if p["gender"] == "M" else tri("husband ", "husband ", "पती: ")) + ", ".join(
                 f'<span lang="mr">{E(x.get("full_name_mr") or x["name_mr"])}</span>' for x in sp) + "</span>"
         return s
 
@@ -272,29 +332,48 @@ def family(g, d, up, places=None):
                [f"Gokhale {P['en']}" for P, _ in fp[:12]]
     keywords = [k for k in dict.fromkeys(keywords) if k]
 
-    facts = [("घराणे", f"{MRN(num)} ({num})"), ("Village · गाव", f"{mr(meta.get('village_mr', ''))}{' · ' + E(village_en) if village_en else ''}")]
-    if meta.get("region"): facts.append(("Region", mr(meta["region"])))
-    for k, lab in (("kuldev", "कुलदेव"), ("kuldevi", "कुलदेवी"), ("branches", "Branches · शाखा"), ("places", "Places · ठिकाणे")):
-        if meta.get(k): facts.append((lab, mr(", ".join(x if isinstance(x, str) else " ".join(v for v in (x.get("label_mr"), x.get("label_en")) if v) for x in meta[k]))))
-    facts.append(("People", f"{len(members)} in {g['generations']} generations" + (f", plus {g['spouses']} spouses" if g.get("spouses") else "")))
-    if meta.get("source"): facts.append(("Source", E(meta["source"])))
+    # Labels and values in the reader's language (assets/lang.js); mixed keeps both.
+    facts = [(tri("घराणे", "Family no.", "घराणे"), tri(f"{MRN(num)} ({num})", E(num), MRN(num))),
+             (tri("Village · गाव", "Village", "गाव"), tri(f"{mr(meta.get('village_mr', ''))}{' · ' + E(village_en) if village_en else ''}",
+                                                          E(village_en) or mr(meta.get('village_mr', '')), mr(meta.get('village_mr', ''))))]
+    en_meta = details_i18n.meta_en(meta)
+    if meta.get("region"): facts.append((tri("Region", "Region", "प्रदेश"), tri(mr(meta["region"]), E(en_meta.get("region_en", "")) or mr(meta["region"]), mr(en_meta.get("region_mr") or meta["region"]))))
+    for k, lab in (("kuldev", ("कुलदेव", "Family deity (kuldev)", "कुलदेव")), ("kuldevi", ("कुलदेवी", "Family goddess (kuldevi)", "कुलदेवी")),
+                   ("branches", ("Branches · शाखा", "Branches", "शाखा")), ("places", ("Places · ठिकाणे", "Places", "ठिकाणे"))):
+        if meta.get(k):
+            val = mr(", ".join(x if isinstance(x, str) else " ".join(v for v in (x.get("label_mr"), x.get("label_en")) if v) for x in meta[k]))
+            val_mr = mr(", ".join(en_meta[k + "_mr"])) if en_meta.get(k + "_mr") else val
+            facts.append((tri(*lab), tri(val, E(", ".join(en_meta[k + "_en"])), val_mr) if en_meta.get(k + "_en") else val))
+    ppl_en = f"{len(members)} in {g['generations']} generations" + (f", plus {g['spouses']} spouses" if g.get("spouses") else "")
+    facts.append((tri("People", "People", "व्यक्ती"), tri(ppl_en, ppl_en, f"{MRN(g['generations'])} पिढ्यांमध्ये {MRN(len(members))} व्यक्ती"
+                                                          + (f", शिवाय {MRN(g['spouses'])} जोडीदार" if g.get("spouses") else ""))))
+    if meta.get("source"): facts.append((tri("Source", "Source", "स्रोत"), tri(E(meta["source"]), E(meta["source"]), E(source_mr(meta["source"])))))
 
-    body = [f'<nav class="bc" aria-label="Breadcrumb"><a href="{up}index.html">Home</a> › <a href="{up}families/">घराणी · Families</a> › घराणे {E(num)}</nav>',
-            f'<h1><span lang="mr">गोखले घराणे क्र. {MRN(num)}, {E(title_mr)}</span><small>Gokhale family no. {E(num)}{", " + E(village_en) if village_en else ""}</small></h1>',
-            f'<p><a class="btn" href="{tree_url}">Open the interactive family tree →</a></p>',
-            '<dl class="facts">' + "".join(f"<dt>{mr(a) if DEVA.search(a) and '·' not in a else E(a)}</dt><dd>{b}</dd>" for a, b in facts) + "</dl>"]
+    body = [f'<nav class="bc" aria-label="Breadcrumb"><a href="{up}index.html">{tri("Home", "Home", "मुख्य पान")}</a> › <a href="{up}families/">{bi("घराणी", "Families")}</a> › {tri(f"घराणे {E(num)}", f"Family {E(num)}", f"घराणे {MRN(num)}")}</nav>',
+            f'<h1>{hsm(f"गोखले घराणे क्र. {MRN(num)}, {E(title_mr)}", f"Gokhale family no. {E(num)}" + (", " + E(village_en) if village_en else ""))}</h1>',
+            f'<p><a class="btn" href="{tree_url}">{tri("Open the interactive family tree →", "Open the interactive family tree →", "वंशावळीचे परस्परसंवादी झाड उघडा →")}</a></p>',
+            '<dl class="facts">' + "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in facts) + "</dl>"]
     if fp:
-        body.append("<h2>Places in this genealogy · ठिकाणे</h2>"
-                    f"<p>Where the Gokhales of {E(village_en or meta.get('village_mr', ''))} lived, from the addresses and notes in the book "
-                    "(the number of family members recorded at each place; ⌂ marks the home village):</p><p>"
-                    + ", ".join(f'<a href="{up}places/{E(P["id"])}/">{E(P["en"])} <span lang="mr">{E(P["mr"])}</span></a>'
-                                + (" ⌂" if n is None else f" ({n})") for P, n in fp) + "</p>")
+        of = E(village_en or meta.get('village_mr', ''))
+        body.append(f"<h2>{tri('Places in this genealogy · ठिकाणे', 'Places in this genealogy', 'या वंशावळीतील ठिकाणे')}</h2>"
+                    "<p>" + tri(f"Where the Gokhales of {of} lived, from the addresses and notes in the book "
+                                "(the number of family members recorded at each place; ⌂ marks the home village):",
+                                f"Where the Gokhales of {of} lived, from the addresses and notes in the book "
+                                "(the number of family members recorded at each place; ⌂ marks the home village):",
+                                f"{E(meta.get('village_mr', ''))} येथील गोखले कुठे कुठे राहिले, ग्रंथातील पत्ते आणि टिपांवरून "
+                                "(प्रत्येक ठिकाणी नोंदलेल्या कुटुंबीयांची संख्या; ⌂ म्हणजे मूळ गाव):") + "</p><p>"
+                    + ", ".join(f'<a href="{up}places/{E(P["id"])}/">{pname(P)}</a>'
+                                + (" ⌂" if n is None else f" ({tri(str(n), str(n), MRN(n))})") for P, n in fp) + "</p>")
+    # History: the mixed text (English with names in Marathi), its English-letters version, and the Marathi.
     if meta.get("intro"):
-        body.append("<h2>History · इतिहास</h2>" + "".join(f"<p>{E(x)}</p>" for x in meta["intro"]))
+        en_intro = meta.get("intro_en") or meta["intro"]
+        body.append('<div data-sl="mixed"><h2>History · इतिहास</h2>' + "".join(f"<p>{E(x)}</p>" for x in meta["intro"]) + "</div>")
+        body.append('<div data-sl="en" lang="en"><h2>History</h2>' + "".join(f"<p>{E(x)}</p>" for x in en_intro) + "</div>")
     if meta.get("intro_mr"):
-        body.append('<h2 lang="mr">इतिहास (मराठी)</h2>' + "".join(f'<p lang="mr">{E(x)}</p>' for x in meta["intro_mr"]))
+        body.append('<div data-sl="mixed mr" lang="mr"><h2><span data-sl="mixed">इतिहास (मराठी)</span><span data-sl="mr">इतिहास</span></h2>'
+                    + "".join(f'<p>{E(x)}</p>' for x in meta["intro_mr"]) + "</div>")
     if g.get("articles"):
-        body.append("<p>Read more: " + ", ".join(f'<a href="{up}articles/{E(a["slug"])}/">{mr(a["title"])}</a>' for a in g["articles"]) + "</p>")
+        body.append("<p>" + tri("Read more: ", "Read more: ", "अधिक वाचा: ") + ", ".join(f'<a href="{up}articles/{E(a["slug"])}/">{mr(a["title"])}</a>' for a in g["articles"]) + "</p>")
     photos = []
     for p in people:
         if p["id"] in hide:
@@ -305,13 +384,16 @@ def family(g, d, up, places=None):
             alt = cap + (f" ({p.get('full_name_en')})" if p.get("full_name_en") and cap == (p.get("full_name_mr") or "") else "")
             photos.append(f'<figure><a href="{tree_url}:{E(p["id"])}"><img src="{E(src)}" alt="{E(alt)}" loading="lazy"></a><figcaption lang="mr">{E(cap)}</figcaption></figure>')
     if photos:
-        body.append(f'<h2>Photographs · छायाचित्रे</h2><div class="photos">{"".join(photos)}</div>')
+        body.append(f'<h2>{tri("Photographs · छायाचित्रे", "Photographs", "छायाचित्रे")}</h2><div class="photos">{"".join(photos)}</div>')
     if NAMES != "none":
-        body.append('<h2>Names, generation by generation · वंशावळ</h2>'
-                    '<p class="note">Each name opens that person in the interactive tree, which also has the ancestor chart, '
-                    'in-laws, notes and everything the book records. Years are as printed.'
-                    + (f" {len(members) - len(shown)} people who may still be alive are listed only in the interactive tree." if len(shown) < len(members) else "")
-                    + f'</p><div class="tree">{tree}</div>')
+        note_en = ('Each name opens that person in the interactive tree, which also has the ancestor chart, '
+                   'in-laws, notes and everything the book records. Years are as printed.'
+                   + (f" {len(members) - len(shown)} people who may still be alive are listed only in the interactive tree." if len(shown) < len(members) else ""))
+        note_mr = ('प्रत्येक नाव ती व्यक्ती परस्परसंवादी झाडात उघडते; तिथे पूर्वजांचा तक्ता, सासरची मंडळी, टिपा आणि ग्रंथात नोंदलेले सर्व काही आहे. '
+                   'वर्षे ग्रंथात छापल्याप्रमाणे आहेत.'
+                   + (f" कदाचित हयात असलेल्या {MRN(len(members) - len(shown))} व्यक्ती फक्त परस्परसंवादी झाडात दाखवल्या आहेत." if len(shown) < len(members) else ""))
+        body.append(f'<h2>{tri("Names, generation by generation · वंशावळ", "Names, generation by generation", "वंशावळ, पिढीमागून पिढी")}</h2>'
+                    f'<p class="note">{tri(note_en, note_en, note_mr)}</p><div class="tree">{tree}</div>')
     jsonld = [crumbs(("Home", ""), ("Families", "families/"), (f"घराणे {num}", f"families/{num}/")),
               {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc,
                "url": f"{SITE}families/{num}/", "inLanguage": ["en", "mr"], "isBasedOn": BOOK, "publisher": PUBLISHER,
@@ -324,17 +406,26 @@ def family(g, d, up, places=None):
 def families_index(index):
     total = sum(g["people"] for g in index)
     items = "".join(
-        f'<li><a href="{E(g["number"])}/"><span>घराणे {MRN(g["number"])} · {E(g["number"])}</span><b>{E(g.get("title_mr") or g["village_mr"])}</b>'
-        f'<span>{E(g.get("village_en") or "")}{" · " + mr(g["region"]) if g.get("region") else ""}</span><span>{g["people"]} people · {g["generations"]} generations</span></a></li>'
+        f'<li><a href="{E(g["number"])}/"><span>{tri(f"घराणे {MRN(g["number"])} · {E(g["number"])}", f"Family {E(g["number"])}", f"घराणे {MRN(g["number"])}")}</span><b>{E(g.get("title_mr") or g["village_mr"])}</b>'
+        f'<span>{E(g.get("village_en") or "")}{" · " + mr(g["region"]) if g.get("region") else ""}</span><span>{tri(f"{g["people"]} people · {g["generations"]} generations", f"{g["people"]} people · {g["generations"]} generations", f"{MRN(g["people"])} व्यक्ती · {MRN(g["generations"])} पिढ्या")}</span></a></li>'
         for g in index)
     title = "Gokhale genealogy: all Gokhale families (घराणी) and their family trees · गोखले वंशावळ"
     desc = clip(f"All {len(index)} Gokhale families (घराणी) of the 1978 Gokhale Kulavruttanta, by village, with family trees of {total:,} people from the Konkan to Pune, Mumbai and beyond.")
-    body = (f'<nav class="bc" aria-label="Breadcrumb"><a href="../index.html">Home</a> › घराणी</nav>'
-            f'<h1><span lang="mr">गोखले घराणी</span><small>All {len(index)} Gokhale families and their family trees</small></h1>'
-            f'<p>The <i>Gokhale Kulavruttanta</i> (1978) records the Gokhale kul family by family, each घराणे named after the village it came from. '
-            f'Together they hold {total:,} people. Each page below has the family\'s history, कुलदेव and कुलदेवी, photographs and every name, '
-            f'and opens the interactive tree. You can also <a href="../index.html">search any name</a> from the home page, '
-            f'or find families by <a href="../places/">village and town</a>.</p>'
+    intro = (f'The <i>Gokhale Kulavruttanta</i> (1978) records the Gokhale kul family by family, each घराणे named after the village it came from. '
+             f'Together they hold {total:,} people. Each page below has the family\'s history, कुलदेव and कुलदेवी, photographs and every name, '
+             f'and opens the interactive tree. You can also <a href="../index.html">search any name</a> from the home page, '
+             f'or find families by <a href="../places/">village and town</a>.')
+    intro_en = (f'The <i>Gokhale Kulavruttanta</i> (1978) records the Gokhale kul family by family, each named after the village it came from. '
+                f'Together they hold {total:,} people. Each page below has the family\'s history, family deities, photographs and every name, '
+                f'and opens the interactive tree. You can also <a href="../index.html">search any name</a> from the home page, '
+                f'or find families by <a href="../places/">village and town</a>.')
+    intro_mr = (f'<i>गोखले कुलवृत्तान्ता</i>त (१९७८) गोखले कुलाची नोंद घराण्यानुसार केली आहे; प्रत्येक घराण्याला ते ज्या गावातून आले त्या गावाचे नाव आहे. '
+                f'सर्व घराण्यांत मिळून {MRN(f"{total:,}")} व्यक्ती आहेत. खालील प्रत्येक पानावर घराण्याचा इतिहास, कुलदेव आणि कुलदेवी, छायाचित्रे आणि सर्व नावे आहेत, '
+                f'आणि तिथून परस्परसंवादी झाड उघडते. मुख्य पानावरून <a href="../index.html">कोणतेही नाव शोधता येते</a>, '
+                f'किंवा <a href="../places/">गाव आणि शहरानुसार</a> घराणी पाहता येतात.')
+    body = (f'<nav class="bc" aria-label="Breadcrumb"><a href="../index.html">{tri("Home", "Home", "मुख्य पान")}</a> › {tri("घराणी", "Families", "घराणी")}</nav>'
+            f'<h1>{hsm("गोखले घराणी", f"All {len(index)} Gokhale families and their family trees")}</h1>'
+            f'<p>{tri(intro, intro_en, intro_mr)}</p>'
             f'<ul class="grid">{items}</ul>')
     jsonld = [crumbs(("Home", ""), ("Families", "families/")),
               {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": SITE + "families/", "isBasedOn": BOOK,
@@ -418,31 +509,43 @@ def place_ld(P):
 def place_page(P, gi):
     up = "../../"
     n = len(P["people"])
-    fl = lambda f: f'<a href="{up}families/{E(f)}/">घराणे {MRN(f)}, <span lang="mr">{E(gi[f].get("title_mr") or gi[f]["village_mr"])}</span>{" · " + E(gi[f]["village_en"]) if gi[f].get("village_en") else ""}</a>'
+    fl = lambda f: (f'<a href="{up}families/{E(f)}/">{tri(f"घराणे {MRN(f)}", f"Family {E(f)}", f"घराणे {MRN(f)}")}, <span lang="mr" data-sl="mixed mr">{E(gi[f].get("title_mr") or gi[f]["village_mr"])}</span>'
+                    + (f'<span data-sl="mixed"> · </span><span data-sl="mixed en">{E(gi[f]["village_en"])}</span>' if gi[f].get("village_en") else "") + "</a>")
     where = P["area"] + (", India" if P["region"] not in ("abroad", "india") else "")
     title = f'Gokhale genealogy in {P["en"]} · {P["mr"]} येथील गोखले' + (f' · {P["area"]}' if P["area"] else "")
-    bits = []
+    bits, bits_mr = [], []
+    if P["home"]:
+        bits_mr.append(f'{E(P["mr"])} हे {MRN(len(P["home"]))} गोखले {"घराण्याचे" if len(P["home"]) == 1 else "घराण्यांचे"} मूळ गाव आहे'
+                       + (f' (घराणे {", ".join(MRN(h) for h in P["home"])})' if len(P["home"]) <= 4 else ""))
+    if n:
+        bits_mr.append(f'{"तेथे" if P["home"] else E(P["mr"]) + " येथे"} {MRN(len(P["fams"]))} {"घराण्यातील" if len(P["fams"]) == 1 else "घराण्यांतील"} {MRN(n)} {"व्यक्तीची" if n == 1 else "व्यक्तींची"} नोंद आहे')
     if P["home"]:
         bits.append(f'the home village of {len(P["home"])} Gokhale {"family" if len(P["home"]) == 1 else "families"}'
                     + (f' (घराणे {", ".join(P["home"])})' if len(P["home"]) <= 4 else ""))
     if n:
         bits.append(f'{n} family members from {len(P["fams"])} {"family" if len(P["fams"]) == 1 else "families"} are recorded there')
     desc = clip(f'Gokhale genealogy in {P["en"]} ({P["mr"]}), {where}: ' + " and ".join(bits) + " in the 1978 Gokhale Kulavruttanta, with their family trees.", 200)
-    body = [f'<nav class="bc" aria-label="Breadcrumb"><a href="{up}index.html">Home</a> › <a href="{up}places/">ठिकाणे · Places</a> › {E(P["en"])}</nav>',
-            f'<h1>Gokhale genealogy in {E(P["en"])}<small><span lang="mr">{E(P["mr"])} येथील गोखले घराणी</span> · {E(where)}</small></h1>',
-            f'<p>In the <i>Gokhale Kulavruttanta</i> (1978), {E(P["en"])} (<span lang="mr">{E(P["mr"])}</span>) is ' + " and ".join(bits) + "."
-            + (" Its position on the map is a best guess and may be corrected." if P.get("conf") == "l" else "")
-            + f' <a href="{up}map.html">See it on the map →</a></p>']
+    where_mr = area_mr(where)
+    lede_en = (f'In the <i>Gokhale Kulavruttanta</i> (1978), {E(P["en"])} (<span lang="mr">{E(P["mr"])}</span>) is ' + " and ".join(bits) + "."
+               + (" Its position on the map is a best guess and may be corrected." if P.get("conf") == "l" else "")
+               + f' <a href="{up}map.html">See it on the map →</a>')
+    lede_mr = (f'<i>गोखले कुलवृत्तान्ता</i>नुसार (१९७८) ' + "; ".join(bits_mr) + "."
+               + (" नकाशावरील याचे स्थान अंदाजे आहे आणि दुरुस्त होऊ शकते." if P.get("conf") == "l" else "")
+               + f' <a href="{up}map.html">नकाशावर पाहा →</a>')
+    body = [f'<nav class="bc" aria-label="Breadcrumb"><a href="{up}index.html">{tri("Home", "Home", "मुख्य पान")}</a> › <a href="{up}places/">{bi("ठिकाणे", "Places")}</a> › {pname(P)}</nav>',
+            f'<h1><span data-sl="mixed en">Gokhale genealogy in {E(P["en"])}</span><span data-sl="mr" lang="mr">{E(P["mr"])} येथील गोखले घराणी</span>'
+            f'<small><span lang="mr" data-sl="mixed">{E(P["mr"])} येथील गोखले घराणी · </span>{tri(E(where), E(where), E(where_mr))}</small></h1>',
+            f'<p>{tri(lede_en, lede_en, lede_mr)}</p>']
     if P["home"]:
-        body.append("<h2>Home village of · मूळ गाव</h2><ul>" + "".join(f"<li>{fl(f)}</li>" for f in P["home"]) + "</ul>")
+        body.append(f"<h2>{tri('Home village of · मूळ गाव', 'Home village of', 'मूळ गाव असलेली घराणी')}</h2><ul>" + "".join(f"<li>{fl(f)}</li>" for f in P["home"]) + "</ul>")
     others = sorted(P["fams"].items(), key=lambda x: (-x[1], x[0]))
     if others:
-        body.append("<h2>Families with members here · येथे राहिलेली घराणी</h2><ul>"
-                    + "".join(f"<li>{fl(f)}: {k} {'person' if k == 1 else 'people'}</li>" for f, k in others) + "</ul>")
+        body.append(f"<h2>{tri('Families with members here · येथे राहिलेली घराणी', 'Families with members here', 'येथे राहिलेली घराणी')}</h2><ul>"
+                    + "".join(f"<li>{fl(f)}: {tri(str(k) + (' person' if k == 1 else ' people'), str(k) + (' person' if k == 1 else ' people'), MRN(k) + ' व्यक्ती')}</li>" for f, k in others) + "</ul>")
     if P["people"] and NAMES == "all":
         ppl = sorted(P["people"], key=lambda q: (int(q["family"]) if q["family"].isdigit() else 999, q["born"] or 0))
-        body.append("<h2>People recorded here · व्यक्ती</h2><p class=\"note\">Each name opens the person in their family tree.</p><ul class=\"cols\">"
-                    + "".join(f'<li><a href="{up}tree.html#{E(q["family"])}:{E(q["id"])}" lang="mr">{E(q["name_mr"])}</a> · {E(q["name_en"])} <span class="note">घराणे {E(q["family"])}</span></li>' for q in ppl)
+        body.append(f"<h2>{tri('People recorded here · व्यक्ती', 'People recorded here', 'येथे नोंदलेल्या व्यक्ती')}</h2><p class=\"note\">{tri('Each name opens the person in their family tree.', 'Each name opens the person in their family tree.', 'प्रत्येक नाव ती व्यक्ती तिच्या वंशावळीत उघडते.')}</p><ul class=\"cols\">"
+                    + "".join(f'<li><a href="{up}tree.html#{E(q["family"])}:{E(q["id"])}" lang="mr">{E(q["name_mr"])}</a><span data-sl="mixed en"> · {E(q["name_en"])}</span> <span class="note">{tri(f"घराणे {E(q["family"])}", f"family {E(q["family"])}", f"घराणे {MRN(q["family"])}")}</span></li>' for q in ppl)
                     + "</ul>")
     keywords = [f'Gokhale genealogy {P["en"]}', f'Gokhale {P["en"]}', f'Gokhale family {P["en"]}', f'{P["mr"]} गोखले', f'गोखले वंशावळ {P["mr"]}',
                 "Gokhale genealogy", "Gokhale family tree"] + ([f'Gokhale genealogy {P["area"]}'] if P["area"] else [])
@@ -462,16 +565,21 @@ def places_index(PL, gi):
     for a in order:
         items = "".join(
             f'<li><a href="{E(P["id"])}/"><b>{E(P["en"])}</b><span lang="mr">{E(P["mr"])}</span>'
-            f'<span>{"home of घराणे " + ", ".join(P["home"]) + " · " if P["home"] else ""}{len(P["people"])} people, {len(P["fams"])} families</span></a></li>'
+            f'<span>{tri(("home of घराणे " + ", ".join(P["home"]) + " · " if P["home"] else "") + f"{len(P["people"])} people, {len(P["fams"])} families", ("home of family " + ", ".join(P["home"]) + " · " if P["home"] else "") + f"{len(P["people"])} people, {len(P["fams"])} families", ("घराणे " + ", ".join(MRN(h) for h in P["home"]) + " चे मूळ गाव · " if P["home"] else "") + f"{MRN(len(P["people"]))} व्यक्ती, {MRN(len(P["fams"]))} घराणी")}</span></a></li>'
             for P in sorted(groups[a], key=lambda P: (-(len(P["home"]) * 1000 + len(P["people"])), P["en"])))
-        sec.append(f"<h2>{E(a)}</h2><ul class=\"grid\">{items}</ul>")
+        sec.append(f"<h2>{tri(E(a), E(a), E(area_mr(a)))}</h2><ul class=\"grid\">{items}</ul>")
     title = "Gokhale genealogy by place: every village and town of the Gokhale families · गोखले वंशावळ, ठिकाणे"
     desc = clip(f"Gokhale genealogy by place: the {len(PL)} villages and towns in the 1978 Gokhale Kulavruttanta, from Velneshwar, Guhagar and the Konkan to Pune, Mumbai, Karnataka and beyond, each linked to its Gokhale families.")
-    body = ('<nav class="bc" aria-label="Breadcrumb"><a href="../index.html">Home</a> › ठिकाणे · Places</nav>'
-            f'<h1>Gokhale genealogy by place<small><span lang="mr">गोखले घराणी, गावागावाने</span> · {len(PL)} villages and towns</small></h1>'
-            '<p>Every place named in the <i>Gokhale Kulavruttanta</i> (1978) that we could find on a modern map: the home villages the घराणी are named after, '
-            'and the towns where family members lived by the 1970s. Each place lists its families and the people the book records there. '
-            'The <a href="../map.html">map</a> shows how the families spread, decade by decade.</p>' + "".join(sec))
+    intro = ('Every place named in the <i>Gokhale Kulavruttanta</i> (1978) that we could find on a modern map: the home villages the घराणी are named after, '
+             'and the towns where family members lived by the 1970s. Each place lists its families and the people the book records there. '
+             'The <a href="../map.html">map</a> shows how the families spread, decade by decade.')
+    intro_mr = ('<i>गोखले कुलवृत्तान्ता</i>त (१९७८) नाव आलेले, आणि आजच्या नकाशावर सापडलेले प्रत्येक ठिकाण: ज्या गावांवरून घराण्यांना नावे मिळाली ती मूळ गावे, '
+                'आणि १९७० च्या दशकापर्यंत कुटुंबीय जिथे राहत होते ती शहरे. प्रत्येक ठिकाणाखाली तेथील घराणी आणि ग्रंथात तेथे नोंदलेल्या व्यक्ती आहेत. '
+                'घराणी दशकामागून दशक कशी पसरली ते <a href="../map.html">नकाशा</a> दाखवतो.')
+    body = (f'<nav class="bc" aria-label="Breadcrumb"><a href="../index.html">{tri("Home", "Home", "मुख्य पान")}</a> › {bi("ठिकाणे", "Places")}</nav>'
+            f'<h1><span data-sl="mixed en">Gokhale genealogy by place</span><span data-sl="mr" lang="mr">गोखले घराणी, गावागावाने</span>'
+            f'<small>{tri(f"<span lang=mr>गोखले घराणी, गावागावाने</span> · {len(PL)} villages and towns", f"{len(PL)} villages and towns", f"{MRN(len(PL))} गावे आणि शहरे")}</small></h1>'
+            f'<p>{tri(intro, intro.replace("the घराणी are named after", "the families are named after"), intro_mr)}</p>' + "".join(sec))
     keywords = BASE_KEYWORDS + [f"Gokhale genealogy {a}" for a in order if a != "Other"]
     jsonld = [crumbs(("Home", ""), ("Places", "places/")),
               {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": SITE + "places/",

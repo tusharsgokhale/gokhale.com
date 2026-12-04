@@ -204,7 +204,7 @@ def validate(num, people):
 
 
 def main():
-    import supplement, dates
+    import supplement, dates, details_i18n
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["public", "full"], default="full")
     a = ap.parse_args()
@@ -216,6 +216,7 @@ def main():
     for n, b in keep.items():
         (out / n).write_bytes(b)
     index, search, gallery = [], [], []
+    tr_count, tr_stats = 0, {}
     for src in sorted((ROOT / "source" / "gharane").iterdir(), key=lambda p: (len(p.name), p.name)):
         f = src / "data.json"
         if not f.exists():
@@ -225,6 +226,7 @@ def main():
         num = meta["number"]
         supplement.apply(num, d["people"])
         d["people"] = dates.scrub(d["people"])  # month and year only, never the day
+        tr_count += details_i18n.apply(num, d["people"], tr_stats)  # English and Marathi beside the book's words
         tp = src / "tree_places.json"
         if tp.exists():
             places = json.loads(tp.read_text(encoding="utf-8"))
@@ -236,6 +238,7 @@ def main():
                 byid[i]["tree_place"] = pl
                 byid[i]["tree_place_en"] = tr(pl)
         people = expand([dict(p) for p in d["people"]], meta)
+        tr_count += details_i18n.apply(num, [p for p in people if p.get("kind")], tr_stats)  # spouses and in-laws made by expand()
         validate(num, people)
         if a.mode == "public":
             people = [redact(p) for p in people]
@@ -265,7 +268,7 @@ def main():
                                 "c": f.get("caption", ""), "s": f"data/gharane/{num}/{f['src']}"} | ({"r": f"data/gharane/{num}/{f['enhanced']}"} if f.get("enhanced") else {}))
         members = [p for p in people if p["gender"] in ("M", "F") and "kind" not in p]
         index.append({k: meta.get(k) for k in ("number", "number_mr", "village_mr", "village_en", "title_mr", "region", "source", "branches", "kuldev", "kuldevi", "places", "articles")}
-                     | {"people": len(members), "spouses": sum(1 for p in people if p.get("kind") in ("spouse", "husband")),
+                     | details_i18n.meta_en(meta) | {"people": len(members), "spouses": sum(1 for p in people if p.get("kind") in ("spouse", "husband")),
                         "generations": max(p.get("gen", 0) for p in members)})
         for p in people:
             if p["gender"] in ("REF", "X") or p.get("derived"):
@@ -292,6 +295,7 @@ def main():
     build_articles.main()
     import build_seo
     build_seo.main()
+    print("person details translated: " + ", ".join(f"{k} {v[0]}/{v[1]}" for k, v in sorted(tr_stats.items()) if v[0]))
     print(f"{a.mode} build: {len(index)} घराणी, {sum(g['people'] for g in index)} family members, {len(search)} searchable names -> {out}")
 
 

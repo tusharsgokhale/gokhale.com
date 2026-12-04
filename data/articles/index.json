@@ -242,7 +242,7 @@
     "title": "What could come next"
    }
   ],
-  "words": 1215,
+  "words": 1323,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -306,7 +306,7 @@
     "title": "What could come next"
    }
   ],
-  "words_en": 1155,
+  "words_en": 1263,
   "toc_mr": [
    {
     "id": "ग्रंथ-तसाच-राहतो",
@@ -365,7 +365,7 @@
     "title": "पुढे काय होऊ शकेल"
    }
   ],
-  "words_mr": 957
+  "words_mr": 1043
  },
  {
   "slug": "why-this-site",
@@ -406,7 +406,7 @@
     "title": "What is next?"
    }
   ],
-  "words": 731,
+  "words": 774,
   "langs": {
    "en": "full",
    "mr": "full"
@@ -438,7 +438,7 @@
     "title": "What is next?"
    }
   ],
-  "words_en": 681,
+  "words_en": 724,
   "toc_mr": [
    {
     "id": "आजोबांच्या-गोष्टी",
@@ -465,7 +465,7 @@
     "title": "पुढे काय?"
    }
   ],
-  "words_mr": 575
+  "words_mr": 610
  },
  {
   "slug": "intro-front",
