@@ -232,7 +232,7 @@ def page(path, title, desc, body, *, lang="en", og_type="website", jsonld=None, 
 <link rel="stylesheet" href="{up}assets/pages.css">
 </head>
 <body>
-<header><div class="in"><a class="brand" href="{up}index.html"><span data-sl="mixed en" lang="en">Gokhale Kulavruttanta</span><span data-sl="mixed"> · </span><span data-sl="mixed mr" lang="mr">गोखले कुलवृत्तान्त</span></a>
+<header><div class="in"><a class="brand" href="{up}index.html"><span data-sl="mixed" lang="en">Gokhale Kulavruttanta</span><span data-sl="en" lang="en">Gokhale Genealogy</span><span data-sl="mixed"> · </span><span data-sl="mixed mr" lang="mr">गोखले कुलवृत्तान्त</span></a>
 <nav aria-label="Site"><a href="{up}families/">{bi("घराणी", "Families")}</a><a href="{up}places/">{bi("ठिकाणे", "Places")}</a><a href="{up}map.html">{bi("नकाशा", "Map")}</a><a href="{up}articles.html">{bi("लेख", "Articles")}</a><a href="{up}gallery.html">{bi("छायाचित्रे", "Photos")}</a><a href="{up}articles.html#why-this-site">{bi("परिचय", "About")}</a><span data-sl-slot></span></nav></div></header>
 <main>
 {body}
