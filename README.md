@@ -100,3 +100,25 @@ Each drawn वंशावळ in the book prints a town under its last generatio
 `tools/build_map.py` runs at the end of `build_site.py` and writes `data/map.json`. For each family member it estimates a birth year (from the book where it can, otherwise about 30 years after the father and before the children), a death year (the book's, or alive to 1978 if starred, or about 62 years), and a place: the 1978 chart place, else the address, else "lived in", else a "came to …" note, else the father's place, and the घराणे's home village for founders. People are shown at their father's place until about age 20.
 
 To place a new name, add a row (or an alias) to `source/map/places.tsv` and rebuild. `source/map/unresolved.tsv` lists every place name the build could not place, most frequent first. Rows marked `l` in the `conf` column are best guesses still to be confirmed; the map draws them with a dashed circle. New families need a line in `source/map/families.tsv`.
+
+## Language: Marathi, English or mixed
+
+Every page has a switch in the top bar: **मिश्र · Mixed** (the default, Marathi and English side by side), **English** and **मराठी**. The choice is saved in the browser (`localStorage` key `siteLang`) and applies to the whole site. `assets/lang.js` does the work; load it in `<head>` before anything else draws.
+
+- Mark text with the modes it shows in: `<span data-sl="mixed mr" lang="mr">लेख</span><span data-sl="mixed"> · </span><span data-sl="mixed en">Articles</span>`. Anything without `data-sl` shows in every mode.
+- Attributes (`placeholder`, `title`, `aria-label`, `alt`, and `text` for `<option>`): list them in `data-sl-attr` and give `data-sl-en-<attr>` and `data-sl-mr-<attr>`. The attribute as written is the mixed value.
+- In scripts: `SL.lang`, `SL.set(mode)`, `SL.on(fn)` (re-render when the mode changes), `SL.t(mr, en)`, `SL.n(number)` (Marathi digits in Marathi mode).
+- An article or a family history can still be switched on its own (`SL.local(key)` / `SL.setLocal(key, mode)`); changing the site-wide switch clears those.
+- Static article pages have an English and a Marathi address; the switch moves to the matching one through their `hreflang` links.
+- Generated pages (`families/`, `places/`) get their text in all three modes from `tools/build_seo.py` (`bi()`, `tr()`); edit the template there, not the output.
+- Form answers (join, correction, feedback) are saved with the same values in every mode: each `<option>` has a fixed `value`.
+
+### Translating person details
+
+`tools/details_i18n.py` runs inside `build_site.py` and adds `education_mr`, `occupation_mr`, `notes_mr` and `residence_en` to each person. The viewer shows them with a small "अनुवादित · translated" mark. It looks, in order, at:
+
+1. `source/translations/people/<n>.json`: hand-checked translations for घराणे `<n>`, `{"person id": {"occupation_mr": "...", "notes_mr": ["..."]}}`. These always win.
+2. `source/translations/glossary.json`: exact values used across many people (for example a degree or a job title), and note lines.
+3. Rules in the script: degrees and common job words for education and occupation, and the place gazetteer `source/map/places.tsv` for residence.
+
+The build prints how many fields it filled. To improve coverage, add common values to the glossary, or check a whole घराणे by hand into `people/<n>.json` (घराणे 48 is done).

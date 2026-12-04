@@ -1,0 +1,219 @@
+{
+ "_about": "Translations checked by hand, one entry per exact value as transcribed. Used before the rules in tools/details_i18n.py. 'notes' entries translate one line of a person's notes.",
+ "education": {
+  "Diploma": {
+   "mr": "पदविका"
+  },
+  "Draftsman": {
+   "mr": "ड्राफ्ट्समन"
+  },
+  "School Final": {
+   "mr": "स्कूल फायनल"
+  },
+  "Middle school": {
+   "mr": "माध्यमिक शाळा"
+  },
+  "Nursing course": {
+   "mr": "परिचर्या अभ्यासक्रम"
+  },
+  "Undergraduate": {
+   "mr": "पदवीपूर्व"
+  },
+  "Studying commerce": {
+   "mr": "वाणिज्य शाखेत शिकत आहे"
+  },
+  "Vedic learning (वेदविद्या)": {
+   "mr": "वेदविद्या"
+  },
+  "Marine engineer": {
+   "mr": "सागरी अभियंता"
+  },
+  "Third-year trained": {
+   "mr": "तृतीय वर्ष प्रशिक्षित"
+  },
+  "B.A. (Economics)": {
+   "mr": "बी.ए. (अर्थशास्त्र)"
+  },
+  "M.Sc. (Chemistry)": {
+   "mr": "एम.एस्सी. (रसायनशास्त्र)"
+  },
+  "B.Sc. (Agriculture)": {
+   "mr": "बी.एस्सी. (कृषी)"
+  },
+  "B.E. (Telecom)": {
+   "mr": "बी.ई. (दूरसंचार)"
+  },
+  "B.E. (Elec., Mech.)": {
+   "mr": "बी.ई. (विद्युत, यांत्रिकी)"
+  },
+  "B.E. (Civil), M.E. (Structural)": {
+   "mr": "बी.ई. (स्थापत्य), एम.ई. (स्ट्रक्चरल)"
+  },
+  "Student (Literature)": {
+   "mr": "विद्यार्थी (साहित्य)"
+  },
+  "B.A., Diploma in Library Science": {
+   "mr": "बी.ए., ग्रंथालयशास्त्र पदविका"
+  },
+  "Matric, Technical Overseer": {
+   "mr": "मॅट्रिक, टेक्निकल ओव्हरसिअर"
+  },
+  "Overseer examination": {
+   "mr": "ओव्हरसिअर परीक्षा"
+  },
+  "शिशुशाला (nursery)": {
+   "mr": "शिशुशाळा"
+  },
+  "Vedic, and Marathi 5th": {
+   "mr": "वैदिक, आणि मराठी ५ वी"
+  }
+ },
+ "occupation": {
+  "Stamp vendor at बुधगाव, capital of मिरजमळा संस्थान": {
+   "mr": "बुधगाव (मिरजमळा संस्थानाची राजधानी) येथे स्टॅम्प विक्रेते"
+  },
+  "Special Assistant, Bank of Maharashtra": {
+   "mr": "स्पेशल असिस्टंट, बँक ऑफ महाराष्ट्र"
+  },
+  "Sub-Accountant, Central Bank of India": {
+   "mr": "सब-अकाउंटंट, सेंट्रल बँक ऑफ इंडिया"
+  },
+  "Accountant, Ruby General Insurance Co. Ltd.": {
+   "mr": "लेखापाल, रुबी जनरल इन्शुरन्स कं. लि."
+  },
+  "Irrigation Department service": {
+   "mr": "पाटबंधारे खात्यात नोकरी"
+  },
+  "Education Department service": {
+   "mr": "शिक्षण खात्यात नोकरी"
+  },
+  "Government Education Department": {
+   "mr": "सरकारी शिक्षण खाते"
+  },
+  "Irrigation & Power Department": {
+   "mr": "पाटबंधारे व वीज खाते"
+  },
+  "Senior Clerk, Pune University": {
+   "mr": "वरिष्ठ लिपिक, पुणे विद्यापीठ"
+  },
+  "Clerk at the Engineering College": {
+   "mr": "इंजिनिअरिंग कॉलेजमध्ये लिपिक"
+  },
+  "Private service (accounts)": {
+   "mr": "खाजगी नोकरी (हिशेब)"
+  },
+  "Government service, Health Department": {
+   "mr": "सरकारी नोकरी, आरोग्य खाते"
+  },
+  "Overseer, Buildings & Communications Department": {
+   "mr": "ओव्हरसिअर, इमारत व दळणवळण खाते"
+  }
+ },
+ "notes": {
+  "No information available.": {
+   "mr": "माहिती उपलब्ध नाही."
+  },
+  "No information available (माहिती उपलब्ध नाही).": {
+   "mr": "माहिती उपलब्ध नाही."
+  },
+  "Unmarried.": {
+   "mr": "अविवाहित."
+  },
+  "Student": {
+   "mr": "विद्यार्थी"
+  },
+  "Married.": {
+   "mr": "विवाहित."
+  },
+  "Founder (मूळ पुरुष) as far as the information goes.": {
+   "mr": "उपलब्ध माहितीनुसार मूळ पुरुष."
+  },
+  "No information given.": {
+   "mr": "माहिती दिलेली नाही."
+  },
+  "No information received.": {
+   "mr": "माहिती मिळाली नाही."
+  },
+  "Chart only.": {
+   "mr": "फक्त तक्त्यात."
+  },
+  "Named on the chart only; no text entry.": {
+   "mr": "फक्त तक्त्यात नाव; मजकुरात नोंद नाही."
+  },
+  "Died unmarried.": {
+   "mr": "अविवाहित असताना मृत्यू."
+  },
+  "No information.": {
+   "mr": "माहिती नाही."
+  },
+  "Chart only; the book says information on many members of this vanshavali is not available.": {
+   "mr": "फक्त तक्त्यात; या वंशावळीतील अनेकांची माहिती उपलब्ध नाही, असे ग्रंथात म्हटले आहे."
+  },
+  "No information given in the text.": {
+   "mr": "मजकुरात माहिती दिलेली नाही."
+  },
+  "Chart only; the book says information on most of the early generations is not available.": {
+   "mr": "फक्त तक्त्यात; सुरुवातीच्या बहुतेक पिढ्यांची माहिती उपलब्ध नाही, असे ग्रंथात म्हटले आहे."
+  },
+  "Died young.": {
+   "mr": "अल्पवयात मृत्यू."
+  },
+  "Died young (अल्पवयी मृत्यू).": {
+   "mr": "अल्पवयात मृत्यू."
+  },
+  "By the information available, the founder of this family.": {
+   "mr": "उपलब्ध माहितीनुसार या घराण्याचा मूळ पुरुष."
+  },
+  "No information received for the others named in this vanshavali.": {
+   "mr": "या वंशावळीतील इतरांची माहिती मिळाली नाही."
+  },
+  "Named on the chart only; the text says nothing is known of the early generations.": {
+   "mr": "फक्त तक्त्यात नाव; सुरुवातीच्या पिढ्यांविषयी काहीच माहिती नाही, असे मजकुरात म्हटले आहे."
+  },
+  "Daughter of the first wife.": {
+   "mr": "पहिल्या पत्नीची मुलगी."
+  },
+  "Daughter of the second wife.": {
+   "mr": "दुसऱ्या पत्नीची मुलगी."
+  },
+  "On the chart only; no entry in the text.": {
+   "mr": "फक्त तक्त्यात; मजकुरात नोंद नाही."
+  },
+  "Chart only; the book says no information is available for the other members of this vanshavali.": {
+   "mr": "फक्त तक्त्यात; या वंशावळीतील इतरांची माहिती उपलब्ध नाही, असे ग्रंथात म्हटले आहे."
+  },
+  "Deceased.": {
+   "mr": "मृत."
+  },
+  "Chart only; the book says no other information on this vanshavali was received.": {
+   "mr": "फक्त तक्त्यात; या वंशावळीविषयी इतर माहिती मिळाली नाही, असे ग्रंथात म्हटले आहे."
+  },
+  "Founder as far as the information goes.": {
+   "mr": "उपलब्ध माहितीनुसार मूळ पुरुष."
+  },
+  "No descendants.": {
+   "mr": "वंशज नाहीत."
+  },
+  "No information was obtained.": {
+   "mr": "माहिती मिळू शकली नाही."
+  },
+  "Chart only; the book says information on some members of this vanshavali is not available.": {
+   "mr": "फक्त तक्त्यात; या वंशावळीतील काहींची माहिती उपलब्ध नाही, असे ग्रंथात म्हटले आहे."
+  },
+  "बोडण.": {
+   "mr": "बोडण."
+  },
+  "By the first wife.": {
+   "mr": "पहिल्या पत्नीपासून."
+  },
+  "Founder (मूळ पुरुष) of this line as far as the information goes.": {
+   "mr": "उपलब्ध माहितीनुसार या शाखेचा मूळ पुरुष."
+  },
+  "No information was received.": {
+   "mr": "माहिती मिळाली नाही."
+  },
+  "Same birth date as मनीषा (twins).": {
+   "mr": "मनीषा यांची व यांची जन्मतारीख एकच (जुळे)."
+  }
+ }
+}

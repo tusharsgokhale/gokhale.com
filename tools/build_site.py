@@ -204,7 +204,7 @@ def validate(num, people):
 
 
 def main():
-    import supplement, dates
+    import supplement, dates, details_i18n
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["public", "full"], default="full")
     a = ap.parse_args()
@@ -216,6 +216,7 @@ def main():
     for n, b in keep.items():
         (out / n).write_bytes(b)
     index, search, gallery = [], [], []
+    tr_count, tr_stats = 0, {}
     for src in sorted((ROOT / "source" / "gharane").iterdir(), key=lambda p: (len(p.name), p.name)):
         f = src / "data.json"
         if not f.exists():
@@ -225,6 +226,7 @@ def main():
         num = meta["number"]
         supplement.apply(num, d["people"])
         d["people"] = dates.scrub(d["people"])  # month and year only, never the day
+        tr_count += details_i18n.apply(num, d["people"], tr_stats)  # English and Marathi beside the book's words
         tp = src / "tree_places.json"
         if tp.exists():
             places = json.loads(tp.read_text(encoding="utf-8"))
@@ -292,6 +294,7 @@ def main():
     build_articles.main()
     import build_seo
     build_seo.main()
+    print("person details translated: " + ", ".join(f"{k} {v[0]}/{v[1]}" for k, v in sorted(tr_stats.items()) if v[0]))
     print(f"{a.mode} build: {len(index)} घराणी, {sum(g['people'] for g in index)} family members, {len(search)} searchable names -> {out}")
 
 
