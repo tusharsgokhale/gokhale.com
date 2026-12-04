@@ -99,7 +99,7 @@ By 1978 the book already noted Gokhale homes in Baroda, Gwalior, Delhi, Indore, 
 - Whether the name was given at Velneshwar or brought there.
 - How the many separate घराणी connect to each other before the earliest generation each one remembers. The book counts about 157 families but notes they are "not all separate and distinct". Linking them is work that remains to be done, and old papers, inam records and temple registers may still hold the answers.
 
-If your family has papers, letters or stories that bear on any of this, please [write to us](index.html#join).
+If your family has papers, letters or stories that bear on any of this, please [write to us](join.html).
 
 ## Sources
 
